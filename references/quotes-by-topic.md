@@ -320,9 +320,9 @@ Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears
 
 ### Q0511 · 2025-03-21
 
-> many people say we're never gonna be able to trust these big neural networks until we understand how they're working. I think we may well never understand in detail how these big models are working.
+> That is, many people say we're never gonna be able to trust these big neural networks until we understand how they're working. I think we may well never understand in detail how these big models are working.
 
-Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines · lecture · tier B · locator: YouTube English captions 01:09:57–01:10:11 · [source](https://www.youtube.com/watch?v=juif0T8NOsY)
+Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines · lecture · tier B · locator: YouTube English captions 01:09:50–01:10:11 · [source](https://www.youtube.com/watch?v=juif0T8NOsY)
 
 ### Q0513 · 2025-03-21
 
@@ -344,9 +344,9 @@ Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geo
 
 ### Q0516 · 2025-03-21
 
-> we're not gonna be able to slow it down, because it's got too many very good uses. I mean, more or less all industries can make use of AI.
+> So the first point is, we're not gonna be able to slow it down, because it's got too many very good uses. I mean, more or less all industries can make use of AI.
 
-Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines · lecture · tier B · locator: YouTube English captions 01:25:11–01:25:19 · [source](https://www.youtube.com/watch?v=juif0T8NOsY)
+Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines · lecture · tier B · locator: YouTube English captions 01:25:05–01:25:19 · [source](https://www.youtube.com/watch?v=juif0T8NOsY)
 
 ### Q0517 · 2025-03-21
 
@@ -560,21 +560,21 @@ International Association for Safe & Ethical AI — What Is Understanding? – G
 
 ### Q0556 · 2025-07-22
 
-> we're making these things. They're getting smarter all the time. They already know much more than us. They can already reason moderately well. Not as well as us, but better than a four-year-old.
+> Um we're making these things. They're getting smarter all the time. They already know much more than us. They can already reason moderately well. Not as well as us, but better than a four-year-old.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:22:23–00:22:37 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:22:21–00:22:37 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0557 · 2025-07-22
 
-> what's going to happen when they get smarter than us? Because they are going to get smarter than us. experts disagree on when that will happen, but almost everybody thinks they will get smarter than us.
+> Um what's going to happen when they get smarter than us? Because they are going to get smarter than us. experts disagree on when that will happen, but almost everybody thinks they will get smarter than us.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:22:37–00:22:48 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:22:31–00:22:48 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0558 · 2025-07-22
 
-> these AI agents will want to get control. They'll also want to stop themselves being turned off because they're not going to be able to achieve the goals you gave them if they're turned off.
+> Um but these these AI agents will want to get control. They'll also want to stop themselves being turned off because they're not going to be able to achieve the goals you gave them if they're turned off.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:23:57–00:24:08 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:23:53–00:24:08 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0559 · 2025-07-22
 
@@ -698,21 +698,21 @@ McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with 
 
 ### Q0587 · 2026-02-04
 
-> now you might think we could make it safe by just not letting it actually do anything physical and maybe have a big switch and turn it off when it looks unsafe. That's not going to work.
+> Um, now you might think we could make it safe by just not letting it actually do anything physical and maybe have a big switch and turn it off when it looks unsafe. That's not going to work.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:46:35–00:46:47 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:46:31–00:46:47 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0588 · 2026-02-04
 
-> we're in the situation the closest situation I can think of is someone who has a really cute tiger cub. Tiger cubs are very cute, right? They're slightly clumsy. um and keen to learn.
+> So um we're in the situation the closest situation I can think of is someone who has a really cute tiger cub. Tiger cubs are very cute, right? They're slightly clumsy. um and keen to learn.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:47:24–00:47:35 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:47:12–00:47:35 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0589 · 2026-02-04
 
-> that's the situation we're in. Except that AI does huge numbers of good things. It's going to be wonderful in healthcare. It's going to be wonderful education. It's already wonderful if you want to just know any mundane fact like what's the filing date for taxes in Slovenia.
+> Um, that's the situation we're in. Except that AI does huge numbers of good things. It's going to be wonderful in healthcare. It's going to be wonderful education. It's already wonderful if you want to just know any mundane fact like what's the filing date for taxes in Slovenia.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:48:02–00:48:20 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:47:56–00:48:20 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0590 · 2026-02-04
 
@@ -794,9 +794,9 @@ International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety
 
 ### Q0596 · 2026-03-16
 
-> there's one set of risks to do with bad actors misusing AI. There's things like cyber attacks or small cults or even individuals making biological weapons.
+> So there's one set of risks to do with bad actors misusing AI. There's things like cyber attacks or small cults or even individuals making biological weapons.
 
-International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26 · lecture · tier B · locator: YouTube auto-captions 00:00:45–00:00:57 · [source](https://www.youtube.com/watch?v=AUGHMx7iAxk)
+International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26 · lecture · tier B · locator: YouTube auto-captions 00:00:42–00:00:57 · [source](https://www.youtube.com/watch?v=AUGHMx7iAxk)
 
 ### Q0597 · 2026-03-16
 
@@ -848,9 +848,9 @@ International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety
 
 ### Q0608 · 2026-03-16
 
-> we have to accept that it may be smarter than us. We have to somehow have it care for us. And we don't know how to do that.
+> Um we have to accept that it may be smarter than us. We have to somehow have it care for us. And we don't know how to do that.
 
-International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26 · lecture · tier B · locator: YouTube auto-captions 00:04:35–00:04:44 · [source](https://www.youtube.com/watch?v=AUGHMx7iAxk)
+International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26 · lecture · tier B · locator: YouTube auto-captions 00:04:32–00:04:44 · [source](https://www.youtube.com/watch?v=AUGHMx7iAxk)
 
 ### Q0609 · 2026-03-16
 
@@ -1948,9 +1948,9 @@ International Association for Safe & Ethical AI — What Is Understanding? – G
 
 ### Q0542 · 2025-07-08
 
-> if you ask how much are they sharing when they share their weights or the gradients for their weights, they're sharing trillions of bits if they've got trillions of weights. So you're talking about the difference between being able to share trillions of bits and being able to share hundreds of bits. It's really no competition.
+> And if you ask how much are they sharing when they share their weights or the gradients for their weights, they're sharing trillions of bits if they've got trillions of weights. So you're talking about the difference between being able to share trillions of bits and being able to share hundreds of bits. It's really no competition.
 
-International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025 · lecture · tier B · locator: YouTube auto-captions 00:17:00–00:17:16 · [source](https://www.youtube.com/watch?v=6fvXWG9Auyg)
+International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025 · lecture · tier B · locator: YouTube auto-captions 00:16:55–00:17:16 · [source](https://www.youtube.com/watch?v=6fvXWG9Auyg)
 
 ### Q0543 · 2025-07-08
 
@@ -1972,9 +1972,9 @@ The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather
 
 ### Q0552 · 2025-07-22
 
-> they're very like us. They're very unlike computer software. Computer software, someone wrote lines of code to do something and you can look at a line of code say what was that meant to do?
+> So the point here is they're very like us. They're very unlike computer software. Computer software, someone wrote lines of code to do something and you can look at a line of code say what was that meant to do?
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:18:46–00:18:59 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:18:42–00:18:59 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0555 · 2025-07-22
 
@@ -1984,15 +1984,15 @@ The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather
 
 ### Q0556 · 2025-07-22
 
-> we're making these things. They're getting smarter all the time. They already know much more than us. They can already reason moderately well. Not as well as us, but better than a four-year-old.
+> Um we're making these things. They're getting smarter all the time. They already know much more than us. They can already reason moderately well. Not as well as us, but better than a four-year-old.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:22:23–00:22:37 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:22:21–00:22:37 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0561 · 2025-07-22
 
-> before 2023, I thought we were quite a long way from super intelligence. And if we made the area models more like brains, they get smarter. I ceased to believe that in early 2023.
+> Um before 2023, I thought we were quite a long way from super intelligence. And if we made the area models more like brains, they get smarter. I ceased to believe that in early 2023.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:26:33–00:26:44 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:26:27–00:26:44 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0562 · 2025-07-22
 
@@ -2008,9 +2008,9 @@ The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather
 
 ### Q0564 · 2025-07-22
 
-> this dream of old white men that they're going to upload themselves to a computer is just nonsense. The connection strengths you have that make you you are intimately related to the particular neurons you have that make you you.
+> Um, this dream of old white men that they're going to upload themselves to a computer is just nonsense. The connection strengths you have that make you you are intimately related to the particular neurons you have that make you you.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:29:03–00:29:21 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:28:59–00:29:21 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0565 · 2025-07-22
 
@@ -2032,9 +2032,9 @@ The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather
 
 ### Q0569 · 2025-07-22
 
-> my claim is multimodal chatbots already have subjective experiences. Now, as you can imagine, subjective experience is kind of the thin end of a wedge.
+> So, my claim is multimodal chatbots already have subjective experiences. Now, as you can imagine, subjective experience is kind of the thin end of a wedge.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:44:08–00:44:22 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:44:05–00:44:22 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0049 · 2025-07-24
 
@@ -2140,9 +2140,9 @@ McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with 
 
 ### Q0580 · 2026-02-04
 
-> what we have is what I call mortal computation. We abandon immortality and what we get back in return. Now in literature you abandon immortality and what you get back in return is love. Right? Um we get something far more important which is you abandon immortality and you get back energy efficiency and ease of fabrication.
+> Um what we have is what I call mortal computation. We abandon immortality and what we get back in return. Now in literature you abandon immortality and what you get back in return is love. Right? Um we get something far more important which is you abandon immortality and you get back energy efficiency and ease of fabrication.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:33:22–00:33:43 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:33:15–00:33:43 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0581 · 2026-02-04
 
@@ -2152,15 +2152,15 @@ McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with 
 
 ### Q0584 · 2026-02-04
 
-> we're the laral form of intelligence and this is the adult form of intelligence like a we're the caterpillar and this is the butterfly.
+> And my first thought was okay, we're the laral form of intelligence and this is the adult form of intelligence like a we're the caterpillar and this is the butterfly.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:43:53–00:44:02 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:43:49–00:44:02 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0593 · 2026-02-04
 
-> many people still think there's something very special about people that computers couldn't have. Um I think that's just wrong.
+> He um many people still think there's something very special about people that computers couldn't have. Um I think that's just wrong.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:54:56–00:55:08 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:54:49–00:55:08 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0406 · 2026-09-24
 
@@ -2520,9 +2520,9 @@ Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geo
 
 ### Q0511 · 2025-03-21
 
-> many people say we're never gonna be able to trust these big neural networks until we understand how they're working. I think we may well never understand in detail how these big models are working.
+> That is, many people say we're never gonna be able to trust these big neural networks until we understand how they're working. I think we may well never understand in detail how these big models are working.
 
-Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines · lecture · tier B · locator: YouTube English captions 01:09:57–01:10:11 · [source](https://www.youtube.com/watch?v=juif0T8NOsY)
+Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines · lecture · tier B · locator: YouTube English captions 01:09:50–01:10:11 · [source](https://www.youtube.com/watch?v=juif0T8NOsY)
 
 ### Q0512 · 2025-03-21
 
@@ -2616,9 +2616,9 @@ International Association for Safe & Ethical AI — What Is Understanding? – G
 
 ### Q0529 · 2025-07-08
 
-> we need some way of modeling things. That's what meaning is. Meaning is having a model.
+> There's lots of things wrong with it, but it sort of gives you something to hang on to in thinking about how we use language to model reality because we need some way of modeling things. That's what meaning is. Meaning is having a model.
 
-International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025 · lecture · tier B · locator: YouTube auto-captions 00:07:31–00:07:38 · [source](https://www.youtube.com/watch?v=6fvXWG9Auyg)
+International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025 · lecture · tier B · locator: YouTube auto-captions 00:07:21–00:07:38 · [source](https://www.youtube.com/watch?v=6fvXWG9Auyg)
 
 ### Q0530 · 2025-07-08
 
@@ -2682,9 +2682,9 @@ International Association for Safe & Ethical AI — What Is Understanding? – G
 
 ### Q0540 · 2025-07-08
 
-> what he was creating was what seemed plausible to him. That's exactly what the chatbots do, but it's also exactly what people do.
+> So what he was doing was he was creating these meetings, creating them in his mind and what he was creating was what seemed plausible to him. That's exactly what the chatbots do, but it's also exactly what people do.
 
-International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025 · lecture · tier B · locator: YouTube auto-captions 00:14:34–00:14:42 · [source](https://www.youtube.com/watch?v=6fvXWG9Auyg)
+International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025 · lecture · tier B · locator: YouTube auto-captions 00:14:26–00:14:42 · [source](https://www.youtube.com/watch?v=6fvXWG9Auyg)
 
 ### Q0541 · 2025-07-08
 
@@ -2706,9 +2706,9 @@ The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather
 
 ### Q0546 · 2025-07-22
 
-> for the first part of it I'm going to describe a model I developed um 40 years ago which I see is the ancestor of these large language models of today.
+> So I'm going to give a fairly basic lecture and for the first part of it I'm going to describe a model I developed um 40 years ago which I see is the ancestor of these large language models of today.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:01:27–00:01:38 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:01:19–00:01:38 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0548 · 2025-07-22
 
@@ -2718,15 +2718,15 @@ The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather
 
 ### Q0549 · 2025-07-22
 
-> they didn't really have the idea that the real function of language is to give you words which are bricks from which you can build models. Language is a modeling medium.
+> Um they didn't really have the idea that the real function of language is to give you words which are bricks from which you can build models. Language is a modeling medium.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:05:34–00:05:46 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:05:29–00:05:46 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0550 · 2025-07-22
 
-> it's the sign of a cult that in order to join the cult, you have to believe something that's obviously silly, like language isn't learned.
+> Um it's the sign of a cult that in order to join the cult, you have to believe something that's obviously silly, like language isn't learned.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:06:07–00:06:17 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:06:02–00:06:17 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0551 · 2025-07-22
 
@@ -2736,9 +2736,9 @@ The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather
 
 ### Q0552 · 2025-07-22
 
-> they're very like us. They're very unlike computer software. Computer software, someone wrote lines of code to do something and you can look at a line of code say what was that meant to do?
+> So the point here is they're very like us. They're very unlike computer software. Computer software, someone wrote lines of code to do something and you can look at a line of code say what was that meant to do?
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:18:46–00:18:59 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:18:42–00:18:59 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0553 · 2025-07-22
 
@@ -2856,9 +2856,9 @@ Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE · 
 
 ### Q0570 · 2026-02-04
 
-> back in the 1950s, there were two different paradigms for AI. There was the symbolic approach which assumed that intelligence had to work like logic.
+> Okay, back in the 1950s, there were two different paradigms for AI. There was the symbolic approach which assumed that intelligence had to work like logic.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:10:40–00:10:51 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:10:36–00:10:51 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0573 · 2026-02-04
 
@@ -2886,9 +2886,9 @@ McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with 
 
 ### Q0577 · 2026-02-04
 
-> people often say, "Oh, but they're not like us because, for example, they confabulate." Well, I've got news for you. People confabulate and people do it all the time without knowing it.
+> Now, people often say, "Oh, but they're not like us because, for example, they confabulate." Well, I've got news for you. People confabulate and people do it all the time without knowing it.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:28:46–00:29:01 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:28:42–00:29:01 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0583 · 2026-02-04
 
@@ -3284,9 +3284,9 @@ The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather
 
 ### Q0564 · 2025-07-22
 
-> this dream of old white men that they're going to upload themselves to a computer is just nonsense. The connection strengths you have that make you you are intimately related to the particular neurons you have that make you you.
+> Um, this dream of old white men that they're going to upload themselves to a computer is just nonsense. The connection strengths you have that make you you are intimately related to the particular neurons you have that make you you.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:29:03–00:29:21 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:28:59–00:29:21 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0567 · 2025-07-22
 
@@ -3302,9 +3302,9 @@ The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather
 
 ### Q0569 · 2025-07-22
 
-> my claim is multimodal chatbots already have subjective experiences. Now, as you can imagine, subjective experience is kind of the thin end of a wedge.
+> So, my claim is multimodal chatbots already have subjective experiences. Now, as you can imagine, subjective experience is kind of the thin end of a wedge.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:44:08–00:44:22 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:44:05–00:44:22 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0049 · 2025-07-24
 
@@ -3326,15 +3326,15 @@ McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with 
 
 ### Q0593 · 2026-02-04
 
-> many people still think there's something very special about people that computers couldn't have. Um I think that's just wrong.
+> He um many people still think there's something very special about people that computers couldn't have. Um I think that's just wrong.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:54:56–00:55:08 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:54:49–00:55:08 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0594 · 2026-02-04
 
-> of course, it's very hard to change the opinion of someone when they don't think that their opinion is a theory. They think it's manifest truth.
+> Um, of course, it's very hard to change the opinion of someone when they don't think that their opinion is a theory. They think it's manifest truth.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:56:38–00:56:50 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:56:31–00:56:50 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0343 · 2026-11-02
 
@@ -3520,15 +3520,15 @@ International Association for Safe & Ethical AI — What Is Understanding? – G
 
 ### Q0540 · 2025-07-08
 
-> what he was creating was what seemed plausible to him. That's exactly what the chatbots do, but it's also exactly what people do.
+> So what he was doing was he was creating these meetings, creating them in his mind and what he was creating was what seemed plausible to him. That's exactly what the chatbots do, but it's also exactly what people do.
 
-International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025 · lecture · tier B · locator: YouTube auto-captions 00:14:34–00:14:42 · [source](https://www.youtube.com/watch?v=6fvXWG9Auyg)
+International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025 · lecture · tier B · locator: YouTube auto-captions 00:14:26–00:14:42 · [source](https://www.youtube.com/watch?v=6fvXWG9Auyg)
 
 ### Q0577 · 2026-02-04
 
-> people often say, "Oh, but they're not like us because, for example, they confabulate." Well, I've got news for you. People confabulate and people do it all the time without knowing it.
+> Now, people often say, "Oh, but they're not like us because, for example, they confabulate." Well, I've got news for you. People confabulate and people do it all the time without knowing it.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:28:46–00:29:01 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:28:42–00:29:01 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0578 · 2026-02-04
 
@@ -3618,9 +3618,9 @@ International Association for Safe & Ethical AI — What Is Understanding? – G
 
 ### Q0542 · 2025-07-08
 
-> if you ask how much are they sharing when they share their weights or the gradients for their weights, they're sharing trillions of bits if they've got trillions of weights. So you're talking about the difference between being able to share trillions of bits and being able to share hundreds of bits. It's really no competition.
+> And if you ask how much are they sharing when they share their weights or the gradients for their weights, they're sharing trillions of bits if they've got trillions of weights. So you're talking about the difference between being able to share trillions of bits and being able to share hundreds of bits. It's really no competition.
 
-International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025 · lecture · tier B · locator: YouTube auto-captions 00:17:00–00:17:16 · [source](https://www.youtube.com/watch?v=6fvXWG9Auyg)
+International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025 · lecture · tier B · locator: YouTube auto-captions 00:16:55–00:17:16 · [source](https://www.youtube.com/watch?v=6fvXWG9Auyg)
 
 ### Q0565 · 2025-07-22
 
@@ -3728,9 +3728,9 @@ Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geo
 
 ### Q0542 · 2025-07-08
 
-> if you ask how much are they sharing when they share their weights or the gradients for their weights, they're sharing trillions of bits if they've got trillions of weights. So you're talking about the difference between being able to share trillions of bits and being able to share hundreds of bits. It's really no competition.
+> And if you ask how much are they sharing when they share their weights or the gradients for their weights, they're sharing trillions of bits if they've got trillions of weights. So you're talking about the difference between being able to share trillions of bits and being able to share hundreds of bits. It's really no competition.
 
-International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025 · lecture · tier B · locator: YouTube auto-captions 00:17:00–00:17:16 · [source](https://www.youtube.com/watch?v=6fvXWG9Auyg)
+International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025 · lecture · tier B · locator: YouTube auto-captions 00:16:55–00:17:16 · [source](https://www.youtube.com/watch?v=6fvXWG9Auyg)
 
 ### Q0563 · 2025-07-22
 
@@ -3740,9 +3740,9 @@ The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather
 
 ### Q0564 · 2025-07-22
 
-> this dream of old white men that they're going to upload themselves to a computer is just nonsense. The connection strengths you have that make you you are intimately related to the particular neurons you have that make you you.
+> Um, this dream of old white men that they're going to upload themselves to a computer is just nonsense. The connection strengths you have that make you you are intimately related to the particular neurons you have that make you you.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:29:03–00:29:21 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:28:59–00:29:21 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0579 · 2026-02-04
 
@@ -3752,9 +3752,9 @@ McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with 
 
 ### Q0580 · 2026-02-04
 
-> what we have is what I call mortal computation. We abandon immortality and what we get back in return. Now in literature you abandon immortality and what you get back in return is love. Right? Um we get something far more important which is you abandon immortality and you get back energy efficiency and ease of fabrication.
+> Um what we have is what I call mortal computation. We abandon immortality and what we get back in return. Now in literature you abandon immortality and what you get back in return is love. Right? Um we get something far more important which is you abandon immortality and you get back energy efficiency and ease of fabrication.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:33:22–00:33:43 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:33:15–00:33:43 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0581 · 2026-02-04
 
@@ -3940,9 +3940,9 @@ One Decision Podcast — The AI Threat No One Knows How to Stop · podcast · ti
 
 ### Q0589 · 2026-02-04
 
-> that's the situation we're in. Except that AI does huge numbers of good things. It's going to be wonderful in healthcare. It's going to be wonderful education. It's already wonderful if you want to just know any mundane fact like what's the filing date for taxes in Slovenia.
+> Um, that's the situation we're in. Except that AI does huge numbers of good things. It's going to be wonderful in healthcare. It's going to be wonderful education. It's already wonderful if you want to just know any mundane fact like what's the filing date for taxes in Slovenia.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:48:02–00:48:20 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:47:56–00:48:20 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0060 · 2026-02-23
 
@@ -4176,9 +4176,9 @@ International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety
 
 ### Q0603 · 2026-03-16
 
-> obviously, people have talked about things like universal basic income, but we don't know if we can make that work. Also, that doesn't solve the problem of human dignity connected with the jobs people do.
+> Um obviously, people have talked about things like universal basic income, but we don't know if we can make that work. Also, that doesn't solve the problem of human dignity connected with the jobs people do.
 
-International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26 · lecture · tier B · locator: YouTube auto-captions 00:03:10–00:03:22 · [source](https://www.youtube.com/watch?v=AUGHMx7iAxk)
+International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26 · lecture · tier B · locator: YouTube auto-captions 00:03:05–00:03:22 · [source](https://www.youtube.com/watch?v=AUGHMx7iAxk)
 
 ### Q0615 · 2026-03-16
 
@@ -4718,9 +4718,9 @@ Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geo
 
 ### Q0505 · 2025-03-21
 
-> there's a very simple learning procedure, which is actually very like a procedure recommended by the great Canadian psychologist, Donald Hebb, in around 1949, where he said, neurons that fire together, wire together.
+> 'Cause I'm gonna use a bit of magic from statistical physics to show you that there's a very simple learning procedure, which is actually very like a procedure recommended by the great Canadian psychologist, Donald Hebb, in around 1949, where he said, neurons that fire together, wire together.
 
-Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines · lecture · tier B · locator: YouTube English captions 00:27:25–00:27:39 · [source](https://www.youtube.com/watch?v=juif0T8NOsY)
+Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines · lecture · tier B · locator: YouTube English captions 00:27:18–00:27:39 · [source](https://www.youtube.com/watch?v=juif0T8NOsY)
 
 ### Q0506 · 2025-03-21
 
@@ -5350,9 +5350,9 @@ Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geo
 
 ### Q0505 · 2025-03-21
 
-> there's a very simple learning procedure, which is actually very like a procedure recommended by the great Canadian psychologist, Donald Hebb, in around 1949, where he said, neurons that fire together, wire together.
+> 'Cause I'm gonna use a bit of magic from statistical physics to show you that there's a very simple learning procedure, which is actually very like a procedure recommended by the great Canadian psychologist, Donald Hebb, in around 1949, where he said, neurons that fire together, wire together.
 
-Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines · lecture · tier B · locator: YouTube English captions 00:27:25–00:27:39 · [source](https://www.youtube.com/watch?v=juif0T8NOsY)
+Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines · lecture · tier B · locator: YouTube English captions 00:27:18–00:27:39 · [source](https://www.youtube.com/watch?v=juif0T8NOsY)
 
 ### Q0509 · 2025-03-21
 
@@ -5404,9 +5404,9 @@ The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather
 
 ### Q0546 · 2025-07-22
 
-> for the first part of it I'm going to describe a model I developed um 40 years ago which I see is the ancestor of these large language models of today.
+> So I'm going to give a fairly basic lecture and for the first part of it I'm going to describe a model I developed um 40 years ago which I see is the ancestor of these large language models of today.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:01:27–00:01:38 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:01:19–00:01:38 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0547 · 2025-07-22
 
@@ -5452,9 +5452,9 @@ Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE · 
 
 ### Q0570 · 2026-02-04
 
-> back in the 1950s, there were two different paradigms for AI. There was the symbolic approach which assumed that intelligence had to work like logic.
+> Okay, back in the 1950s, there were two different paradigms for AI. There was the symbolic approach which assumed that intelligence had to work like logic.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:10:40–00:10:51 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:10:36–00:10:51 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0571 · 2026-02-04
 
@@ -5676,9 +5676,9 @@ Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears
 
 ### Q0516 · 2025-03-21
 
-> we're not gonna be able to slow it down, because it's got too many very good uses. I mean, more or less all industries can make use of AI.
+> So the first point is, we're not gonna be able to slow it down, because it's got too many very good uses. I mean, more or less all industries can make use of AI.
 
-Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines · lecture · tier B · locator: YouTube English captions 01:25:11–01:25:19 · [source](https://www.youtube.com/watch?v=juif0T8NOsY)
+Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines · lecture · tier B · locator: YouTube English captions 01:25:05–01:25:19 · [source](https://www.youtube.com/watch?v=juif0T8NOsY)
 
 ### Q0206 · 2025-04-03
 
@@ -5748,9 +5748,9 @@ McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with 
 
 ### Q0589 · 2026-02-04
 
-> that's the situation we're in. Except that AI does huge numbers of good things. It's going to be wonderful in healthcare. It's going to be wonderful education. It's already wonderful if you want to just know any mundane fact like what's the filing date for taxes in Slovenia.
+> Um, that's the situation we're in. Except that AI does huge numbers of good things. It's going to be wonderful in healthcare. It's going to be wonderful education. It's already wonderful if you want to just know any mundane fact like what's the filing date for taxes in Slovenia.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:48:02–00:48:20 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:47:56–00:48:20 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0311 · 2026-02-26
 
@@ -6098,15 +6098,15 @@ International Association for Safe & Ethical AI — What Is Understanding? – G
 
 ### Q0540 · 2025-07-08
 
-> what he was creating was what seemed plausible to him. That's exactly what the chatbots do, but it's also exactly what people do.
+> So what he was doing was he was creating these meetings, creating them in his mind and what he was creating was what seemed plausible to him. That's exactly what the chatbots do, but it's also exactly what people do.
 
-International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025 · lecture · tier B · locator: YouTube auto-captions 00:14:34–00:14:42 · [source](https://www.youtube.com/watch?v=6fvXWG9Auyg)
+International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025 · lecture · tier B · locator: YouTube auto-captions 00:14:26–00:14:42 · [source](https://www.youtube.com/watch?v=6fvXWG9Auyg)
 
 ### Q0550 · 2025-07-22
 
-> it's the sign of a cult that in order to join the cult, you have to believe something that's obviously silly, like language isn't learned.
+> Um it's the sign of a cult that in order to join the cult, you have to believe something that's obviously silly, like language isn't learned.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:06:07–00:06:17 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:06:02–00:06:17 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0567 · 2025-07-22
 
@@ -6134,9 +6134,9 @@ Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE · 
 
 ### Q0577 · 2026-02-04
 
-> people often say, "Oh, but they're not like us because, for example, they confabulate." Well, I've got news for you. People confabulate and people do it all the time without knowing it.
+> Now, people often say, "Oh, but they're not like us because, for example, they confabulate." Well, I've got news for you. People confabulate and people do it all the time without knowing it.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:28:46–00:29:01 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:28:42–00:29:01 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0579 · 2026-02-04
 
@@ -6164,9 +6164,9 @@ McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with 
 
 ### Q0594 · 2026-02-04
 
-> of course, it's very hard to change the opinion of someone when they don't think that their opinion is a theory. They think it's manifest truth.
+> Um, of course, it's very hard to change the opinion of someone when they don't think that their opinion is a theory. They think it's manifest truth.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:56:38–00:56:50 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:56:31–00:56:50 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0094 · 2026-02-23
 
@@ -6218,9 +6218,9 @@ Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Sena
 
 ### Q0596 · 2026-03-16
 
-> there's one set of risks to do with bad actors misusing AI. There's things like cyber attacks or small cults or even individuals making biological weapons.
+> So there's one set of risks to do with bad actors misusing AI. There's things like cyber attacks or small cults or even individuals making biological weapons.
 
-International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26 · lecture · tier B · locator: YouTube auto-captions 00:00:45–00:00:57 · [source](https://www.youtube.com/watch?v=AUGHMx7iAxk)
+International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26 · lecture · tier B · locator: YouTube auto-captions 00:00:42–00:00:57 · [source](https://www.youtube.com/watch?v=AUGHMx7iAxk)
 
 ### Q0597 · 2026-03-16
 
@@ -6254,9 +6254,9 @@ International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety
 
 ### Q0603 · 2026-03-16
 
-> obviously, people have talked about things like universal basic income, but we don't know if we can make that work. Also, that doesn't solve the problem of human dignity connected with the jobs people do.
+> Um obviously, people have talked about things like universal basic income, but we don't know if we can make that work. Also, that doesn't solve the problem of human dignity connected with the jobs people do.
 
-International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26 · lecture · tier B · locator: YouTube auto-captions 00:03:10–00:03:22 · [source](https://www.youtube.com/watch?v=AUGHMx7iAxk)
+International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26 · lecture · tier B · locator: YouTube auto-captions 00:03:05–00:03:22 · [source](https://www.youtube.com/watch?v=AUGHMx7iAxk)
 
 ### Q0604 · 2026-03-16
 
@@ -6604,9 +6604,9 @@ Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geo
 
 ### Q0516 · 2025-03-21
 
-> we're not gonna be able to slow it down, because it's got too many very good uses. I mean, more or less all industries can make use of AI.
+> So the first point is, we're not gonna be able to slow it down, because it's got too many very good uses. I mean, more or less all industries can make use of AI.
 
-Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines · lecture · tier B · locator: YouTube English captions 01:25:11–01:25:19 · [source](https://www.youtube.com/watch?v=juif0T8NOsY)
+Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines · lecture · tier B · locator: YouTube English captions 01:25:05–01:25:19 · [source](https://www.youtube.com/watch?v=juif0T8NOsY)
 
 ### Q0195 · 2025-04-03
 
@@ -6718,9 +6718,9 @@ McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with 
 
 ### Q0587 · 2026-02-04
 
-> now you might think we could make it safe by just not letting it actually do anything physical and maybe have a big switch and turn it off when it looks unsafe. That's not going to work.
+> Um, now you might think we could make it safe by just not letting it actually do anything physical and maybe have a big switch and turn it off when it looks unsafe. That's not going to work.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:46:35–00:46:47 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:46:31–00:46:47 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0590 · 2026-02-04
 
@@ -6808,9 +6808,9 @@ International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety
 
 ### Q0596 · 2026-03-16
 
-> there's one set of risks to do with bad actors misusing AI. There's things like cyber attacks or small cults or even individuals making biological weapons.
+> So there's one set of risks to do with bad actors misusing AI. There's things like cyber attacks or small cults or even individuals making biological weapons.
 
-International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26 · lecture · tier B · locator: YouTube auto-captions 00:00:45–00:00:57 · [source](https://www.youtube.com/watch?v=AUGHMx7iAxk)
+International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26 · lecture · tier B · locator: YouTube auto-captions 00:00:42–00:00:57 · [source](https://www.youtube.com/watch?v=AUGHMx7iAxk)
 
 ### Q0597 · 2026-03-16
 
@@ -7134,9 +7134,9 @@ Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geo
 
 ### Q0558 · 2025-07-22
 
-> these AI agents will want to get control. They'll also want to stop themselves being turned off because they're not going to be able to achieve the goals you gave them if they're turned off.
+> Um but these these AI agents will want to get control. They'll also want to stop themselves being turned off because they're not going to be able to achieve the goals you gave them if they're turned off.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:23:57–00:24:08 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:23:53–00:24:08 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0585 · 2026-02-04
 
@@ -7280,9 +7280,9 @@ Nobel Prize Conversations (Nobel Prize Outreach) · podcast · tier A · locator
 
 ### Q0558 · 2025-07-22
 
-> these AI agents will want to get control. They'll also want to stop themselves being turned off because they're not going to be able to achieve the goals you gave them if they're turned off.
+> Um but these these AI agents will want to get control. They'll also want to stop themselves being turned off because they're not going to be able to achieve the goals you gave them if they're turned off.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:23:57–00:24:08 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:23:53–00:24:08 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0560 · 2025-07-22
 
@@ -7334,9 +7334,9 @@ McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with 
 
 ### Q0587 · 2026-02-04
 
-> now you might think we could make it safe by just not letting it actually do anything physical and maybe have a big switch and turn it off when it looks unsafe. That's not going to work.
+> Um, now you might think we could make it safe by just not letting it actually do anything physical and maybe have a big switch and turn it off when it looks unsafe. That's not going to work.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:46:35–00:46:47 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:46:31–00:46:47 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0592 · 2026-02-04
 
@@ -7388,9 +7388,9 @@ International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety
 
 ### Q0608 · 2026-03-16
 
-> we have to accept that it may be smarter than us. We have to somehow have it care for us. And we don't know how to do that.
+> Um we have to accept that it may be smarter than us. We have to somehow have it care for us. And we don't know how to do that.
 
-International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26 · lecture · tier B · locator: YouTube auto-captions 00:04:35–00:04:44 · [source](https://www.youtube.com/watch?v=AUGHMx7iAxk)
+International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26 · lecture · tier B · locator: YouTube auto-captions 00:04:32–00:04:44 · [source](https://www.youtube.com/watch?v=AUGHMx7iAxk)
 
 ### Q0611 · 2026-03-16
 
@@ -7696,9 +7696,9 @@ Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geo
 
 ### Q0511 · 2025-03-21
 
-> many people say we're never gonna be able to trust these big neural networks until we understand how they're working. I think we may well never understand in detail how these big models are working.
+> That is, many people say we're never gonna be able to trust these big neural networks until we understand how they're working. I think we may well never understand in detail how these big models are working.
 
-Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines · lecture · tier B · locator: YouTube English captions 01:09:57–01:10:11 · [source](https://www.youtube.com/watch?v=juif0T8NOsY)
+Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines · lecture · tier B · locator: YouTube English captions 01:09:50–01:10:11 · [source](https://www.youtube.com/watch?v=juif0T8NOsY)
 
 ### Q0512 · 2025-03-21
 
@@ -7786,9 +7786,9 @@ The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather
 
 ### Q0557 · 2025-07-22
 
-> what's going to happen when they get smarter than us? Because they are going to get smarter than us. experts disagree on when that will happen, but almost everybody thinks they will get smarter than us.
+> Um what's going to happen when they get smarter than us? Because they are going to get smarter than us. experts disagree on when that will happen, but almost everybody thinks they will get smarter than us.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:22:37–00:22:48 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:22:31–00:22:48 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0378 · 2025-12-02
 
@@ -7846,15 +7846,15 @@ International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety
 
 ### Q0603 · 2026-03-16
 
-> obviously, people have talked about things like universal basic income, but we don't know if we can make that work. Also, that doesn't solve the problem of human dignity connected with the jobs people do.
+> Um obviously, people have talked about things like universal basic income, but we don't know if we can make that work. Also, that doesn't solve the problem of human dignity connected with the jobs people do.
 
-International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26 · lecture · tier B · locator: YouTube auto-captions 00:03:10–00:03:22 · [source](https://www.youtube.com/watch?v=AUGHMx7iAxk)
+International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26 · lecture · tier B · locator: YouTube auto-captions 00:03:05–00:03:22 · [source](https://www.youtube.com/watch?v=AUGHMx7iAxk)
 
 ### Q0608 · 2026-03-16
 
-> we have to accept that it may be smarter than us. We have to somehow have it care for us. And we don't know how to do that.
+> Um we have to accept that it may be smarter than us. We have to somehow have it care for us. And we don't know how to do that.
 
-International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26 · lecture · tier B · locator: YouTube auto-captions 00:04:35–00:04:44 · [source](https://www.youtube.com/watch?v=AUGHMx7iAxk)
+International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26 · lecture · tier B · locator: YouTube auto-captions 00:04:32–00:04:44 · [source](https://www.youtube.com/watch?v=AUGHMx7iAxk)
 
 ### Q0609 · 2026-03-16
 
@@ -8154,15 +8154,15 @@ International Association for Safe & Ethical AI — What Is Understanding? – G
 
 ### Q0556 · 2025-07-22
 
-> we're making these things. They're getting smarter all the time. They already know much more than us. They can already reason moderately well. Not as well as us, but better than a four-year-old.
+> Um we're making these things. They're getting smarter all the time. They already know much more than us. They can already reason moderately well. Not as well as us, but better than a four-year-old.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:22:23–00:22:37 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:22:21–00:22:37 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0557 · 2025-07-22
 
-> what's going to happen when they get smarter than us? Because they are going to get smarter than us. experts disagree on when that will happen, but almost everybody thinks they will get smarter than us.
+> Um what's going to happen when they get smarter than us? Because they are going to get smarter than us. experts disagree on when that will happen, but almost everybody thinks they will get smarter than us.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:22:37–00:22:48 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:22:31–00:22:48 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0560 · 2025-07-22
 
@@ -8172,9 +8172,9 @@ The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather
 
 ### Q0561 · 2025-07-22
 
-> before 2023, I thought we were quite a long way from super intelligence. And if we made the area models more like brains, they get smarter. I ceased to believe that in early 2023.
+> Um before 2023, I thought we were quite a long way from super intelligence. And if we made the area models more like brains, they get smarter. I ceased to believe that in early 2023.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:26:33–00:26:44 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:26:27–00:26:44 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0393 · 2025-12-02
 
@@ -8522,9 +8522,9 @@ Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geo
 
 ### Q0505 · 2025-03-21
 
-> there's a very simple learning procedure, which is actually very like a procedure recommended by the great Canadian psychologist, Donald Hebb, in around 1949, where he said, neurons that fire together, wire together.
+> 'Cause I'm gonna use a bit of magic from statistical physics to show you that there's a very simple learning procedure, which is actually very like a procedure recommended by the great Canadian psychologist, Donald Hebb, in around 1949, where he said, neurons that fire together, wire together.
 
-Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines · lecture · tier B · locator: YouTube English captions 00:27:25–00:27:39 · [source](https://www.youtube.com/watch?v=juif0T8NOsY)
+Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines · lecture · tier B · locator: YouTube English captions 00:27:18–00:27:39 · [source](https://www.youtube.com/watch?v=juif0T8NOsY)
 
 ### Q0509 · 2025-03-21
 
@@ -8594,9 +8594,9 @@ International Association for Safe & Ethical AI — What Is Understanding? – G
 
 ### Q0549 · 2025-07-22
 
-> they didn't really have the idea that the real function of language is to give you words which are bricks from which you can build models. Language is a modeling medium.
+> Um they didn't really have the idea that the real function of language is to give you words which are bricks from which you can build models. Language is a modeling medium.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:05:34–00:05:46 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:05:29–00:05:46 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0554 · 2025-07-22
 
@@ -8636,9 +8636,9 @@ McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with 
 
 ### Q0580 · 2026-02-04
 
-> what we have is what I call mortal computation. We abandon immortality and what we get back in return. Now in literature you abandon immortality and what you get back in return is love. Right? Um we get something far more important which is you abandon immortality and you get back energy efficiency and ease of fabrication.
+> Um what we have is what I call mortal computation. We abandon immortality and what we get back in return. Now in literature you abandon immortality and what you get back in return is love. Right? Um we get something far more important which is you abandon immortality and you get back energy efficiency and ease of fabrication.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:33:22–00:33:43 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:33:15–00:33:43 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0582 · 2026-02-04
 
@@ -8648,15 +8648,15 @@ McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with 
 
 ### Q0584 · 2026-02-04
 
-> we're the laral form of intelligence and this is the adult form of intelligence like a we're the caterpillar and this is the butterfly.
+> And my first thought was okay, we're the laral form of intelligence and this is the adult form of intelligence like a we're the caterpillar and this is the butterfly.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:43:53–00:44:02 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:43:49–00:44:02 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0588 · 2026-02-04
 
-> we're in the situation the closest situation I can think of is someone who has a really cute tiger cub. Tiger cubs are very cute, right? They're slightly clumsy. um and keen to learn.
+> So um we're in the situation the closest situation I can think of is someone who has a really cute tiger cub. Tiger cubs are very cute, right? They're slightly clumsy. um and keen to learn.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:47:24–00:47:35 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:47:12–00:47:35 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0591 · 2026-02-04
 
@@ -9154,9 +9154,9 @@ International Association for Safe & Ethical AI — What Is Understanding? – G
 
 ### Q0546 · 2025-07-22
 
-> for the first part of it I'm going to describe a model I developed um 40 years ago which I see is the ancestor of these large language models of today.
+> So I'm going to give a fairly basic lecture and for the first part of it I'm going to describe a model I developed um 40 years ago which I see is the ancestor of these large language models of today.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:01:27–00:01:38 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:01:19–00:01:38 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0012 · 2025-07-24
 
@@ -9438,9 +9438,9 @@ International Association for Safe & Ethical AI — What Is Understanding? – G
 
 ### Q0529 · 2025-07-08
 
-> we need some way of modeling things. That's what meaning is. Meaning is having a model.
+> There's lots of things wrong with it, but it sort of gives you something to hang on to in thinking about how we use language to model reality because we need some way of modeling things. That's what meaning is. Meaning is having a model.
 
-International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025 · lecture · tier B · locator: YouTube auto-captions 00:07:31–00:07:38 · [source](https://www.youtube.com/watch?v=6fvXWG9Auyg)
+International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025 · lecture · tier B · locator: YouTube auto-captions 00:07:21–00:07:38 · [source](https://www.youtube.com/watch?v=6fvXWG9Auyg)
 
 ### Q0533 · 2025-07-08
 
@@ -9456,21 +9456,21 @@ The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather
 
 ### Q0549 · 2025-07-22
 
-> they didn't really have the idea that the real function of language is to give you words which are bricks from which you can build models. Language is a modeling medium.
+> Um they didn't really have the idea that the real function of language is to give you words which are bricks from which you can build models. Language is a modeling medium.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:05:34–00:05:46 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:05:29–00:05:46 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0550 · 2025-07-22
 
-> it's the sign of a cult that in order to join the cult, you have to believe something that's obviously silly, like language isn't learned.
+> Um it's the sign of a cult that in order to join the cult, you have to believe something that's obviously silly, like language isn't learned.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:06:07–00:06:17 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:06:02–00:06:17 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0552 · 2025-07-22
 
-> they're very like us. They're very unlike computer software. Computer software, someone wrote lines of code to do something and you can look at a line of code say what was that meant to do?
+> So the point here is they're very like us. They're very unlike computer software. Computer software, someone wrote lines of code to do something and you can look at a line of code say what was that meant to do?
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:18:46–00:18:59 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:18:42–00:18:59 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0568 · 2025-07-22
 
@@ -9480,9 +9480,9 @@ The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather
 
 ### Q0570 · 2026-02-04
 
-> back in the 1950s, there were two different paradigms for AI. There was the symbolic approach which assumed that intelligence had to work like logic.
+> Okay, back in the 1950s, there were two different paradigms for AI. There was the symbolic approach which assumed that intelligence had to work like logic.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:10:40–00:10:51 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:10:36–00:10:51 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0574 · 2026-02-04
 
@@ -9498,15 +9498,15 @@ McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with 
 
 ### Q0593 · 2026-02-04
 
-> many people still think there's something very special about people that computers couldn't have. Um I think that's just wrong.
+> He um many people still think there's something very special about people that computers couldn't have. Um I think that's just wrong.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:54:56–00:55:08 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:54:49–00:55:08 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0594 · 2026-02-04
 
-> of course, it's very hard to change the opinion of someone when they don't think that their opinion is a theory. They think it's manifest truth.
+> Um, of course, it's very hard to change the opinion of someone when they don't think that their opinion is a theory. They think it's manifest truth.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:56:38–00:56:50 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:56:31–00:56:50 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0595 · 2026-03-16
 
@@ -9710,9 +9710,9 @@ The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather
 
 ### Q0561 · 2025-07-22
 
-> before 2023, I thought we were quite a long way from super intelligence. And if we made the area models more like brains, they get smarter. I ceased to believe that in early 2023.
+> Um before 2023, I thought we were quite a long way from super intelligence. And if we made the area models more like brains, they get smarter. I ceased to believe that in early 2023.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:26:33–00:26:44 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:26:27–00:26:44 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0562 · 2025-07-22
 
@@ -9722,9 +9722,9 @@ The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather
 
 ### Q0569 · 2025-07-22
 
-> my claim is multimodal chatbots already have subjective experiences. Now, as you can imagine, subjective experience is kind of the thin end of a wedge.
+> So, my claim is multimodal chatbots already have subjective experiences. Now, as you can imagine, subjective experience is kind of the thin end of a wedge.
 
-The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:44:08–00:44:22 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
+The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton · lecture · tier B · locator: YouTube auto-captions 00:44:05–00:44:22 · [source](https://www.youtube.com/watch?v=IkdziSLYzHw)
 
 ### Q0055 · 2025-07-24
 
@@ -9746,9 +9746,9 @@ McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with 
 
 ### Q0584 · 2026-02-04
 
-> we're the laral form of intelligence and this is the adult form of intelligence like a we're the caterpillar and this is the butterfly.
+> And my first thought was okay, we're the laral form of intelligence and this is the adult form of intelligence like a we're the caterpillar and this is the butterfly.
 
-McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:43:53–00:44:02 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
+McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings" · lecture · tier B · locator: YouTube auto-captions 00:43:49–00:44:02 · [source](https://www.youtube.com/watch?v=M8RogoEDsQQ)
 
 ### Q0420 · 2026-09-24
 

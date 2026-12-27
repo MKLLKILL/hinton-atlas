@@ -7567,13 +7567,13 @@
 
 ## Q0505
 
-> there's a very simple learning procedure, which is actually very like a procedure recommended by the great Canadian psychologist, Donald Hebb, in around 1949, where he said, neurons that fire together, wire together.
+> 'Cause I'm gonna use a bit of magic from statistical physics to show you that there's a very simple learning procedure, which is actually very like a procedure recommended by the great Canadian psychologist, Donald Hebb, in around 1949, where he said, neurons that fire together, wire together.
 
 - **date**: 2025-03-21
 - **venue**: Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=juif0T8NOsY
-- **locator**: YouTube English captions 00:27:25–00:27:39
+- **locator**: YouTube English captions 00:27:18–00:27:39
 - **topics**: ["Learning Algorithms","AI History","Analogy"]
 - **tier**: B
 - **note**: Statistical physics yields a simple learning rule reminiscent of Donald Hebb's 1949 rule that neurons which fire together wire together. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
@@ -7657,13 +7657,13 @@
 
 ## Q0511
 
-> many people say we're never gonna be able to trust these big neural networks until we understand how they're working. I think we may well never understand in detail how these big models are working.
+> That is, many people say we're never gonna be able to trust these big neural networks until we understand how they're working. I think we may well never understand in detail how these big models are working.
 
 - **date**: 2025-03-21
 - **venue**: Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=juif0T8NOsY
-- **locator**: YouTube English captions 01:09:57–01:10:11
+- **locator**: YouTube English captions 01:09:50–01:10:11
 - **topics**: ["Language Models & Understanding","Uncertainty","AI Risk & Alignment"]
 - **tier**: B
 - **note**: From the fireside chat on interpretability: Hinton doubts detailed understanding of large trained models is attainable. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
@@ -7732,13 +7732,13 @@
 
 ## Q0516
 
-> we're not gonna be able to slow it down, because it's got too many very good uses. I mean, more or less all industries can make use of AI.
+> So the first point is, we're not gonna be able to slow it down, because it's got too many very good uses. I mean, more or less all industries can make use of AI.
 
 - **date**: 2025-03-21
 - **venue**: Arts & Science - University of Toronto — The 2025 Martin Lecture featuring Geoffrey Hinton — Boltzmann Machines
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=juif0T8NOsY
-- **locator**: YouTube English captions 01:25:11–01:25:19
+- **locator**: YouTube English captions 01:25:05–01:25:19
 - **topics**: ["AI Benefits","AI Risk & Alignment","Governance & Regulation"]
 - **tier**: B
 - **note**: Answering an audience question on regulation: the many good uses of AI, spanning more or less all industries (healthcare, education, new materials), mean it cannot be slowed down. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
@@ -7927,13 +7927,13 @@
 
 ## Q0529
 
-> we need some way of modeling things. That's what meaning is. Meaning is having a model.
+> There's lots of things wrong with it, but it sort of gives you something to hang on to in thinking about how we use language to model reality because we need some way of modeling things. That's what meaning is. Meaning is having a model.
 
 - **date**: 2025-07-08
 - **venue**: International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=6fvXWG9Auyg
-- **locator**: YouTube auto-captions 00:07:31–00:07:38
+- **locator**: YouTube auto-captions 00:07:21–00:07:38
 - **topics**: ["Language Models & Understanding","Independent Thinking"]
 - **tier**: B
 - **note**: Hinton's definition of meaning: having a model of the thing. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8092,13 +8092,13 @@
 
 ## Q0540
 
-> what he was creating was what seemed plausible to him. That's exactly what the chatbots do, but it's also exactly what people do.
+> So what he was doing was he was creating these meetings, creating them in his mind and what he was creating was what seemed plausible to him. That's exactly what the chatbots do, but it's also exactly what people do.
 
 - **date**: 2025-07-08
 - **venue**: International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=6fvXWG9Auyg
-- **locator**: YouTube auto-captions 00:14:34–00:14:42
+- **locator**: YouTube auto-captions 00:14:26–00:14:42
 - **topics**: ["Memory","Language Models & Understanding","Human Nature & Society"]
 - **tier**: B
 - **note**: From John Dean's confident but error-ridden Watergate testimony: reconstructing what is plausible, as chatbots and people both do. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8122,13 +8122,13 @@
 
 ## Q0542
 
-> if you ask how much are they sharing when they share their weights or the gradients for their weights, they're sharing trillions of bits if they've got trillions of weights. So you're talking about the difference between being able to share trillions of bits and being able to share hundreds of bits. It's really no competition.
+> And if you ask how much are they sharing when they share their weights or the gradients for their weights, they're sharing trillions of bits if they've got trillions of weights. So you're talking about the difference between being able to share trillions of bits and being able to share hundreds of bits. It's really no competition.
 
 - **date**: 2025-07-08
 - **venue**: International Association for Safe & Ethical AI — What Is Understanding? – Geoffrey Hinton | IASEAI 2025
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=6fvXWG9Auyg
-- **locator**: YouTube auto-captions 00:17:00–00:17:16
+- **locator**: YouTube auto-captions 00:16:55–00:17:16
 - **topics**: ["Digital & Biological Intelligence","Distillation","Mortal Computers"]
 - **tier**: B
 - **note**: Digital copies of a model can share gradients amounting to trillions of bits, against roughly hundreds of bits per sentence for human teaching. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8182,13 +8182,13 @@
 
 ## Q0546
 
-> for the first part of it I'm going to describe a model I developed um 40 years ago which I see is the ancestor of these large language models of today.
+> So I'm going to give a fairly basic lecture and for the first part of it I'm going to describe a model I developed um 40 years ago which I see is the ancestor of these large language models of today.
 
 - **date**: 2025-07-22
 - **venue**: The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=IkdziSLYzHw
-- **locator**: YouTube auto-captions 00:01:27–00:01:38
+- **locator**: YouTube auto-captions 00:01:19–00:01:38
 - **topics**: ["AI History","Language Models & Understanding","Research Career"]
 - **tier**: B
 - **note**: Hinton introduces his 1985 tiny language model as the ancestor of today's large language models. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8227,13 +8227,13 @@
 
 ## Q0549
 
-> they didn't really have the idea that the real function of language is to give you words which are bricks from which you can build models. Language is a modeling medium.
+> Um they didn't really have the idea that the real function of language is to give you words which are bricks from which you can build models. Language is a modeling medium.
 
 - **date**: 2025-07-22
 - **venue**: The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=IkdziSLYzHw
-- **locator**: YouTube auto-captions 00:05:34–00:05:46
+- **locator**: YouTube auto-captions 00:05:29–00:05:46
 - **topics**: ["Language Models & Understanding","Analogy","Independent Thinking"]
 - **tier**: B
 - **note**: Hinton on what the linguistics mainstream missed: language is a modeling medium, not a system of syntax rules. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8242,13 +8242,13 @@
 
 ## Q0550
 
-> it's the sign of a cult that in order to join the cult, you have to believe something that's obviously silly, like language isn't learned.
+> Um it's the sign of a cult that in order to join the cult, you have to believe something that's obviously silly, like language isn't learned.
 
 - **date**: 2025-07-22
 - **venue**: The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=IkdziSLYzHw
-- **locator**: YouTube auto-captions 00:06:07–00:06:17
+- **locator**: YouTube auto-captions 00:06:02–00:06:17
 - **topics**: ["Language Models & Understanding","Independent Thinking","Human Nature & Society"]
 - **tier**: B
 - **note**: A jab at the Chomskyan claim that knowledge of language and syntax is innate. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8272,13 +8272,13 @@
 
 ## Q0552
 
-> they're very like us. They're very unlike computer software. Computer software, someone wrote lines of code to do something and you can look at a line of code say what was that meant to do?
+> So the point here is they're very like us. They're very unlike computer software. Computer software, someone wrote lines of code to do something and you can look at a line of code say what was that meant to do?
 
 - **date**: 2025-07-22
 - **venue**: The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=IkdziSLYzHw
-- **locator**: YouTube auto-captions 00:18:46–00:18:59
+- **locator**: YouTube auto-captions 00:18:42–00:18:59
 - **topics**: ["Language Models & Understanding","Digital & Biological Intelligence","Independent Thinking"]
 - **tier**: B
 - **note**: Learned neural networks differ from ordinary software: their behaviour comes from data, not from lines of code with intended meanings. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8332,13 +8332,13 @@
 
 ## Q0556
 
-> we're making these things. They're getting smarter all the time. They already know much more than us. They can already reason moderately well. Not as well as us, but better than a four-year-old.
+> Um we're making these things. They're getting smarter all the time. They already know much more than us. They can already reason moderately well. Not as well as us, but better than a four-year-old.
 
 - **date**: 2025-07-22
 - **venue**: The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=IkdziSLYzHw
-- **locator**: YouTube auto-captions 00:22:23–00:22:37
+- **locator**: YouTube auto-captions 00:22:21–00:22:37
 - **topics**: ["AI Risk & Alignment","Timelines","Digital & Biological Intelligence"]
 - **tier**: B
 - **note**: Hinton's assessment of current capability before turning to the question of what happens when machines surpass us. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8347,13 +8347,13 @@
 
 ## Q0557
 
-> what's going to happen when they get smarter than us? Because they are going to get smarter than us. experts disagree on when that will happen, but almost everybody thinks they will get smarter than us.
+> Um what's going to happen when they get smarter than us? Because they are going to get smarter than us. experts disagree on when that will happen, but almost everybody thinks they will get smarter than us.
 
 - **date**: 2025-07-22
 - **venue**: The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=IkdziSLYzHw
-- **locator**: YouTube auto-captions 00:22:37–00:22:48
+- **locator**: YouTube auto-captions 00:22:31–00:22:48
 - **topics**: ["AI Risk & Alignment","Timelines","Uncertainty"]
 - **tier**: B
 - **note**: On the consensus that superhuman AI will arrive, with disagreement only over timing. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8362,13 +8362,13 @@
 
 ## Q0558
 
-> these AI agents will want to get control. They'll also want to stop themselves being turned off because they're not going to be able to achieve the goals you gave them if they're turned off.
+> Um but these these AI agents will want to get control. They'll also want to stop themselves being turned off because they're not going to be able to achieve the goals you gave them if they're turned off.
 
 - **date**: 2025-07-22
 - **venue**: The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=IkdziSLYzHw
-- **locator**: YouTube auto-captions 00:23:57–00:24:08
+- **locator**: YouTube auto-captions 00:23:53–00:24:08
 - **topics**: ["AI Risk & Alignment","Control Problem","Recursive Self-Improvement"]
 - **tier**: B
 - **note**: The instrumental-convergence argument: goal-directed agents have reasons to seek control and resist shutdown. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8407,13 +8407,13 @@
 
 ## Q0561
 
-> before 2023, I thought we were quite a long way from super intelligence. And if we made the area models more like brains, they get smarter. I ceased to believe that in early 2023.
+> Um before 2023, I thought we were quite a long way from super intelligence. And if we made the area models more like brains, they get smarter. I ceased to believe that in early 2023.
 
 - **date**: 2025-07-22
 - **venue**: The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=IkdziSLYzHw
-- **locator**: YouTube auto-captions 00:26:33–00:26:44
+- **locator**: YouTube auto-captions 00:26:27–00:26:44
 - **topics**: ["Evolving Views","Timelines","Digital & Biological Intelligence"]
 - **tier**: B
 - **note**: Hinton describes reversing his pre-2023 view that superintelligence was far off. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8452,13 +8452,13 @@
 
 ## Q0564
 
-> this dream of old white men that they're going to upload themselves to a computer is just nonsense. The connection strengths you have that make you you are intimately related to the particular neurons you have that make you you.
+> Um, this dream of old white men that they're going to upload themselves to a computer is just nonsense. The connection strengths you have that make you you are intimately related to the particular neurons you have that make you you.
 
 - **date**: 2025-07-22
 - **venue**: The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=IkdziSLYzHw
-- **locator**: YouTube auto-captions 00:29:03–00:29:21
+- **locator**: YouTube auto-captions 00:28:59–00:29:21
 - **topics**: ["Mortal Computers","Digital & Biological Intelligence","Consciousness & Experience"]
 - **tier**: B
 - **note**: Mind uploading is impossible because biological connection strengths are tied to a specific brain's neurons. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8527,13 +8527,13 @@
 
 ## Q0569
 
-> my claim is multimodal chatbots already have subjective experiences. Now, as you can imagine, subjective experience is kind of the thin end of a wedge.
+> So, my claim is multimodal chatbots already have subjective experiences. Now, as you can imagine, subjective experience is kind of the thin end of a wedge.
 
 - **date**: 2025-07-22
 - **venue**: The Royal Institution — Will AI outsmart human intelligence? - with 'Godfather of AI' Geoffrey Hinton
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=IkdziSLYzHw
-- **locator**: YouTube auto-captions 00:44:08–00:44:22
+- **locator**: YouTube auto-captions 00:44:05–00:44:22
 - **topics**: ["Consciousness & Experience","Digital & Biological Intelligence","Evolving Views"]
 - **tier**: B
 - **note**: Hinton's claim, from the prism experiment with a multimodal chatbot: such systems already have subjective experience in the same sense we do. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8542,13 +8542,13 @@
 
 ## Q0570
 
-> back in the 1950s, there were two different paradigms for AI. There was the symbolic approach which assumed that intelligence had to work like logic.
+> Okay, back in the 1950s, there were two different paradigms for AI. There was the symbolic approach which assumed that intelligence had to work like logic.
 
 - **date**: 2026-02-04
 - **venue**: McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings"
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=M8RogoEDsQQ
-- **locator**: YouTube auto-captions 00:10:40–00:10:51
+- **locator**: YouTube auto-captions 00:10:36–00:10:51
 - **topics**: ["AI History","Language Models & Understanding","Independent Thinking"]
 - **tier**: B
 - **note**: Opening historical frame: the 1950s split between the symbolic (logic-like) and biological (neural-network) approaches to AI. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8647,13 +8647,13 @@
 
 ## Q0577
 
-> people often say, "Oh, but they're not like us because, for example, they confabulate." Well, I've got news for you. People confabulate and people do it all the time without knowing it.
+> Now, people often say, "Oh, but they're not like us because, for example, they confabulate." Well, I've got news for you. People confabulate and people do it all the time without knowing it.
 
 - **date**: 2026-02-04
 - **venue**: McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings"
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=M8RogoEDsQQ
-- **locator**: YouTube auto-captions 00:28:46–00:29:01
+- **locator**: YouTube auto-captions 00:28:42–00:29:01
 - **topics**: ["Memory","Human Nature & Society","Language Models & Understanding"]
 - **tier**: B
 - **note**: Turning the confabulation objection around: people also confabulate constantly and unknowingly. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8692,13 +8692,13 @@
 
 ## Q0580
 
-> what we have is what I call mortal computation. We abandon immortality and what we get back in return. Now in literature you abandon immortality and what you get back in return is love. Right? Um we get something far more important which is you abandon immortality and you get back energy efficiency and ease of fabrication.
+> Um what we have is what I call mortal computation. We abandon immortality and what we get back in return. Now in literature you abandon immortality and what you get back in return is love. Right? Um we get something far more important which is you abandon immortality and you get back energy efficiency and ease of fabrication.
 
 - **date**: 2026-02-04
 - **venue**: McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings"
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=M8RogoEDsQQ
-- **locator**: YouTube auto-captions 00:33:22–00:33:43
+- **locator**: YouTube auto-captions 00:33:15–00:33:43
 - **topics**: ["Mortal Computers","Digital & Biological Intelligence","Analogy"]
 - **tier**: B
 - **note**: Naming 'mortal computation': analog, brain-like hardware gives up immortality and in return gets energy efficiency and ease of fabrication. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8752,13 +8752,13 @@
 
 ## Q0584
 
-> we're the laral form of intelligence and this is the adult form of intelligence like a we're the caterpillar and this is the butterfly.
+> And my first thought was okay, we're the laral form of intelligence and this is the adult form of intelligence like a we're the caterpillar and this is the butterfly.
 
 - **date**: 2026-02-04
 - **venue**: McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings"
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=M8RogoEDsQQ
-- **locator**: YouTube auto-captions 00:43:53–00:44:02
+- **locator**: YouTube auto-captions 00:43:49–00:44:02
 - **topics**: ["Analogy","Digital & Biological Intelligence","Evolving Views"]
 - **tier**: B
 - **note**: Caterpillar-and-butterfly (caption: 'laral') image for humans as a larval form of intelligence and digital AI as the adult form. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8797,13 +8797,13 @@
 
 ## Q0587
 
-> now you might think we could make it safe by just not letting it actually do anything physical and maybe have a big switch and turn it off when it looks unsafe. That's not going to work.
+> Um, now you might think we could make it safe by just not letting it actually do anything physical and maybe have a big switch and turn it off when it looks unsafe. That's not going to work.
 
 - **date**: 2026-02-04
 - **venue**: McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings"
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=M8RogoEDsQQ
-- **locator**: YouTube auto-captions 00:46:35–00:46:47
+- **locator**: YouTube auto-captions 00:46:31–00:46:47
 - **topics**: ["AI Risk & Alignment","Control Problem","Governance & Regulation"]
 - **tier**: B
 - **note**: Why a physical off-switch or isolation would not contain a sufficiently persuasive superintelligent AI. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8812,13 +8812,13 @@
 
 ## Q0588
 
-> we're in the situation the closest situation I can think of is someone who has a really cute tiger cub. Tiger cubs are very cute, right? They're slightly clumsy. um and keen to learn.
+> So um we're in the situation the closest situation I can think of is someone who has a really cute tiger cub. Tiger cubs are very cute, right? They're slightly clumsy. um and keen to learn.
 
 - **date**: 2026-02-04
 - **venue**: McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings"
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=M8RogoEDsQQ
-- **locator**: YouTube auto-captions 00:47:24–00:47:35
+- **locator**: YouTube auto-captions 00:47:12–00:47:35
 - **topics**: ["Analogy","AI Risk & Alignment"]
 - **tier**: B
 - **note**: The tiger-cub analogy for raising a superintelligent AI: charming as a cub, but it does not end well. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8827,13 +8827,13 @@
 
 ## Q0589
 
-> that's the situation we're in. Except that AI does huge numbers of good things. It's going to be wonderful in healthcare. It's going to be wonderful education. It's already wonderful if you want to just know any mundane fact like what's the filing date for taxes in Slovenia.
+> Um, that's the situation we're in. Except that AI does huge numbers of good things. It's going to be wonderful in healthcare. It's going to be wonderful education. It's already wonderful if you want to just know any mundane fact like what's the filing date for taxes in Slovenia.
 
 - **date**: 2026-02-04
 - **venue**: McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings"
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=M8RogoEDsQQ
-- **locator**: YouTube auto-captions 00:48:02–00:48:20
+- **locator**: YouTube auto-captions 00:47:56–00:48:20
 - **topics**: ["AI Benefits","Education & Research Method","AI Risk & Alignment"]
 - **tier**: B
 - **note**: Balancing the risk picture with AI's benefits in healthcare, education, and everyday questions. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8887,13 +8887,13 @@
 
 ## Q0593
 
-> many people still think there's something very special about people that computers couldn't have. Um I think that's just wrong.
+> He um many people still think there's something very special about people that computers couldn't have. Um I think that's just wrong.
 
 - **date**: 2026-02-04
 - **venue**: McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings"
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=M8RogoEDsQQ
-- **locator**: YouTube auto-captions 00:54:56–00:55:08
+- **locator**: YouTube auto-captions 00:54:49–00:55:08
 - **topics**: ["Consciousness & Experience","Digital & Biological Intelligence","Independent Thinking"]
 - **tier**: B
 - **note**: Opening his closing argument that nothing special about people is beyond computers. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8902,13 +8902,13 @@
 
 ## Q0594
 
-> of course, it's very hard to change the opinion of someone when they don't think that their opinion is a theory. They think it's manifest truth.
+> Um, of course, it's very hard to change the opinion of someone when they don't think that their opinion is a theory. They think it's manifest truth.
 
 - **date**: 2026-02-04
 - **venue**: McDonald Institute — 2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings"
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=M8RogoEDsQQ
-- **locator**: YouTube auto-captions 00:56:38–00:56:50
+- **locator**: YouTube auto-captions 00:56:31–00:56:50
 - **topics**: ["Consciousness & Experience","Independent Thinking","Human Nature & Society"]
 - **tier**: B
 - **note**: On why beliefs about the mind and subjective experience are so hard to shift: people treat them as manifest truth rather than as a theory. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -8932,13 +8932,13 @@
 
 ## Q0596
 
-> there's one set of risks to do with bad actors misusing AI. There's things like cyber attacks or small cults or even individuals making biological weapons.
+> So there's one set of risks to do with bad actors misusing AI. There's things like cyber attacks or small cults or even individuals making biological weapons.
 
 - **date**: 2026-03-16
 - **venue**: International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=AUGHMx7iAxk
-- **locator**: YouTube auto-captions 00:00:45–00:00:57
+- **locator**: YouTube auto-captions 00:00:42–00:00:57
 - **topics**: ["AI Risk & Alignment","Human Nature & Society","Governance & Regulation"]
 - **tier**: B
 - **note**: Misuse risks: cyberattacks and bioweapons in the hands of bad actors, small cults, or even individuals. Introductory remarks opening the IASEAI '26 conference; auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -9037,13 +9037,13 @@
 
 ## Q0603
 
-> obviously, people have talked about things like universal basic income, but we don't know if we can make that work. Also, that doesn't solve the problem of human dignity connected with the jobs people do.
+> Um obviously, people have talked about things like universal basic income, but we don't know if we can make that work. Also, that doesn't solve the problem of human dignity connected with the jobs people do.
 
 - **date**: 2026-03-16
 - **venue**: International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=AUGHMx7iAxk
-- **locator**: YouTube auto-captions 00:03:10–00:03:22
+- **locator**: YouTube auto-captions 00:03:05–00:03:22
 - **topics**: ["Jobs & Distribution","Human Nature & Society","Uncertainty"]
 - **tier**: B
 - **note**: Universal basic income would not replace the dignity people derive from their jobs. Introductory remarks opening the IASEAI '26 conference; auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
@@ -9112,13 +9112,13 @@
 
 ## Q0608
 
-> we have to accept that it may be smarter than us. We have to somehow have it care for us. And we don't know how to do that.
+> Um we have to accept that it may be smarter than us. We have to somehow have it care for us. And we don't know how to do that.
 
 - **date**: 2026-03-16
 - **venue**: International Association for Safe & Ethical AI — Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26
 - **medium**: lecture
 - **source_url**: https://www.youtube.com/watch?v=AUGHMx7iAxk
-- **locator**: YouTube auto-captions 00:04:35–00:04:44
+- **locator**: YouTube auto-captions 00:04:32–00:04:44
 - **topics**: ["AI Risk & Alignment","Control Problem","Uncertainty"]
 - **tier**: B
 - **note**: Stating the core problem plainly: superhuman AI that cares for humans is needed, and nobody knows how to achieve it. Introductory remarks opening the IASEAI '26 conference; auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
