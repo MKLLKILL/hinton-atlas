@@ -35973,3 +35973,843 @@
 - **tier**: B
 - **note**: Hinton calls for many well-resourced smart young researchers with compute time to stop AI going rogue and causing mass unemployment, saying solving those risks would make AI wonderful. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
 
+---
+
+## Q2399
+
+> Okay, today I'll talk about some recent joint work with Adam Kosiorek, Sara Sabour and Yee Whye Teh. I'm not going to talk about philosophical things, or why I stopped coming to AAAI, or anything like that. I'm just going to talk about this work.
+
+- **date**: 2020-02-09
+- **venue**: AAAI-20 — Thirty-Fourth AAAI Conference on Artificial Intelligence: 'Stacked Capsule Autoencoders' (New York, New York)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/stacked-capsule-autoencoders-geoffrey-hinton-at-aaai-20
+- **locator**: Paragraph 1 of transcript
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: Opening remarks at AAAI-20; the transcript has curly apostrophes normalized to ASCII. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2400
+
+> The first part of the talk is aimed entirely at Yann. It's about the problems with CNNs and why they're rubbish.
+
+- **date**: 2020-02-09
+- **venue**: AAAI-20 — Thirty-Fourth AAAI Conference on Artificial Intelligence: 'Stacked Capsule Autoencoders' (New York, New York)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/stacked-capsule-autoencoders-geoffrey-hinton-at-aaai-20
+- **locator**: Paragraph 3 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: A playful jab at Yann LeCun before listing problems with convolutional neural nets. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2401
+
+> We'd like nets that generalize to new viewpoints effortlessly. If they learn to recognize something, making it ten times as big and rotating it sixty degrees shouldn't cause any problem.
+
+- **date**: 2020-02-09
+- **venue**: AAAI-20 — Thirty-Fourth AAAI Conference on Artificial Intelligence: 'Stacked Capsule Autoencoders' (New York, New York)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/stacked-capsule-autoencoders-geoffrey-hinton-at-aaai-20
+- **locator**: Paragraph 4 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On wanting neural nets to generalize across viewpoint like computer graphics. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2402
+
+> I believe that in our perceptual system, when you change viewpoint, the pattern of neural activity changes. You want the label to stay the same, but the pattern representing what you perceive changes a lot.
+
+- **date**: 2020-02-09
+- **venue**: AAAI-20 — Thirty-Fourth AAAI Conference on Artificial Intelligence: 'Stacked Capsule Autoencoders' (New York, New York)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/stacked-capsule-autoencoders-geoffrey-hinton-at-aaai-20
+- **locator**: Paragraph 5 of transcript
+- **topics**: ["Learning Algorithms","Human Nature & Society"]
+- **tier**: B
+- **note**: Contrasting invariance with equivariance in perception. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2403
+
+> I can add a tiny bit of noise to an image. The CNN recognizes it as something entirely different, while I can hardly see a change. That seems bizarre. I take that as evidence that they're using very different information to recognize images.
+
+- **date**: 2020-02-09
+- **venue**: AAAI-20 — Thirty-Fourth AAAI Conference on Artificial Intelligence: 'Stacked Capsule Autoencoders' (New York, New York)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/stacked-capsule-autoencoders-geoffrey-hinton-at-aaai-20
+- **locator**: Paragraph 7 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On adversarial sensitivity as evidence that CNNs recognize objects differently from people. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2404
+
+> A very different way to activate a unit is to look for coincidences. Coincidences matter enormously. Much of physics is about a match between two measurements, or between the two sides of an equation, between theory and experiment.
+
+- **date**: 2020-02-09
+- **venue**: AAAI-20 — Thirty-Fourth AAAI Conference on Artificial Intelligence: 'Stacked Capsule Autoencoders' (New York, New York)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/stacked-capsule-autoencoders-geoffrey-hinton-at-aaai-20
+- **locator**: Paragraph 8 of transcript
+- **topics**: ["Learning Algorithms","Analogy"]
+- **tier**: B
+- **note**: Proposing coincidence detection instead of scalar-product activation. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2405
+
+> The final and worst problem with CNNs is that they don't use coordinate frames. When you see a shape, you impose a coordinate frame. That's fundamental to human perception.
+
+- **date**: 2020-02-09
+- **venue**: AAAI-20 — Thirty-Fourth AAAI Conference on Artificial Intelligence: 'Stacked Capsule Autoencoders' (New York, New York)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/stacked-capsule-autoencoders-geoffrey-hinton-at-aaai-20
+- **locator**: Paragraph 10 of transcript
+- **topics**: ["Learning Algorithms","Human Nature & Society"]
+- **tier**: B
+- **note**: Third of his complaints about CNNs, after equivariance and coincidence detection. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2406
+
+> The internal percept is completely different depending on the coordinate frame. A convolutional net can't really explain that. Give it an input and it has one percept.
+
+- **date**: 2020-02-09
+- **venue**: AAAI-20 — Thirty-Fourth AAAI Conference on Artificial Intelligence: 'Stacked Capsule Autoencoders' (New York, New York)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/stacked-capsule-autoencoders-geoffrey-hinton-at-aaai-20
+- **locator**: Paragraph 13 of transcript
+- **topics**: ["Learning Algorithms","Human Nature & Society"]
+- **tier**: B
+- **note**: After the square/diamond and Africa orientation demonstrations. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2407
+
+> I think a good approach to computer vision is to regard it as inverse computer graphics. This goes back at least to Berthold Horn, and probably earlier.
+
+- **date**: 2020-02-09
+- **venue**: AAAI-20 — Thirty-Fourth AAAI Conference on Artificial Intelligence: 'Stacked Capsule Autoencoders' (New York, New York)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/stacked-capsule-autoencoders-geoffrey-hinton-at-aaai-20
+- **locator**: Paragraph 14 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Introducing the inverse-graphics framing for vision. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2408
+
+> Ask a graphics system to show something from another angle, and it doesn't say it would love to but wasn't trained at that angle, or can only rotate it fifteen degrees. It shows it to you.
+
+- **date**: 2020-02-09
+- **venue**: AAAI-20 — Thirty-Fourth AAAI Conference on Artificial Intelligence: 'Stacked Capsule Autoencoders' (New York, New York)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/stacked-capsule-autoencoders-geoffrey-hinton-at-aaai-20
+- **locator**: Paragraph 15 of transcript
+- **topics**: ["Learning Algorithms","Analogy"]
+- **tier**: B
+- **note**: Comparing graphics systems with neural nets trained on limited viewpoints. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2409
+
+> It's crazy not to use that beautiful structure for images of 3D objects. One reason is that the things you can generalize over long distances, the things you can really extrapolate, are linear models.
+
+- **date**: 2020-02-09
+- **venue**: AAAI-20 — Thirty-Fourth AAAI Conference on Artificial Intelligence: 'Stacked Capsule Autoencoders' (New York, New York)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/stacked-capsule-autoencoders-geoffrey-hinton-at-aaai-20
+- **locator**: Paragraph 16 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On exploiting linear structure instead of ignoring it. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2410
+
+> Forget everything you knew about the previous ones. They were all wrong, but this one is right.
+
+- **date**: 2020-02-09
+- **venue**: AAAI-20 — Thirty-Fourth AAAI Conference on Artificial Intelligence: 'Stacked Capsule Autoencoders' (New York, New York)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/stacked-capsule-autoencoders-geoffrey-hinton-at-aaai-20
+- **locator**: Paragraph 17 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On the stacked capsule autoencoder, said after noting a new capsule version every year (2017 routing, 2018 EM, 2019 NeurIPS). SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2411
+
+> The older versions used discriminative learning, which I knew was a bad idea. I always knew unsupervised learning was the right thing, so the previous models were done in bad faith.
+
+- **date**: 2020-02-09
+- **venue**: AAAI-20 — Thirty-Fourth AAAI Conference on Artificial Intelligence: 'Stacked Capsule Autoencoders' (New York, New York)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/stacked-capsule-autoencoders-geoffrey-hinton-at-aaai-20
+- **locator**: Paragraph 18 of transcript
+- **topics**: ["Learning Algorithms","Evolving Views","Research Career"]
+- **tier**: B
+- **note**: Self-critical remark on earlier capsule models. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2412
+
+> The important point is that capsules capture intrinsic geometry. A capsule representing a whole predicts the poses of its parts from its own pose. The relationship between those poses doesn't change when I change viewpoint or rotate the whole object.
+
+- **date**: 2020-02-09
+- **venue**: AAAI-20 — Thirty-Fourth AAAI Conference on Artificial Intelligence: 'Stacked Capsule Autoencoders' (New York, New York)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/stacked-capsule-autoencoders-geoffrey-hinton-at-aaai-20
+- **locator**: Paragraph 21 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Explaining capsules and intrinsic part-whole geometry. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2413
+
+> We have this nasty inference problem: given some parts, infer the wholes. Why not give all the parts to a multilayer transformer and let it get on with organizing agreements?
+
+- **date**: 2020-02-09
+- **venue**: AAAI-20 — Thirty-Fourth AAAI Conference on Artificial Intelligence: 'Stacked Capsule Autoencoders' (New York, New York)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/stacked-capsule-autoencoders-geoffrey-hinton-at-aaai-20
+- **locator**: Paragraph 29 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On replacing hand-engineered routing with a Set Transformer encoder. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2414
+
+> We see ten well-separated classes, with some mistakes. You could pick one member of each class and check its label, and that would almost certainly be the right label for the others in that class. We can get 98.7 percent correct on MNIST with essentially no labels, or with ten labels, depending on how you look at it.
+
+- **date**: 2020-02-09
+- **venue**: AAAI-20 — Thirty-Fourth AAAI Conference on Artificial Intelligence: 'Stacked Capsule Autoencoders' (New York, New York)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/stacked-capsule-autoencoders-geoffrey-hinton-at-aaai-20
+- **locator**: Paragraph 38 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On the unsupervised MNIST clustering result reported for stacked capsule autoencoders. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2415
+
+> There are two big problems. First, vision doesn't take in a whole image and process it. We have a tiny fovea and decide where to point it. The outer loop is a sampling process. At each fixation, I believe we see one figure on a ground.
+
+- **date**: 2020-02-09
+- **venue**: AAAI-20 — Thirty-Fourth AAAI Conference on Artificial Intelligence: 'Stacked Capsule Autoencoders' (New York, New York)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/stacked-capsule-autoencoders-geoffrey-hinton-at-aaai-20
+- **locator**: Paragraph 39 of transcript
+- **topics**: ["Learning Algorithms","Human Nature & Society"]
+- **tier**: B
+- **note**: On limitations of the model: foveated vision and figure/ground separation. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2416
+
+> Make a simple generative model with lots of built-in structure and dump the awful problem of inverting it onto a great big Set Transformer. Make it big enough and deep enough, and train it on enough data, and success is guaranteed.
+
+- **date**: 2020-02-09
+- **venue**: AAAI-20 — Thirty-Fourth AAAI Conference on Artificial Intelligence: 'Stacked Capsule Autoencoders' (New York, New York)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/stacked-capsule-autoencoders-geoffrey-hinton-at-aaai-20
+- **locator**: Paragraph 43 of transcript
+- **topics**: ["Learning Algorithms","Education & Research Method"]
+- **tier**: B
+- **note**: Closing summary of the approach. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2417
+
+> Actually, the secret of being successful is to be very lucky. I was very lucky in that I went to Carnegie Mellon and had brilliant graduate students. I had other brilliant graduate students in Toronto. So the main trick, if you can pull it off, is to be lucky and get good graduate students.
+
+- **date**: 2022-03-02
+- **venue**: Carnegie Mellon University — Dickson Prize in Science Lecture: 'Fast Weights' (online, hosted by Carnegie Mellon University, Pittsburgh, United States)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-fast-weights-dickson-prize-lecture-2022
+- **locator**: Paragraph 1 of transcript
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: Opening remarks after the introduction. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2418
+
+> Today I'm going to talk about a theme that's run through my research for many years: adaptation happens at multiple timescales.
+
+- **date**: 2022-03-02
+- **venue**: Carnegie Mellon University — Dickson Prize in Science Lecture: 'Fast Weights' (online, hosted by Carnegie Mellon University, Pittsburgh, United States)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-fast-weights-dickson-prize-lecture-2022
+- **locator**: Paragraph 2 of transcript
+- **topics**: ["Learning Algorithms","Memory"]
+- **tier**: B
+- **note**: Thesis of the lecture, which moves from evolution and learning through fast weights. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2419
+
+> We managed to show that even if you're a strict Darwinian, a learning organism can evolve information into its DNA much faster than a non-learning organism.
+
+- **date**: 2022-03-02
+- **venue**: Carnegie Mellon University — Dickson Prize in Science Lecture: 'Fast Weights' (online, hosted by Carnegie Mellon University, Pittsburgh, United States)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-fast-weights-dickson-prize-lecture-2022
+- **locator**: Paragraph 3 of transcript
+- **topics**: ["Learning Algorithms","Human Nature & Society"]
+- **tier**: B
+- **note**: On his 1987 work with Steven Nowlan showing learning speeds up evolution. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2420
+
+> That suggests that a lot of things in the brain that you might think had to be discovered by learning—sorry, by evolution—were probably discovered by learning and then hardwired into DNA through the Baldwin effect.
+
+- **date**: 2022-03-02
+- **venue**: Carnegie Mellon University — Dickson Prize in Science Lecture: 'Fast Weights' (online, hosted by Carnegie Mellon University, Pittsburgh, United States)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-fast-weights-dickson-prize-lecture-2022
+- **locator**: Paragraph 10 of transcript
+- **topics**: ["Learning Algorithms","Human Nature & Society"]
+- **tier**: B
+- **note**: On the Baldwin effect; the em dashes are in the transcript. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2421
+
+> So you have nested loops, and each inner loop makes the search landscape easier for the outer loop. That's the basic principle.
+
+- **date**: 2022-03-02
+- **venue**: Carnegie Mellon University — Dickson Prize in Science Lecture: 'Fast Weights' (online, hosted by Carnegie Mellon University, Pittsburgh, United States)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-fast-weights-dickson-prize-lecture-2022
+- **locator**: Paragraph 11 of transcript
+- **topics**: ["Learning Algorithms","Human Nature & Society"]
+- **tier**: B
+- **note**: Summarizing adaptation across evolution, development, learning and inference. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2422
+
+> I was interested in this because my father grew up in Mexico and spoke Spanish until he was about 20. He went to Berkeley, then to Cambridge. Once in England, he didn't speak Spanish for 30 years.
+
+- **date**: 2022-03-02
+- **venue**: Carnegie Mellon University — Dickson Prize in Science Lecture: 'Fast Weights' (online, hosted by Carnegie Mellon University, Pittsburgh, United States)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-fast-weights-dickson-prize-lecture-2022
+- **locator**: Paragraph 13 of transcript
+- **topics**: ["Memory","Research Career"]
+- **tier**: B
+- **note**: Personal motivation for studying relearning and recovery of old associations; he goes on to describe his father's forgotten Spanish names returning after hours back in Mexico. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2423
+
+> On every connection in the neural network, we have the standard weight, which changes with learning and holds the network's knowledge. We also introduce a fast weight. A fast weight learns much faster than the standard one, but it decays very quickly.
+
+- **date**: 2022-03-02
+- **venue**: Carnegie Mellon University — Dickson Prize in Science Lecture: 'Fast Weights' (online, hosted by Carnegie Mellon University, Pittsburgh, United States)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-fast-weights-dickson-prize-lecture-2022
+- **locator**: Paragraph 18 of transcript
+- **topics**: ["Memory","Learning Algorithms"]
+- **tier**: B
+- **note**: Defining fast weights as a temporary overlay on standard weights. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2424
+
+> You'll know a lot of things you knew then, but as soon as the fast weights decay, the new knowledge comes back. You haven't wiped it out. You just put an overlay on top to get back to the context you were in.
+
+- **date**: 2022-03-02
+- **venue**: Carnegie Mellon University — Dickson Prize in Science Lecture: 'Fast Weights' (online, hosted by Carnegie Mellon University, Pittsburgh, United States)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-fast-weights-dickson-prize-lecture-2022
+- **locator**: Paragraph 19 of transcript
+- **topics**: ["Memory","Learning Algorithms"]
+- **tier**: B
+- **note**: On using fast weights to restore earlier knowledge without destroying recently learned associations. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2425
+
+> There's plenty of psychological and neural evidence for fast weights. Synapses adapt at many different timescales. That's really all you need to know. Our neural nets are very unrealistic in adapting their weights on just one timescale.
+
+- **date**: 2022-03-02
+- **venue**: Carnegie Mellon University — Dickson Prize in Science Lecture: 'Fast Weights' (online, hosted by Carnegie Mellon University, Pittsburgh, United States)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-fast-weights-dickson-prize-lecture-2022
+- **locator**: Paragraph 20 of transcript
+- **topics**: ["Memory","Learning Algorithms"]
+- **tier**: B
+- **note**: Arguing neural nets are unrealistic in using a single weight-adaptation timescale. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2426
+
+> Where is the knowledge from those few minutes stored? You could try to store it in neural activities, but that's clumsy because you need those activities to represent whatever else you're doing in the meantime. You don't want to keep neurons active just to remember.
+
+- **date**: 2022-03-02
+- **venue**: Carnegie Mellon University — Dickson Prize in Science Lecture: 'Fast Weights' (online, hosted by Carnegie Mellon University, Pittsburgh, United States)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-fast-weights-dickson-prize-lecture-2022
+- **locator**: Paragraph 21 of transcript
+- **topics**: ["Memory","Learning Algorithms"]
+- **tier**: B
+- **note**: On priming and why temporary knowledge is better stored in fast weights than neural activity. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2427
+
+> You see this when you're old and can't remember someone's damn name, then think of them a few hours later and know it immediately. Your fast weights have changed.
+
+- **date**: 2022-03-02
+- **venue**: Carnegie Mellon University — Dickson Prize in Science Lecture: 'Fast Weights' (online, hosted by Carnegie Mellon University, Pittsburgh, United States)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-fast-weights-dickson-prize-lecture-2022
+- **locator**: Paragraph 24 of transcript
+- **topics**: ["Memory","Human Nature & Society"]
+- **tier**: B
+- **note**: Illustrating his "Poincaré effect" account of delayed recall. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2428
+
+> Rich Sutton would agree that stochastic gradient descent in a large network can do amazing things. Get a gradient somehow, estimate it on minibatches and change the weights. With a big enough net and fast hardware, you get amazing things like GPT-3. That suggests the brain gets gradients somehow. It's hard to see how it could do backpropagation.
+
+- **date**: 2022-03-02
+- **venue**: Carnegie Mellon University — Dickson Prize in Science Lecture: 'Fast Weights' (online, hosted by Carnegie Mellon University, Pittsburgh, United States)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-fast-weights-dickson-prize-lecture-2022
+- **locator**: Paragraph 25 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Framing the puzzle of how the brain obtains gradients. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2429
+
+> I gave up trying to get a global algorithm and settled for a local one. It turned out beautifully, much prettier than backpropagation. It's always irked me that it didn't work as well. One of my aims for the rest of my career is to make it work properly.
+
+- **date**: 2022-03-02
+- **venue**: Carnegie Mellon University — Dickson Prize in Science Lecture: 'Fast Weights' (online, hosted by Carnegie Mellon University, Pittsburgh, United States)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-fast-weights-dickson-prize-lecture-2022
+- **locator**: Paragraph 26 of transcript
+- **topics**: ["Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: On the Boltzmann machine learning algorithm he developed with Terry Sejnowski in 1983. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2430
+
+> So that's a beautiful learning algorithm. It's hopelessly impractical, or somewhat impractical, but you can make it faster.
+
+- **date**: 2022-03-02
+- **venue**: Carnegie Mellon University — Dickson Prize in Science Lecture: 'Fast Weights' (online, hosted by Carnegie Mellon University, Pittsburgh, United States)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-fast-weights-dickson-prize-lecture-2022
+- **locator**: Paragraph 33 of transcript
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: Caveat on the Boltzmann machine learning rule. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2431
+
+> It was also my first talk, 49 years ago. It went very badly. Nobody understood why I wanted to do recursion with neural nets.
+
+- **date**: 2022-03-02
+- **venue**: Carnegie Mellon University — Dickson Prize in Science Lecture: 'Fast Weights' (online, hosted by Carnegie Mellon University, Pittsburgh, United States)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-fast-weights-dickson-prize-lecture-2022
+- **locator**: Paragraph 40 of transcript
+- **topics**: ["Research Career","Memory"]
+- **tier**: B
+- **note**: On finding a never-published 1973 paper on using fast weights for recursion; the talk alludes to a first talk 49 years earlier. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2432
+
+> The basic idea is that storing temporary knowledge in fast weights is much better than storing it in neural activities.
+
+- **date**: 2022-03-02
+- **venue**: Carnegie Mellon University — Dickson Prize in Science Lecture: 'Fast Weights' (online, hosted by Carnegie Mellon University, Pittsburgh, United States)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-fast-weights-dickson-prize-lecture-2022
+- **locator**: Paragraph 41 of transcript
+- **topics**: ["Memory","Learning Algorithms"]
+- **tier**: B
+- **note**: Returning to recent work on fast weights as temporary memory. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2433
+
+> I don't think fast weights will be widely used until we have a completely different kind of hardware.
+
+- **date**: 2022-03-02
+- **venue**: Carnegie Mellon University — Dickson Prize in Science Lecture: 'Fast Weights' (online, hosted by Carnegie Mellon University, Pittsburgh, United States)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-fast-weights-dickson-prize-lecture-2022
+- **locator**: Paragraph 45 of transcript
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: On why current hardware (fetching weight matrices from memory for minibatches) discourages fast weights. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2434
+
+> In the hardware we need, weights are stored right next to where they'll be used. Only the neurons that need those weights see them, and there are no memory fetches involved. That's what a brain is like.
+
+- **date**: 2022-03-02
+- **venue**: Carnegie Mellon University — Dickson Prize in Science Lecture: 'Fast Weights' (online, hosted by Carnegie Mellon University, Pittsburgh, United States)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-fast-weights-dickson-prize-lecture-2022
+- **locator**: Paragraph 46 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Closing passage on brain-like hardware. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2435
+
+> The talk I'm going to give today is very similar to the one I gave at NeurIPS recently. It's about the Forward-Forward algorithm. The motivation is to try to understand how the brain might be getting gradients.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 1 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Opening remarks to the MoroccoAI conference; the lecture is based on his recent NeurIPS talk on Forward-Forward. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2436
+
+> We all know backpropagation works extremely well. It creates impressive things like ChatGPT. That raises the question: Is the brain using backpropagation, or does it get gradients some other way?
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 1 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Framing question for the Forward-Forward algorithm. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2437
+
+> At first I thought the brain had to use backpropagation because it works so well. I've now concluded it probably doesn't. Perhaps it doesn't work as well as large systems that do use backpropagation.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 2 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence","Evolving Views"]
+- **tier**: B
+- **note**: On his change of view about whether the brain uses backpropagation. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2438
+
+> You find little loops. Activity in a layer of a lower cortical area passes through about six synapses across the lower and higher areas before it gets back where it started. It looks set up to do things like autoencoding loops, rather than backpropagation.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 3 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Anatomical argument against backpropagation in the cortex. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2439
+
+> We need an algorithm that can cope with hardware that varies in ways we can't properly model. That's what the Forward-Forward algorithm is.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 4 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Motivation from noisy, low-power analogue hardware like the brain. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2440
+
+> Another problem is that today's big language models know much more than we do and use far fewer weights. Backpropagation is good at squeezing a lot of knowledge into relatively few weights, say only a trillion.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 6 of transcript
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: Comparing the brain's 100 trillion connections with large language models. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2441
+
+> Each layer learns to give high goodness to a positive data vector, one from the training set, and low goodness to a negative vector, one outside the training set.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 7 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Core definition of how Forward-Forward trains each layer. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2442
+
+> Since this is a feedforward network without backpropagation, how to give it a label isn't obvious. Normally we'd put the label at the output. We put it at the input instead.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 11 of transcript
+- **topics**: ["Learning Algorithms","Education & Research Method"]
+- **tier**: B
+- **note**: On the supervised variant of Forward-Forward, which puts the label in the input margin. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2443
+
+> It's then about half as fast as backpropagation and gets about the same performance.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 16 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Summary of Forward-Forward results on MNIST using hard negatives. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2444
+
+> There's a major problem with that version of Forward-Forward. Since it doesn't backpropagate, what the later layers learn doesn't affect what the earlier layers learn. That's one of the main advantages of backpropagation and it looks like we've lost it.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 19 of transcript
+- **topics**: ["Learning Algorithms","Evolving Views"]
+- **tier**: B
+- **note**: On the limitation of greedy layer-wise training for top-down effects. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2445
+
+> The middle shape in those two words is identical, yet you read it as H in one word and A in CAT. Attend to the whole word and you interpret the shape differently depending on context.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 20 of transcript
+- **topics**: ["Language Models & Understanding","Human Nature & Society"]
+- **tier**: B
+- **note**: Describing an image demonstration of top-down effects in perception (the H/A ambiguity in two words); the transcript refers to figures. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2446
+
+> One sentence gives you a good sense of what "scroonged" probably means. She probably hit him over the head with it or attacked him with it somehow. It could mean she impressed him with her cooking, but that's much less likely.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 21 of transcript
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: Second top-down example, using context to infer a novel word's meaning; curly quotes normalized to ASCII. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2447
+
+> We'll make Forward-Forward deal with top-down effects by treating a static image as a video. It's a very boring video, because every frame is the same.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 22 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Introducing the recurrent Forward-Forward variant built for video. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2448
+
+> In a neural net, what neurons do depends on their connection strengths, so they can't go off and do different things on the fly. That's why flexible graphs, like part-whole hierarchies that vary from image to image, are hard to implement.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 23 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On part-whole hierarchies and the GLOM architecture. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2449
+
+> It turned out to work better the other way around: low activity for positives and high activity for negatives. You want the top-down input to be the opposite of the bottom-up input. That's more like predictive coding, where the top-down input cancels the bottom-up one.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 28 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the recurrent variant's goodness convention, which he compares to predictive coding. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2450
+
+> It works, though not quite as well as backpropagation. My present view is that the brain probably doesn't work quite as well as backpropagation either.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 32 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence","Uncertainty"]
+- **tier**: B
+- **note**: On CIFAR-10 results with local connectivity (no weight sharing). SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2451
+
+> That's a little scary, because it suggests our digital technology will end up working really well and perhaps better than us.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 33 of transcript
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: After noting that the brain likely does not match backpropagation. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2452
+
+> The rate of transfer is more like diffusion or relaxation than propagation. With backpropagation, information goes all the way back, modified by weight matrices but undiluted by forward activities. Diffusion works for a few layers, but not a hundred.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 34 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Comparing his "back relaxation" with backpropagation. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2453
+
+> With shared representations, the hidden layers are trained on the entire data space covered by the training data, so that would eliminate mode collapse. The big disadvantage is that you don't learn as good a generative model.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 38 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On linking Forward-Forward to GANs; the shared-representation variant avoids mode collapse. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2454
+
+> A big open question is whether Forward-Forward, particularly in a recurrent net, can learn a good enough generative model to produce negative data that are good enough for training the Forward-Forward algorithm. That's what I'm working on now.
+
+- **date**: 2022-12-20
+- **venue**: MoroccoAI Annual Conference — 'Learning Deep Neural Networks without Propagating Derivatives' (online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-forward-forward-learning-deep-neural-networks-moroccoai-2022
+- **locator**: Paragraph 39 of transcript
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: Closing remarks on open work. SpeechLib third-party transcript of the lecture recording.
+
