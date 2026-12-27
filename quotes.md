@@ -65238,3 +65238,543 @@
 - **tier**: B
 - **note**: Hinton hopes the US and China will collaborate on making superintelligent AI value humans more than itself, saying little research is being done on it. Auto-generated YouTube captions with punctuation; attribution follows a Q&A answer that begins mid-turn after the host names him.
 
+---
+
+## Q4350
+
+> The Google Brain team in Toronto has openings for several research scientists who have already made exceptional contributions to research on deep learning or its applications in NLP, vision, or reinforcement learning.
+
+- **date**: 2019-01-14
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2019-05-18)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20190518043326/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2019-01-14 — snapshot item 5 (post id 1084939865559629830)
+- **topics**: ["Research Career","Learning Algorithms"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2019-05-18 (post id 1084939865559629830). Old Twitter markup; job posting for Google Brain Toronto with the trailing application link omitted from the quote.
+
+---
+
+## Q4351
+
+> Some new work from the brain team in Toronto @rishabh_467 @Mo_Norouzi
+
+- **date**: 2019-02-22
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2019-05-18)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20190518043326/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2019-02-22 — snapshot item 3 (post id 1099057502698815488)
+- **topics**: ["Research Career","Learning Algorithms"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2019-05-18 (post id 1099057502698815488). Old Twitter markup; points to new Toronto Brain team work, with handles as printed and the trailing link outside the quote.
+
+---
+
+## Q4352
+
+> @ilyasut This should allow unicorns in silicon valley to produce better English.
+
+- **date**: 2019-02-14
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2023-07-22)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230722042935/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2019-02-14 — snapshot item 45 (post id 1096145941663571978)
+- **topics**: ["Language Models & Understanding","Human Nature & Society"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2023-07-22 (post id 1096145941663571978). Reply to @ilyasut (posted 2019-02-14) joking about better English; the leading handle is part of the post and kept.
+
+---
+
+## Q4353
+
+> Laura Culp, Sara Sabour and I are testing the idea that the embedding vector for a part can communicate a multimodal distribution over poses and identities to the level above and the level above can disambiguate this information by combining with information at nearby locations.
+
+- **date**: 2021-02-26
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2023-07-22)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230722042935/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2021-02-26 — snapshot item 55 (post id 1365421717208903680)
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2023-07-22 (post id 1365421717208903680). Describes work with Laura Culp and Sara Sabour on part-embedding distributions (posted 2021-02-26); preserved as written.
+
+---
+
+## Q4354
+
+> I believe that not referencing our paper was not plagiarism because I wrote the abstract. What had not occurred to me at the time was that the cumbersome ensemble of 100 trillion parameter models was us.
+
+- **date**: 2023-03-15
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2023-07-22)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230722042935/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2023-03-15 — snapshot item 52 (post id 1636114664466554883)
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2023-07-22 (post id 1636114664466554883). Reply in the March 2023 exchange about referencing prior work; preserved as written.
+
+---
+
+## Q4355
+
+> Butterflies produce new and slightly improved caterpillars.
+
+- **date**: 2023-03-15
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2023-07-22)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230722042935/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2023-03-15 — snapshot item 58 (post id 1636123701535035402)
+- **topics**: ["Analogy","Distillation"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2023-07-22 (post id 1636123701535035402). Standalone line from the March 2023 butterfly/caterpillar exchange; preserved verbatim.
+
+---
+
+## Q4356
+
+> This is a much better version of capsules.
+
+- **date**: 2019-07-22
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2022-10-20)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20221020231426/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2019-07-22 — snapshot item 25 (post id 1153352658608099334)
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2022-10-20 (post id 1153352658608099334). Short comment (posted 2019-07-22) on a newer capsules paper; the capture omits the trailing link.
+
+---
+
+## Q4357
+
+> Organizers of data science and machine learning conferences (NeurIPS, ICML, AISTATS, ICLR, UAI, ...): Allow remote paper & poster presentations at conferences - Sign the Petition!
+
+- **date**: 2020-03-03
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2022-10-20)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20221020231426/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2020-03-03 — snapshot item 22 (post id 1234926905746493440)
+- **topics**: ["Education & Research Method","Human Nature & Society"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2022-10-20 (post id 1234926905746493440). Early-pandemic call for remote presentation options at ML conferences; the petition link after 'Petition!' is omitted from the quote.
+
+---
+
+## Q4358
+
+> I have one N95 mask. After using, I put it in a plastic bag, wash my hands and bake at 170F for 2 hours. My guess is that a half-baked mask is better than none. I would love to know whether baking at 170F reliably kills COVID-19 and whether it degrades the filtering by the mask.
+
+- **date**: 2020-03-16
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2022-10-20)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20221020231426/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2020-03-16 — snapshot item 21 (post id 1239693060763770883)
+- **topics**: ["Uncertainty","Human Nature & Society"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2022-10-20 (post id 1239693060763770883). Early-pandemic post wondering whether baking an N95 mask is safe; wording and '170F' preserved.
+
+---
+
+## Q4359
+
+> Students at U. Toronto have a website https://flatten.ca for people in the Greater Toronto Area to report symptoms of COVID-19. The reported numbers of likely positive cases and vulnerable individuals are displayed for each region defined by the first half of the postcode.
+
+- **date**: 2020-03-23
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2022-12-19)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20221219203136/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2020-03-23 — snapshot item 21 (post id 1242185432022110209)
+- **topics**: ["Human Nature & Society","Uncertainty"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2022-12-19 (post id 1242185432022110209). Describes a U. Toronto student COVID-19 symptom-reporting website; the URL is kept as printed inside the post.
+
+---
+
+## Q4360
+
+> I was not far off! Data from @StanfordEng Professors @yicuistanford & Steven Chu show #N95masks can be decontaminated without decreasing filtration efficiency using 70C heat for 30 min. Alcohol & bleach should not be used.
+
+- **date**: 2020-03-24
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2022-12-19)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20221219203136/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2020-03-24 — snapshot item 20 (post id 1242288208093818882)
+- **topics**: ["Uncertainty","Human Nature & Society"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2022-12-19 (post id 1242288208093818882). Follow-up reporting a Stanford result on heat decontamination of N95 masks; the hashtag and handles are preserved.
+
+---
+
+## Q4361
+
+> Shooting someone on Fifth Avenue and getting away with it seems like a minor indiscretion compared with killing thousands of New Yorkers by refusing to order the manufacture of ventilators.
+
+- **date**: 2020-03-25
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2022-12-19)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20221219203136/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2020-03-25 — snapshot item 19 (post id 1242635161520439298)
+- **topics**: ["Human Nature & Society","Governance & Regulation"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2022-12-19 (post id 1242635161520439298). Criticism of the US federal COVID-19 response on ventilator procurement; political opinion posted verbatim.
+
+---
+
+## Q4362
+
+> NYT is definitely not garbage. It has great reporters. I was just correcting a nuance.
+
+- **date**: 2023-05-01
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2023-07-24)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230724052529/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2023-05-01 — snapshot item 31 (post id 1653092760163852288)
+- **topics**: ["Human Nature & Society","Evolving Views"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2023-07-24 (post id 1653092760163852288). Follow-up to his 2023-05-01 criticism of a NYT headline; preserved as written.
+
+---
+
+## Q4363
+
+> I see that Oscar is fashion-conscious. AI (by which I mean artificial neural networks) will do many wonderful things in healthcare, but I agree that understanding the dynamics of this epidemic is a job for good old-fashioned statistical models.
+
+- **date**: 2020-03-31
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2023-07-24)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230724052529/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2020-03-31 — snapshot item 61 (post id 1245052859626016772)
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2023-07-24 (post id 1245052859626016772). Comment contrasting neural networks with statistical models for epidemic dynamics (posted 2020-03-31); preserved as written.
+
+---
+
+## Q4364
+
+> My friend @Jordanjacobs10 of @RadicalVCFund asked what I thought of the @covariantAI team and technology. I told him I had made a rather small investment (I don't want to reinforce reinforcement learning) but now wished I had invested 100X more. So Radical did (and then some).
+
+- **date**: 2020-05-06
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2022-12-22)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20221222180415/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2020-05-06 — snapshot item 15 (post id 1258143109344624643)
+- **topics**: ["AI Benefits","Learning Algorithms"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2022-12-22 (post id 1258143109344624643). Recounts a small seed investment in CovariantAI and a quip about reinforcement learning; handles and '100X' preserved.
+
+---
+
+## Q4365
+
+> My wonderful former graduate student, Roland Memisevic, used neural networks to make a great fitness app:
+
+- **date**: 2020-08-21
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2022-12-22)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20221222180415/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2020-08-21 — snapshot item 11 (post id 1296599857638125568)
+- **topics**: ["Research Career","AI Benefits"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2022-12-22 (post id 1296599857638125568). Praise for former student Roland Memisevic's fitness app; the post ends with a colon before a link that is not part of the quote.
+
+---
+
+## Q4366
+
+> I am excited to support @raquelutrasun as she begins her next chapter with @waabi_ai . She has been an AI pioneer for the last 20 years and will bring new thinking to an incredibly important space.
+
+- **date**: 2021-06-08
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2023-03-24)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230324051216/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2021-06-08 — snapshot item 11 (post id 1402300077406928897)
+- **topics**: ["AI Benefits","Research Career"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2023-03-24 (post id 1402300077406928897). Endorsement of Raquel Urtasun's Waabi; handles and the space before the period after '@waabi_ai' are as captured.
+
+---
+
+## Q4367
+
+> Canada prides itself on being a more caring society than the US and is publicly apologetic about its past abuses. So why is it ignoring current torture in its prisons?
+
+- **date**: 2021-06-14
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2023-03-24)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230324051216/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2021-06-14 — snapshot item 10 (post id 1404458382686359558)
+- **topics**: ["Human Nature & Society","Governance & Regulation"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2023-03-24 (post id 1404458382686359558). Comment on Canada's prisons; political opinion posted verbatim.
+
+---
+
+## Q4368
+
+> Renjie finally got Gaussian-Bernoulli RBMs to work well.
+
+- **date**: 2022-10-21
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived profile timeline (Wayback snapshot of 2023-03-24)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230324051216/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2022-10-21 — snapshot item 4 (post id 1583498744204361737)
+- **topics**: ["Learning Algorithms","Research Career"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text and timestamp verified in the archived profile timeline captured 2023-03-24 (post id 1583498744204361737). Comment on a colleague's work with Gaussian-Bernoulli RBMs (posted 2022-10-21).
+
+---
+
+## Q4369
+
+> Yes, I was wrong about the time scale, but AI is already comparable with radiologists for several types of images. It seems likely that in a few years it will routinely be giving second opinions and in 10 more years the second opinions will be better than the human opinions.
+
+- **date**: 2023-10-31
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived post, 2023-10-31 (Wayback Machine snapshot)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20251130042824/https://x.com/geoffreyhinton/status/1719451766599659591
+- **locator**: Post of 2023-10-31 — https://x.com/geoffreyhinton/status/1719451766599659591 (Wayback snapshot 20251130042824)
+- **topics**: ["AI Benefits","Timelines","Evolving Views"]
+- **tier**: A
+- **note**: Reply to @andywalters; text read from the og:description meta tag of the archived status page capture (snapshot of 2025-11-30; the page body is a JS shell). Leading @handle omitted; date from the post's snowflake id.
+
+---
+
+## Q4370
+
+> Yes. It would be crazy not to consider this possibility. Have you seriously considered the possibility it might wipe us all out and if so what probability do you put on that happening in the next 30 years.
+
+- **date**: 2023-11-03
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (Sotwe snapshot of 2024-01-17)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20240117193329/https://www.sotwe.com/geoffreyhinton
+- **locator**: Post of 2023-11-03 19:53 UTC — Sotwe card 16 (no post id exposed on the mirror)
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: A
+- **note**: Reply from @geoffreyhinton; text and timestamp (2023-11-03 19:53 UTC) verified in the archived Sotwe mirror snapshot of 2024-01-17. Leading @pmddomingos omitted from the quote; the quote ends before the post's follow-up sentence about being a Bayesian.
+
+---
+
+## Q4371
+
+> There is a big difference between my best bet (which is that we are a passing phase of evolution) and a considered estimate of the probability of extinction used for making policy. For the considered estimate you need to entertain the possibility that your own best bet is wrong.
+
+- **date**: 2023-11-25
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (Sotwe snapshot of 2024-01-17)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20240117193329/https://www.sotwe.com/geoffreyhinton
+- **locator**: Post of 2023-11-25 18:55 UTC — Sotwe card 14 (no post id exposed on the mirror)
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: A
+- **note**: Reply from @geoffreyhinton; text and timestamp (2023-11-25 18:55 UTC) verified in the archived Sotwe mirror snapshot of 2024-01-17. Leading @AndrewYNg omitted from the quote.
+
+---
+
+## Q4372
+
+> The central issue on which we disagree is whether LLMs actually understand what they are saying. You think they definitely don't and I think they probably do. Do you agree that this is the core of our disagreement?
+
+- **date**: 2023-11-25
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (Sotwe snapshot of 2024-01-17)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20240117193329/https://www.sotwe.com/geoffreyhinton
+- **locator**: Post of 2023-11-25 19:06 UTC — Sotwe card 13 (no post id exposed on the mirror)
+- **topics**: ["Language Models & Understanding","Consciousness & Experience"]
+- **tier**: A
+- **note**: Reply from @geoffreyhinton; text and timestamp (2023-11-25 19:06 UTC) verified in the archived Sotwe mirror snapshot of 2024-01-17. Leading @ylecun omitted from the quote.
+
+---
+
+## Q4373
+
+> @pmddomingos is that the whole story? Isn't it also relevant that Bill Gates has given away a lot of his wealth whereas Steve Ballmer would rather own a basketball team than fix malaria.
+
+- **date**: 2023-11-25
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (Sotwe snapshot of 2024-01-17)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20240117193329/https://www.sotwe.com/geoffreyhinton
+- **locator**: Post of 2023-11-25 19:20 UTC — Sotwe card 12 (no post id exposed on the mirror)
+- **topics**: ["Human Nature & Society","AI Benefits"]
+- **tier**: A
+- **note**: Reply from @geoffreyhinton; text and timestamp (2023-11-25 19:20 UTC) verified in the archived Sotwe mirror snapshot of 2024-01-17. Leading @pmddomingos kept as part of the post.
+
+---
+
+## Q4374
+
+> That is a very ambitious claim. My guess is that you base it on your idea that the errors of an autoregressive model must increase as the output gets longer. This is nonsense as soon as you allow it to add corrections to what it just said.
+
+- **date**: 2023-11-27
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (Sotwe snapshot of 2024-01-17)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20240117193329/https://www.sotwe.com/geoffreyhinton
+- **locator**: Post of 2023-11-27 18:07 UTC — Sotwe card 11 (no post id exposed on the mirror)
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: Reply from @geoffreyhinton; text and timestamp (2023-11-27 18:07 UTC) verified in the archived Sotwe mirror snapshot of 2024-01-17. Leading @ylecun @vkhosla omitted from the quote.
+
+---
+
+## Q4375
+
+> I don't think you understand how probabilities work. If I put equal weight on my 0.5 and Yann's miniscule, I get 0.25. I take Yann's opinion very seriously which is why my best estimate is less than the 0.5 that I would be inclined to say based on my own reasoning.
+
+- **date**: 2023-11-27
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (Sotwe snapshot of 2024-01-17)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20240117193329/https://www.sotwe.com/geoffreyhinton
+- **locator**: Post of 2023-11-27 18:18 UTC — Sotwe card 10 (no post id exposed on the mirror)
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: A
+- **note**: Reply from @geoffreyhinton; text and timestamp (2023-11-27 18:18 UTC) verified in the archived Sotwe mirror snapshot of 2024-01-17. Leading @sterlingcrispin omitted; 'miniscule' preserved.
+
+---
+
+## Q4376
+
+> I am not suggesting that. I am appealing to the idea that different people have very different opinions and that for setting policy (or winning competitions) its a good idea to average opinions. Its called ensembling.
+
+- **date**: 2023-11-27
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (Sotwe snapshot of 2024-01-17)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20240117193329/https://www.sotwe.com/geoffreyhinton
+- **locator**: Post of 2023-11-27 18:32 UTC — Sotwe card 9 (no post id exposed on the mirror)
+- **topics**: ["Uncertainty","Human Nature & Society"]
+- **tier**: A
+- **note**: Reply from @geoffreyhinton; text and timestamp (2023-11-27 18:32 UTC) verified in the archived Sotwe mirror snapshot of 2024-01-17. Leading @AriDavidPaul omitted; 'its' and 'Its' preserved.
+
+---
+
+## Q4377
+
+> People confabulate all the time (especially when talking about LLMs). Recent work on skill-mix by al. et. Sanjeev Arora is a pretty convincing demonstration that GPT4 has a combinatorial ability to create novel text that was not in its training data.
+
+- **date**: 2023-11-27
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (Sotwe snapshot of 2024-01-17)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20240117193329/https://www.sotwe.com/geoffreyhinton
+- **locator**: Post of 2023-11-27 18:50 UTC — Sotwe card 8 (no post id exposed on the mirror)
+- **topics**: ["Language Models & Understanding","Human Nature & Society"]
+- **tier**: A
+- **note**: Reply from @geoffreyhinton; text and timestamp (2023-11-27 18:50 UTC) verified in the archived Sotwe mirror snapshot of 2024-01-17. Leading @ylecun omitted; 'by al. et.' preserved as posted.
+
+---
+
+## Q4378
+
+> @yoavgo you do not understand how probabilities work. I put a big weight on Yann's opinion. He puts zero weight on mine.
+
+- **date**: 2023-11-27
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (Sotwe snapshot of 2024-01-17)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20240117193329/https://www.sotwe.com/geoffreyhinton
+- **locator**: Post of 2023-11-27 18:53 UTC — Sotwe card 7 (no post id exposed on the mirror)
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: A
+- **note**: Reply from @geoffreyhinton; text and timestamp (2023-11-27 18:53 UTC) verified in the archived Sotwe mirror snapshot of 2024-01-17. Leading @yoavgo kept as part of the post.
+
+---
+
+## Q4379
+
+> Good point. My tinyLM from 1986 was intended to model how people understand words. Neural net models, despite their many inadequacies are still the best models we have. Understanding consists of creating features and their interactions that explain the data.
+
+- **date**: 2023-11-27
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (Sotwe snapshot of 2024-01-17)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20240117193329/https://www.sotwe.com/geoffreyhinton
+- **locator**: Post of 2023-11-27 19:57 UTC — Sotwe card 5 (no post id exposed on the mirror)
+- **topics**: ["Language Models & Understanding","AI History","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Reply from @geoffreyhinton; text and timestamp (2023-11-27 19:57 UTC) verified in the archived Sotwe mirror snapshot of 2024-01-17. Leading @roydanroy omitted from the quote.
+
+---
+
+## Q4380
+
+> There is a UK company called Profit Crunch Ltd that is fraudulent. They claim i am a director and use my reputation to reassure investors. They are crooks. I have nothing to do with them. They also forged my signature on an insurance certificate.
+
+- **date**: 2024-04-04
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (TwStalker snapshot of 2025-07-19)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20250719062425/https://twstalker.com/geoffreyhinton
+- **locator**: Post of 2024-04-04 — TwStalker item 10 (post id 1775933990983348564)
+- **topics**: ["Human Nature & Society","Governance & Regulation"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived TwStalker mirror snapshot of 2025-07-19 (post id 1775933990983348564, dated 2024-04-04 via its snowflake id). Warns about a company fraudulently listing him; lowercase 'i' preserved.
+
+---
+
+## Q4381
+
+> New AI safety paper in Science with a lot of authors
+
+- **date**: 2024-05-23
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (TwStalker snapshot of 2025-07-19)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20250719062425/https://twstalker.com/geoffreyhinton
+- **locator**: Post of 2024-05-23 — TwStalker item 9 (post id 1793760928632365077)
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived TwStalker mirror snapshot of 2025-07-19 (post id 1793760928632365077, dated 2024-05-23 via its snowflake id). Quote stops before the colon and shortened link.
+
+---
+
+## Q4382
+
+> I recently got a subscription to the Atlantic. Its is a great magazine.
+
+- **date**: 2025-03-27
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (TwStalker snapshot of 2025-07-19)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20250719062425/https://twstalker.com/geoffreyhinton
+- **locator**: Post of 2025-03-27 — TwStalker item 6 (post id 1905323254127997385)
+- **topics**: ["Human Nature & Society","Education & Research Method"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived TwStalker mirror snapshot of 2025-07-19 (post id 1905323254127997385, dated 2025-03-27 via its snowflake id). 'Its' preserved as posted.
+
+---
+
+## Q4383
+
+> Researchgate sent me a fake paper called "The AI Health Revolution: Personalizing Care through Intelligent Case-based Reasoning" which claims to be by me and Yann LeCun. More than one third of the citations are to Shefiu Yusuf which may mean nothing.
+
+- **date**: 2025-04-28
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (TwStalker snapshot of 2025-07-19)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20250719062425/https://twstalker.com/geoffreyhinton
+- **locator**: Post of 2025-04-28 — TwStalker item 5 (post id 1916912033280262458)
+- **topics**: ["Human Nature & Society","Education & Research Method"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived TwStalker mirror snapshot of 2025-07-19 (post id 1916912033280262458, dated 2025-04-28 via its snowflake id). Flags a fake paper attributed to him and Yann LeCun.
+
+---
+
+## Q4384
+
+> There is a book on Amazon called "Modern AI Revolution" by Geoffrey Hinton. This is a scam. It has nothing to do with me and I wish Amazon would remove it.
+
+- **date**: 2025-06-08
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (TwStalker snapshot of 2025-07-19)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20250719062425/https://twstalker.com/geoffreyhinton
+- **locator**: Post of 2025-06-08 — TwStalker item 1 (post id 1931667061412921855)
+- **topics**: ["Human Nature & Society","Education & Research Method"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived TwStalker mirror snapshot of 2025-07-19 (post id 1931667061412921855, dated 2025-06-08 via its snowflake id). Warns that a book attributed to him is a scam.
+
+---
+
+## Q4385
+
+> This is a great report that provides a thoughtful, detailed and very well researched description of the risks of AI. It is essential reading for anyone who wants to write or talk about AI risks.
+
+- **date**: 2026-02-05
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived post, 2026-02-05 (Wayback Machine snapshot)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20261009115342/https://x.com/geoffreyhinton/status/2019532085233611207?s=20
+- **locator**: Post of 2026-02-05 — https://x.com/geoffreyhinton/status/2019532085233611207?s=20 (Wayback snapshot 20261009115342)
+- **topics**: ["AI Risk & Alignment","Education & Research Method"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text read from the og:description meta tag of the archived status page capture (snapshot of 2026-10-09; page body is a JS shell). Double space after 'AI.' normalized to one; date from the post's snowflake id.
+
