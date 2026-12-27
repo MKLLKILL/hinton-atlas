@@ -1,37 +1,44 @@
-# 已核验来源（v1：65 条）
+# Verified Sources (v1.2: 134 quotes)
 
-> 核对日期：2026-12-28。仅列当前 `quotes.md` 实际引用的来源；每条引文均已与本次抓取的页面正文逐字比对，正文只存于 `quotes.md`（仅统一空白与弯撇号/弯引号；个别由归属语导致的引号内逗号规范化在对应 `note` 注明）。调研底稿中的其余语源尚未逐条核验，核验后再加入本表。
+> Verification date: 2026-12-28. This table lists only the sources actually cited in `quotes.md`. Every quote was compared verbatim against the fetched page or paper text; the full quote text is stored only in `quotes.md` (whitespace and curly quotes/apostrophes normalized; individual attribution-comma normalizations are noted in the corresponding `note`). Other sources from the research draft were not added until verified.
 
-| 来源 | 日期 | 类型 | 分级 | 链接 | 使用条目 |
+| Source | Date | Type | Tier | Link | Quote IDs |
 |---|---|---|---|---|---|
-| Theory and Practice Podcast (GV) — *Geoffrey Hinton on the Exploration of Thought* | 2022-04-12 | 播客文字稿 | A | <https://podcast.gv.com/what-is-a-thought/> | Q0001, Q0043–Q0047 |
-| CBS News — *"Godfather of artificial intelligence" weighs in on the past and potential of AI*（Brook Silva-Braga 访谈） | 2023-03-25 | 媒体报道中的直接引语 | B | <https://www.cbsnews.com/news/godfather-of-artificial-intelligence-weighs-in-on-the-past-and-potential-of-artificial-intelligence/> | Q0035–Q0036 |
-| CNN *Fareed Zakaria GPS* | 2023-09-03 | 电视访谈文字稿 | B | <https://transcripts.cnn.com/show/fzgps/date/2023-09-03/segment/01> | Q0002–Q0003, Q0037 |
-| CBS *60 Minutes* — Geoffrey Hinton on the promise, risks of artificial intelligence | 2023-10-08 | 电视访谈文字稿 | B | <https://www.cbsnews.com/news/geoffrey-hinton-ai-dangers-60-minutes-transcript/> | Q0004–Q0007, Q0038–Q0042 |
-| Nobel Prize interview with Geoffrey Hinton | 2024-12-06 | 官方访谈文字稿 | A | <https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/> | Q0008–Q0010, Q0032–Q0034 |
-| Geoffrey Hinton – Nobel Prize banquet speech | 2024-12-10 | 官方演讲原文 | A | <https://www.nobelprize.org/prizes/physics/2024/hinton/speech/> | Q0011 |
-| Nobel Prize Conversations — Geoffrey Hinton | 2025-05-15 | 官方播客文字稿 | A | <https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/> | Q0016–Q0031 |
-| One Decision Podcast — *The AI Threat No One Knows How to Stop* | 2025-07-24 | 官方播客文字稿 | A | <https://onedecision.com/the-ai-threat-no-one-knows-how-to-stop> | Q0012, Q0048–Q0056 |
-| Machine Learning: How Did We Get Here? (Stanford Digital Economy Lab) — *Five Decades of Neural Networks with Geoffrey Hinton* | 2026-02-23 | 播客页文字稿（语音识别，逐行标注后还原） | B | <https://share.transistor.fm/s/bdf7111e> | Q0057–Q0060 |
-| NBC News — “Godfather of AI” warns Congress has “maybe a year” left to regulate AI | 发言 2026-09-16 / 报道 2026-09-17 | 媒体报道中的直接引语 | B | <https://www.nbcnews.com/politics/congress/godfather-ai-warns-congress-maybe-year-left-regulate-ai-rcna598330> | Q0013–Q0014 |
-| The Hinton Lectures 2026 — opening introduction by Geoffrey Hinton（Singju Post 转录） | 2026-11-09（页面发布 2026-11-10） | 第三方讲座文字稿 | B | <https://singjupost.com/paul-christiano-ai-alignment-whats-working-and-whats-not-the-hinton-lectures-2026-transcript/> | Q0015, Q0061–Q0065 |
+| *Distilling the Knowledge in a Neural Network* (Hinton, Vinyals & Dean; arXiv:1503.02531) | 2015-03-09 | Paper (arXiv abstract) | A | <https://arxiv.org/abs/1503.02531> | Q0066–Q0067 |
+| Theory and Practice Podcast (GV) — *Geoffrey Hinton on the Exploration of Thought* | 2022-04-12 | Podcast transcript | A | <https://podcast.gv.com/what-is-a-thought/> | Q0001, Q0043–Q0047, Q0068–Q0074 |
+| *The Forward-Forward Algorithm: Some Preliminary Investigations* (arXiv:2212.13345) | 2022-12-27 | Paper (arXiv abstract) | A | <https://arxiv.org/abs/2212.13345> | Q0075–Q0076 |
+| CBS News — *"Godfather of artificial intelligence" weighs in on the past and potential of AI* (interview by Brook Silva-Braga) | 2023-03-25 | Direct quotes in a media report | B | <https://www.cbsnews.com/news/godfather-of-artificial-intelligence-weighs-in-on-the-past-and-potential-of-artificial-intelligence/> | Q0035–Q0036 |
+| CNN *Fareed Zakaria GPS* | 2023-09-03 | TV interview transcript | B | <https://transcripts.cnn.com/show/fzgps/date/2023-09-03/segment/01> | Q0002–Q0003, Q0037, Q0077–Q0081 |
+| CBS *60 Minutes* — Geoffrey Hinton on the promise, risks of artificial intelligence | 2023-10-08 | TV interview transcript | B | <https://www.cbsnews.com/news/geoffrey-hinton-ai-dangers-60-minutes-transcript/> | Q0004–Q0007, Q0038–Q0042, Q0082–Q0085 |
+| Nobel Prize interview with Geoffrey Hinton | 2024-12-06 | Official interview transcript | A | <https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/> | Q0008–Q0010, Q0032–Q0034 |
+| Geoffrey Hinton – Nobel Prize banquet speech | 2024-12-10 | Official speech text | A | <https://www.nobelprize.org/prizes/physics/2024/hinton/speech/> | Q0011 |
+| Nobel Prize Conversations — Geoffrey Hinton | 2025-05-15 | Official podcast transcript | A | <https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/> | Q0016–Q0031 |
+| One Decision Podcast — *The AI Threat No One Knows How to Stop* | 2025-07-24 | Official podcast transcript | A | <https://onedecision.com/the-ai-threat-no-one-knows-how-to-stop> | Q0012, Q0048–Q0056 |
+| Machine Learning: How Did We Get Here? (Stanford Digital Economy Lab) — *Five Decades of Neural Networks with Geoffrey Hinton* | 2026-02-23 | Speech-recognized transcript on the episode page (sorted back into continuous turns) | B | <https://share.transistor.fm/s/bdf7111e> | Q0057–Q0060, Q0086–Q0096 |
+| NBC News — "Godfather of AI" warns Congress has "maybe a year" left to regulate AI | Remarks 2026-09-16 / report 2026-09-17 | Direct quotes in a media report | B | <https://www.nbcnews.com/politics/congress/godfather-ai-warns-congress-maybe-year-left-regulate-ai-rcna598330> | Q0013–Q0014 |
+| The Hinton Lectures 2026 — opening introduction by Geoffrey Hinton (Singju Post transcript) | 2026-11-09 (page published 2026-11-10) | Third-party lecture transcript | B | <https://singjupost.com/paul-christiano-ai-alignment-whats-working-and-whats-not-the-hinton-lectures-2026-transcript/> | Q0015, Q0061–Q0065 |
+| *I've Got Questions with Sinead Bovell* — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence (Singju Post transcript) | 2026-11 (recorded during Hinton Lectures week, 9–11 Nov 2026; exact day not stated) | Third-party podcast transcript | B | <https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/> | Q0097–Q0134 |
 
-## 来源质量备注
+## Source quality notes
 
-- **CBS News（2023-03-25 文章）**：文章引用的两段辛顿直接引语在归属语前以引号内逗号收尾（`...," Hinton said`），入库时按句末逗号→句号规范化，并已在对应 `note` 注明。
-- **CNN**：页面页首自注 “THIS IS A RUSH TRANSCRIPT. THIS COPY MAY NOT BE IN ITS FINAL FORM AND MAY BE UPDATED.” 引文可能带有速记错误，引用时以 `note` 提示为准。
-- **CBS 60 Minutes**：页面注明为 2023-10-08 首播内容的更新版文字稿；`date` 取首播日期。
-- **Nobel Prize Conversations（2025-05-15）**：诺奖官网说明该文字稿由语音识别软件生成、经人工转写员审阅，仍可能含错误；引文按页面印出的措辞照录。
-- **Transistor / Stanford Digital Economy Lab（2026-02-23）**：节目页文字稿为逐行标注的语音识别稿（存在 `twenty twelve`、`mNIST` 等转写特征）；本库还原为连续发言后逐字核对，引文保留页面印出的措辞。
-- **NBC News**：文中称辛顿在周三晚（2026-09-16）闭门简报后对记者发言，页面发布时间为 2026-09-17 15:45 EDT；`date` 取发言日期 2026-09-16。Q0014 的引语中省略号为 NBC 报道原文自带。
-- **Singju Post / Hinton Lectures 2026**：活动官网信息显示 2026 年 Hinton Lectures 于 11 月 9–11 日在多伦多举行，辛顿在首晚做开场致辞；Singju Post 为第三方转录，页面发布 2026-11-10。`date` 取开场当晚 2026-11-09。
+- **arXiv papers (2015, 2022)**: quotes are taken verbatim from the abstract text on the arXiv abstract pages; both are author preprints (tier A). No PDF or full text is stored in this repository.
+- **CBS News (2023-03-25 article)**: both direct quotes end with a comma inside the quotation marks before the attribution (`...,"`); they were normalized to a period at entry time, as noted in each `note`.
+- **CNN**: the page carries the notice "THIS IS A RUSH TRANSCRIPT. THIS COPY MAY NOT BE IN ITS FINAL FORM AND MAY BE UPDATED." Quotes may contain stenographic errors; follow the notes where flagged.
+- **CBS 60 Minutes**: the page notes it is an updated version of a story first published 2023-10-08; `date` uses the first broadcast date.
+- **Nobel Prize Conversations (2025-05-15)**: Nobel's page states the transcript was produced by speech-recognition software and reviewed by a human transcriber, and may still contain errors; quotes copy the wording as printed.
+- **Transistor / Stanford Digital Economy Lab (2026-02-23)**: the episode-page transcript is a speech-recognized script (features such as `twenty twelve` and `mNIST`); for verification it was reconstructed into continuous turns, and quotes preserve the wording printed on the page.
+- **NBC News**: the article says Hinton spoke to reporters after a closed-door briefing on Wednesday evening (2026-09-16), and the page was published 2026-09-17 15:45 EDT; `date` uses the remarks date 2026-09-16. The ellipsis in Q0014 is present in NBC's own report.
+- **Singju Post / Hinton Lectures 2026**: the event site lists the 2026 Hinton Lectures on 9–11 November in Toronto, with Hinton giving the opening introduction on the first evening; Singju Post is a third-party transcript published 2026-11-10. `date` uses the evening of 2026-11-09.
+- **I've Got Questions (Singju Post)**: transcript published 2026-11-25; the show's Megaphone RSS feed lists the episode ("The Most Productive Hour You'll Spend on AI, Its Dangers, and Potential Solutions | Geoffrey Hinton") with pubDate 2026-11-24 11:00 UTC. Hinton says "the lectures this week", refers to "the lecture that Paul Christiano gave yesterday" (Christiano lectured on 9, 10, and 11 November), and says he will see the host "in a couple hours at the Hinton Lectures", so the interview was recorded during the lecture week; the exact day is not stated, so `date` is given as `2026-11`. Every quote was checked against the transcript body, not the page's "Key Takeaways" summary.
 
-## 与调研底稿的校正
+## Corrections to the research draft
 
-1. **GV 播客的日期与标题**：底稿写作 2024-01-25《GV “What is a Thought”》；页面 `<title>` 为 *Geoffrey Hinton on the Exploration of Thought*（Theory and Practice Podcast），`datePublished` 为 **2022-04-12**。本库按页面元数据记为 2022-04-12，并在 Q0001 的 `note` 中说明。
-2. **NBC 答问的日期**：底稿记为 2026-09-17；NBC 文中明确发言在 “Wednesday evening”，即 **2026-09-16**，报道发布于 09-17。本库 `date` 取发言日 2026-09-16，`note` 写明报道发布日期。
-3. **NBC 示例引文的拼接**：底稿示例用省略号把 NBC 报道中的两段引语（“AI has now reached the point where AI is designing better AI,” 与 “That’s called recursive self-improvement. ...”）拼成一条。本库要求单条为单一连续引文，Q0014 只收录第二段完整引文，并在 `note` 中交代前一句。
-4. **Hinton Lectures 2026 日期**：底稿记为 2026-11-09，与活动官网公布的 11 月 9–11 日档期一致；Singju Post 页面发布日为 11-10，`note` 已注明。
-5. **Transistor 节目标题**：底稿记为 “Five Decades of Neural Networks”；页面标题为 *Machine Learning: How Did We Get Here?*，该期节目标题为 *Five Decades of Neural Networks with Geoffrey Hinton*，制作方为 Stanford Digital Economy Lab，日期 2026-02-23。
+1. **GV podcast date and title**: the draft gave 2024-01-25 and a different title; the page `<title>` is *Geoffrey Hinton on the Exploration of Thought* (Theory and Practice Podcast) with `datePublished` **2022-04-12**. The corpus uses 2022-04-12 and explains this in Q0001's `note`.
+2. **NBC remarks date**: the draft gave 2026-09-17; NBC says the remarks were made "Wednesday evening", i.e. **2026-09-16**, with the report published 09-17. `date` is 2026-09-16 and `note` gives the publication date.
+3. **Stitching NBC sample quotes**: the draft's example joined two separate quotes from the NBC report with an ellipsis. Since each entry must be one continuous passage, Q0014 keeps only the second complete quote and explains the preceding sentence in `note`.
+4. **Hinton Lectures 2026 date**: the draft's 2026-11-09 matches the event site's 9–11 November schedule; the Singju Post page was published 11-10, noted in each entry.
+5. **Transistor episode title**: the draft called it "Five Decades of Neural Networks"; the page title is *Machine Learning: How Did We Get Here?* with episode title *Five Decades of Neural Networks with Geoffrey Hinton*, produced by the Stanford Digital Economy Lab, dated 2026-02-23.
+6. **Date span**: v1.2 added primary paper sources from 2015 and 2022, so the corpus now spans 2015-03-09 to 2026-11-09; the earliest spoken source remains 2022-04-12.
+7. **Research draft location**: the original Chinese draft is archived unchanged at `docs/research-notes.zh-CN.md`; repository documentation is now English-primary.
 
-> 以上校正只针对已核验并入库的条目；底稿其余链接与日期（如 TVO、Theories of Everything、StarTalk、X 原帖等）尚未取得可靠文字稿，后续扩充时逐条处理。
+> These corrections cover only verified, included entries. The remaining links and dates in the draft (e.g. TVO, Theories of Everything, StarTalk, X posts) still lack a reliable transcript and will be handled one by one in later expansions.

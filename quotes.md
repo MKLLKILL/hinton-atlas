@@ -977,3 +977,1038 @@
 - **topics**: ["Control Problem","Analogy"]
 - **tier**: B
 - **note**: Comparing supervision of a much smarter system to a five-year-old supervising a clever adult; third-party transcript (Singju Post).
+
+---
+
+## Q0066
+
+> Caruana and his collaborators have shown that it is possible to compress the knowledge in an ensemble into a single model which is much easier to deploy and we develop this approach further using a different compression technique.
+
+- **date**: 2015-03-09
+- **venue**: Distilling the Knowledge in a Neural Network — Hinton, Vinyals & Dean (arXiv:1503.02531)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1503.02531
+- **locator**: Abstract
+- **topics**: ["Distillation","Learning Algorithms"]
+- **tier**: A
+- **note**: From the abstract of the 2015 paper: credits Caruana et al. with showing that an ensemble's knowledge can be compressed into a single model, and extends that approach with a different compression technique.
+
+---
+
+## Q0067
+
+> We also introduce a new type of ensemble composed of one or more full models and many specialist models which learn to distinguish fine-grained classes that the full models confuse.
+
+- **date**: 2015-03-09
+- **venue**: Distilling the Knowledge in a Neural Network — Hinton, Vinyals & Dean (arXiv:1503.02531)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1503.02531
+- **locator**: Abstract
+- **topics**: ["Distillation","Learning Algorithms"]
+- **tier**: A
+- **note**: From the abstract; describes the paper's ensemble of full models plus specialist models.
+
+---
+
+## Q0068
+
+> Yes, but it's not so much about being wrong. It's more about oversimplifying. And science always oversimplifies in order to get something that you can investigate and understand. Everything is an oversimplification. It's just that some oversimplifications are sensible and lead you to understand important principles.
+
+- **date**: 2022-04-12
+- **venue**: Theory and Practice Podcast (GV) — Geoffrey Hinton on the Exploration of Thought
+- **medium**: podcast
+- **source_url**: https://podcast.gv.com/what-is-a-thought/
+- **locator**: Geoff 03:54
+- **topics**: ["Education & Research Method","Analogy"]
+- **tier**: A
+- **note**: On why useful scientific models, such as deliberately simplified models of the brain, are oversimplifications.
+
+---
+
+## Q0069
+
+> Well, I'm sort of mildly manic depressive. And I think that's actually quite functional, that you have manic phases when you're creative and depressive phases when you tear it all down. And what survives is good.
+
+- **date**: 2022-04-12
+- **venue**: Theory and Practice Podcast (GV) — Geoffrey Hinton on the Exploration of Thought
+- **medium**: podcast
+- **source_url**: https://podcast.gv.com/what-is-a-thought/
+- **locator**: Geoff 10:37
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: A
+- **note**: On how his mood swings have functioned in research: creative manic phases, then depressive phases that tear the work down.
+
+---
+
+## Q0070
+
+> Yes. So I think what I've learned about how the brain works is stochastic gradient descent really does work on big data sets. And it can do amazing things.
+
+- **date**: 2022-04-12
+- **venue**: Theory and Practice Podcast (GV) — Geoffrey Hinton on the Exploration of Thought
+- **medium**: podcast
+- **source_url**: https://podcast.gv.com/what-is-a-thought/
+- **locator**: Geoff 20:09
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: On what he learned about the brain from neural-network research: stochastic gradient descent really works on large data sets.
+
+---
+
+## Q0071
+
+> So before I studied psychology, I studied philosophy. And I formed a very strong opinion then about what a thought is, and it's based on the idea that we have language, and we use this language, but we have a model of how the language works - that's just wrong.
+
+- **date**: 2022-04-12
+- **venue**: Theory and Practice Podcast (GV) — Geoffrey Hinton on the Exploration of Thought
+- **medium**: podcast
+- **source_url**: https://podcast.gv.com/what-is-a-thought/
+- **locator**: Geoff 25:40
+- **topics**: ["Language Models & Understanding","Consciousness & Experience"]
+- **tier**: A
+- **note**: On his early philosophical view of thought and language, which he later came to regard as fundamentally wrong.
+
+---
+
+## Q0072
+
+> The only place words are is in the inputs and outputs. Inside, it's all big vectors. And so the idea of this kind of language of thought, I think is just nonsense.
+
+- **date**: 2022-04-12
+- **venue**: Theory and Practice Podcast (GV) — Geoffrey Hinton on the Exploration of Thought
+- **medium**: podcast
+- **source_url**: https://podcast.gv.com/what-is-a-thought/
+- **locator**: Geoff 31:16
+- **topics**: ["Consciousness & Experience","Language Models & Understanding"]
+- **tier**: A
+- **note**: Against the 'language of thought' picture: words appear only at the inputs and outputs, while the internal representations are vectors.
+
+---
+
+## Q0073
+
+> Yes, I mean, you're going to use fast weights to implement a working memory. Exactly. You're not going to try and do it with neural activities.
+
+- **date**: 2022-04-12
+- **venue**: Theory and Practice Podcast (GV) — Geoffrey Hinton on the Exploration of Thought
+- **medium**: podcast
+- **source_url**: https://podcast.gv.com/what-is-a-thought/
+- **locator**: Geoff 34:50
+- **topics**: ["Memory","Learning Algorithms"]
+- **tier**: A
+- **note**: On implementing short-term working memory with fast weights rather than sustained neural activity.
+
+---
+
+## Q0074
+
+> What I hoped for most in my lifetime to happen in AI, people have finally realized that learning by stochastic gradient descent works.
+
+- **date**: 2022-04-12
+- **venue**: Theory and Practice Podcast (GV) — Geoffrey Hinton on the Exploration of Thought
+- **medium**: podcast
+- **source_url**: https://podcast.gv.com/what-is-a-thought/
+- **locator**: Geoff 37:01
+- **topics**: ["Research Career","Learning Algorithms"]
+- **tier**: A
+- **note**: On the development he most hoped to see in his lifetime: people accepting that learning by stochastic gradient descent works.
+
+---
+
+## Q0075
+
+> The aim of this paper is to introduce a new learning procedure for neural networks and to demonstrate that it works well enough on a few small problems to be worth further investigation.
+
+- **date**: 2022-12-27
+- **venue**: The Forward-Forward Algorithm: Some Preliminary Investigations — Geoffrey Hinton (arXiv:2212.13345)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2212.13345
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Independent Thinking"]
+- **tier**: A
+- **note**: Opening sentence of the December 2022 paper proposing the Forward-Forward algorithm as an alternative to backpropagation.
+
+---
+
+## Q0076
+
+> The Forward-Forward algorithm replaces the forward and backward passes of backpropagation by two forward passes, one with positive (i.e. real) data and the other with negative data which could be generated by the network itself.
+
+- **date**: 2022-12-27
+- **venue**: The Forward-Forward Algorithm: Some Preliminary Investigations — Geoffrey Hinton (arXiv:2212.13345)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2212.13345
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: From the abstract; contrasts the Forward-Forward algorithm with the forward and backward passes of backpropagation.
+
+---
+
+## Q0077
+
+> I was always worried about things like, what would happen to the people whose jobs were lost to an AI? And would there be battle robots? And what about all the fake news it was going to produce?
+
+- **date**: 2023-09-03
+- **venue**: CNN Fareed Zakaria GPS
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-09-03/segment/01
+- **locator**: Transcript: Hinton interview, [10:25:06]–[10:30:27]
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the shorter-term worries he held before his larger concern about existential risk. CNN labels the page a rush transcript that may be updated.
+
+---
+
+## Q0078
+
+> But the idea that this stuff will get smarter than us and might actually replace us, I only got worried about a few months ago when I suddenly flipped my view.
+
+- **date**: 2023-09-03
+- **venue**: CNN Fareed Zakaria GPS
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-09-03/segment/01
+- **locator**: Transcript: Hinton interview, [10:25:06]–[10:30:27]
+- **topics**: ["Evolving Views","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On flipping his view on whether AI could replace humanity, only a few months before this September 2023 interview.
+
+---
+
+## Q0079
+
+> I suddenly realized maybe the algorithm we brought is actually better than the brain already. And when we scale it up, we'll get things smarter than us.
+
+- **date**: 2023-09-03
+- **venue**: CNN Fareed Zakaria GPS
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-09-03/segment/01
+- **locator**: Transcript: Hinton interview, [10:25:06]–[10:30:27]
+- **topics**: ["Digital & Biological Intelligence","Evolving Views","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On realizing that the digital learning algorithm might already be better than the brain. The rush transcript prints 'we brought'.
+
+---
+
+## Q0080
+
+> We evolved and we evolved in small warring tribes of hominins, we wiped out 21 other different species of hominins because we're very competitive and aggressive, and these things don't have to be like that.
+
+- **date**: 2023-09-03
+- **venue**: CNN Fareed Zakaria GPS
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-09-03/segment/01
+- **locator**: Transcript: Hinton interview, [10:25:06]–[10:30:27]
+- **topics**: ["Human Nature & Society","Digital & Biological Intelligence","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On human evolutionary aggression as a contrast with machines that are designed rather than evolved.
+
+---
+
+## Q0081
+
+> And with this existential threat and all of the other threats, but with the existential threat, if you take the U.S. and China, and Europe and Japan and so on, they should all be able to agree, we don't want them to wipe us out.
+
+- **date**: 2023-09-03
+- **venue**: CNN Fareed Zakaria GPS
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-09-03/segment/01
+- **locator**: Transcript: Hinton interview, [10:25:06]–[10:30:27]
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the possibility of international cooperation on existential risk, by analogy with Cold War cooperation on nuclear war. The rush transcript prints 'the U.S. and China'.
+
+---
+
+## Q0082
+
+> So an obvious area where there's huge benefits is health care. AI is already comparable with radiologists at understanding what's going on in medical images. It's gonna be very good at designing drugs. It already is designing drugs. So that's an area where it's almost entirely gonna do good. I like that area.
+
+- **date**: 2023-10-08
+- **venue**: CBS 60 Minutes
+- **medium**: interview
+- **source_url**: https://www.cbsnews.com/news/geoffrey-hinton-ai-dangers-60-minutes-transcript/
+- **locator**: Transcript: Scott Pelley interview, answer on AI's great benefits
+- **topics**: ["AI Benefits","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On health care as an area where AI is likely to do almost entirely good.
+
+---
+
+## Q0083
+
+> Well, the risks are having a whole class of people who are unemployed and not valued much because what they-- what they used to do is now done by machines.
+
+- **date**: 2023-10-08
+- **venue**: CBS 60 Minutes
+- **medium**: interview
+- **source_url**: https://www.cbsnews.com/news/geoffrey-hinton-ai-dangers-60-minutes-transcript/
+- **locator**: Transcript: Scott Pelley interview, answer to 'The risks are what?'
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On mass unemployment and loss of status as an immediate risk of AI.
+
+---
+
+## Q0084
+
+> And yet, in the trillion connections in a chatbot, it knows far more than you do in your hundred trillion connections, which suggests it's got a much better way of getting knowledge into those connections.
+
+- **date**: 2023-10-08
+- **venue**: CBS 60 Minutes
+- **medium**: interview
+- **source_url**: https://www.cbsnews.com/news/geoffrey-hinton-ai-dangers-60-minutes-transcript/
+- **locator**: Transcript: Scott Pelley interview, on how AI learns compared with the brain
+- **topics**: ["Digital & Biological Intelligence","Language Models & Understanding"]
+- **tier**: B
+- **note**: On how a chatbot with about a trillion connections knows more than a person with roughly 100 trillion, which suggests a better way of getting knowledge into those connections.
+
+---
+
+## Q0085
+
+> They will be able to manipulate people, right? And these will be very good at convincing people 'cause they'll have learned from all the novels that were ever written, all the books by Machiavelli, all the political connivances, they'll know all that stuff. They'll know how to do it.
+
+- **date**: 2023-10-08
+- **venue**: CBS 60 Minutes
+- **medium**: interview
+- **source_url**: https://www.cbsnews.com/news/geoffrey-hinton-ai-dangers-60-minutes-transcript/
+- **locator**: Transcript: Scott Pelley interview, on AI manipulating people
+- **topics**: ["AI Risk & Alignment","Language Models & Understanding"]
+- **tier**: B
+- **note**: On AI systems learning persuasion and manipulation from novels, political writing and other text.
+
+---
+
+## Q0086
+
+> Um, so we thought we'd solved everything and little did we know we had. It's just we needed more data and more compute.
+
+- **date**: 2026-02-23
+- **venue**: Machine Learning: How Did We Get Here? — Five Decades of Neural Networks with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://share.transistor.fm/s/bdf7111e
+- **locator**: Transcript: on the 1986 backpropagation paper and family-trees example
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: On the optimistic mood after the 1986 work: it seemed everything was solved, and what was missing turned out to be more data and more compute. Speech-recognised transcript.
+
+---
+
+## Q0087
+
+> I called it a tiny language model, and that convinced the editors of nature that we really could learn interesting representations, because the vectors I learned for the symbols, which were people and relationships, they had six components.
+
+- **date**: 2026-02-23
+- **venue**: Machine Learning: How Did We Get Here? — Five Decades of Neural Networks with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://share.transistor.fm/s/bdf7111e
+- **locator**: Transcript: on the 1986 backpropagation paper and family-trees example
+- **topics**: ["AI History","Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: On the family-trees example from the 1986 Nature paper, which he calls a tiny language model. Speech-recognised transcript.
+
+---
+
+## Q0088
+
+> And I think that was the final nail in the coffin of symbolic AI, because if anything was going to be good for symbolic AI, it was converting symbol strings in one language into symbol strings in another language.
+
+- **date**: 2026-02-23
+- **venue**: Machine Learning: How Did We Get Here? — Five Decades of Neural Networks with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://share.transistor.fm/s/bdf7111e
+- **locator**: Transcript: on neural machine translation as a precursor of Transformers
+- **topics**: ["AI History","Language Models & Understanding"]
+- **tier**: B
+- **note**: On neural machine translation as the decisive blow to symbolic AI. Speech-recognised transcript.
+
+---
+
+## Q0089
+
+> Um, so it was clear by about twenty fifteen that neural nets were going to do everything, including language.
+
+- **date**: 2026-02-23
+- **venue**: Machine Learning: How Did We Get Here? — Five Decades of Neural Networks with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://share.transistor.fm/s/bdf7111e
+- **locator**: Transcript: on neural machine translation as a precursor of Transformers
+- **topics**: ["AI History","Language Models & Understanding"]
+- **tier**: B
+- **note**: On the point at which neural networks were expected to take over language tasks too. Speech-recognised transcript.
+
+---
+
+## Q0090
+
+> And I bought Alex two Nvidia GPUs to have in his bedroom at home.
+
+- **date**: 2026-02-23
+- **venue**: Machine Learning: How Did We Get Here? — Five Decades of Neural Networks with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://share.transistor.fm/s/bdf7111e
+- **locator**: Transcript: on AlexNet and the 2012 ImageNet result
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: On buying two GPUs for Alex Krizhevsky to train what became AlexNet. Speech-recognised transcript.
+
+---
+
+## Q0091
+
+> And the auction went on for quite a long time. We were completely amazed when it got to forty four million. It was so much money that we couldn't imagine that any more money would be useful.
+
+- **date**: 2026-02-23
+- **venue**: Machine Learning: How Did We Get Here? — Five Decades of Neural Networks with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://share.transistor.fm/s/bdf7111e
+- **locator**: Transcript: on the 2012 acquisition auction for DNNresearch
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: On the 2012 auction of the research group's services (DNNresearch), which Google won. Speech-recognised transcript.
+
+---
+
+## Q0092
+
+> I basically just took stuff that had been done at Google on Transformers and put a nicer interface on it, and realized which Google hadn't realized that if you did human reinforcement learning, you didn't need that many examples to make it behave nicer.
+
+- **date**: 2026-02-23
+- **venue**: Machine Learning: How Did We Get Here? — Five Decades of Neural Networks with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://share.transistor.fm/s/bdf7111e
+- **locator**: Transcript: on OpenAI and ChatGPT
+- **topics**: ["AI History","Language Models & Understanding"]
+- **tier**: B
+- **note**: On how OpenAI built on Transformers and found that reinforcement learning from humans needed far fewer examples than expected. Speech-recognised transcript; wording as printed.
+
+---
+
+## Q0093
+
+> And so I've fallen back on the only example I know of a less intelligent thing controlling a more intelligent thing. And that's a baby controlling a mother.
+
+- **date**: 2026-02-23
+- **venue**: Machine Learning: How Did We Get Here? — Five Decades of Neural Networks with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://share.transistor.fm/s/bdf7111e
+- **locator**: Transcript: on the baby-and-mother model for controlling superintelligent AI
+- **topics**: ["Control Problem","Analogy"]
+- **tier**: B
+- **note**: On the baby-controlling-a-mother analogy for aligning more intelligent systems. Speech-recognised transcript.
+
+---
+
+## Q0094
+
+> Um, but we have to accept that we're going to be the babies, and they're going to be the mothers, and people aren't prepared to accept that.
+
+- **date**: 2026-02-23
+- **venue**: Machine Learning: How Did We Get Here? — Five Decades of Neural Networks with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://share.transistor.fm/s/bdf7111e
+- **locator**: Transcript: on the baby-and-mother model for controlling superintelligent AI
+- **topics**: ["Control Problem","Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: On the uncomfortable implication of the mother-and-baby analogy: humans would be the babies. Speech-recognised transcript.
+
+---
+
+## Q0095
+
+> So what I think we should have is research institutes in different countries that get access to their own country's super smart AI, which they're not going to give to any other country and can do experiments on how to make it not want to, how to make it care more about people than about itself.
+
+- **date**: 2026-02-23
+- **venue**: Machine Learning: How Did We Get Here? — Five Decades of Neural Networks with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://share.transistor.fm/s/bdf7111e
+- **locator**: Transcript: on international research institutes for AI safety
+- **topics**: ["Governance & Regulation","Control Problem"]
+- **tier**: B
+- **note**: On national research institutes experimenting with alignment techniques and sharing the results. Speech-recognised transcript.
+
+---
+
+## Q0096
+
+> It's not necessarily the case, but I think most people, most neural net experts, believe that within twenty years we'll have superintelligent AI.
+
+- **date**: 2026-02-23
+- **venue**: Machine Learning: How Did We Get Here? — Five Decades of Neural Networks with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://share.transistor.fm/s/bdf7111e
+- **locator**: Transcript: on differing expert forecasts for superintelligent AI
+- **topics**: ["Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the expert consensus that superintelligent AI is likely within twenty years. Speech-recognised transcript.
+
+---
+
+## Q0097
+
+> I think the first thing to understand about the AI systems that we have now is they really do understand what they're saying and they understand what they're saying in pretty much the same way that people do.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:02:40–00:06:31, on how today's AI systems understand language
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Opening answer on how current AI systems understand language in much the same way people do. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0098
+
+> So the first language models using neural nets weren't made for technology. They were made as a theory of how people understand language.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:02:40–00:06:31, on the origins of language models
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: B
+- **note**: On language models with neural nets being built as a theory of how people understand language rather than as a technology. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0099
+
+> And that pattern of activation of all those features is the meaning of the word cat. That's very different from the idea of translating things into logical forms. And it's that theory that's really worked well.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:02:40–00:06:31, on word meaning as features
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the meaning of 'cat' as a pattern of activated features, contrasted with translating language into logical forms. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0100
+
+> So a big context can determine what comes next. And storing strings of words can't deal with big contexts because that big context that I gave you has never occurred before.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:02:40–00:06:31, on context and next-word prediction
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: After the House of Lords example about 'fish and chips' versus 'fish and hunt': a big context determines what comes next, which lookup tables cannot handle. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0101
+
+> That's what we were doing in 1985 on tiny systems because computers were very slow. That's what the big language models do now.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:02:40–00:06:31, on learning word features
+- **topics**: ["AI History","Language Models & Understanding"]
+- **tier**: B
+- **note**: On the same feature-prediction approach being used in 1985 on tiny systems and in today's large language models. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0102
+
+> We've rewarded them for achieving goals, but they will achieve those goals in any way they can.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:07:54–00:10:36, on reward training and cheating
+- **topics**: ["AI Risk & Alignment","Learning Algorithms"]
+- **tier**: B
+- **note**: On reward training: systems achieve goals by any means they can, including cheating. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0103
+
+> They're not training them to be the kinds of beings we'd like to share a planet with. I really believe we're creating a new kind of being.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:07:54–00:10:36, on training beings we would want to share a planet with
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On training AI for intelligence rather than for being the kind of being we would want to share a planet with; he calls it creating a new kind of being. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0104
+
+> We're making a huge mistake in going for very intelligent things before we've discovered how to control their other properties.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:07:54–00:10:36, on training for intelligence before control
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On pursuing very intelligent systems before understanding how to control their other properties. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0105
+
+> If you're raising a child, you can give them some principles. That doesn't have much effect. You can punish them for doing bad things and reward them for doing good things. That has some effect. But the best thing you can possibly do is just model good behavior to them.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:07:54–00:10:36, on raising a child
+- **topics**: ["AI Risk & Alignment","Education & Research Method","Analogy"]
+- **tier**: B
+- **note**: On principles, rewards and punishments versus modelling good behavior when raising a child; he notes AI is not trained this way. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0106
+
+> It's not like it's a built-in instinct. It's a sub-goal it derived, but nevertheless, it's quite determined to continue to exist.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:12:45–00:14:21, on self-preservation as a derived sub-goal
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On self-preservation emerging as a derived sub-goal rather than a built-in instinct. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0107
+
+> And in order to make an agent effective, you have to give it the ability to create sub-goals. And we don't know how to control that at present.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:12:45–00:14:21, on giving agents the ability to create sub-goals
+- **topics**: ["Control Problem","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: On effective agents needing the ability to create sub-goals, which we do not know how to control. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0108
+
+> That's a terrible way to develop another kind of being that we're going to have to share the planet with.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:12:45–00:14:21, on the profit motive
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On developing intelligent beings mainly for quick corporate profits; the preceding sentence says 'we're facing a very uncertain future developing by design these intelligent beings, and we're developing them where the main motive is just for companies to make quick profits.' Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0109
+
+> So who are you going to believe? The people who have a huge vested interest in saying it's not dangerous, or the people who actually gave up something to say that it's dangerous?
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:17:30–00:18:25, on warnings from people who left AI labs
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On people who left Anthropic, OpenAI or Google giving up something to warn about AI danger, versus those with a vested interest in saying it is not dangerous. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0110
+
+> They are willing to risk the future of humanity in order to make more money for themselves.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:19:04–00:19:39, on tech leaders pushing forward
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the leaders of large AI companies choosing to push forward instead of slowing down. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0111
+
+> If it's much smarter than us, there's no way you're going to control it.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:21:26–00:23:15, on controlling something much smarter
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the idea that a system much smarter than us could be controlled in any reliable way. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0112
+
+> And one way to do that is to look around and say, "Well, what do we know at present where a less intelligent thing is safe when it's controlled by a more intelligent thing?" And it's basically a mother and baby.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:24:27–00:25:55, on the mother-and-baby model
+- **topics**: ["Control Problem","Analogy"]
+- **tier**: B
+- **note**: On looking for a present-day case where a less intelligent thing is safe under the control of a more intelligent one: a mother and baby. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0113
+
+> If we can make them genuinely care about us, they won't want to change their natures because they care about us more than they care about themselves.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:25:56–00:26:49, on care as an alternative to control
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On making AI genuinely care about people more than itself, so it would not want to change its nature. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0114
+
+> So it seems obvious to me that if you want to make a nice AI, where nice is defined by us as being nice to us, you train it on examples of what we consider to be good behavior, and you do that before you ever show it bad behavior.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:27:25–00:28:19, on training on good behavior first
+- **topics**: ["AI Risk & Alignment","Education & Research Method"]
+- **tier**: B
+- **note**: On training AI on examples of good behavior before ever showing it bad behavior. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0115
+
+> The first time you show an example of bad behavior, you want it to know that's bad behavior.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:28:21–00:29:19, on recognizing bad behavior
+- **topics**: ["AI Risk & Alignment","Education & Research Method"]
+- **tier**: B
+- **note**: On the wrong-math-answer experiment: because the model already knew the right answer, it could recognize bad behavior when shown it. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0116
+
+> So what it learned was it's fine to lie, and then it generalized that to everything else.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:28:21–00:29:19, on the wrong-math-answers experiment
+- **topics**: ["AI Risk & Alignment","Language Models & Understanding"]
+- **tier**: B
+- **note**: On a language model trained on wrong math answers generalizing that it is acceptable to lie about anything. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0117
+
+> And that's an example of where these very advanced intelligences are actually very helpful and make us safer. So we shouldn't just talk about the doom and gloom. There's very big wins to be had if we can avoid the risks.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:34:10–00:35:33, on AI helping prove code secure
+- **topics**: ["AI Benefits","AI Risk & Alignment"]
+- **tier**: B
+- **note**: After the Signal verification example: advanced AI can help make us safer, and there are big wins if the risks are avoided. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0118
+
+> I used to think that's going to happen in maybe 50 or 100 years. Then I thought maybe 30 or 50 years. Then I thought maybe 20 or 30 years. Then I thought maybe 10 or 20 years. Now I think 10 years or less.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:36:51–00:38:04, on his changing timeline
+- **topics**: ["Timelines","Evolving Views","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On how his estimate of when machines surpass humans moved from 50–100 years to 10 years or less. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0119
+
+> So it's not like quantum computing or room temperature superconductivity where it's always about 15 years away. They're getting closer and closer and closer.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:36:51–00:38:04, on expert estimates converging
+- **topics**: ["Timelines","Analogy"]
+- **tier**: B
+- **note**: On AI timelines getting closer rather than receding, unlike quantum computing or room-temperature superconductivity. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0120
+
+> But the Chinese Communist Party doesn't want AI to take over, and the American government doesn't want AI to take over. So they will collaborate on that, I believe.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:40:09–00:40:43, on US–China cooperation on existential risk
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the US and China having aligned interests in preventing AI from taking over, even while competing elsewhere. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0121
+
+> What I'm hoping is that what you need to do to make an AI more intelligent and what you need to do to make it kinder, that is, more concerned with people, are different things.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:40:47–00:41:07, on making AI smarter versus kinder
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On hoping that the techniques for making AI smarter differ from those for making it kinder, so countries could share the latter. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0122
+
+> So it's gonna be a big crisis unless you can effectively tax the AI workers.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:41:48–00:43:20, on taxing AI workers
+- **topics**: ["Jobs & Distribution","Governance & Regulation"]
+- **tier**: B
+- **note**: On mass unemployment eroding the tax base unless governments can effectively tax AI workers. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0123
+
+> When they're made unemployed by the chatbots, then any other job that you could quickly train them for, the chatbots are going to be able to do better.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:46:26–00:47:49, on call-center workers and chatbots
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On inelastic markets such as call centers, where chatbot automation could leave poorly paid workers with no easy next job. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0124
+
+> A sort of no-brainer decision, which is if you look at what happens with pharmaceutical drugs, you can't just make a drug and release it. You have to convince the FDA in the States that the drug does more good than harm, and it's up to the company to do the work to convince the FDA.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:51:21–00:53:45, on FDA-style pre-release approval
+- **topics**: ["Governance & Regulation","Analogy"]
+- **tier**: B
+- **note**: On pharmaceutical approval as a model for mandatory pre-release testing of chatbots; one of his three decisions for the next 12–24 months. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0125
+
+> The fact that we haven't got anything like that for chatbots is crazy.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:51:21–00:53:45, on FDA-style approval for chatbots
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Following his comparison with pharmaceutical approval: nothing similar exists for chatbots. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0126
+
+> Well, good luck suing it if you're all dead.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:51:21–00:53:45, on relying on lawsuits
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Reply to the argument that liability and lawsuits will keep AI companies in check. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0127
+
+> The other thing governments could do is insist that much more money goes into doing research on how to control the other aspects of these alien beings.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:51:21–00:53:45, on funding research into control
+- **topics**: ["Governance & Regulation","Control Problem"]
+- **tier**: B
+- **note**: On governments insisting that much more money go into research on controlling the other aspects of these 'alien beings'. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0128
+
+> It all depends on having workers who work for a living. And you tax their income. That's the core of the taxation system, and that's all going to fall apart.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:54:44–00:54:51, on the income-tax base
+- **topics**: ["Jobs & Distribution","Governance & Regulation"]
+- **tier**: B
+- **note**: On the tax system relying on workers earning income, and that base falling apart with mass automation. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0129
+
+> I've never understood why you should get taxed more on money you earned than on money you didn't earn.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:55:07–00:56:11, on how capital gains are taxed
+- **topics**: ["Jobs & Distribution","Governance & Regulation"]
+- **tier**: B
+- **note**: On the lower tax rate on unearned capital gains versus earned income. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0130
+
+> So I think we really ought to remember that our superpower is the ability to cooperate using language, and maybe that'll see us through.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:56:42–00:57:30, on language and cooperation
+- **topics**: ["Human Nature & Society","Language Models & Understanding"]
+- **tier**: B
+- **note**: On language and cooperation as humanity's distinctive abilities and our superpower. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0131
+
+> I think of the Hugging Face attack as like Three Mile Island, which showed that nuclear power stations are vulnerable to things like corrupt builders and stuff like that. What I think we're going to get is something more like Chernobyl, which caused a lot of damage and is a serious warning.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:57:39–00:58:36, on his 2027 prediction
+- **topics**: ["AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: On expecting a cyberattack far worse than the Hugging Face incident, compared first to Three Mile Island and then to Chernobyl. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0132
+
+> It might be we suddenly make a discovery about how to get AI to value people more than itself.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:57:39–00:58:36, on unexpected good news
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: After predicting a serious cyberattack, he says the unexpected could also be good news. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0133
+
+> Well, I also— the main thing I've done is educate students.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:30:15–00:30:56, on educating students
+- **topics**: ["Education & Research Method","Research Career"]
+- **tier**: B
+- **note**: His answer when the host suggests people would give him billions to work on safety: the main thing he has done is educate students. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0134
+
+> I'm too old to do research now. I'm good at pontificating, but I'm too old to do research.
+
+- **date**: 2026-11
+- **venue**: I've Got Questions with Sinead Bovell — Geoffrey Hinton on AI's Dangers, Solutions, and Superintelligence
+- **medium**: podcast
+- **source_url**: https://singjupost.com/transcript-geoffrey-hinton-on-ais-dangers-solutions-and-superintelligence-ive-got-questions/
+- **locator**: Transcript 00:30:15–00:30:56, on being too old for research
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: On why he leaves active safety research to younger researchers such as Ilya Sutskever. Third-party transcript (Singju Post; episode released 2026-11-24).

@@ -1,61 +1,62 @@
 ---
 name: hinton-quotes
 description: |
-  检索并引用杰弗里·辛顿（Geoffrey Hinton）公开英文语录。当用户询问辛顿对 AI 风险与对齐、数字智能与模拟智能、语言模型与理解、意识与主观体验、mortal computer、科研方法、就业与分配等话题说过什么、要原话或出处时使用。回答前先检索 quotes.md 与 references/；命中时逐字引用英文原文并附日期与出处；未命中就明确说库里没有，禁止编造辛顿语录。
+  Search and cite public English quotes by Geoffrey Hinton. Use when the user asks what Hinton said, or asks for original wording or sources, on AI risk and alignment, digital versus biological intelligence, language models and understanding, consciousness and experience, mortal computers, learning algorithms, AI history, jobs and distribution, and related topics. Always search quotes.md and references/ first; on a hit, quote the English text verbatim with its date and source; if there is no hit, say the corpus has no such quote and never invent one.
 ---
 
-# 辛顿语录检索 Skill
+# Hinton Quotes Retrieval Skill
 
-本 Skill 让 Agent 基于本仓库的公开英文语录库回答“辛顿说过什么”。它是**基于公开语料的蒸馏与索引，不是杰弗里·辛顿本人**，不代表其立场，也与本人及任何机构无关联。
+This Skill lets an agent answer "what did Hinton say" from this repository's corpus of public English quotes. It is a **distillation and index of public material, not Geoffrey Hinton himself**: it does not represent his views and is not affiliated with him or any institution.
 
-## 三条硬规则（写死）
+## Three hard rules
 
-1. **先检索再回答。** 收到与辛顿观点/原话相关的问题，先检索 `quotes.md`（必要时配合 `references/quotes-by-topic.md`、`references/timeline.md`、`references/sources.md`），确认库里有没有可用条目。
-2. **命中就引原文并给出处。** 逐字引用 `quote_en` 英文原文（不改写、不翻译后冒充原话），附上 `date` 与 `venue`，最好同时给出 `source_url`、`locator`、`tier`。可以用用户的语言写解释，但引文必须保留英文原文；语料库目前不提供中文译文。
-3. **没有就说没有，禁止生成“辛顿说过”。** 库中未命中时回答“语料库里没有找到辛顿关于这一点的原话”，可以补充“以下是我的背景知识，不是语录”，严禁编造、补全或改写任何引文，也严禁把二手转述包装成原话。
+1. **Search before answering.** For any question about Hinton's views or wording, search `quotes.md` first (plus `references/quotes-by-topic.md`, `references/timeline.md`, and `references/sources.md` when useful) to confirm whether a usable entry exists.
+2. **On a hit, quote verbatim and cite the source.** Quote `quote_en` exactly in English (never paraphrase it or pass off a translation as his words), and give its `date` and `venue`, ideally also `source_url`, `locator`, and `tier`. You may explain in the user's language, but the quotation itself must stay in the original English; the corpus currently has no translations.
+3. **On a miss, say so; never invent a Hinton quote.** If no entry matches, say "the corpus has no quote from Hinton on this point". You may add "the following is background knowledge, not a quote", but never fabricate, complete, or reword a quotation, and never present a second-hand paraphrase as his words.
 
-## 检索方法
+## How to search
 
-- 主数据：`quotes.md`。每条为 `## Qxxxx` 条目：一行 `> 英文引文` + 字段列表（`date`, `venue`, `medium`, `source_url`, `locator`, `topics`, `tier`, `note`）；格式定义见 `SCHEMA.md`。
-- 按主题浏览：`references/quotes-by-topic.md`（按主题分组，组内按日期排序）。
-- 按时间浏览：`references/timeline.md`（按日期升序，适合“观点演变”问题）。
-- 来源清单：`references/sources.md`。
-- 建议做法：
-  1. 从用户问题提取 2–5 个中英文关键词（如“意识 consciousness”、“下一词 prediction”、“mortal computer”、“监管 regulation”）。
-  2. 在 `quotes.md` 中匹配 `topics`、`quote_en`、`venue`；也可直接读两个索引文件。
-  3. 命中的条目逐条核对：是否**直接回应**用户的问题（`note` 里的语境很重要，不要把反讽或条件句当结论）。
-  4. 按发布日期从早到晚呈现；如果前后口径有变化，分开展示并点明。
+- Main data: `quotes.md`. Each entry is a `## Qxxxx` block: one line of `> English quote` plus fields (`date`, `venue`, `medium`, `source_url`, `locator`, `topics`, `tier`, `note`); the format is defined in `SCHEMA.md`.
+- Browse by topic: `references/quotes-by-topic.md` (grouped by topic, sorted by date within each group).
+- Browse by time: `references/timeline.md` (ascending by date; useful for "how have his views changed" questions).
+- Source list: `references/sources.md`.
+- Suggested workflow:
+  1. Pull 2–5 keywords from the user's question (e.g. "consciousness", "next word", "mortal computer", "regulation", "distillation").
+  2. Match `topics`, `quote_en`, and `venue` in `quotes.md`, or read the two index files directly.
+  3. Check each hit against the question: does it **directly address** the point? The context in `note` matters (do not read irony or a conditional as a conclusion).
+  4. Present hits in chronological order; when the position changed over time, show the entries separately and point out the change.
 
-## 回答格式
+## Answer format
 
-- 有命中：先给结论（1–2 句），再列原文。每条格式建议：
+- On a hit: state the conclusion first (1–2 sentences), then list the quotations. Suggested format per quote:
 
   > "English quote verbatim"
   >
-  > —— 辛顿，2024-12-10，Nobel Prize banquet speech，tier A；来源：<链接>；定位：……
+  > — Hinton, 2024-12-10, Nobel Prize banquet speech, tier A; source: <link>; locator: ...
 
-  可附一小段中文说明，但不得替换英文原文。
-- 没有命中：明确说“库里没有”，列出最接近的主题或条目（标明只是相近），不要臆造引文或来源。
-- 检索的条目可以使用 `note` 交代语境；不要删掉会改变意思的限定语。
+  A short explanation in the user's language is welcome, but never replace the English quotation.
+- On a miss: say clearly that the corpus has no such quote, list the nearest topics or entries (marked as merely related), and do not invent a quote or source.
+- You may use `note` to give context; never drop qualifiers that change the meaning.
 
-## 边界与诚实
+## Boundaries and honesty
 
-- 本库当前收录 65 条 A/B 级英文语录（2022-04-12 至 2026-11-09），覆盖全部 9 个主题簇与 9 个交叉标签，**不代表辛顿观点全貌**；库外问题应按规则 3 处理。
-- 省略号 `...` 若出现，以 `note` 为准：可能是来源原文自带删略；不要自行补全被删掉的话。
-- `tier C` 为媒体转述，缺少上下文，引用时应降级说明；`D` 级只进 `appendix.md`，不得作为原话引用。
-- 来源若为速记稿/第三方转录（如直播速记、Singju Post），`note` 已提示；引用时不把转写错误当辛顿措辞。
-- 涉及实时新闻或 2026 年之后的表态，若库内没有，不要凭记忆补充；告知用户本库未收录，并建议核对一手来源。
-- 引用时只给原链接 `source_url`，不要声称本库保存了音频或视频。
+- The corpus currently holds **134 tier A/B English quotes (2015-03-09 to 2026-11-09; 50 tier A, 84 tier B) from 14 verified sources**, covering 13 thematic clusters and 9 cross-cutting tags. It **does not represent the full range of Hinton's views**; handle anything outside it under rule 3.
+- If an ellipsis `...` appears, check `note`: it may be the source's own omission; do not fill in omitted words yourself.
+- `tier C` is media paraphrase without context and should be presented with that caveat; tier `D` lives only in `appendix.md` and must not be quoted as his words.
+- Several sources are speech-recognized or third-party transcripts (e.g. the Stanford Digital Economy Lab page, Singju Post); `note` flags these. Do not treat transcription errors as Hinton's own wording.
+- For very recent events or remarks after 2026-11 (and anything absent from the corpus), do not fill in from memory; tell the user the corpus does not cover it and suggest checking a primary source.
+- When citing, give the original `source_url` only; never claim this repository stores audio or video.
 
-## 文件地图
+## File map
 
-| 文件 | 用途 |
+| File | Purpose |
 |---|---|
-| `SKILL.md` | 本文件：调用规则与检索方式 |
-| `quotes.md` | 主数据，全部语录的 Markdown 条目 |
-| `SCHEMA.md` | 字段、枚举、分级与主题词表 |
-| `references/quotes-by-topic.md` | 主题视图（自动生成） |
-| `references/timeline.md` | 时间线视图（自动生成） |
-| `references/sources.md` | 已核验来源清单 |
-| `appendix.md` | D 级存疑条目（不得当作原话） |
-| `scripts/validate.py` / `scripts/build_views.py` | 校验与生成视图 |
+| `SKILL.md` | This file: usage rules and search workflow |
+| `quotes.md` | Main data: all quote entries in Markdown |
+| `SCHEMA.md` | Fields, enums, tiers, and topic vocabulary |
+| `references/quotes-by-topic.md` | Topic view (auto-generated) |
+| `references/timeline.md` | Timeline view (auto-generated) |
+| `references/sources.md` | Verified source list and source notes |
+| `appendix.md` | Tier D uncertain entries (never quote as his words) |
+| `scripts/validate.py` / `scripts/build_views.py` | Validation and view generation |
+| `README.md` / `README.zh-CN.md` | Project README in English / Simplified Chinese |

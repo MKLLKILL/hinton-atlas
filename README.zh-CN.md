@@ -1,0 +1,124 @@
+# 辛顿语录（Geoffrey Hinton Quotes）
+
+> 可溯源、可校验、可给 Agent 用的杰弗里·辛顿公开英文语录库与检索 Skill。
+
+[English](README.md) | **简体中文**
+
+> 本仓库以英语为主语言：所有文档、脚本与语录元数据均使用英文；本文件仅为 README 的简体中文副语言版本。
+
+这是一个以**英文原文**为核心的辛顿语录整理项目：每条语录都能回溯到一手文字稿、演讲/论文原文，或权威媒体的逐字实录，并带有日期、场合、定位、分级和主题标签。仓库同时提供 [`SKILL.md`](SKILL.md)，让 AI Agent 在回答“辛顿说过什么”之前先检索语料，命中就引原文与出处，没命中就明说没有。
+
+**当前版本：v1.2 语料（134 条，A 级 50、B 级 84，已逐条与来源正文核对）**，来自 14 个已核验来源，覆盖 13 个主题簇 + 9 个交叉标签（共 22 个标签），时间跨度 2015-03-09 → 2026-11-09；字段规范、校验脚本、主题/时间线视图和 Skill 调用规则均已跑通。
+
+## 语言约定
+
+- **英语是仓库主语言**：代码、注释、脚本输出、文档、元数据与语录条目均为英文。
+- [`README.zh-CN.md`](README.zh-CN.md) 是本 README 的简体中文副语言版本，也是仓库唯一的中文本地化文档。
+- 根目录原始中文调研底稿已原样移至 [`docs/research-notes.zh-CN.md`](docs/research-notes.zh-CN.md) 保留存证；它未经核验，正式语料以 `quotes.md` 为准。
+
+## 设计约定
+
+- **Markdown 存储**：所有语录只存放在一个文件 [`quotes.md`](quotes.md) 中，一条语录一个 `## Qxxxx` 条目；不存音频、视频、整篇转录或截图，只保留原链接与定位。
+- **只收英文原文**：`quote_en` 逐字照录；目前不设中文翻译字段，条目内的 `venue`/`locator`/`topics`/`note` 也统一用英文。
+- **每条必有原链接**：`source_url` + `locator` 必填，能定位到原文具体位置。
+- **本地只留仓库文本文件**：核对用的抓取内容只作临时处理，不入库、不留副本。
+
+## 为什么做这个
+
+- 网上流传的“辛顿语录”常有改写、错配日期、断章取义，甚至查无出处。
+- 已有总结多为二手转述或角色扮演，缺少逐条可核验的原文。
+- 本项目只做一件事：**把“辛顿究竟说过什么、什么时候、在哪里说的”固定成可验证的数据**。
+
+## 目录结构
+
+```text
+.
+├── README.md                # 英文 README（主语言）
+├── README.zh-CN.md          # 简体中文 README（本文件）
+├── LICENSE                  # MITNC-1.1（MIT + No Capture License）
+├── SCHEMA.md                # 字段、分级、主题词表说明
+├── SKILL.md                 # Agent Skill：调用规则与检索方式
+├── CONTRIBUTING.md          # 贡献指南
+├── appendix.md              # D 级存疑条目（当前为空）
+├── quotes.md                # 主数据：全部语录，Markdown 格式
+├── references/
+│   ├── quotes-by-topic.md   # 主题视图（自动生成）
+│   ├── timeline.md          # 时间线视图（自动生成）
+│   └── sources.md           # 已核验来源清单与来源备注
+├── scripts/
+│   ├── validate.py          # 校验 quotes.md
+│   └── build_views.py       # 生成主题/时间线视图
+└── docs/
+    └── research-notes.zh-CN.md  # 原始中文调研底稿（未改动）
+```
+
+## 数据长什么样
+
+[`quotes.md`](quotes.md) 里一条语录就是一个 Markdown 条目：
+
+```markdown
+## Q0001
+
+> I believe in the end, we're going to have computers, where the hardware and the software are not separate. And that's what I call mortal computers.
+
+- **date**: 2022-04-12
+- **venue**: Theory and Practice Podcast (GV) — Geoffrey Hinton on the Exploration of Thought
+- **medium**: podcast
+- **source_url**: https://podcast.gv.com/what-is-a-thought/
+- **locator**: Geoff 22:34
+- **topics**: ["Mortal Computers", "Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: On future computers where hardware and software are not separate. ...
+```
+
+字段说明见 [SCHEMA.md](SCHEMA.md)。要点：
+
+- `quote_en`：单一连续引文，逐字照录，不改写、不拼接，不超过 60 个英文词。
+- `tier`：`A` 一手 / `B` 权威二手 / `C` 媒体转述；`D` 存疑只进 `appendix.md`。
+- `topics`：2–4 个受控英文标签，词表见 SCHEMA。
+- `source_url` + `locator`：每条都能回到原文的具体位置。
+
+## 快速开始
+
+只依赖 Python 3 标准库（建议 3.9+）：
+
+```bash
+python3 scripts/validate.py     # 校验 quotes.md：结构、字段、枚举、词数、去重与统计
+python3 scripts/build_views.py  # 由 quotes.md 重新生成主题/时间线视图
+```
+
+当前统计：134 条（A 级 50、B 级 84），14 个已核验来源，22 个主题标签（13 个主题簇 + 9 个交叉标签），2015-03-09 至 2026-11-09。各主题分布见 [`references/quotes-by-topic.md`](references/quotes-by-topic.md) 与 [`references/timeline.md`](references/timeline.md)，来源清单见 [`references/sources.md`](references/sources.md)。
+
+## 作为 Agent Skill 使用
+
+把本仓库目录作为一个 skill 目录（或复制 `SKILL.md`、`quotes.md`、`SCHEMA.md`、`references/`、`appendix.md` 到 skill 目录）。Agent 读入 `SKILL.md` 后会遵守三条硬规则：
+
+1. 回答前先检索语料；
+2. 命中就逐字引用英文原文，并附日期与出处；
+3. 库里没有就说没有，禁止生成“辛顿说过……”。
+
+`SKILL.md` 使用通用的 `name` + `description` YAML frontmatter，适用于读取 `SKILL.md` 的 Agent Skill 机制。
+
+## 当前进度与路线图
+
+- [x] 仓库骨架、SCHEMA、MITNC 许可证、校验/视图脚本、`SKILL.md`
+- [x] v1 语料：65 条 A/B 级英文语录，覆盖最初 9 个主题簇，2022-04-12 至 2026-11-09
+- [x] 仓库文档改为英语主语言，并新增简体中文 README
+- [x] v1.2 扩充：134 条、14 个来源；新增 `Learning Algorithms`、`AI History`、`AI Benefits`、`Human Nature & Society` 主题；新增两篇 arXiv 论文（2015、2022）作为一手来源
+- [ ] 继续向 200+ 条扩充：X 原帖、国会证词实录、更多讲座与更早年代
+- [ ] 每月巡检 X 与新访谈，新语录用新 `id` 追加并版本化
+- [ ] 如需中文译文，另立独立字段或文件，不混入英文原文条目
+
+## 关于原始调研底稿
+
+原始中文调研底稿已原样保留在 [`docs/research-notes.zh-CN.md`](docs/research-notes.zh-CN.md)。该文档自注“部分内容由豆包工作 AI 生成”，其中部分链接、日期与示例未经核验；**正式语料以已核验的 `quotes.md` 为准**。核验时对底稿的几处校正见 [`references/sources.md`](references/sources.md) 末尾。
+
+## 许可证与版权
+
+- **仓库原创内容**（整理结构、文档、脚本、元数据）采用 **MITNC-1.1（MIT + No Capture License）**，见 [LICENSE](LICENSE)。注意：MITNC 不是 OSI 认可的开源协议，属于 source-available 许可证；`NC` 指 No Capture，不是“非商业”。上游协议：<https://github.com/the-shop/mitnc>。
+- **英文语录**的著作权归 Geoffrey Hinton 及各原发布方所有。本项目仅收录短篇引文并附出处，不保存音频、视频或整篇转录，用于评论、研究与检索，不对引文本身主张版权；引用者请自行遵守原出处条款。
+- 本项目与 Geoffrey Hinton 本人及任何机构无关联；`SKILL.md` 是基于公开语料的蒸馏与索引，不代表本人立场。
+
+## 参与贡献
+
+欢迎补充语录、修正错误或改进脚本，请先读 [CONTRIBUTING.md](CONTRIBUTING.md) 与 [SCHEMA.md](SCHEMA.md)。
