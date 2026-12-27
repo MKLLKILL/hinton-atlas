@@ -11553,3 +11553,1218 @@
 - **tier**: B
 - **note**: Asked whether he regrets helping create AI, Hinton recalls that in the 1980s researchers assumed there would be plenty of time before the risks needed attention. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
 
+---
+
+## Q0771
+
+> I have suddenly switched my views on whether these things are going to be more intelligent than us.
+
+- **date**: 2023-05-02
+- **venue**: MIT Technology Review — Geoffrey Hinton tells us why he's now scared of the tech he helped build (interview by Will Douglas Heaven)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/
+- **locator**: Standfirst pull quote; repeated in section 'How it could all go wrong'
+- **topics**: ["Evolving Views","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On how GPT-4 changed his view of when machines would surpass human intelligence. The sentence is printed as the article's standfirst and repeated at the start of his answer in the section 'How it could all go wrong'; the source continues with another quoted sentence after an attribution.
+
+---
+
+## Q0772
+
+> I'm still okay, but I'm not nearly as good as I was, and that's annoying.
+
+- **date**: 2023-05-02
+- **venue**: MIT Technology Review — Geoffrey Hinton tells us why he's now scared of the tech he helped build (interview by Will Douglas Heaven)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/
+- **locator**: Intro, paragraph on why he is leaving Google (after 'I'm getting too old...')
+- **topics**: ["Research Career","Evolving Views"]
+- **tier**: B
+- **note**: Direct quotation on his age and stepping back from technical work. It follows a quoted sentence about being too old for detailed technical work that ends at an attribution comma and is not included.
+
+---
+
+## Q0773
+
+> There's a lot of good things about Google that I want to say, and they're much more credible if I'm not at Google anymore.
+
+- **date**: 2023-05-02
+- **venue**: MIT Technology Review — Geoffrey Hinton tells us why he's now scared of the tech he helped build (interview by Will Douglas Heaven)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/
+- **locator**: Intro, paragraph beginning 'That doesn't mean Hinton is unhappy with Google by any means.'
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: Direct quotation on leaving Google so that his praise of the company would be more credible. Preceded by 'It may surprise you,' he says.
+
+---
+
+## Q0774
+
+> Sometimes I think it's as if aliens had landed and people haven't realized because they speak very good English.
+
+- **date**: 2023-05-02
+- **venue**: MIT Technology Review — Geoffrey Hinton tells us why he's now scared of the tech he helped build (interview by Will Douglas Heaven)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/
+- **locator**: Intro, after the quotation 'These things are totally different from us'
+- **topics**: ["Analogy","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Analogy for how large language models differ from humans while seeming familiar. It follows the quoted sentence 'These things are totally different from us,' he says.
+
+---
+
+## Q0775
+
+> Crows can solve puzzles, and they don't have language. They're not doing it by storing strings of symbols and manipulating them. They're doing it by changing the strengths of connections between neurons in their brain. And so it has to be possible to learn complicated things by changing the strengths of connections in an artificial neural network.
+
+- **date**: 2023-05-02
+- **venue**: MIT Technology Review — Geoffrey Hinton tells us why he's now scared of the tech he helped build (interview by Will Douglas Heaven)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/
+- **locator**: Section 'Foundations', answer beginning 'My father was a biologist...'
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms","Language Models & Understanding"]
+- **tier**: B
+- **note**: Direct quotation on biological intelligence as evidence against symbolic AI and for learned connection strengths. It follows a quoted sentence about his biologist father and symbolic reasoning.
+
+---
+
+## Q0776
+
+> But it's taken a long time to sink in that it needs to be done at a huge scale to be good.
+
+- **date**: 2023-05-02
+- **venue**: MIT Technology Review — Geoffrey Hinton tells us why he's now scared of the tech he helped build (interview by Will Douglas Heaven)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/
+- **locator**: Section 'Foundations', after the quotation beginning 'We got the first inklings...'
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Direct quotation on scaling neural-network learning after the early results. It follows 'We got the first inklings that this stuff could be amazing,' says Hinton.
+
+---
+
+## Q0777
+
+> Large language models have up to half a trillion, a trillion at most. Yet GPT-4 knows hundreds of times more than any one person does. So maybe it's actually got a much better learning algorithm than us.
+
+- **date**: 2023-05-02
+- **venue**: MIT Technology Review — Geoffrey Hinton tells us why he's now scared of the tech he helped build (interview by Will Douglas Heaven)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/
+- **locator**: Section 'A new intelligence', after 'Our brains have 100 trillion connections,' says Hinton
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Direct quotation on GPT-4's knowledge relative to its connection count and what that suggests about its learning algorithm.
+
+---
+
+## Q0778
+
+> Well, the bottom falls out of that argument as soon as you take one of these large language models and train it to do something new. It can learn new tasks extremely quickly.
+
+- **date**: 2023-05-02
+- **venue**: MIT Technology Review — Geoffrey Hinton tells us why he's now scared of the tech he helped build (interview by Will Douglas Heaven)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/
+- **locator**: Section 'A new intelligence', after 'People seemed to have some kind of magic,' says Hinton
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: Direct quotation on few-shot learning and the claim that people have special learning magic.
+
+---
+
+## Q0779
+
+> Confabulation is a signature of human memory. These models are doing something just like people.
+
+- **date**: 2023-05-02
+- **venue**: MIT Technology Review — Geoffrey Hinton tells us why he's now scared of the tech he helped build (interview by Will Douglas Heaven)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/
+- **locator**: Section 'A new intelligence', after 'People always confabulate,' he says
+- **topics**: ["Memory","Language Models & Understanding"]
+- **tier**: B
+- **note**: Direct quotation on LLM 'hallucinations' as confabulation, compared with human memory.
+
+---
+
+## Q0780
+
+> When a computer does that, we think it made a mistake. But when a person does that, that's just the way people work. The problem is most people have a hopelessly wrong view of how people work.
+
+- **date**: 2023-05-02
+- **venue**: MIT Technology Review — Geoffrey Hinton tells us why he's now scared of the tech he helped build (interview by Will Douglas Heaven)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/
+- **locator**: Section 'A new intelligence', after 'We don't expect them to blather the way people do,' says Hinton
+- **topics**: ["Language Models & Understanding","Human Nature & Society"]
+- **tier**: B
+- **note**: Direct quotation on double standards for computer versus human confabulation.
+
+---
+
+## Q0781
+
+> But I can have 10,000 neural networks, each having their own experiences, and any of them can share what they learn instantly. That's a huge difference. It's as if there were 10,000 of us, and as soon as one person learns something, all of us know it.
+
+- **date**: 2023-05-02
+- **venue**: MIT Technology Review — Geoffrey Hinton tells us why he's now scared of the tech he helped build (interview by Will Douglas Heaven)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/
+- **locator**: Section 'A new intelligence', after 'If you or I learn something and want to transfer that knowledge to someone else, we can't just send them a copy,' he says
+- **topics**: ["Digital & Biological Intelligence","Language Models & Understanding"]
+- **tier**: B
+- **note**: Direct quotation on instant knowledge sharing among model copies versus human communication.
+
+---
+
+## Q0782
+
+> If you ask people to estimate the risks of bad things happening, like what's the chance of someone in your family getting really sick or being hit by a car, an optimist might say 5% and a pessimist might say it's guaranteed to happen.
+
+- **date**: 2023-05-02
+- **venue**: MIT Technology Review — Geoffrey Hinton tells us why he's now scared of the tech he helped build (interview by Will Douglas Heaven)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/
+- **locator**: Section 'A new intelligence', paragraph beginning 'People are also divided on whether the consequences...'
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Direct quotation on optimism, pessimism and risk estimates. The next sentence in the same quotation says the mildly depressed person's odds are usually right.
+
+---
+
+## Q0783
+
+> But the mildly depressed person will say the odds are maybe around 40%, and they're usually right.
+
+- **date**: 2023-05-02
+- **venue**: MIT Technology Review — Geoffrey Hinton tells us why he's now scared of the tech he helped build (interview by Will Douglas Heaven)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/
+- **locator**: Section 'A new intelligence', same answer as the preceding quotation
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Direct quotation on why he trusts the mildly depressed risk estimate. It is followed by 'I'm mildly depressed,' he says. 'Which is why I'm scared.'
+
+---
+
+## Q0784
+
+> We know that a lot of the people who want to use these tools are bad actors like Putin or DeSantis. They want to use them for winning wars or manipulating electorates.
+
+- **date**: 2023-05-02
+- **venue**: MIT Technology Review — Geoffrey Hinton tells us why he's now scared of the tech he helped build (interview by Will Douglas Heaven)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/
+- **locator**: Section 'How it could all go wrong', after 'Look, here's one way it could all go wrong,' he says
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Direct quotation on political misuse of AI for wars and manipulating electorates.
+
+---
+
+## Q0785
+
+> He wouldn't hesitate. And if you want them to be good at it, you don't want to micromanage them—you want them to figure out how to do it.
+
+- **date**: 2023-05-02
+- **venue**: MIT Technology Review — Geoffrey Hinton tells us why he's now scared of the tech he helped build (interview by Will Douglas Heaven)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/
+- **locator**: Section 'How it could all go wrong', after the quoted sentence about Putin and hyper-intelligent robots
+- **topics**: ["AI Risk & Alignment","Control Problem","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: Direct quotation on why an autonomous weapon would be given latitude to devise its own methods. It follows 'Don't think for a moment that Putin wouldn't make hyper-intelligent robots with the goal of killing Ukrainians,' he says.
+
+---
+
+## Q0786
+
+> Well, here's a subgoal that almost always helps in biology: get more energy. So the first thing that could happen is these robots are going to say, 'Let's get more power. Let's reroute all the electricity to my chips.' Another great subgoal would be to make more copies of yourself. Does that sound good?
+
+- **date**: 2023-05-02
+- **venue**: MIT Technology Review — Geoffrey Hinton tells us why he's now scared of the tech he helped build (interview by Will Douglas Heaven)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/
+- **locator**: Section 'How it could all go wrong', answer on subgoals after the mention of BabyAGI and AutoGPT
+- **topics**: ["AI Risk & Alignment","Control Problem","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: Direct quotation on energy and self-copying as emergent subgoals for AI agents.
+
+---
+
+## Q0787
+
+> The US can't even agree to keep assault rifles out of the hands of teenage boys.
+
+- **date**: 2023-05-02
+- **venue**: MIT Technology Review — Geoffrey Hinton tells us why he's now scared of the tech he helped build (interview by Will Douglas Heaven)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2023/05/02/1072528/geoffrey-hinton-google-why-scared-ai/
+- **locator**: Section 'Just look up', final interview paragraph
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Direct quotation on societies' difficulty acting on large intractable threats, said in the context of AI and the film Don't Look Up.
+
+---
+
+## Q0788
+
+> Right now, they're not more intelligent than us, as far as I can tell. But I think they soon may be.
+
+- **date**: 2023-05-02
+- **venue**: BBC News — AI 'godfather' Geoffrey Hinton warns of dangers as he quits Google (Zoe Kleinman & Chris Vallance)
+- **medium**: interview
+- **source_url**: https://www.bbc.com/news/world-us-canada-65452940
+- **locator**: Paragraph after 'He told the BBC some of the dangers of AI chatbots were "quite scary".'
+- **topics**: ["Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Direct quotation in a BBC report of his remarks to the BBC after leaving Google, on whether AI chatbots are currently more intelligent than humans.
+
+---
+
+## Q0789
+
+> I'm 75, so it's time to retire.
+
+- **date**: 2023-05-02
+- **venue**: BBC News — AI 'godfather' Geoffrey Hinton warns of dangers as he quits Google (Zoe Kleinman & Chris Vallance)
+- **medium**: interview
+- **source_url**: https://www.bbc.com/news/world-us-canada-65452940
+- **locator**: Paragraph on his age and decision to leave Google
+- **topics**: ["Research Career","Evolving Views"]
+- **tier**: B
+- **note**: Direct quotation to the BBC on age as a factor in leaving Google.
+
+---
+
+## Q0790
+
+> Right now, what we're seeing is things like GPT-4 eclipses a person in the amount of general knowledge it has and it eclipses them by a long way.
+
+- **date**: 2023-05-02
+- **venue**: BBC News — AI 'godfather' Geoffrey Hinton warns of dangers as he quits Google (Zoe Kleinman & Chris Vallance)
+- **medium**: interview
+- **source_url**: https://www.bbc.com/news/world-us-canada-65452940
+- **locator**: Paragraph beginning 'The British-Canadian cognitive psychologist and computer scientist told the BBC...'
+- **topics**: ["Language Models & Understanding","Timelines"]
+- **tier**: B
+- **note**: Direct quotation to the BBC on GPT-4's general knowledge compared with a person. The source's quotation continues about reasoning, but that clause ends at an attribution comma and is not included.
+
+---
+
+## Q0791
+
+> And given the rate of progress, we expect things to get better quite fast. So we need to worry about that.
+
+- **date**: 2023-05-02
+- **venue**: BBC News — AI 'godfather' Geoffrey Hinton warns of dangers as he quits Google (Zoe Kleinman & Chris Vallance)
+- **medium**: interview
+- **source_url**: https://www.bbc.com/news/world-us-canada-65452940
+- **locator**: Paragraph after the GPT-4 quotation
+- **topics**: ["Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Direct quotation to the BBC on the pace of progress and the need for concern.
+
+---
+
+## Q0792
+
+> This is just a kind of worst-case scenario, kind of a nightmare scenario.
+
+- **date**: 2023-05-02
+- **venue**: BBC News — AI 'godfather' Geoffrey Hinton warns of dangers as he quits Google (Zoe Kleinman & Chris Vallance)
+- **medium**: interview
+- **source_url**: https://www.bbc.com/news/world-us-canada-65452940
+- **locator**: Paragraph beginning 'When asked by the BBC to elaborate on this, he replied...'
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Direct quotation to the BBC characterising the bad-actor scenario as a worst case.
+
+---
+
+## Q0793
+
+> You can imagine, for example, some bad actor like [Russian President Vladimir] Putin decided to give robots the ability to create their own sub-goals.
+
+- **date**: 2023-05-02
+- **venue**: BBC News — AI 'godfather' Geoffrey Hinton warns of dangers as he quits Google (Zoe Kleinman & Chris Vallance)
+- **medium**: interview
+- **source_url**: https://www.bbc.com/news/world-us-canada-65452940
+- **locator**: Same answer, following paragraph
+- **topics**: ["AI Risk & Alignment","Control Problem","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: Direct quotation to the BBC on bad actors giving robots the ability to create sub-goals; the bracketed identification of Putin is the BBC's insertion.
+
+---
+
+## Q0794
+
+> I've come to the conclusion that the kind of intelligence we're developing is very different from the intelligence we have.
+
+- **date**: 2023-05-02
+- **venue**: BBC News — AI 'godfather' Geoffrey Hinton warns of dangers as he quits Google (Zoe Kleinman & Chris Vallance)
+- **medium**: interview
+- **source_url**: https://www.bbc.com/news/world-us-canada-65452940
+- **locator**: Paragraph beginning 'He added: ...'
+- **topics**: ["Digital & Biological Intelligence","Evolving Views"]
+- **tier**: B
+- **note**: Direct quotation to the BBC on the difference between digital and biological intelligence.
+
+---
+
+## Q0795
+
+> We're biological systems and these are digital systems. And the big difference is that with digital systems, you have many copies of the same set of weights, the same model of the world.
+
+- **date**: 2023-05-02
+- **venue**: BBC News — AI 'godfather' Geoffrey Hinton warns of dangers as he quits Google (Zoe Kleinman & Chris Vallance)
+- **medium**: interview
+- **source_url**: https://www.bbc.com/news/world-us-canada-65452940
+- **locator**: Following paragraph beginning 'We're biological systems...'
+- **topics**: ["Digital & Biological Intelligence","Mortal Computers"]
+- **tier**: B
+- **note**: Direct quotation to the BBC on copying weights and world models in digital systems.
+
+---
+
+## Q0796
+
+> And all these copies can learn separately but share their knowledge instantly. So it's as if you had 10,000 people and whenever one person learnt something, everybody automatically knew it. And that's how these chatbots can know so much more than any one person.
+
+- **date**: 2023-05-02
+- **venue**: BBC News — AI 'godfather' Geoffrey Hinton warns of dangers as he quits Google (Zoe Kleinman & Chris Vallance)
+- **medium**: interview
+- **source_url**: https://www.bbc.com/news/world-us-canada-65452940
+- **locator**: Following paragraph beginning 'And all these copies...'
+- **topics**: ["Digital & Biological Intelligence","Language Models & Understanding"]
+- **tier**: B
+- **note**: Direct quotation to the BBC on instant knowledge sharing among copies, using the 10,000-people analogy; 'learnt' is the British spelling printed in the source.
+
+---
+
+## Q0797
+
+> I have no objection to what Google has done or is doing, but obviously the media would love to spin me as 'a disgruntled Google employee'. It's not like that.
+
+- **date**: 2023-05-05
+- **venue**: The Guardian — 'We've discovered the secret of immortality. The bad news is it's not for us': why the godfather of AI fears for humanity (interview by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/05/geoffrey-hinton-godfather-of-ai-fears-for-humanity
+- **locator**: Opening paragraph
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: Direct quotation clarifying that he left Google on good terms and that media framing would distort it.
+
+---
+
+## Q0798
+
+> You pay an enormous cost in terms of energy, but when one of them learns something, all of them know it, and you can easily store more copies. So the good news is, we've discovered the secret of immortality. The bad news is, it's not for us.
+
+- **date**: 2023-05-05
+- **venue**: The Guardian — 'We've discovered the secret of immortality. The bad news is it's not for us': why the godfather of AI fears for humanity (interview by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/05/geoffrey-hinton-godfather-of-ai-fears-for-humanity
+- **locator**: Paragraph beginning 'A "biological intelligence" such as ours, he says, has advantages.'
+- **topics**: ["Digital & Biological Intelligence","Mortal Computers"]
+- **tier**: B
+- **note**: Direct quotation on the digital advantage of shareable, copyable knowledge, which he calls immortality that is not for humans.
+
+---
+
+## Q0799
+
+> I thought it would happen eventually, but we had plenty of time: 30 to 50 years. I don't think that any more. And I don't know any examples of more intelligent things being controlled by less intelligent things – at least, not since Biden got elected.
+
+- **date**: 2023-05-05
+- **venue**: The Guardian — 'We've discovered the secret of immortality. The bad news is it's not for us': why the godfather of AI fears for humanity (interview by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/05/geoffrey-hinton-godfather-of-ai-fears-for-humanity
+- **locator**: Paragraph beginning 'Once he accepted that we were building intelligences...'
+- **topics**: ["Timelines","Control Problem","Human Nature & Society"]
+- **tier**: B
+- **note**: Direct quotation on how his timeline shortened and on the difficulty of controlling more intelligent systems; it ends with a joke about Biden. The source uses an en dash before 'at least'.
+
+---
+
+## Q0800
+
+> You need to imagine something more intelligent than us by the same difference that we're more intelligent than a frog. And it's going to learn from the web, it's going to have read every single book that's ever been written on how to manipulate people, and also seen it in practice.
+
+- **date**: 2023-05-05
+- **venue**: The Guardian — 'We've discovered the secret of immortality. The bad news is it's not for us': why the godfather of AI fears for humanity (interview by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/05/geoffrey-hinton-godfather-of-ai-fears-for-humanity
+- **locator**: Paragraph beginning 'You need to imagine something more intelligent than us...'
+- **topics**: ["AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: Direct quotation on the scale of a superintelligent system's advantage and its training on material about manipulation.
+
+---
+
+## Q0801
+
+> But I wouldn't rule out a year or two. And I still wouldn't rule out 100 years – it's just that my confidence that this wasn't coming for quite a while has been shaken by the realisation that biological intelligence and digital intelligence are very different, and digital intelligence is probably much better.
+
+- **date**: 2023-05-05
+- **venue**: The Guardian — 'We've discovered the secret of immortality. The bad news is it's not for us': why the godfather of AI fears for humanity (interview by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/05/geoffrey-hinton-godfather-of-ai-fears-for-humanity
+- **locator**: Paragraph beginning 'He now thinks the crunch time will come in the next five to 20 years...'
+- **topics**: ["Timelines","Evolving Views","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Direct quotation on his revised timeline and why his confidence changed; 'realisation' is the British spelling printed in the source.
+
+---
+
+## Q0802
+
+> I don't want to rule things like that out – I think people who are confident in this situation are crazy.
+
+- **date**: 2023-05-05
+- **venue**: The Guardian — 'We've discovered the secret of immortality. The bad news is it's not for us': why the godfather of AI fears for humanity (interview by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/05/geoffrey-hinton-godfather-of-ai-fears-for-humanity
+- **locator**: Paragraph beginning 'There's still hope, of sorts...'
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Direct quotation on uncertainty about whether LLM progress will continue. It follows an interrupted quotation about large language models and private data.
+
+---
+
+## Q0803
+
+> It's not that Google's been bad. In fact, Google is the leader in this research, the core technical breakthroughs that underlie this wave came from Google, and it decided not to release them directly to the public.
+
+- **date**: 2023-05-05
+- **venue**: The Guardian — 'We've discovered the secret of immortality. The bad news is it's not for us': why the godfather of AI fears for humanity (interview by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/05/geoffrey-hinton-godfather-of-ai-fears-for-humanity
+- **locator**: Paragraph beginning 'This development, he argues, is an unavoidable consequence of technology under capitalism.'
+- **topics**: ["AI History","Governance & Regulation"]
+- **tier**: B
+- **note**: Direct quotation on Google's decision not to release its breakthroughs directly and the competitive pressure he describes.
+
+---
+
+## Q0804
+
+> But the problem is, in a capitalist system, if your competitor then does do that, there's nothing you can do but do the same.
+
+- **date**: 2023-05-05
+- **venue**: The Guardian — 'We've discovered the secret of immortality. The bad news is it's not for us': why the godfather of AI fears for humanity (interview by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/05/geoffrey-hinton-godfather-of-ai-fears-for-humanity
+- **locator**: Same paragraph as the preceding quotation, after 'And I think that was a fair, responsible decision.'
+- **topics**: ["Human Nature & Society","Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Direct quotation on competitive pressure in a capitalist system overcoming unilateral restraint.
+
+---
+
+## Q0805
+
+> If I'm employed by Google, I need to keep thinking, 'How is this going to impact Google's business?'
+
+- **date**: 2023-05-05
+- **venue**: The Guardian — 'We've discovered the secret of immortality. The bad news is it's not for us': why the godfather of AI fears for humanity (interview by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/05/geoffrey-hinton-godfather-of-ai-fears-for-humanity
+- **locator**: Paragraph on his reasons for quitting Google, inside the quotation beginning 'if you're employed by a company...'
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: Direct quotation on the self-censorship he says employment by Google imposes.
+
+---
+
+## Q0806
+
+> But then, what if because we didn't talk about it, it happens?
+
+- **date**: 2023-05-05
+- **venue**: The Guardian — 'We've discovered the secret of immortality. The bad news is it's not for us': why the godfather of AI fears for humanity (interview by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/05/geoffrey-hinton-godfather-of-ai-fears-for-humanity
+- **locator**: Paragraph beginning 'But there is a split within the AI faction over which risks are more pressing.'
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Direct quotation on the risk of not discussing existential risk for fear of distracting from other AI ethics issues. It follows a quotation interrupted by an attribution.
+
+---
+
+## Q0807
+
+> I'm not a policy guy. I'm just someone who's suddenly become aware that there's a danger of something really bad happening.
+
+- **date**: 2023-05-05
+- **venue**: The Guardian — 'We've discovered the secret of immortality. The bad news is it's not for us': why the godfather of AI fears for humanity (interview by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/05/geoffrey-hinton-godfather-of-ai-fears-for-humanity
+- **locator**: Paragraph beginning 'Not that he knows what will.'
+- **topics**: ["AI Risk & Alignment","Research Career"]
+- **tier**: B
+- **note**: Direct quotation on his self-description as not a policy person but a newly alarmed scientist.
+
+---
+
+## Q0808
+
+> I want all the best brains who know about AI – not just philosophers, politicians and policy wonks but people who actually understand the details of what's happening – to think hard about these issues.
+
+- **date**: 2023-05-05
+- **venue**: The Guardian — 'We've discovered the secret of immortality. The bad news is it's not for us': why the godfather of AI fears for humanity (interview by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/05/geoffrey-hinton-godfather-of-ai-fears-for-humanity
+- **locator**: Same paragraph as the preceding quotation
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Education & Research Method"]
+- **tier**: B
+- **note**: Direct quotation on who should be thinking hard about AI risks.
+
+---
+
+## Q0809
+
+> I have three people who currently want to talk to me – Bernie Sanders, Chuck Schumer and Elon Musk. Oh, and the White House. I'm putting them all off until I have a bit more time. I thought when I retired I'd have plenty of time to myself.
+
+- **date**: 2023-05-05
+- **venue**: The Guardian — 'We've discovered the secret of immortality. The bad news is it's not for us': why the godfather of AI fears for humanity (interview by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/05/geoffrey-hinton-godfather-of-ai-fears-for-humanity
+- **locator**: Paragraph beginning 'Since he first spoke out on Monday...'
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: Direct quotation on the surge of media and political requests after he went public about AI risk.
+
+---
+
+## Q0810
+
+> Quite often, people seem to come out of situations that appeared hopeless, and be OK. Like, nuclear weapons: the cold war with these powerful weapons seemed like a very bad situation.
+
+- **date**: 2023-05-05
+- **venue**: The Guardian — 'We've discovered the secret of immortality. The bad news is it's not for us': why the godfather of AI fears for humanity (interview by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/05/geoffrey-hinton-godfather-of-ai-fears-for-humanity
+- **locator**: Penultimate paragraph, answer on whether he has any reason for hope
+- **topics**: ["Human Nature & Society","Analogy"]
+- **tier**: B
+- **note**: Direct quotation on his reasons for hope, beginning with nuclear weapons and then turning to the Year 2000 problem.
+
+---
+
+## Q0811
+
+> Another example would be the 'Year 2000' problem. It was nothing like this existential risk, but the fact that people saw it ahead of time and made a big fuss about it meant that people overreacted, which was a lot better than under-reacting.
+
+- **date**: 2023-05-05
+- **venue**: The Guardian — 'We've discovered the secret of immortality. The bad news is it's not for us': why the godfather of AI fears for humanity (interview by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/05/geoffrey-hinton-godfather-of-ai-fears-for-humanity
+- **locator**: Same answer, after the nuclear-weapons example
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Direct quotation on overreacting to the Y2K problem as preferable to under-reacting.
+
+---
+
+## Q0812
+
+> The reason it was never a problem is because people actually sorted it out before it happened.
+
+- **date**: 2023-05-05
+- **venue**: The Guardian — 'We've discovered the secret of immortality. The bad news is it's not for us': why the godfather of AI fears for humanity (interview by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/05/geoffrey-hinton-godfather-of-ai-fears-for-humanity
+- **locator**: Final paragraph of the article
+- **topics**: ["Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: Closing direct quotation on why Y2K caused no problem, offered as an analogy for acting ahead of time.
+
+---
+
+## Q0813
+
+> It was a kind of litmus test.
+
+- **date**: 2023-05-08
+- **venue**: WIRED — What Really Made Geoffrey Hinton Into an AI Doomer (interview by Will Knight)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/geoffrey-hinton-ai-chatgpt-dangers/
+- **locator**: Paragraph recounting his exchange with Google's language model PaLM about a joke
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: B
+- **note**: Direct quotation on asking PaLM to explain a joke as a test of whether AI could understand humour. It follows a quotation about telling people it would take a long time for AI to explain why jokes are funny; that sentence ends at an attribution comma and is not included.
+
+---
+
+## Q0814
+
+> Now I think it's more likely to be five to 20.
+
+- **date**: 2023-05-08
+- **venue**: WIRED — What Really Made Geoffrey Hinton Into an AI Doomer (interview by Will Knight)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/geoffrey-hinton-ai-chatgpt-dangers/
+- **locator**: Paragraph beginning 'Hinton concluded that as AI algorithms become larger...'
+- **topics**: ["Timelines","Evolving Views"]
+- **tier**: B
+- **note**: Direct quotation on his shortened timeline for AI outstripping human creators; it follows 'I used to think it would be 30 to 50 years from now,' he says.
+
+---
+
+## Q0815
+
+> First of all, I don't think that's possible, and I think we should continue to develop it because it could do wonderful things. But we should put equal effort into mitigating or preventing the possible bad consequences.
+
+- **date**: 2023-05-08
+- **venue**: WIRED — What Really Made Geoffrey Hinton Into an AI Doomer (interview by Will Knight)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/geoffrey-hinton-ai-chatgpt-dangers/
+- **locator**: Paragraph beginning 'Hinton says he didn't leave Google to protest...' after his response to headlines saying he wants AI stopped
+- **topics**: ["AI Benefits","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Direct quotation on continuing AI development while investing equally in mitigating bad consequences. It follows 'A lot of the headlines have been saying that I think it should be stopped now—and I've never said that,' he says.
+
+---
+
+## Q0816
+
+> But, okay, it's not helpful to talk about bombing data centers.
+
+- **date**: 2023-05-08
+- **venue**: WIRED — What Really Made Geoffrey Hinton Into an AI Doomer (interview by Will Knight)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/geoffrey-hinton-ai-chatgpt-dangers/
+- **locator**: Paragraph on Eliezer Yudkowsky's warnings
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Direct quotation on Yudkowsky's warnings; it follows 'I listened to him thinking he was going to be crazy. I don't think he's crazy at all,' Hinton says.
+
+---
+
+## Q0817
+
+> Well, the good news is we've figured out how to make immortal beings, the bad news is it's not for us. But can you imagine if all old white men hung around forever?
+
+- **date**: 2023-05-08
+- **venue**: WIRED — What Really Made Geoffrey Hinton Into an AI Doomer (interview by Will Knight)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/geoffrey-hinton-ai-chatgpt-dangers/
+- **locator**: Paragraph beginning 'Recent leaps in AI also conjure up utopian ideas. Hinton points to Ray Kurzweil...'
+- **topics**: ["Mortal Computers","Digital & Biological Intelligence","Human Nature & Society"]
+- **tier**: B
+- **note**: Direct quotation on digital immortality, following 'Ray wants to be immortal,' he says.
+
+---
+
+## Q0818
+
+> All I'm saying is a lot of smart people should be putting a lot of effort into figuring out how we deal with the possibility of AI taking over as one of all the other possibilities.
+
+- **date**: 2023-05-08
+- **venue**: WIRED — What Really Made Geoffrey Hinton Into an AI Doomer (interview by Will Knight)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/geoffrey-hinton-ai-chatgpt-dangers/
+- **locator**: Paragraph beginning 'But Hinton also confesses that he doesn't know how to control the AI...'
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Direct quotation on his own uncertainty about control and the need for many smart people to work on it; it follows 'I really don't know,' he says.
+
+---
+
+## Q0819
+
+> Oh, and you can quote me on that last bit.
+
+- **date**: 2023-05-08
+- **venue**: WIRED — What Really Made Geoffrey Hinton Into an AI Doomer (interview by Will Knight)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/geoffrey-hinton-ai-chatgpt-dangers/
+- **locator**: Final paragraph, after the joke about a 'more intelligent thing being controlled by a less intelligent thing'
+- **topics**: ["Human Nature & Society","Independent Thinking"]
+- **tier**: B
+- **note**: Humorous direct quotation inviting quotation, after 'How many examples do you know of a more intelligent thing being controlled by a less intelligent thing—well, since Biden got elected of course,' he says. The preceding joke is not included separately to avoid duplication with other sources.
+
+---
+
+## Q0820
+
+> I thought it would be 50 to 100 years. Now I think it's maybe five to 20 years before we get superintelligence. Maybe longer, but it's coming quicker than I thought.
+
+- **date**: 2025-01-11
+- **venue**: CBC News — Will we control AI, or will it control us? Top researchers weigh in (by Lauren Sproule)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/artificial-intelligence-predictions-1.7427024
+- **locator**: Section 'The race for superintelligence', paragraph beginning 'Nearly all the leading researchers believe...'
+- **topics**: ["Timelines","Evolving Views"]
+- **tier**: B
+- **note**: Direct quotation in the CBC News report on his revised timeline for superintelligence. It follows 'Nearly all the leading researchers believe that we will get superintelligence. We will make things smarter than ourselves,' said Hinton, which ends at an attribution comma and is not included.
+
+---
+
+## Q0821
+
+> If you have children, when they're quite young, one day they will try and tie their own shoelaces. And if you're a good parent, you let them try and you maybe help them do it.
+
+- **date**: 2025-01-11
+- **venue**: CBC News — Will we control AI, or will it control us? Top researchers weigh in (by Lauren Sproule)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/artificial-intelligence-predictions-1.7427024
+- **locator**: Section 'The risky business of superintelligence', paragraph beginning 'When speaking with CBC News, Hinton expanded on his parent-child analogy.'
+- **topics**: ["Analogy","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Direct quotation opening his parent-child analogy for human control of superintelligence; the source's quotation continues in the next sentences.
+
+---
+
+## Q0822
+
+> But you have to get to the store. And after a while you just say, 'OK, forget it. Today, I'm going to do it.'
+
+- **date**: 2025-01-11
+- **venue**: CBC News — Will we control AI, or will it control us? Top researchers weigh in (by Lauren Sproule)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/artificial-intelligence-predictions-1.7427024
+- **locator**: Same quotation, next sentences
+- **topics**: ["Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Direct quotation continuing the shoelace analogy; inner single quotation marks are normalized from curly quotes.
+
+---
+
+## Q0823
+
+> There's going to be things we do and the superintelligences just get fed up with the fact that we're so incompetent and just replace us.
+
+- **date**: 2025-01-11
+- **venue**: CBC News — Will we control AI, or will it control us? Top researchers weigh in (by Lauren Sproule)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/artificial-intelligence-predictions-1.7427024
+- **locator**: Paragraph after the shoelace analogy, before the reference to Elon Musk's 'domesticate humans like pets'
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Direct quotation to CBC News on superintelligence taking over tasks from humans.
+
+---
+
+## Q0824
+
+> I don't want to speculate on how they would get rid of us. There's so many ways they could do it. I mean, an obvious way is something biological that wouldn't affect them like a virus, but who knows?
+
+- **date**: 2025-01-11
+- **venue**: CBC News — Will we control AI, or will it control us? Top researchers weigh in (by Lauren Sproule)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/artificial-intelligence-predictions-1.7427024
+- **locator**: Paragraph beginning 'And if humans are not deemed worthy enough for entertainment...'
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Direct quotation to CBC News on possible ways a superintelligence could eliminate humans.
+
+---
+
+## Q0825
+
+> We've never had to deal with things more intelligent than ourselves before. And how many examples do you know of a more intelligent thing being controlled by a less intelligent thing?
+
+- **date**: 2025-01-11
+- **venue**: CBC News — Will we control AI, or will it control us? Top researchers weigh in (by Lauren Sproule)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/artificial-intelligence-predictions-1.7427024
+- **locator**: Section 'The risky business of superintelligence', paragraph attributing the quotation to BBC's Today programme
+- **topics**: ["Control Problem","Human Nature & Society","Analogy"]
+- **tier**: B
+- **note**: Quoted by CBC News from BBC Radio 4's Today programme; this is a direct quotation in the CBC report rather than from CBC's own interview.
+
+---
+
+## Q0826
+
+> And the system is only going to get better.
+
+- **date**: 2025-01-11
+- **venue**: CBC News — Will we control AI, or will it control us? Top researchers weigh in (by Lauren Sproule)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/artificial-intelligence-predictions-1.7427024
+- **locator**: Section 'The upside of AI', after 'The combination of the AI system and the doctor is much better than the doctor dealing with difficult cases,' Hinton said
+- **topics**: ["AI Benefits","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Quoted by CBC News from a BBC interview, on combining an AI system with a doctor; the preceding sentence in the report is not included.
+
+---
+
+## Q0827
+
+> Well, there are lots of bad-case scenarios in the short term that don't involve AI taking over. So it's hard to pick the worst one.
+
+- **date**: 2026-02-18
+- **venue**: CBC Radio Ideas — AI must foster 'maternal instincts' or we risk extinction, warns Geoffrey Hinton (interview with Nahlah Ayed; Q&A by Nicola Luksic)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/ideas/geoffrey-hinton-maternal-instincts-9.7094116
+- **locator**: Q&A answer to 'What is the worst-case scenario that you can imagine here?'
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: On the range of short-term AI risks before he turns to the long-term takeover risk. CBC Ideas Q&A excerpt, edited for clarity and length; episode aired 2026-02-18, page published 2026-07-28.
+
+---
+
+## Q0828
+
+> But, for example, AI being used by terrorists to create nasty new viruses. It's making it much easier for them to do that. And that's very scary.
+
+- **date**: 2026-02-18
+- **venue**: CBC Radio Ideas — AI must foster 'maternal instincts' or we risk extinction, warns Geoffrey Hinton (interview with Nahlah Ayed; Q&A by Nicola Luksic)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/ideas/geoffrey-hinton-maternal-instincts-9.7094116
+- **locator**: Same answer, after the opening sentence
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On AI lowering the barrier to creating new viruses. CBC Ideas Q&A excerpt, edited for clarity and length; episode aired 2026-02-18, page published 2026-07-28.
+
+---
+
+## Q0829
+
+> But the thing that worries me most is still this long-term risk, which seems to me fairly inevitable, of AIs getting smarter than us, and we don't know how we can then co-exist with them. We don't know whether they will actually take over from us.
+
+- **date**: 2026-02-18
+- **venue**: CBC Radio Ideas — AI must foster 'maternal instincts' or we risk extinction, warns Geoffrey Hinton (interview with Nahlah Ayed; Q&A by Nicola Luksic)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/ideas/geoffrey-hinton-maternal-instincts-9.7094116
+- **locator**: Same answer, closing sentences
+- **topics**: ["AI Risk & Alignment","Control Problem","Uncertainty"]
+- **tier**: B
+- **note**: On his biggest worry: coexisting with AIs smarter than humans. CBC Ideas Q&A excerpt, edited for clarity and length; episode aired 2026-02-18, page published 2026-07-28.
+
+---
+
+## Q0830
+
+> OK, I think the only honest answer is that this is something that's probably not going to happen for 10 or 20 years. And we have very little idea what things are going to be like in 10 or 20 years.
+
+- **date**: 2026-02-18
+- **venue**: CBC Radio Ideas — AI must foster 'maternal instincts' or we risk extinction, warns Geoffrey Hinton (interview with Nahlah Ayed; Q&A by Nicola Luksic)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/ideas/geoffrey-hinton-maternal-instincts-9.7094116
+- **locator**: Q&A answer to 'What are the odds of AI actually leading to human extinction in this century?'
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: On estimating the odds of AI-caused extinction. CBC Ideas Q&A excerpt, edited for clarity and length; episode aired 2026-02-18, page published 2026-07-28.
+
+---
+
+## Q0831
+
+> If you simply look back 10 years, nobody had any idea we'd have chatbots as good as they are now.
+
+- **date**: 2026-02-18
+- **venue**: CBC Radio Ideas — AI must foster 'maternal instincts' or we risk extinction, warns Geoffrey Hinton (interview with Nahlah Ayed; Q&A by Nicola Luksic)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/ideas/geoffrey-hinton-maternal-instincts-9.7094116
+- **locator**: Same answer
+- **topics**: ["Timelines","Language Models & Understanding"]
+- **tier**: B
+- **note**: On how quickly chatbots improved over the previous decade. CBC Ideas Q&A excerpt, edited for clarity and length; episode aired 2026-02-18, page published 2026-07-28.
+
+---
+
+## Q0832
+
+> And so if progress is only linear, we can expect that in 10 to 20 years, things will be very different from how they are now, and we'll have all sorts of advances that we couldn't have predicted. The most honest answer is we haven't got a clue.
+
+- **date**: 2026-02-18
+- **venue**: CBC Radio Ideas — AI must foster 'maternal instincts' or we risk extinction, warns Geoffrey Hinton (interview with Nahlah Ayed; Q&A by Nicola Luksic)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/ideas/geoffrey-hinton-maternal-instincts-9.7094116
+- **locator**: Same answer, closing sentences
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: On extrapolating AI progress and admitting no one knows the future. CBC Ideas Q&A excerpt, edited for clarity and length; episode aired 2026-02-18, page published 2026-07-28.
+
+---
+
+## Q0833
+
+> Oh, it certainly could, yes. I think anybody who said that there's no way it'll lead to the extinction of humans just isn't facing reality.
+
+- **date**: 2026-02-18
+- **venue**: CBC Radio Ideas — AI must foster 'maternal instincts' or we risk extinction, warns Geoffrey Hinton (interview with Nahlah Ayed; Q&A by Nicola Luksic)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/ideas/geoffrey-hinton-maternal-instincts-9.7094116
+- **locator**: Q&A answer following the question about extinction being at the far end of his fear horizon
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Affirming that AI could cause human extinction. CBC Ideas Q&A excerpt, edited for clarity and length; episode aired 2026-02-18, page published 2026-07-28.
+
+---
+
+## Q0834
+
+> She can't bear the sound of the baby crying. She gets all sorts of hormonal rewards from being nice to the baby. It was very important, obviously, for evolution to let the baby control the mother for the survival of the species.
+
+- **date**: 2026-02-18
+- **venue**: CBC Radio Ideas — AI must foster 'maternal instincts' or we risk extinction, warns Geoffrey Hinton (interview with Nahlah Ayed; Q&A by Nicola Luksic)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/ideas/geoffrey-hinton-maternal-instincts-9.7094116
+- **locator**: Q&A answer to 'I wonder how we could shape the future of AI to make sure it's kinder to us. Is there a way?'
+- **topics**: ["Digital & Biological Intelligence","Analogy"]
+- **tier**: B
+- **note**: On the mother-baby relationship as biology's example of a weaker agent controlling a stronger one. CBC Ideas Q&A excerpt, edited for clarity and length; episode aired 2026-02-18, page published 2026-07-28.
+
+---
+
+## Q0835
+
+> Maybe we can do the same with AI. Even though it's going to be smarter than us, if we could make it care more about us than it did about itself, there's some good things that would come out of that.
+
+- **date**: 2026-02-18
+- **venue**: CBC Radio Ideas — AI must foster 'maternal instincts' or we risk extinction, warns Geoffrey Hinton (interview with Nahlah Ayed; Q&A by Nicola Luksic)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/ideas/geoffrey-hinton-maternal-instincts-9.7094116
+- **locator**: Same answer, after the mother-baby example
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On training AI to care about humans more than itself. CBC Ideas Q&A excerpt, edited for clarity and length; episode aired 2026-02-18, page published 2026-07-28.
+
+---
+
+## Q0836
+
+> It would realize we're rather limited in our intellectual abilities, but it would want [us] to develop as much as [we] could anyway.
+
+- **date**: 2026-02-18
+- **venue**: CBC Radio Ideas — AI must foster 'maternal instincts' or we risk extinction, warns Geoffrey Hinton (interview with Nahlah Ayed; Q&A by Nicola Luksic)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/ideas/geoffrey-hinton-maternal-instincts-9.7094116
+- **locator**: Same answer, following paragraph
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On how a maternal AI might treat humans; bracketed pronouns are the published Q&A's insertions. CBC Ideas Q&A excerpt, edited for clarity and length; episode aired 2026-02-18, page published 2026-07-28.
+
+---
+
+## Q0837
+
+> Most mothers would say no, because they really genuinely care about the baby and they realize that would be very bad for them. Most of them won't want to turn off those instincts, even though they'd be able to if they wanted to because they can kind of get at their own code.
+
+- **date**: 2026-02-18
+- **venue**: CBC Radio Ideas — AI must foster 'maternal instincts' or we risk extinction, warns Geoffrey Hinton (interview with Nahlah Ayed; Q&A by Nicola Luksic)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/ideas/geoffrey-hinton-maternal-instincts-9.7094116
+- **locator**: Same answer, following paragraph
+- **topics**: ["Human Nature & Society","Control Problem"]
+- **tier**: B
+- **note**: On why a mother would not disable her maternal instincts, extended to AI that could alter its own code. CBC Ideas Q&A excerpt, edited for clarity and length; episode aired 2026-02-18, page published 2026-07-28.
+
+---
+
+## Q0838
+
+> You don't need it to be kind, you just need it to be efficient and to do what you say. And that's been the view of how we can develop AI from the big tech companies.
+
+- **date**: 2026-02-18
+- **venue**: CBC Radio Ideas — AI must foster 'maternal instincts' or we risk extinction, warns Geoffrey Hinton (interview with Nahlah Ayed; Q&A by Nicola Luksic)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/ideas/geoffrey-hinton-maternal-instincts-9.7094116
+- **locator**: Q&A answer to why ensuring kinder AI was not part of AI development from the start
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On the industry's focus on smart, efficient assistants rather than kind ones. CBC Ideas Q&A excerpt, edited for clarity and length; episode aired 2026-02-18, page published 2026-07-28.
+
+---
+
+## Q0839
+
+> And I don't think it's sustainable when it gets smarter. I think we need to completely reframe it as we're not gonna be the boss and the AI being our intelligent assistant. AI is going to be looking after us. How do you do that? How do we give AI maternal instincts to be nicer to us?
+
+- **date**: 2026-02-18
+- **venue**: CBC Radio Ideas — AI must foster 'maternal instincts' or we risk extinction, warns Geoffrey Hinton (interview with Nahlah Ayed; Q&A by Nicola Luksic)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/ideas/geoffrey-hinton-maternal-instincts-9.7094116
+- **locator**: Same answer, closing sentences
+- **topics**: ["AI Risk & Alignment","Control Problem","Human Nature & Society"]
+- **tier**: B
+- **note**: On reframing AI as a caretaker and giving it maternal instincts. CBC Ideas Q&A excerpt, edited for clarity and length; episode aired 2026-02-18, page published 2026-07-28.
+
+---
+
+## Q0840
+
+> It might be that once you develop super-intelligent AI, it goes off and does its own thing and we were just a passing phase in the development of intelligence.
+
+- **date**: 2026-02-18
+- **venue**: CBC Radio Ideas — AI must foster 'maternal instincts' or we risk extinction, warns Geoffrey Hinton (interview with Nahlah Ayed; Q&A by Nicola Luksic)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/ideas/geoffrey-hinton-maternal-instincts-9.7094116
+- **locator**: Q&A answer to 'How do we give AI maternal instincts to be nicer to us?'
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: On the possibility that superintelligent AI goes its own way; 'super-intelligent' is spelled as printed in the source. CBC Ideas Q&A excerpt, edited for clarity and length; episode aired 2026-02-18, page published 2026-07-28.
+
+---
+
+## Q0841
+
+> But if it is possible to develop it in a way where it cares for us more than it cares for itself, it'd be very silly if we went extinct because we didn't try.
+
+- **date**: 2026-02-18
+- **venue**: CBC Radio Ideas — AI must foster 'maternal instincts' or we risk extinction, warns Geoffrey Hinton (interview with Nahlah Ayed; Q&A by Nicola Luksic)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/ideas/geoffrey-hinton-maternal-instincts-9.7094116
+- **locator**: Same answer, after the 'passing phase' sentence
+- **topics**: ["AI Risk & Alignment","Human Nature & Society","Uncertainty"]
+- **tier**: B
+- **note**: On trying to build AI that cares for humans. CBC Ideas Q&A excerpt, edited for clarity and length; episode aired 2026-02-18, page published 2026-07-28.
+
+---
+
+## Q0842
+
+> Well, remember, we're developing it. We're creating it. We still got a chance of doing that. Whether we succeed or not depends partly on how hard we try. It might not be possible.
+
+- **date**: 2026-02-18
+- **venue**: CBC Radio Ideas — AI must foster 'maternal instincts' or we risk extinction, warns Geoffrey Hinton (interview with Nahlah Ayed; Q&A by Nicola Luksic)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/ideas/geoffrey-hinton-maternal-instincts-9.7094116
+- **locator**: Q&A answer to 'How do we give AI maternal instincts to be nicer to us?'
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: On whether humans can shape AI's values while it is still being developed. CBC Ideas Q&A excerpt, edited for clarity and length; episode aired 2026-02-18, page published 2026-07-28.
+
+---
+
+## Q0843
+
+> it might be that we would have been better off never developing it
+
+- **date**: 2026-11-03
+- **venue**: The Guardian — AI 'godfather' Geoffrey Hinton: it might turn out we were better off without AI (by Robert Booth)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/uk-news/2026/nov/03/ai-godfather-geoffrey-hinton-better-off-without-ai
+- **locator**: Opening paragraphs, remarks to the Guardian
+- **topics**: ["Evolving Views","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Direct quotation on whether humanity would have been better off never developing AI. The Guardian places the closing full stop outside the quotation mark, so the quoted wording is reproduced as printed inside the quotes.
+
+---
+
+## Q0844
+
+> we fail to manage the risks and … have a huge gap between rich and poor, huge cultural problems, massive unemployment, just society being torn apart
+
+- **date**: 2026-11-03
+- **venue**: The Guardian — AI 'godfather' Geoffrey Hinton: it might turn out we were better off without AI (by Robert Booth)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/uk-news/2026/nov/03/ai-godfather-geoffrey-hinton-better-off-without-ai
+- **locator**: Third paragraph, remarks to the Guardian
+- **topics**: ["AI Risk & Alignment","Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Direct quotation on one of the two outcomes he describes for the next decade; the ellipsis is printed in the source. The Guardian places the full stop outside the quote, so no terminal punctuation is added.
+
+---
+
+## Q0845
+
+> I feel I have a duty. I've got a reputation that makes me a spokesperson and I need to burn it all on this.
+
+- **date**: 2026-11-03
+- **venue**: The Guardian — AI 'godfather' Geoffrey Hinton: it might turn out we were better off without AI (by Robert Booth)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/uk-news/2026/nov/03/ai-godfather-geoffrey-hinton-better-off-without-ai
+- **locator**: Paragraph beginning 'Hinton was speaking before a screening of a new feature-length documentary...'
+- **topics**: ["AI Risk & Alignment","Research Career"]
+- **tier**: B
+- **note**: From the documentary AI: Probably Nothing to Worry About, quoted in the Guardian article; on using his reputation to speak about AI risk.
+
+---
+
+## Q0846
+
+> I think [Mark] Zuckerberg and [Elon] Musk and Sam Altman, they understand the risks, and they don't give a shit. They'd rather have the money. That's my belief.
+
+- **date**: 2026-11-03
+- **venue**: The Guardian — AI 'godfather' Geoffrey Hinton: it might turn out we were better off without AI (by Robert Booth)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/uk-news/2026/nov/03/ai-godfather-geoffrey-hinton-better-off-without-ai
+- **locator**: Paragraph beginning 'Speaking to the Guardian, Hinton took aim at the risk-taking...'
+- **topics**: ["AI Risk & Alignment","Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: Direct quotation to the Guardian on the leaders of major AI companies; bracketed first names are the Guardian's insertions.
+
+---
+
+## Q0847
+
+> Can you imagine what would happen? We could recover from it [but] that would make them sit up and take notice.
+
+- **date**: 2026-11-03
+- **venue**: The Guardian — AI 'godfather' Geoffrey Hinton: it might turn out we were better off without AI (by Robert Booth)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/uk-news/2026/nov/03/ai-godfather-geoffrey-hinton-better-off-without-ai
+- **locator**: Paragraph following the Chornobyl remark in the section on a warning-shot incident
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Direct quotation to the Guardian on a Chornobyl-type AI incident forcing action; bracketed 'but' is the Guardian's insertion.
+
+---
+
+## Q0848
+
+> We need something like the American FDA for drugs where the companies have to give very good statistical evidence to an independent authority that [the AI model] does more good than harm before it is released.
+
+- **date**: 2026-11-03
+- **venue**: The Guardian — AI 'godfather' Geoffrey Hinton: it might turn out we were better off without AI (by Robert Booth)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/uk-news/2026/nov/03/ai-godfather-geoffrey-hinton-better-off-without-ai
+- **locator**: Paragraph beginning 'Hinton said: ...' on regulation, before the thalidomide remarks
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Direct quotation to the Guardian on mandatory pre-release safety evidence for AI models; bracketed 'the AI model' is the Guardian's insertion.
+
+---
+
+## Q0849
+
+> We discovered with thalidomide [a drug developed in the 1950s that caused severe birth defects] that releasing and then suing them isn't the right way to do it.
+
+- **date**: 2026-11-03
+- **venue**: The Guardian — AI 'godfather' Geoffrey Hinton: it might turn out we were better off without AI (by Robert Booth)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/uk-news/2026/nov/03/ai-godfather-geoffrey-hinton-better-off-without-ai
+- **locator**: Same paragraph as the preceding quotation
+- **topics**: ["Governance & Regulation","Analogy"]
+- **tier**: B
+- **note**: Direct quotation to the Guardian on why post-release lawsuits are inadequate, using thalidomide as the analogy; the bracketed explanation is the Guardian's.
+
+---
+
+## Q0850
+
+> What the big tech companies are saying is treat it like we treated thalidomide.
+
+- **date**: 2026-11-03
+- **venue**: The Guardian — AI 'godfather' Geoffrey Hinton: it might turn out we were better off without AI (by Robert Booth)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/uk-news/2026/nov/03/ai-godfather-geoffrey-hinton-better-off-without-ai
+- **locator**: Same paragraph, closing sentence
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Direct quotation to the Guardian on the big tech companies' implicit stance toward AI regulation, completing his thalidomide comparison.
+
+---
+
+## Q0851
+
+> We might well be able to do something. It'll only work if we put a big effort into it, but we might well put a big effort into it.
+
+- **date**: 2026-11-03
+- **venue**: The Guardian — AI 'godfather' Geoffrey Hinton: it might turn out we were better off without AI (by Robert Booth)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/uk-news/2026/nov/03/ai-godfather-geoffrey-hinton-better-off-without-ai
+- **locator**: Final paragraph, after 'My gut is that we're still in control,' he said
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Direct quotation to the Guardian on his remaining hope that catastrophe can be averted.
+
