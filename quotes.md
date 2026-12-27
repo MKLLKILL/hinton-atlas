@@ -31908,3 +31908,678 @@
 - **tier**: B
 - **note**: Scientific American interview published 16 June 2026 in its 'The Young American Scientists' package; the magazine notes the interview was edited for length and clarity. On expecting more AI capability and risk of this kind soon.
 
+---
+
+## Q2128
+
+> There was what I think of as the logic-inspired approach. The essence of intelligence was manipulating symbolic expressions using symbolic rules.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 2 of transcript
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Opening historical overview of the two AI paradigms. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2129
+
+> That led to the first neural network winter. That's when I decided to come to Edinburgh to do research on neural networks, around the time everyone was being told to do symbolic AI.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 9 of transcript
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: On Minsky and Papert's critique, the first neural-network winter, and his choice to study neural networks in Edinburgh. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2130
+
+> Those two tricks are the state of the art, which is a little embarrassing. Hundreds of journal papers have been written about how to do this, and these two tricks are as good as anything.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 21 of transcript
+- **topics**: ["Learning Algorithms","Education & Research Method"]
+- **tier**: B
+- **note**: On momentum and per-connection learning rates for backpropagation. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2131
+
+> In the 1990s the symbolic AI researchers felt vindicated. They thought nets might learn toy problems, but never big problems with many layers and billions of weights unless you injected a lot of knowledge.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 23 of transcript
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On the second neural-network winter and the symbolic-AI camp's view of multilayer nets. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2132
+
+> Another is that big neural networks with random weights can learn from data alone and do things like machine translation, without being given the knowledge. That seemed just as crazy, probably crazier.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 24 of transcript
+- **topics**: ["AI History","Analogy","Learning Algorithms"]
+- **tier**: B
+- **note**: Comparing the idea of learning from data alone to the once-ridiculed theory of continental drift, after noting he attended the same high school as John Cleese. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2133
+
+> In 2009, when this was already beginning to work well, Yoshua Bengio sent a paper to ICML, the International Conference on Machine Learning. It was rejected. One reviewer added that he shouldn't even have sent it, because neural networks had no place at ICML.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 27 of transcript
+- **topics**: ["AI History","Education & Research Method"]
+- **tier**: B
+- **note**: On conference rejections of deep learning papers; follows his account of a 2007 NIPS rejection with Ruslan Salakhutdinov. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2134
+
+> If we used one simple nonlinearity for thirty years when another was better, what are we getting wrong now? Can we get it wrong for less than thirty years?
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 34 of transcript
+- **topics**: ["Learning Algorithms","Evolving Views"]
+- **tier**: B
+- **note**: After discussing rectified linear units replacing sigmoid units after thirty years. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2135
+
+> The speech people said, "You can do the front end, but you'll never replace the hidden Markov models and language models." Yeah, right.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 36 of transcript
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On reaction to neural-network acoustic modeling beating the state of the art on TIMIT. Curly quotes normalized to ASCII. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2136
+
+> We'd developed the technology in Canada and tried to give it to a Canadian company. They said they weren't interested in speech recognition. That's the trouble with being an academic in Canada and being evaluated for industrial impact.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 37 of transcript
+- **topics**: ["AI History","Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: On Canadian students and the transition of speech-recognition work to Google. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2137
+
+> They were skeptical of an odd technique, and when it worked, they changed their minds. The nets are now down to about three percent error and beat people on that dataset, not in general.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 42 of transcript
+- **topics**: ["AI History","Uncertainty"]
+- **tier**: B
+- **note**: On computer-vision researchers adopting neural nets after AlexNet's ImageNet result; includes his caveat that human comparison is only for that dataset. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2138
+
+> I called it a thought vector, because it's the obvious way to translate. You listen to what someone says, work out what it means, then say that in the other language. It worked.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 44 of transcript
+- **topics**: ["Language Models & Understanding","Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On the sequence-to-sequence machine translation approach developed by Ilya Sutskever's team. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2139
+
+> Suppose I say, "She skronked him with the frying pan." You've never heard "skronked," but the syntax tells you it's a verb.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 47 of transcript
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: On masked-word pretraining and inferring a novel word's meaning from context. Curly quotes normalized to ASCII. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2140
+
+> It's amazing that it can produce text that stays roughly on topic and makes so much sense just by looking at strings of word fragments. It isn't grounded at all. It's hard to know how much it really understands.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 61 of transcript
+- **topics**: ["Language Models & Understanding","Uncertainty"]
+- **tier**: B
+- **note**: After reading out GPT-2 sample text about unicorns. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2141
+
+> I don't really know. But I think most human reasoning is nothing like the formal logical reasoning that older AI was trying to model. Most reasoning is intuitive and nearly instant, with no intermediate steps.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 63 of transcript
+- **topics**: ["Human Nature & Society","Uncertainty","AI History"]
+- **tier**: B
+- **note**: Following the question of whether language models only make associations; he then elicits the "What do cows drink?" example. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2142
+
+> You might think that's the end of symbolic AI. I think it means they were using the wrong substrate. They tried to get work done by manipulating symbol strings.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 66 of transcript
+- **topics**: ["AI History","Learning Algorithms","Evolving Views"]
+- **tier**: B
+- **note**: After describing neural machine translation as turning input symbols into vectors and back into symbols. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2143
+
+> They've wiped out other methods in computer vision, but they're doing the wrong thing. They work very well for recognizing objects, but they don't do it like we do.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 68 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On convolutional neural networks; he follows with the panda/ostrich adversarial example. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2144
+
+> Most people think coordinate frames are something you introduce for Cartesian geometry, not something the mind uses. I think Descartes's contribution to understanding the mind was Cartesian coordinates.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 70 of transcript
+- **topics**: ["Human Nature & Society","Learning Algorithms"]
+- **tier**: B
+- **note**: Introducing the wire-frame cube thought experiment on mental coordinate frames for shapes. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2145
+
+> A capsule is a group of neurons that learns to represent a fragment of a shape. It has a logistic unit that says whether the fragment is present.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 75 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Explaining his capsule theory and its three elements. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2146
+
+> I haven't explained it well, but at least you get the idea that I'm still doing new stuff. That is, I'm still getting graduate students to do new stuff. Oops.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 81 of transcript
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: Transition to the capsule autoencoder demo at the end of the lecture. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2147
+
+> I naively used to think we should forget symbolic AI. But those people thought a lot about the nature of the task and the evidence about how we do it. They were using the wrong substrate. We should redirect those fifty years of knowledge toward figuring out how to get this kind of substrate to do that kind of processing.
+
+- **date**: 2019-07-18
+- **venue**: Royal Society of Edinburgh — RSE President's Lecture: 'The Deep Learning Revolution' (Edinburgh, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-rse-presidents-lecture-deep-learning-revolution-2019
+- **locator**: Paragraph 85 of transcript
+- **topics**: ["AI History","Evolving Views","Learning Algorithms"]
+- **tier**: B
+- **note**: Closing passage of the lecture. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2148
+
+> And we should have realized at that point that if you just made them bigger, they work better. But the just making them bigger went along with very complicated programming and very complicated hardware. And so it we didn't really get the lesson. And it's stupid not to, but we didn't.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:06:10–00:06:25
+- **topics**: ["AI History","Learning Algorithms","Evolving Views"]
+- **tier**: B
+- **note**: Hinton recalls the late-1980s speech work that should have taught him bigger neural nets work better, and why the lesson was missed. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2149
+
+> So I'm really interested in people who've done something original, had an idea of their own. Um so one of the questions I sometimes asked people was what's the best idea you've had?
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:07:18–00:07:28
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: Hinton on what he looks for in a prospective student: someone who has had an original idea of their own. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2150
+
+> And you get people who've got straight A's in their courses and explain they haven't had an idea yet because they haven't gone to graduate school yet. They're very keen to have an idea and you don't pick them.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:07:25–00:07:37
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: Hinton on students with perfect grades who have not yet had an idea. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2151
+
+> Um, a couple of years earlier, Vlabi had used Nvidia GPUs for trying to recognize roads in aerial images. Um, and it's quite difficult in city roads because you get trees, you get cars, you get shadows. Um, and he did a very good job of that.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:08:35–00:08:55
+- **topics**: ["AI History","Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: Hinton recalls Vlad Mnih's earlier work using Nvidia GPUs to recognize roads in aerial images, which helped show that GPUs were good for neural nets. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2152
+
+> Um, and then one day I got Alex Kresevki um, recognizing tiny images that were about the size of emnest because I like emnest. And so if you're going to do real vision, you make it the size of emnest and then you do real vision.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:09:50–00:10:05
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Hinton recalls Alex Krizhevsky first testing neural nets on tiny images the size of MNIST. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2153
+
+> And then Ilia said, "Why don't we apply this to imageet? It's bound to work for imageet. We've got to apply it to imageet before Yan does."
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:10:38–00:10:51
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Hinton recalls Ilya Sutskever insisting they apply the method to ImageNet before Yann LeCun. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2154
+
+> And then I made the best management decision I've ever made, which was Alex had to do what's called a depth oral, which is you review the literature and write a review of the literature that shows you're able to understand the literature so you're ready to do research. And Alex didn't want to do that.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:11:19–00:11:40
+- **topics**: ["AI History","Education & Research Method","Research Career"]
+- **tier**: B
+- **note**: Hinton calls the depth-oral arrangement for Alex Krizhevsky the best management decision he ever made. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2155
+
+> Um, it was two GPU boards in Alex's bedroom, which was in his parents' house. So the good news was we paid for the GPU boards but his parents paid for the electricity. I was of course doing that to save UF money naturally.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:11:55–00:12:14
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Hinton on the two GPU boards in Alex Krizhevsky's bedroom whose electricity bill his parents paid. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2156
+
+> Um and we decided we get more money if we pretended to be a company because we noticed that there's money for paying wages and there's money for doing acquisitions and one's 10 times bigger than the other.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:19:12–00:19:25
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: Hinton explains why the group pretended to be a company before the auction: acquisitions budgets were larger than wage budgets. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2157
+
+> So we decided we're going to be an acquisition. Um and in the end we had an auction. Um, but I'd sort of decided ahead of time that Google had to win because it was such fun working there in the summer and working in the brain team was just always great.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:19:24–00:19:40
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: Hinton on the auction and his prior decision that Google had to win. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2158
+
+> And I thought, you know, I'm at a university. If you want to get two million more for compute, that's several years of writing grants.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:22:00–00:22:10
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: Hinton contrasts Google's rapid compute purchases with the years of grant-writing a university would need. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2159
+
+> So I worked on something called Capsules. and capsules is a great illustration of what happens if you've got enormous determination because I've got enormous determination and if you pick the right thing um you achieve very good results if you pick the wrong thing with enormous determination you spend many years working on it and it gets nowhere.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:22:34–00:22:55
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: Hinton on capsules as a lesson in what enormous determination can and cannot achieve. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2160
+
+> So distillation was something um we did I think in 2014. Um it was rejected by NIPS. Um and I remember it being re rejected. One of the referees said when you distill into the kind of student model it doesn't do any better than the teacher.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:23:09–00:23:28
+- **topics**: ["Distillation","AI History","Research Career"]
+- **tier**: B
+- **note**: Hinton recalls distillation being rejected by NIPS and a referee claiming the student does no better than the teacher. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2161
+
+> So yeah that's a pretty useful technique and it turns out distillation is quite useful.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:23:30–00:23:36
+- **topics**: ["Distillation","Research Career"]
+- **tier**: B
+- **note**: Hinton's verdict on the rejected distillation paper: the technique turned out to be very useful. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2162
+
+> I don't know who wrote the report in Canada that said that work on deep neural networks would never have any industrial impact. I wish I did.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:23:51–00:23:59
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: Hinton on the Canadian report that said deep neural networks would never have industrial impact. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2163
+
+> And so I got in touch with Research in Motion and said, "We've got a better way of doing speech recognition and we'd like to give it to you. Um, can you come and work as an intern and show you how to do it?" And Research in Motion said they weren't interested in speech recognition.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:24:48–00:25:06
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Hinton recounts offering speech-recognition technology to BlackBerry maker Research in Motion and being turned down. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2164
+
+> So when that first came out I didn't pay nearly enough attention to it because I've always been interested in how the brain could do it and it's keeping copies of all the neural activity vectors and the brain clearly isn't doing that.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:28:34–00:28:48
+- **topics**: ["Language Models & Understanding","Evolving Views","AI History"]
+- **tier**: B
+- **note**: Hinton admits he did not pay enough attention to the transformer at first because the brain does not keep copies of neural activity vectors. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2165
+
+> So I thought well you can't do this in a brain so I'm not interested.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:28:46–00:28:51
+- **topics**: ["Evolving Views","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton's initial reason for dismissing attention-style models: the brain cannot do that. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2166
+
+> But I but I think that early the first paper the transformer paper showed that you could get uh you know the same quality results with like 10 to 100 times less compute or you could get much higher quality results with the same amount of compute. And that was clearly a a big deal.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:29:04–00:29:23
+- **topics**: ["Language Models & Understanding","AI History","Evolving Views"]
+- **tier**: B
+- **note**: Hinton on why the first transformer paper was clearly a big deal for compute efficiency. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2167
+
+> Okay, I can summarize it by a possible title for a book. If anybody builds it, either we all live happily ever after or we all die.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:50:15–00:50:26
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton's proposed title for a book about AI: if anybody builds it, either we all live happily ever after or we all die. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2168
+
+> Nobody I think 20 years in the future, nobody's got a clue what the impact of this is going to be. the impact on society in particular because it's clear that a lot of jobs are going to disappear.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:50:27–00:50:40
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton on the uncertainty of AI's impact in 20 years, starting with jobs disappearing. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2169
+
+> This isn't AI's problem. This is our political systems problem. If you get a massive increase in productivity, how does that wealth get shared around?
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:50:43–00:50:54
+- **topics**: ["Jobs & Distribution","Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton argues that sharing the productivity gains from AI is a political problem, not an AI problem. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2170
+
+> So one, let me take off on that that one thing these big models have is they're compressing a huge amount of knowledge into not many connections, only a trillion. And we know that to compress lots of knowledge, you have to find what's common to apparently different bits of knowledge.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:52:00–00:52:16
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton on how compressing huge amounts of knowledge into relatively few connections forces models to find commonalities. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2171
+
+> They know much more than any one person. They're probably finding commonalities between things in Greek literature and things in quantum mechanics. And no one's an expert on both of those.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:52:23–00:52:33
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence","Analogy"]
+- **tier**: B
+- **note**: Hinton suggests large models may find commonalities across fields no single person is expert in. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
+---
+
+## Q2172
+
+> So, I think they're actually going to be very creative. A lot of people say, you know, they're not really creative. They just regurgitate. That's nonsense. I think they're going to be very good at seeing remote analogies because they're doing this massive compression.
+
+- **date**: 2025-12-17
+- **venue**: Radical Ventures — The Collaboration that Built Modern AI: Geoff Hinton & Jeff Dean in Conversation with Jordan Jacobs
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=ue9MWfvMylE
+- **locator**: YouTube auto-captions 00:52:39–00:52:51
+- **topics**: ["Language Models & Understanding","Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton rejects the idea that models merely regurgitate and expects them to be skilled at remote analogies. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
+
