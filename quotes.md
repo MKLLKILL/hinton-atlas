@@ -39408,3 +39408,1218 @@
 - **tier**: B
 - **note**: Lowercase fragment kept verbatim; it follows 'That is,' in the article and continues his thought on how the field judged neural networks. WIRED report by Tom Simonite on the 2018 ACM Turing Award, 2019-03-27.
 
+---
+
+## Q2628
+
+> A learning procedure, called back-propagation, for layered networks of deterministic, neuron-like units has been described previously.
+
+- **date**: 1987-03
+- **venue**: Learning Sets of Filters Using Back-Propagation — Plaut & Hinton (Computer Speech and Language 2(1), 35–61, 1987)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/plautfilters.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract recalling back-propagation as an already published learning procedure. Quoted from the author-hosted PDF text layer; OCR noise is present in the affiliation line but the quoted abstract sentences are clean.
+
+---
+
+## Q2629
+
+> The ability of the procedure automatically to discover useful internal representations makes it a powerful tool for attacking difficult problems like speech recognition.
+
+- **date**: 1987-03
+- **venue**: Learning Sets of Filters Using Back-Propagation — Plaut & Hinton (Computer Speech and Language 2(1), 35–61, 1987)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/plautfilters.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Language Models & Understanding"]
+- **tier**: A
+- **note**: Second sentence of the abstract stating why automatic representation learning suits speech recognition. Quoted from the author-hosted PDF text layer; OCR noise is present in the affiliation line but the quoted abstract sentences are clean.
+
+---
+
+## Q2630
+
+> The main drawback of the learning procedure is the way it scales as the size of the task and the network increases.
+
+- **date**: 1987-03
+- **venue**: Learning Sets of Filters Using Back-Propagation — Plaut & Hinton (Computer Speech and Language 2(1), 35–61, 1987)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/plautfilters.pdf
+- **locator**: Abstract, sentence 7
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Abstract sentence naming scaling as the central weakness of back-propagation. Quoted from the author-hosted PDF text layer; OCR noise is present in the affiliation line but the quoted abstract sentences are clean.
+
+---
+
+## Q2631
+
+> DCPS is a connectionist production system interpreter that uses distributed representations.
+
+- **date**: 1988-07
+- **venue**: A Distributed Connectionist Production System — Touretzky & Hinton (Cognitive Science 12(3), 423–466, 1988)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/distributedProductionSystem.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract defining the DCPS connectionist production-system interpreter. Quoted from the author-hosted PDF text layer, which contains OCR typos in other abstract sentences (e.g. 'far', 'ore copable'); only clean sentences are quoted.
+
+---
+
+## Q2632
+
+> As a connectionist model it consists of many simple, richly interconnected neuron-like computing units that cooperate to solve problems in parallel.
+
+- **date**: 1988-07
+- **venue**: A Distributed Connectionist Production System — Touretzky & Hinton (Cognitive Science 12(3), 423–466, 1988)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/distributedProductionSystem.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Digital & Biological Intelligence","AI History"]
+- **tier**: A
+- **note**: Abstract sentence describing the massively parallel neuron-like architecture of DCPS. Quoted from the author-hosted PDF text layer, which contains OCR typos in other abstract sentences (e.g. 'far', 'ore copable'); only clean sentences are quoted.
+
+---
+
+## Q2633
+
+> A second motivation was to show how "coarse coding" or "distributed representations" can be used to construct a working memory that requires far fewer units than the number of different facts that can potentially be stored.
+
+- **date**: 1988-07
+- **venue**: A Distributed Connectionist Production System — Touretzky & Hinton (Cognitive Science 12(3), 423–466, 1988)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/distributedProductionSystem.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Memory","Learning Algorithms"]
+- **tier**: A
+- **note**: Abstract sentence on using coarse coding for a compact distributed working memory. Quoted from the author-hosted PDF text layer, which contains OCR typos in other abstract sentences (e.g. 'far', 'ore copable'); only clean sentences are quoted.
+
+---
+
+## Q2634
+
+> It is damage-resistant, it performs matching and variable binding by massively parallel constraint satisfaction, and the capacity of its working memory is dependent on the similarity of the items being stored.
+
+- **date**: 1988-07
+- **venue**: A Distributed Connectionist Production System — Touretzky & Hinton (Cognitive Science 12(3), 423–466, 1988)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/distributedProductionSystem.pdf
+- **locator**: Abstract, final sentence
+- **topics**: ["Memory","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Closing sentence of the abstract listing emergent properties of the DCPS model. Quoted from the author-hosted PDF text layer, which contains OCR typos in other abstract sentences (e.g. 'far', 'ore copable'); only clean sentences are quoted.
+
+---
+
+## Q2635
+
+> One way to speed up reinforcement learning is to enable learning to happen simultaneously at multiple resolutions in space and time.
+
+- **date**: 1992-12
+- **venue**: Feudal Reinforcement Learning — Dayan & Hinton (NIPS 5, Advances in Neural Information Processing Systems 5, published 1993; NIPS conference 1992)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/dh93.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract motivating hierarchical multi-resolution reinforcement learning. Quoted from the author-hosted PDF text layer; Q-learning symbols are corrupted as /C9 elsewhere in the abstract, so sentences with corrupted glyphs were skipped.
+
+---
+
+## Q2636
+
+> Sub-managers need not initially understand their managers' commands. They simply learn to maximise their reinforcement in the context of the current command.
+
+- **date**: 1992-12
+- **venue**: Feudal Reinforcement Learning — Dayan & Hinton (NIPS 5, Advances in Neural Information Processing Systems 5, published 1993; NIPS conference 1992)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/dh93.pdf
+- **locator**: Abstract, sentences 3–4
+- **topics**: ["Learning Algorithms","Recursive Self-Improvement"]
+- **tier**: A
+- **note**: Abstract sentences explaining how lower-level managers learn to satisfy high-level commands. Quoted from the author-hosted PDF text layer; Q-learning symbols are corrupted as /C9 elsewhere in the abstract, so sentences with corrupted glyphs were skipped.
+
+---
+
+## Q2637
+
+> Straightforward reinforcement learning has been quite successful at some relatively complex tasks like playing backgammon (Tesauro, 1992).
+
+- **date**: 1992-12
+- **venue**: Feudal Reinforcement Learning — Dayan & Hinton (NIPS 5, Advances in Neural Information Processing Systems 5, published 1993; NIPS conference 1992)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/dh93.pdf
+- **locator**: 1 Introduction, opening sentence
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the introduction noting earlier reinforcement-learning successes. Quoted from the author-hosted PDF text layer; Q-learning symbols are corrupted as /C9 elsewhere in the abstract, so sentences with corrupted glyphs were skipped.
+
+---
+
+## Q2638
+
+> We construct a mixture of locally linear generative models of a collection of pixel-based images of digits, and use them for recognition.
+
+- **date**: 1994-12
+- **venue**: Recognizing Handwritten Digits Using Mixtures of Linear Models — Hinton, Revow & Dayan (NIPS 7, Advances in Neural Information Processing Systems 7, published 1995; NIPS conference 1994)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/pancake.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract describing a mixture of locally linear digit models. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2639
+
+> Different models of a given digit are used to capture different styles of writing, and new images are classified by evaluating their log-likelihoods under each model.
+
+- **date**: 1994-12
+- **venue**: Recognizing Handwritten Digits Using Mixtures of Linear Models — Hinton, Revow & Dayan (NIPS 7, Advances in Neural Information Processing Systems 7, published 1995; NIPS conference 1994)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/pancake.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Abstract sentence explaining how writing styles are modeled and classified by likelihood. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2640
+
+> Incorporating tangent-plane information [12] about expected local deformations only requires adding tangent vectors into the sample covariance matrices for the PCA, and it demonstrably improves performance.
+
+- **date**: 1994-12
+- **venue**: Recognizing Handwritten Digits Using Mixtures of Linear Models — Hinton, Revow & Dayan (NIPS 7, Advances in Neural Information Processing Systems 7, published 1995; NIPS conference 1994)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/pancake.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Closing result sentence of the abstract on tangent-plane information improving performance. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2641
+
+> The Minimum Description Length principle (MDL) can be used to train the hidden units of a neural network to extract a representation that is cheap to describe but nonetheless allows the input to be reconstructed accurately.
+
+- **date**: 1995-05
+- **venue**: Learning Population Codes by Minimizing Description Length — Zemel & Hinton (Neural Computation 7(3), 549–564, 1995)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/mdlpop.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Opening sentence of the abstract stating the MDL objective for hidden-unit representations. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2642
+
+> We show how MDL can be used to develop highly redundant population codes.
+
+- **date**: 1995-05
+- **venue**: Learning Population Codes by Minimizing Description Length — Zemel & Hinton (Neural Computation 7(3), 549–564, 1995)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/mdlpop.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Memory"]
+- **tier**: A
+- **note**: Abstract sentence stating the paper's main claim about population codes. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2643
+
+> The coordinates of the hidden units in the implicit space are also learned, thus allowing flexibility, as the network develops a discontinuous topography when presented with different input classes.
+
+- **date**: 1995-05
+- **venue**: Learning Population Codes by Minimizing Description Length — Zemel & Hinton (Neural Computation 7(3), 549–564, 1995)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/mdlpop.pdf
+- **locator**: Abstract, final sentence
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Closing sentence of the abstract on learning the implicit-space coordinates of hidden units. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2644
+
+> The wake-sleep algorithm (Hinton, Dayan, Frey and Neal 1995) is a relatively efficient method of fitting a multilayer stochastic generative model to high-dimensional data.
+
+- **date**: 1995-12
+- **venue**: Does the Wake-Sleep Algorithm Produce Good Density Estimators? — Frey, Hinton & Dayan (NIPS 8, Advances in Neural Information Processing Systems 8, published 1996; NIPS conference 1995)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/wsperf.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Opening sentence of the abstract defining the wake-sleep algorithm's purpose. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2645
+
+> In addition to the top-down connections in the generative model, it makes use of bottom-up connections for approximating the probability distribution over the hidden units given the data, and it trains these bottom-up connections using a simple delta rule.
+
+- **date**: 1995-12
+- **venue**: Does the Wake-Sleep Algorithm Produce Good Density Estimators? — Frey, Hinton & Dayan (NIPS 8, Advances in Neural Information Processing Systems 8, published 1996; NIPS conference 1995)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/wsperf.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Abstract sentence describing the bottom-up recognition connections trained with a delta rule. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2646
+
+> We use a variety of synthetic and real data sets to compare the performance of the wake-sleep algorithm with Monte Carlo and mean field methods for fitting the same generative model and also compare it with other models that are less powerful but easier to fit.
+
+- **date**: 1995-12
+- **venue**: Does the Wake-Sleep Algorithm Produce Good Density Estimators? — Frey, Hinton & Dayan (NIPS 8, Advances in Neural Information Processing Systems 8, published 1996; NIPS conference 1995)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/wsperf.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Abstract sentence summarizing the empirical comparison of density estimators. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2647
+
+> We view perceptual tasks such as vision and speech recognition as inference problems where the goal is to estimate the posterior distribution over latent variables (e.g., depth in stereo vision) given the sensory input.
+
+- **date**: 1999-01
+- **venue**: Variational Learning in Nonlinear Gaussian Belief Networks — Frey & Hinton (Neural Computation 11(1), 193–214, 1999)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/nlgbn.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Opening sentence of the abstract framing perception as posterior inference over latent variables. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2648
+
+> The latent variables found by this method are linearly related to the input, but perception requires nonlinear inferences such as classification and depth estimation.
+
+- **date**: 1999-01
+- **venue**: Variational Learning in Nonlinear Gaussian Belief Networks — Frey & Hinton (Neural Computation 11(1), 193–214, 1999)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/nlgbn.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Abstract sentence motivating nonlinear latent-variable models for perception. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2649
+
+> In this paper, we present a unifying framework for stochastic neural networks with nonlinear latent variables.
+
+- **date**: 1999-01
+- **venue**: Variational Learning in Nonlinear Gaussian Belief Networks — Frey & Hinton (Neural Computation 11(1), 193–214, 1999)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/nlgbn.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Abstract sentence stating the paper's unifying framework for nonlinear latent-variable networks. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2650
+
+> The problem of reinforcement learning in large factored Markov decision processes is explored.
+
+- **date**: 2000-12
+- **venue**: Using Free Energies to Represent Q-values in a Multiagent Reinforcement Learning Task — Sallans & Hinton (NIPS 2000, Advances in Neural Information Processing Systems 13, published 2001)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/nips00-bs.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Opening sentence of the abstract defining the factored-MDP reinforcement-learning setting. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2651
+
+> The Q-value of a state-action pair is approximated by the free energy of a product of experts network.
+
+- **date**: 2000-12
+- **venue**: Using Free Energies to Represent Q-values in a Multiagent Reinforcement Learning Task — Sallans & Hinton (NIPS 2000, Advances in Neural Information Processing Systems 13, published 2001)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/nips00-bs.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Abstract sentence stating the free-energy representation of Q-values. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2652
+
+> Network parameters are learned on-line using a modified SARSA algorithm which minimizes the inconsistency of the Q-values of consecutive state-action pairs.
+
+- **date**: 2000-12
+- **venue**: Using Free Energies to Represent Q-values in a Multiagent Reinforcement Learning Task — Sallans & Hinton (NIPS 2000, Advances in Neural Information Processing Systems 13, published 2001)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/nips00-bs.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Abstract sentence describing the online modified SARSA learning rule. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2653
+
+> The product of experts model is found to perform comparably to table-based Q-learning for small instances of the task, and continues to perform well when the problem becomes too large for a table-based representation.
+
+- **date**: 2000-12
+- **venue**: Using Free Energies to Represent Q-values in a Multiagent Reinforcement Learning Task — Sallans & Hinton (NIPS 2000, Advances in Neural Information Processing Systems 13, published 2001)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/nips00-bs.pdf
+- **locator**: Abstract, final sentence
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Closing sentence of the abstract reporting scaling advantages over tabular Q-learning. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2654
+
+> The product of experts learning procedure [1] can discover a set of stochastic binary features that constitute a non-linear generative model of handwritten images of digits.
+
+- **date**: 2000-12
+- **venue**: Recognizing Hand-written Digits Using Hierarchical Products of Experts — Mayraz & Hinton (NIPS 2000, Advances in Neural Information Processing Systems 13, published 2001)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/nips00-gm.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract describing products of experts for handwritten digit images. Quoted from the author-hosted PDF text layer; some numerals are rendered as glyph codes (e.g. /BD/BC) in later abstract sentences, so only clean sentences are quoted.
+
+---
+
+## Q2655
+
+> The quality of generative models learned in this way can be assessed by learning a separate model for each class of digit and then comparing the unnormalized probabilities of test images under the 10 different class-specific models.
+
+- **date**: 2000-12
+- **venue**: Recognizing Hand-written Digits Using Hierarchical Products of Experts — Mayraz & Hinton (NIPS 2000, Advances in Neural Information Processing Systems 13, published 2001)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/nips00-gm.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Abstract sentence explaining the class-wise generative model evaluation. Quoted from the author-hosted PDF text layer; some numerals are rendered as glyph codes (e.g. /BD/BC) in later abstract sentences, so only clean sentences are quoted.
+
+---
+
+## Q2656
+
+> The layers are trained sequentially and each layer learns a generative model of the patterns of feature activities in the preceding layer.
+
+- **date**: 2000-12
+- **venue**: Recognizing Hand-written Digits Using Hierarchical Products of Experts — Mayraz & Hinton (NIPS 2000, Advances in Neural Information Processing Systems 13, published 2001)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/nips00-gm.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Abstract sentence describing greedy layer-by-layer training of hierarchical products of experts. Quoted from the author-hosted PDF text layer; some numerals are rendered as glyph codes (e.g. /BD/BC) in later abstract sentences, so only clean sentences are quoted.
+
+---
+
+## Q2657
+
+> We describe a generative model for handwritten digits that uses two pairs of opposing springs whose stiffnesses are controlled by a motor program.
+
+- **date**: 2005-12
+- **venue**: Inferring Motor Programs from Images of Handwritten Digits — Hinton & Nair (NIPS 2005, Advances in Neural Information Processing Systems 18)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/vnips.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Opening sentence of the abstract introducing a spring-based generative model of digits. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2658
+
+> We show how neural networks can be trained to infer the motor programs required to accurately reconstruct the MNIST digits.
+
+- **date**: 2005-12
+- **venue**: Inferring Motor Programs from Images of Handwritten Digits — Hinton & Nair (NIPS 2005, Advances in Neural Information Processing Systems 18)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/vnips.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Abstract sentence stating the inference of motor programs for MNIST digits. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2659
+
+> By adding noise to the motor program inferred from an MNIST image we can generate a large set of very different images of the same class, thus enlarging the training set available to other methods.
+
+- **date**: 2005-12
+- **venue**: Inferring Motor Programs from Images of Handwritten Digits — Hinton & Nair (NIPS 2005, Advances in Neural Information Processing Systems 18)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/vnips.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Abstract sentence on generating varied training images by perturbing inferred motor programs. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2660
+
+> We show how to learn a deep graphical model of the word-count vectors obtained from a large set of documents.
+
+- **date**: 2007-07
+- **venue**: Semantic Hashing — Salakhutdinov & Hinton (Proceedings of the SIGIR 2007 Workshop on Information Retrieval and Applications of Graphical Models, Amsterdam, 2007)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/sh.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: Opening sentence of the abstract describing a deep graphical model of document word counts. Quoted from the author-hosted PDF text layer; some numerals appear as glyph codes (e.g. /BF/BE) in the abstract, so only clean sentences are quoted.
+
+---
+
+## Q2661
+
+> The values of the latent variables in the deepest layer are easy to infer and give a much better representation of each document than Latent Semantic Analysis.
+
+- **date**: 2007-07
+- **venue**: Semantic Hashing — Salakhutdinov & Hinton (Proceedings of the SIGIR 2007 Workshop on Information Retrieval and Applications of Graphical Models, Amsterdam, 2007)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/sh.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Language Models & Understanding","Memory"]
+- **tier**: A
+- **note**: Abstract sentence comparing the deepest-layer representation with Latent Semantic Analysis. Quoted from the author-hosted PDF text layer; some numerals appear as glyph codes (e.g. /BF/BE) in the abstract, so only clean sentences are quoted.
+
+---
+
+## Q2662
+
+> Documents are mapped to memory addresses in such a way that semantically similar documents are located at nearby addresses.
+
+- **date**: 2007-07
+- **venue**: Semantic Hashing — Salakhutdinov & Hinton (Proceedings of the SIGIR 2007 Workshop on Information Retrieval and Applications of Graphical Models, Amsterdam, 2007)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/sh.pdf
+- **locator**: Abstract, sentence 3, clause after colon
+- **topics**: ["Memory","Language Models & Understanding"]
+- **tier**: A
+- **note**: Abstract clause defining semantic hashing as mapping documents to nearby memory addresses. Quoted from the author-hosted PDF text layer; some numerals appear as glyph codes (e.g. /BF/BE) in the abstract, so only clean sentences are quoted.
+
+---
+
+## Q2663
+
+> By using semantic hashing to filter the documents given to TF-IDF, we achieve higher accuracy than applying TF-IDF to the entire document set.
+
+- **date**: 2007-07
+- **venue**: Semantic Hashing — Salakhutdinov & Hinton (Proceedings of the SIGIR 2007 Workshop on Information Retrieval and Applications of Graphical Models, Amsterdam, 2007)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/sh.pdf
+- **locator**: Abstract, final sentence
+- **topics**: ["Language Models & Understanding","AI Benefits"]
+- **tier**: A
+- **note**: Closing sentence of the abstract on semantic hashing improving TF-IDF retrieval accuracy. Quoted from the author-hosted PDF text layer; some numerals appear as glyph codes (e.g. /BF/BE) in the abstract, so only clean sentences are quoted.
+
+---
+
+## Q2664
+
+> We present a new technique called "t-SNE" that visualizes high-dimensional data by giving each datapoint a location in a two or three-dimensional map.
+
+- **date**: 2008-11
+- **venue**: Visualizing Data using t-SNE — van der Maaten & Hinton (Journal of Machine Learning Research 9, 2579–2605, 2008)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/tsnefinal.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract introducing t-SNE for high-dimensional visualization. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2665
+
+> The technique is a variation of Stochastic Neighbor Embedding (Hinton and Roweis, 2002) that is much easier to optimize, and produces significantly better visualizations by reducing the tendency to crowd points together in the center of the map.
+
+- **date**: 2008-11
+- **venue**: Visualizing Data using t-SNE — van der Maaten & Hinton (Journal of Machine Learning Research 9, 2579–2605, 2008)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/tsnefinal.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Abstract sentence relating t-SNE to Stochastic Neighbor Embedding and its optimization gains. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2666
+
+> t-SNE is better than existing techniques at creating a single map that reveals structure at many different scales.
+
+- **date**: 2008-11
+- **venue**: Visualizing Data using t-SNE — van der Maaten & Hinton (Journal of Machine Learning Research 9, 2579–2605, 2008)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/tsnefinal.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Abstract sentence claiming multi-scale structure preservation; starts with the lowercase proper name t-SNE, which is unavoidable and printed that way. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2667
+
+> For visualizing the structure of very large data sets, we show how t-SNE can use random walks on neighborhood graphs to allow the implicit structure of all of the data to influence the way in which a subset of the data is displayed.
+
+- **date**: 2008-11
+- **venue**: Visualizing Data using t-SNE — van der Maaten & Hinton (Journal of Machine Learning Research 9, 2579–2605, 2008)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/tsnefinal.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Abstract sentence on using random walks on neighborhood graphs for large data sets. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2668
+
+> We consider the problem of zero-shot learning, where the goal is to learn a classifier f : X → Y that must predict novel values of Y that were omitted from the training set.
+
+- **date**: 2009-12
+- **venue**: Zero-Shot Learning with Semantic Output Codes — Palatucci, Pomerleau, Hinton & Mitchell (NIPS 2009, Advances in Neural Information Processing Systems 22)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/palatucci.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Opening sentence of the abstract defining zero-shot learning. Quoted from the author-hosted PDF text layer; the abstract is clean (arrow symbol preserved as printed).
+
+---
+
+## Q2669
+
+> To achieve this, we define the notion of a semantic output code classifier (SOC) which utilizes a knowledge base of semantic properties of Y to extrapolate to novel classes.
+
+- **date**: 2009-12
+- **venue**: Zero-Shot Learning with Semantic Output Codes — Palatucci, Pomerleau, Hinton & Mitchell (NIPS 2009, Advances in Neural Information Processing Systems 22)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/palatucci.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Memory"]
+- **tier**: A
+- **note**: Abstract sentence introducing the semantic output code classifier. Quoted from the author-hosted PDF text layer; the abstract is clean (arrow symbol preserved as printed).
+
+---
+
+## Q2670
+
+> As a case study, we build a SOC classifier for a neural decoding task and show that it can often predict words that people are thinking about from functional magnetic resonance images (fMRI) of their neural activity, even without training examples for those words.
+
+- **date**: 2009-12
+- **venue**: Zero-Shot Learning with Semantic Output Codes — Palatucci, Pomerleau, Hinton & Mitchell (NIPS 2009, Advances in Neural Information Processing Systems 22)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/palatucci.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Digital & Biological Intelligence","AI Benefits"]
+- **tier**: A
+- **note**: Final sentence of the abstract on decoding thought-words from fMRI without training examples. Quoted from the author-hosted PDF text layer; the abstract is clean (arrow symbol preserved as printed).
+
+---
+
+## Q2671
+
+> We introduce a two-layer undirected graphical model, called a "Replicated Softmax", that can be used to model and automatically extract low-dimensional latent semantic representations from a large unstructured collection of documents.
+
+- **date**: 2009-12
+- **venue**: Replicated Softmax: an Undirected Topic Model — Salakhutdinov & Hinton (NIPS 2009, Advances in Neural Information Processing Systems 22)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/repsoft.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: Opening sentence of the abstract introducing the Replicated Softmax topic model. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2672
+
+> We present efficient learning and inference algorithms for this model, and show how a Monte-Carlo based method, Annealed Importance Sampling, can be used to produce an accurate estimate of the log-probability the model assigns to test data.
+
+- **date**: 2009-12
+- **venue**: Replicated Softmax: an Undirected Topic Model — Salakhutdinov & Hinton (NIPS 2009, Advances in Neural Information Processing Systems 22)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/repsoft.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Abstract sentence on efficient learning and Annealed Importance Sampling evaluation. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2673
+
+> This allows us to demonstrate that the proposed model is able to generalize much better compared to Latent Dirichlet Allocation in terms of both the log-probability of held-out documents and the retrieval accuracy.
+
+- **date**: 2009-12
+- **venue**: Replicated Softmax: an Undirected Topic Model — Salakhutdinov & Hinton (NIPS 2009, Advances in Neural Information Processing Systems 22)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/repsoft.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Language Models & Understanding","AI Benefits"]
+- **tier**: A
+- **note**: Closing sentence of the abstract comparing generalization with Latent Dirichlet Allocation. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2674
+
+> This paper considers application of Deep Belief Nets (DBNs) to natural language call routing.
+
+- **date**: 2011-05
+- **venue**: Deep Belief Nets for Natural Language Call-Routing — Sarikaya, Hinton & Ramabhadran (ICASSP 2011, IEEE International Conference on Acoustics, Speech and Signal Processing, Prague)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/callrouting.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: Opening sentence of the abstract stating the call-routing application of DBNs. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2675
+
+> DBNs have been successfully applied to a number of tasks, including image, audio and speech classification, thanks to the recent discovery of an efficient learning technique.
+
+- **date**: 2011-05
+- **venue**: Deep Belief Nets for Natural Language Call-Routing — Sarikaya, Hinton & Ramabhadran (ICASSP 2011, IEEE International Conference on Acoustics, Speech and Signal Processing, Prague)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/callrouting.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Abstract sentence reviewing prior successful DBN applications. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2676
+
+> DBNs learn a multi-layer generative model from unlabeled data and the features discovered by this model are then used to initialize a feed-forward neural network which is fine-tuned with backpropagation.
+
+- **date**: 2011-05
+- **venue**: Deep Belief Nets for Natural Language Call-Routing — Sarikaya, Hinton & Ramabhadran (ICASSP 2011, IEEE International Conference on Acoustics, Speech and Signal Processing, Prague)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/callrouting.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Abstract sentence explaining generative pretraining followed by discriminative fine-tuning. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2677
+
+> It is possible to learn multiple layers of non-linear features by backpropagating error derivatives through a feedforward neural network.
+
+- **date**: 2014-08
+- **venue**: Where Do Features Come From? — Hinton (Cognitive Science 38(6), 1078–1101, 2014)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cogsci14.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract summarizing backpropagation for multilayer feature learning. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2678
+
+> In an effort to overcome the need for labeled data, several different generative models were developed that learned interesting features by modeling the higher-order statistical structure of a set of input vectors.
+
+- **date**: 2014-08
+- **venue**: Where Do Features Come From? — Hinton (Cognitive Science 38(6), 1078–1101, 2014)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cogsci14.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Abstract sentence on generative models learning features without labels. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2679
+
+> Using a stack of RBMs to initialize the weights of a feedforward neural network allows backpropagation to work effectively in much deeper networks and it leads to much better generalization.
+
+- **date**: 2014-08
+- **venue**: Where Do Features Come From? — Hinton (Cognitive Science 38(6), 1078–1101, 2014)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cogsci14.pdf
+- **locator**: Abstract, sentence 8
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Abstract sentence on greedy RBM pretraining enabling deep backpropagation. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2680
+
+> Combining this initialization method with a new method for finetuning the weights finally leads to the first efficient way of training Boltzmann machines with many hidden layers and millions of weights.
+
+- **date**: 2014-08
+- **venue**: Where Do Features Come From? — Hinton (Cognitive Science 38(6), 1078–1101, 2014)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cogsci14.pdf
+- **locator**: Abstract, final sentence
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Closing sentence of the abstract on efficient training of deep Boltzmann machines. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2681
+
+> Training state-of-the-art, deep neural networks is computationally expensive.
+
+- **date**: 2016-07-21
+- **venue**: Layer Normalization — Ba, Kiros & Hinton (arXiv:1607.06450, 2016)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/LayerNormalization.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Opening sentence of the abstract framing the training-cost problem. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2682
+
+> One way to reduce the training time is to normalize the activities of the neurons.
+
+- **date**: 2016-07-21
+- **venue**: Layer Normalization — Ba, Kiros & Hinton (arXiv:1607.06450, 2016)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/LayerNormalization.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Abstract sentence introducing normalization of neuron activities to cut training time. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2683
+
+> In this paper, we transpose batch normalization into layer normalization by computing the mean and variance used for normalization from all of the summed inputs to the neurons in a layer on a single training case.
+
+- **date**: 2016-07-21
+- **venue**: Layer Normalization — Ba, Kiros & Hinton (arXiv:1607.06450, 2016)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/LayerNormalization.pdf
+- **locator**: Abstract, sentence 6
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Abstract sentence defining layer normalization as a per-example transposition of batch normalization. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2684
+
+> Unlike batch normalization, layer normalization performs exactly the same computation at training and test times.
+
+- **date**: 2016-07-21
+- **venue**: Layer Normalization — Ba, Kiros & Hinton (arXiv:1607.06450, 2016)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/LayerNormalization.pdf
+- **locator**: Abstract, sentence 8
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Abstract sentence stating the train/test consistency advantage over batch normalization. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2685
+
+> We show that penalizing low entropy output distributions, which has been shown to improve exploration in reinforcement learning, acts as a strong regularizer in supervised learning.
+
+- **date**: 2017-01-23
+- **venue**: Regularizing Neural Networks by Penalizing Confident Output Distributions — Pereyra, Tucker, Chorowski, Kaiser & Hinton (arXiv:1701.06548; ICLR 2017 submission)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ConfidencePenalty.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Abstract sentence presenting the confidence penalty as a supervised regularizer. Quoted from the author-hosted PDF text layer; the PDF is the ICLR 2017 review version and the abstract is clean.
+
+---
+
+## Q2686
+
+> Furthermore, we connect a maximum entropy based confidence penalty to label smoothing through the direction of the KL divergence.
+
+- **date**: 2017-01-23
+- **venue**: Regularizing Neural Networks by Penalizing Confident Output Distributions — Pereyra, Tucker, Chorowski, Kaiser & Hinton (arXiv:1701.06548; ICLR 2017 submission)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ConfidencePenalty.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Distillation"]
+- **tier**: A
+- **note**: Abstract sentence linking the confidence penalty to label smoothing via KL divergence direction. Quoted from the author-hosted PDF text layer; the PDF is the ICLR 2017 review version and the abstract is clean.
+
+---
+
+## Q2687
+
+> We find that both label smoothing and the confidence penalty improve state-of-the-art models across benchmarks without modifying existing hyperparameters, suggesting the wide applicability of these regularizers.
+
+- **date**: 2017-01-23
+- **venue**: Regularizing Neural Networks by Penalizing Confident Output Distributions — Pereyra, Tucker, Chorowski, Kaiser & Hinton (arXiv:1701.06548; ICLR 2017 submission)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ConfidencePenalty.pdf
+- **locator**: Abstract, final sentence
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Closing sentence of the abstract reporting benchmark gains from both regularizers. Quoted from the author-hosted PDF text layer; the PDF is the ICLR 2017 review version and the abstract is clean.
+
+---
+
+## Q2688
+
+> But it is hard to explain why a learned network makes a particular classification decision on a particular test case.
+
+- **date**: 2017-11-27
+- **venue**: Distilling a Neural Network Into a Soft Decision Tree — Frosst & Hinton (arXiv:1711.09784, 2017)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/DistillTree.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Distillation","AI Benefits"]
+- **tier**: A
+- **note**: Abstract sentence stating the interpretability problem of distributed neural representations. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2689
+
+> If we could take the knowledge acquired by the neural net and express the same knowledge in a model that relies on hierarchical decisions instead, explaining a particular decision would be much easier.
+
+- **date**: 2017-11-27
+- **venue**: Distilling a Neural Network Into a Soft Decision Tree — Frosst & Hinton (arXiv:1711.09784, 2017)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/DistillTree.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Distillation","AI Benefits"]
+- **tier**: A
+- **note**: Abstract sentence motivating a hierarchical decision-tree form for the learned knowledge. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2690
+
+> We describe a way of using a trained neural net to create a type of soft decision tree that generalizes better than one learned directly from the training data.
+
+- **date**: 2017-11-27
+- **venue**: Distilling a Neural Network Into a Soft Decision Tree — Frosst & Hinton (arXiv:1711.09784, 2017)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/DistillTree.pdf
+- **locator**: Abstract, final sentence
+- **topics**: ["Distillation","Learning Algorithms"]
+- **tier**: A
+- **note**: Closing sentence of the abstract describing the soft decision tree distilled from a neural net. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2691
+
+> In this paper, we propose a new optimization algorithm, Lookahead, that is orthogonal to these previous approaches and iteratively updates two sets of weights.
+
+- **date**: 2019-12
+- **venue**: Lookahead Optimizer: k steps forward, 1 step back — Zhang, Lucas, Hinton & Ba (NeurIPS 2019, 33rd Conference on Neural Information Processing Systems, Vancouver; arXiv:1907.08610)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/lookahead.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Abstract sentence introducing the Lookahead optimizer and its two sets of weights. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2692
+
+> We show that Lookahead improves the learning stability and lowers the variance of its inner optimizer with negligible computation and memory cost.
+
+- **date**: 2019-12
+- **venue**: Lookahead Optimizer: k steps forward, 1 step back — Zhang, Lucas, Hinton & Ba (NeurIPS 2019, 33rd Conference on Neural Information Processing Systems, Vancouver; arXiv:1907.08610)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/lookahead.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Abstract sentence stating the stability and variance-reduction claims. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2693
+
+> We empirically demonstrate Lookahead can significantly improve the performance of SGD and Adam, even with their default hyperparameter settings on ImageNet, CIFAR10/100, neural machine translation, and Penn Treebank.
+
+- **date**: 2019-12
+- **venue**: Lookahead Optimizer: k steps forward, 1 step back — Zhang, Lucas, Hinton & Ba (NeurIPS 2019, 33rd Conference on Neural Information Processing Systems, Vancouver; arXiv:1907.08610)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/lookahead.pdf
+- **locator**: Abstract, final sentence
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Closing sentence of the abstract listing empirical gains for SGD and Adam. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2694
+
+> Here we show empirically that in addition to improving generalization, label smoothing improves model calibration which can significantly improve beam-search.
+
+- **date**: 2019-12
+- **venue**: When Does Label Smoothing Help? — Müller, Kornblith & Hinton (NeurIPS 2019, 33rd Conference on Neural Information Processing Systems, Vancouver; arXiv:1906.02629)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/smoothing.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Abstract sentence on label smoothing improving calibration and beam search. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2695
+
+> However, we also observe that if a teacher network is trained with label smoothing, knowledge distillation into a student network is much less effective.
+
+- **date**: 2019-12
+- **venue**: When Does Label Smoothing Help? — Müller, Kornblith & Hinton (NeurIPS 2019, 33rd Conference on Neural Information Processing Systems, Vancouver; arXiv:1906.02629)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/smoothing.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Distillation","Learning Algorithms"]
+- **tier**: A
+- **note**: Abstract sentence reporting the negative interaction between label smoothing and distillation. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2696
+
+> We show that label smoothing encourages the representations of training examples from the same class to group in tight clusters.
+
+- **date**: 2019-12
+- **venue**: When Does Label Smoothing Help? — Müller, Kornblith & Hinton (NeurIPS 2019, 33rd Conference on Neural Information Processing Systems, Vancouver; arXiv:1906.02629)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/smoothing.pdf
+- **locator**: Abstract, sentence 7
+- **topics**: ["Distillation","Learning Algorithms"]
+- **tier**: A
+- **note**: Abstract sentence giving the representational explanation for the distillation effect. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2697
+
+> After a large "teacher" neural network has been trained on labeled data, the probabilities that the teacher assigns to incorrect classes reveal a lot of information about the way in which the teacher generalizes.
+
+- **date**: 2020-02-10
+- **venue**: Subclass Distillation — Müller, Kornblith & Hinton (arXiv:2002.03936, 2020)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/subclassdistillation.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Distillation","Learning Algorithms"]
+- **tier**: A
+- **note**: Opening sentence of the abstract on the information in teacher probabilities for incorrect classes. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2698
+
+> By training a small "student" model to match these probabilities, it is possible to transfer most of the generalization ability of the teacher to the student, often producing a much better small model than directly training the student on the training data.
+
+- **date**: 2020-02-10
+- **venue**: Subclass Distillation — Müller, Kornblith & Hinton (arXiv:2002.03936, 2020)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/subclassdistillation.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Distillation","AI Benefits"]
+- **tier**: A
+- **note**: Abstract sentence stating the knowledge-transfer benefit of matching teacher probabilities. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2699
+
+> For clickthrough datasets where the subclasses are unknown we demonstrate that subclass distillation allows the student to learn faster and better.
+
+- **date**: 2020-02-10
+- **venue**: Subclass Distillation — Müller, Kornblith & Hinton (arXiv:2002.03936, 2020)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/subclassdistillation.pdf
+- **locator**: Abstract, final sentence
+- **topics**: ["Distillation","Learning Algorithms"]
+- **tier**: A
+- **note**: Closing sentence of the abstract reporting faster and better learning with subclass distillation. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2700
+
+> One paradigm for learning from few labeled examples while making best use of a large amount of unlabeled data is unsupervised pretraining followed by supervised fine-tuning.
+
+- **date**: 2020-12
+- **venue**: Big Self-Supervised Models are Strong Semi-Supervised Learners — Chen, Kornblith, Swersky, Norouzi & Hinton (NeurIPS 2020, 34th Conference on Neural Information Processing Systems; arXiv:2006.10029)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/bigsimclr.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Opening sentence of the abstract describing unsupervised pretraining followed by fine-tuning. Quoted from the author-hosted PDF text layer; the abstract is clean (the PDF header gives arXiv:2006.10029v2).
+
+---
+
+## Q2701
+
+> We find that, the fewer the labels, the more this approach (task-agnostic use of unlabeled data) benefits from a bigger network.
+
+- **date**: 2020-12
+- **venue**: Big Self-Supervised Models are Strong Semi-Supervised Learners — Chen, Kornblith, Swersky, Norouzi & Hinton (NeurIPS 2020, 34th Conference on Neural Information Processing Systems; arXiv:2006.10029)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/bigsimclr.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Abstract sentence stating that bigger networks help more when labels are scarce. Quoted from the author-hosted PDF text layer; the abstract is clean (the PDF header gives arXiv:2006.10029v2).
+
+---
+
+## Q2702
+
+> After fine-tuning, the big network can be further improved and distilled into a much smaller one with little loss in classification accuracy by using the unlabeled examples for a second time, but in a task-specific way.
+
+- **date**: 2020-12
+- **venue**: Big Self-Supervised Models are Strong Semi-Supervised Learners — Chen, Kornblith, Swersky, Norouzi & Hinton (NeurIPS 2020, 34th Conference on Neural Information Processing Systems; arXiv:2006.10029)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/bigsimclr.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Distillation","Learning Algorithms"]
+- **tier**: A
+- **note**: Abstract sentence describing task-specific distillation of the fine-tuned big network. Quoted from the author-hosted PDF text layer; the abstract is clean (the PDF header gives arXiv:2006.10029v2).
+
+---
+
+## Q2703
+
+> However, their accuracy comes at the cost of intelligibility: it is usually unclear how they make their decisions.
+
+- **date**: 2021-12
+- **venue**: Neural Additive Models: Interpretable Machine Learning with Neural Nets — Agarwal, Melnick, Frosst, Zhang, Lengerich, Caruana & Hinton (NeurIPS 2021, 35th Conference on Neural Information Processing Systems)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/NAM.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["AI Benefits","Learning Algorithms"]
+- **tier**: A
+- **note**: Abstract sentence stating the interpretability cost of deep neural networks. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2704
+
+> We propose Neural Additive Models (NAMs) which combine some of the expressivity of DNNs with the inherent intelligibility of generalized additive models.
+
+- **date**: 2021-12
+- **venue**: Neural Additive Models: Interpretable Machine Learning with Neural Nets — Agarwal, Melnick, Frosst, Zhang, Lengerich, Caruana & Hinton (NeurIPS 2021, 35th Conference on Neural Information Processing Systems)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/NAM.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Abstract sentence introducing Neural Additive Models. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2705
+
+> NAMs learn a linear combination of neural networks that each attend to a single input feature.
+
+- **date**: 2021-12
+- **venue**: Neural Additive Models: Interpretable Machine Learning with Neural Nets — Agarwal, Melnick, Frosst, Zhang, Lengerich, Caruana & Hinton (NeurIPS 2021, 35th Conference on Neural Information Processing Systems)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/NAM.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Abstract sentence describing the additive structure of NAMs. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2706
+
+> We revisit the challenging problem of training Gaussian-Bernoulli restricted Boltzmann machines (GRBMs), introducing two innovations.
+
+- **date**: 2022-10-19
+- **venue**: Gaussian-Bernoulli RBMs Without Tears — Liao, Kornblith, Ren, Fleet & Hinton (arXiv:2210.10318, 2022)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/GBRBM.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract revisiting Gaussian-Bernoulli RBM training. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2707
+
+> We propose a novel Gibbs-Langevin sampling algorithm that outperforms existing methods like Gibbs sampling.
+
+- **date**: 2022-10-19
+- **venue**: Gaussian-Bernoulli RBMs Without Tears — Liao, Kornblith, Ren, Fleet & Hinton (arXiv:2210.10318, 2022)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/GBRBM.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Abstract sentence introducing the Gibbs-Langevin sampler. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
+---
+
+## Q2708
+
+> We propose a modified contrastive divergence (CD) algorithm so that one can generate images with GRBMs starting from noise.
+
+- **date**: 2022-10-19
+- **venue**: Gaussian-Bernoulli RBMs Without Tears — Liao, Kornblith, Ren, Fleet & Hinton (arXiv:2210.10318, 2022)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/GBRBM.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Abstract sentence introducing modified contrastive divergence for image generation. Quoted from the author-hosted PDF text layer; the abstract is clean.
+
