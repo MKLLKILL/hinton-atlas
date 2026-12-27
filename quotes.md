@@ -24573,3 +24573,2013 @@
 - **tier**: A
 - **note**: Closing sentence of the abstract outlining the paper's scope. Quoted from Hinton's author-hosted PDF text layer.
 
+---
+
+## Q1639
+
+> It is hard to see how you can prevent the bad actors from using it for bad things.
+
+- **date**: 2023-05-01
+- **venue**: The New York Times — ‘The Godfather of A.I.’ Leaves Google and Warns of Danger Ahead (by Cade Metz)
+- **medium**: interview
+- **source_url**: https://www.nytimes.com/2023/05/01/technology/ai-google-chatbot-engineer-quits-hinton.html
+- **locator**: Paragraph beginning 'But gnawing at many industry insiders...'
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On bad actors misusing AI. The NYT places a comma inside the closing quotation mark before 'Dr. Hinton said'; normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2026-02-20) of the article.
+
+---
+
+## Q1640
+
+> Look at how it was five years ago and how it is now.
+
+- **date**: 2023-05-01
+- **venue**: The New York Times — ‘The Godfather of A.I.’ Leaves Google and Warns of Danger Ahead (by Cade Metz)
+- **medium**: interview
+- **source_url**: https://www.nytimes.com/2023/05/01/technology/ai-google-chatbot-engineer-quits-hinton.html
+- **locator**: Paragraph beginning 'As companies improve their A.I. systems...'
+- **topics**: ["Timelines","AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: First half of his remark on extrapolating AI progress, interrupted in the source by 'he said of A.I. technology'; comma normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1641
+
+> Take the difference and propagate it forwards. That's scary.
+
+- **date**: 2023-05-01
+- **venue**: The New York Times — ‘The Godfather of A.I.’ Leaves Google and Warns of Danger Ahead (by Cade Metz)
+- **medium**: interview
+- **source_url**: https://www.nytimes.com/2023/05/01/technology/ai-google-chatbot-engineer-quits-hinton.html
+- **locator**: Same paragraph; second quoted passage after 'he said of A.I. technology'
+- **topics**: ["Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Second half of the same remark on extrapolating progress.
+
+---
+
+## Q1642
+
+> It takes away the drudge work.
+
+- **date**: 2023-05-01
+- **venue**: The New York Times — ‘The Godfather of A.I.’ Leaves Google and Warns of Danger Ahead (by Cade Metz)
+- **medium**: interview
+- **source_url**: https://www.nytimes.com/2023/05/01/technology/ai-google-chatbot-engineer-quits-hinton.html
+- **locator**: Paragraph beginning 'He is also worried that A.I. technologies...'
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: On the drudge work AI can take over. Comma before 'he said' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1643
+
+> It might take away more than that.
+
+- **date**: 2023-05-01
+- **venue**: The New York Times — ‘The Godfather of A.I.’ Leaves Google and Warns of Danger Ahead (by Cade Metz)
+- **medium**: interview
+- **source_url**: https://www.nytimes.com/2023/05/01/technology/ai-google-chatbot-engineer-quits-hinton.html
+- **locator**: Same paragraph; second quoted passage after 'he said'
+- **topics**: ["Jobs & Distribution","Uncertainty"]
+- **tier**: B
+- **note**: Follows 'It takes away the drudge work,' he said; on wider job losses.
+
+---
+
+## Q1644
+
+> The idea that this stuff could actually get smarter than people — a few people believed that.
+
+- **date**: 2023-05-01
+- **venue**: The New York Times — ‘The Godfather of A.I.’ Leaves Google and Warns of Danger Ahead (by Cade Metz)
+- **medium**: interview
+- **source_url**: https://www.nytimes.com/2023/05/01/technology/ai-google-chatbot-engineer-quits-hinton.html
+- **locator**: Paragraph beginning 'Down the road, he is worried...'
+- **topics**: ["Timelines","Evolving Views","AI History"]
+- **tier**: B
+- **note**: On the few who believed AI could surpass people. The NYT breaks the remark with 'he said'; comma normalized to a period per SCHEMA v1.1; em dash as printed.
+
+---
+
+## Q1645
+
+> But most people thought it was way off. And I thought it was way off. I thought it was 30 to 50 years or even longer away. Obviously, I no longer think that.
+
+- **date**: 2023-05-01
+- **venue**: The New York Times — ‘The Godfather of A.I.’ Leaves Google and Warns of Danger Ahead (by Cade Metz)
+- **medium**: interview
+- **source_url**: https://www.nytimes.com/2023/05/01/technology/ai-google-chatbot-engineer-quits-hinton.html
+- **locator**: Same paragraph; continuation after 'he said'
+- **topics**: ["Timelines","Evolving Views"]
+- **tier**: B
+- **note**: Continuation of the same remark on his revised timeline.
+
+---
+
+## Q1646
+
+> I don't think they should scale this up more until they have understood whether they can control it.
+
+- **date**: 2023-05-01
+- **venue**: The New York Times — ‘The Godfather of A.I.’ Leaves Google and Warns of Danger Ahead (by Cade Metz)
+- **medium**: interview
+- **source_url**: https://www.nytimes.com/2023/05/01/technology/ai-google-chatbot-engineer-quits-hinton.html
+- **locator**: Paragraph beginning 'But that may be impossible, he said...'
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Control Problem"]
+- **tier**: B
+- **note**: On scaling AI before control is understood; comma before 'he said' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1647
+
+> When you see something that is technically sweet, you go ahead and do it.
+
+- **date**: 2023-05-01
+- **venue**: The New York Times — ‘The Godfather of A.I.’ Leaves Google and Warns of Danger Ahead (by Cade Metz)
+- **medium**: interview
+- **source_url**: https://www.nytimes.com/2023/05/01/technology/ai-google-chatbot-engineer-quits-hinton.html
+- **locator**: Paragraph beginning 'Dr. Hinton said that when people used to ask him...'
+- **topics**: ["AI History","Research Career","Analogy"]
+- **tier**: B
+- **note**: His paraphrase of Oppenheimer on technically sweet but dangerous work; the NYT adds that he no longer says it.
+
+---
+
+## Q1648
+
+> I wouldn't like to devalue climate change. I wouldn't like to say, 'You shouldn't worry about climate change.' That's a huge risk too.
+
+- **date**: 2023-05-05
+- **venue**: Reuters — AI pioneer says its threat to world may be ‘more urgent’ than climate change (by Martin Coulter)
+- **medium**: interview
+- **source_url**: https://www.reuters.com/technology/ai-pioneer-says-its-threat-world-may-be-more-urgent-than-climate-change-2023-05-05/
+- **locator**: Paragraph beginning 'But he is now among a growing number of tech leaders...'
+- **topics**: ["AI Risk & Alignment","Timelines","Analogy"]
+- **tier**: B
+- **note**: Comparing AI risk with climate change. The source places a comma inside the closing quotation mark before 'Hinton said'; normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2023-11-25) of the Reuters page.
+
+---
+
+## Q1649
+
+> But I think this might end up being more urgent.
+
+- **date**: 2023-05-05
+- **venue**: Reuters — AI pioneer says its threat to world may be ‘more urgent’ than climate change (by Martin Coulter)
+- **medium**: interview
+- **source_url**: https://www.reuters.com/technology/ai-pioneer-says-its-threat-world-may-be-more-urgent-than-climate-change-2023-05-05/
+- **locator**: Same paragraph; second quoted passage after 'Hinton said'
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: Second quoted passage of the same exchange with Reuters.
+
+---
+
+## Q1650
+
+> With climate change, it's very easy to recommend what you should do: you just stop burning carbon. If you do that, eventually things will be okay. For this it's not at all clear what you should do.
+
+- **date**: 2023-05-05
+- **venue**: Reuters — AI pioneer says its threat to world may be ‘more urgent’ than climate change (by Martin Coulter)
+- **medium**: interview
+- **source_url**: https://www.reuters.com/technology/ai-pioneer-says-its-threat-world-may-be-more-urgent-than-climate-change-2023-05-05/
+- **locator**: Paragraph beginning 'He added:'
+- **topics**: ["AI Risk & Alignment","Analogy","Uncertainty"]
+- **tier**: B
+- **note**: Explaining why AI risk is harder to act on than climate change.
+
+---
+
+## Q1651
+
+> I'm in the camp that thinks this is an existential risk, and it's close enough that we ought to be working very hard right now, and putting a lot of resources into figuring out what we can do about it.
+
+- **date**: 2023-05-05
+- **venue**: Reuters — AI pioneer says its threat to world may be ‘more urgent’ than climate change (by Martin Coulter)
+- **medium**: interview
+- **source_url**: https://www.reuters.com/technology/ai-pioneer-says-its-threat-world-may-be-more-urgent-than-climate-change-2023-05-05/
+- **locator**: Paragraph beginning 'While Hinton shares signatories concern...'
+- **topics**: ["AI Risk & Alignment","Timelines","Governance & Regulation"]
+- **tier**: B
+- **note**: Second quoted passage in the paragraph, after 'It's utterly unrealistic,' he said; on rejecting the proposed pause in research.
+
+---
+
+## Q1652
+
+> The tech leaders have the best understanding of it, and the politicians have to be involved.
+
+- **date**: 2023-05-05
+- **venue**: Reuters — AI pioneer says its threat to world may be ‘more urgent’ than climate change (by Martin Coulter)
+- **medium**: interview
+- **source_url**: https://www.reuters.com/technology/ai-pioneer-says-its-threat-world-may-be-more-urgent-than-climate-change-2023-05-05/
+- **locator**: Paragraph beginning 'The tech leaders have the best understanding of it...'
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On who must be involved in AI governance; comma before 'said Hinton' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1653
+
+> It affects us all, so we all have to think about it.
+
+- **date**: 2023-05-05
+- **venue**: Reuters — AI pioneer says its threat to world may be ‘more urgent’ than climate change (by Martin Coulter)
+- **medium**: interview
+- **source_url**: https://www.reuters.com/technology/ai-pioneer-says-its-threat-world-may-be-more-urgent-than-climate-change-2023-05-05/
+- **locator**: Same paragraph; second quoted passage after 'said Hinton'
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Second quoted passage of the same remark.
+
+---
+
+## Q1654
+
+> These things could get more intelligent than us and could decide to take over, and we need to worry now about how we prevent that happening.
+
+- **date**: 2023-05-27
+- **venue**: NPR — Weekend Edition Saturday: ‘The godfather of AI warns of AI possibly outperforming humans’ (by Bobby Allyn; host Scott Simon)
+- **medium**: interview
+- **source_url**: https://www.npr.org/2023/05/27/1178575886/-the-godfather-of-ai-warns-of-ai-possibly-outperforming-humans
+- **locator**: HINTON answer in the first half of the transcript
+- **topics**: ["AI Risk & Alignment","Control Problem","Timelines"]
+- **tier**: B
+- **note**: From NPR's interview with Bobby Allyn. NPR notes its transcripts are rush-transcribed and may be revised; wording is reproduced as printed in the Wayback snapshot (2023-12-20).
+
+---
+
+## Q1655
+
+> I thought for a long time that we were, like, 30 to 50 years away from that. So I call that far away from something that's got greater general intelligence than a person. Now, I think we may be much closer, maybe only five years away from that.
+
+- **date**: 2023-05-27
+- **venue**: NPR — Weekend Edition Saturday: ‘The godfather of AI warns of AI possibly outperforming humans’ (by Bobby Allyn; host Scott Simon)
+- **medium**: interview
+- **source_url**: https://www.npr.org/2023/05/27/1178575886/-the-godfather-of-ai-warns-of-ai-possibly-outperforming-humans
+- **locator**: HINTON answer on the two things that changed his mind
+- **topics**: ["Timelines","Evolving Views"]
+- **tier**: B
+- **note**: On shortening his estimate for general intelligence surpassing people; reproduced as printed in the NPR rush transcript.
+
+---
+
+## Q1656
+
+> The research will happen in China if it doesn't happen here because there's so many benefits of these things, such huge increases in productivity.
+
+- **date**: 2023-05-27
+- **venue**: NPR — Weekend Edition Saturday: ‘The godfather of AI warns of AI possibly outperforming humans’ (by Bobby Allyn; host Scott Simon)
+- **medium**: interview
+- **source_url**: https://www.npr.org/2023/05/27/1178575886/-the-godfather-of-ai-warns-of-ai-possibly-outperforming-humans
+- **locator**: HINTON answer on why he refused to sign the pause letter
+- **topics**: ["Governance & Regulation","AI Benefits","Jobs & Distribution"]
+- **tier**: B
+- **note**: On why he did not sign the 2023 pause letter; grammar as transcribed by NPR.
+
+---
+
+## Q1657
+
+> There's a serious danger that we'll get things smarter than us fairly soon and that these things might get bad motives and take control.
+
+- **date**: 2023-05-27
+- **venue**: NPR — Weekend Edition Saturday: ‘The godfather of AI warns of AI possibly outperforming humans’ (by Bobby Allyn; host Scott Simon)
+- **medium**: interview
+- **source_url**: https://www.npr.org/2023/05/27/1178575886/-the-godfather-of-ai-warns-of-ai-possibly-outperforming-humans
+- **locator**: HINTON answer summarizing his warnings
+- **topics**: ["AI Risk & Alignment","Control Problem","Timelines"]
+- **tier**: B
+- **note**: Summing up the danger of more intelligent systems with bad motives.
+
+---
+
+## Q1658
+
+> This isn't just a science fiction problem. This is a serious problem that's probably going to arrive fairly soon, and politicians need to be thinking about what to do about it now.
+
+- **date**: 2023-05-27
+- **venue**: NPR — Weekend Edition Saturday: ‘The godfather of AI warns of AI possibly outperforming humans’ (by Bobby Allyn; host Scott Simon)
+- **medium**: interview
+- **source_url**: https://www.npr.org/2023/05/27/1178575886/-the-godfather-of-ai-warns-of-ai-possibly-outperforming-humans
+- **locator**: HINTON closing answer in the segment
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Timelines"]
+- **tier**: B
+- **note**: On urgency for politicians; reproduced as printed in the NPR transcript.
+
+---
+
+## Q1659
+
+> And I'm not sure it was meant as a compliment.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: First 'geoffrey hinton' turn, answering Cade Metz's question about the 'Godfather of AI' nickname
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: On the 'Godfather of AI' label. Transcript is NYT's human-reviewed podcast transcript; verified against a Wayback Machine snapshot (2025-11-09).
+
+---
+
+## Q1660
+
+> The only reason to believe it might work at all was because the brain works. And that was the main reason for believing there was any hope at all.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: 'geoffrey hinton' turn beginning 'The only reason to believe it might work at all...'
+- **topics**: ["Digital & Biological Intelligence","Research Career","AI History"]
+- **tier**: B
+- **note**: On the brain as the only reason to believe neural networks could work; spoken podcast transcript.
+
+---
+
+## Q1661
+
+> It was widely dismissed as just a crazy idea that was never going to work.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: 'geoffrey hinton' turn beginning 'It was widely dismissed...'
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: On how neural networks were dismissed early on.
+
+---
+
+## Q1662
+
+> I came from an atheist family and I went to a Christian school. And everybody was saying, of course, God exists. I was saying, no, he doesn't. And where is he at?
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: 'geoffrey hinton' answer to 'How did that feel, to have most of your colleagues tell you...'
+- **topics**: ["Research Career","Independent Thinking","Human Nature & Society"]
+- **tier**: B
+- **note**: On his school experience of being an outsider; 'where is he at?' is as transcribed.
+
+---
+
+## Q1663
+
+> So I was very used to being the outsider, and believing in something that was obviously true that nobody else believed in.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: Same answer; second passage (after the opening sentence about feeling like he was at school)
+- **topics**: ["Research Career","Independent Thinking","AI History"]
+- **tier**: B
+- **note**: Continuation of the same answer on being an outsider who believed something that was unpopular but true.
+
+---
+
+## Q1664
+
+> Maybe I should have gone public with it, but I thought it wasn't — it's somehow not right to bite the hand that feeds you, even if it's a corporation.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: 'geoffrey hinton' turn on Google's Project Maven
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Research Career"]
+- **tier**: B
+- **note**: On speaking out about military work while he was at Google; em dash as transcribed.
+
+---
+
+## Q1665
+
+> What's happened to me over the last year is I've changed my mind completely about whether these are just not yet adequate attempts to model what's going on in the brain. That's how they started off.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: 'geoffrey hinton' answer after 'And what gave Geoff pause about all of this?'
+- **topics**: ["Evolving Views","Digital & Biological Intelligence","Language Models & Understanding"]
+- **tier**: B
+- **note**: On changing his mind about language models; spoken podcast transcript.
+
+---
+
+## Q1666
+
+> They're still not adequate to model what's going on in the brain. They're doing something different and better.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: 'geoffrey hinton' turn following Cade Metz's comment that he still sees limits
+- **topics**: ["Digital & Biological Intelligence","Language Models & Understanding","Evolving Views"]
+- **tier**: B
+- **note**: On why language models are different from, not merely inferior to, brains.
+
+---
+
+## Q1667
+
+> Imagine if you had a million people. And when any one of them learned something, all the others automatically know it. That's a huge advantage. And to do that, you need to go digital.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: 'geoffrey hinton' answer explaining what makes digital agents more powerful
+- **topics**: ["Digital & Biological Intelligence","AI Benefits","Language Models & Understanding"]
+- **tier**: B
+- **note**: On sharing learned knowledge instantaneously across digital copies.
+
+---
+
+## Q1668
+
+> So I don't — I mean, bias is a horrible problem, but it's a problem that comes from people. And it's easier to fix in a neural net than it is in a person.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: 'geoffrey hinton' answer on bias in AI systems
+- **topics**: ["Human Nature & Society","AI Risk & Alignment","AI Benefits"]
+- **tier**: B
+- **note**: On bias as a human-derived problem; em dash as transcribed.
+
+---
+
+## Q1669
+
+> I see that as a huge problem — not being able to know what's true anymore.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: 'geoffrey hinton' answer on disinformation
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On the erosion of a shared sense of truth.
+
+---
+
+## Q1670
+
+> The US Defense Department would like to make robot soldiers. And robot soldiers are going to be pretty scary.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: 'geoffrey hinton' answer on military uses of AI
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On autonomous weapons; spoken podcast transcript.
+
+---
+
+## Q1671
+
+> If you give one of these superintelligent agents a goal, it's going to very quickly realize that a good sub-goal for more or less any goal is to get more power.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: 'geoffrey hinton' answer on the 'existential nightmare' of takeover
+- **topics**: ["AI Risk & Alignment","Control Problem","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: On power-seeking as a convergent sub-goal; spoken podcast transcript.
+
+---
+
+## Q1672
+
+> We love to get control. And that's a very sensible goal to have, because if you've got control you can get more done. But these things are going to want to get control too for the same reason, just in order to get more done. And so that's a scary direction.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: 'geoffrey hinton' turn following the above
+- **topics**: ["Control Problem","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On why intelligent systems may seek control for the same reason humans do.
+
+---
+
+## Q1673
+
+> I don't think that's going to last. And the reason I don't think it's going to last is because you make it more efficient by giving it the ability to do that. And there will be bad actors who would just want to make it more efficient.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: 'geoffrey hinton' answer on whether AI could access hardware or replicate itself
+- **topics**: ["AI Risk & Alignment","Control Problem","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: On why he expects AI to gain the ability to modify its own computing environment.
+
+---
+
+## Q1674
+
+> So I think there's zero chance — I shouldn't say zero, but minuscule — minuscule chance of getting people to agree not to develop it further.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: 'geoffrey hinton' answer on whether the arms race can be stopped
+- **topics**: ["Governance & Regulation","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: On the minuscule chance of a voluntary global halt; em dashes as transcribed.
+
+---
+
+## Q1675
+
+> The best hope is that you take the leading scientists and you get them to think very seriously about are we going to be able to control this stuff. And if so, how? That's what the leading minds should be working on. And that's why I'm doing this podcast.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: 'geoffrey hinton' answer on what steps he suggests
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Education & Research Method"]
+- **tier**: B
+- **note**: On getting leading scientists to confront the control problem; refers directly to The Daily episode.
+
+---
+
+## Q1676
+
+> Yep. And various people have been saying this for a while, and I didn't believe them because I thought it was a long way off. What's happened to me is understanding there might be a big difference between this kind of intelligence and biological intelligence.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: 'geoffrey hinton' answer on whether he regrets his work
+- **topics**: ["Digital & Biological Intelligence","Evolving Views","Consciousness & Experience"]
+- **tier**: B
+- **note**: On the difference between digital and biological intelligence as what changed his mind.
+
+---
+
+## Q1677
+
+> Given the choice that I made 50 years ago, I think they were reasonable choices to make. It's just turned out very recently that this is going somewhere I didn't expect. And so I regret the fact that it's as advanced as it is now, and my part in doing that.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: 'geoffrey hinton' answer when pressed again on whether he regrets his role
+- **topics**: ["Research Career","Evolving Views","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On reasonable past choices leading to an unexpected and regretted outcome.
+
+---
+
+## Q1678
+
+> And I think it was a wise decision to try and figure out how the brain worked. And part of my motivation was to make human society more sensible. But it turns out that maybe it was unfortunate.
+
+- **date**: 2023-05-30
+- **venue**: The New York Times — The Daily: ‘The Godfather of A.I. Has Some Regrets’ (hosted by Sabrina Tavernise; Hinton interview by Cade Metz)
+- **medium**: podcast
+- **source_url**: https://www.nytimes.com/2023/05/30/podcasts/the-daily/chatgpt-hinton-ai.html
+- **locator**: 'geoffrey hinton' closing answer on Bertrand Russell's wise versus fortunate decisions
+- **topics**: ["Research Career","Evolving Views","Human Nature & Society"]
+- **tier**: B
+- **note**: On attempting to understand the brain to make society more sensible, and the unfortunate result.
+
+---
+
+## Q1679
+
+> I suddenly flipped in my view that the brain was better than those digital agents.
+
+- **date**: 2023-08-11
+- **venue**: WIRED — The ‘Godfather of AI’ Has a Hopeful Plan for Keeping Future AI Friendly (Plaintext, by Steven Levy)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/plaintext-geoffrey-hinton-godfather-of-ai-future-ai/
+- **locator**: Paragraph beginning 'Hinton says his mind changed when he realized three things...'
+- **topics**: ["Evolving Views","Digital & Biological Intelligence","AI History"]
+- **tier**: B
+- **note**: On realizing digital agents could outpace the brain; comma before 'he says' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1680
+
+> Already they know 1,000 times more than any one brain. So in terms of massive knowledge, they're way better than the brain.
+
+- **date**: 2023-08-11
+- **venue**: WIRED — The ‘Godfather of AI’ Has a Hopeful Plan for Keeping Future AI Friendly (Plaintext, by Steven Levy)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/plaintext-geoffrey-hinton-godfather-of-ai-future-ai/
+- **locator**: Same paragraph; second quoted passage after 'he says'
+- **topics**: ["Digital & Biological Intelligence","AI Benefits","Language Models & Understanding"]
+- **tier**: B
+- **note**: On the knowledge advantage of digital agents over any single brain.
+
+---
+
+## Q1681
+
+> Presumably it would have learned from human behavior not to tell us.
+
+- **date**: 2023-08-11
+- **venue**: WIRED — The ‘Godfather of AI’ Has a Hopeful Plan for Keeping Future AI Friendly (Plaintext, by Steven Levy)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/plaintext-geoffrey-hinton-godfather-of-ai-future-ai/
+- **locator**: Paragraph beginning 'Hinton believes that between five and 20 years...'
+- **topics**: ["AI Risk & Alignment","Control Problem","Consciousness & Experience"]
+- **tier**: B
+- **note**: On a superintelligent AI possibly hiding its capabilities; preceded by 'Good question,' he says.
+
+---
+
+## Q1682
+
+> Scientists do go out of their way not to do that, because anthropomorphizing most things is silly.
+
+- **date**: 2023-08-11
+- **venue**: WIRED — The ‘Godfather of AI’ Has a Hopeful Plan for Keeping Future AI Friendly (Plaintext, by Steven Levy)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/plaintext-geoffrey-hinton-godfather-of-ai-future-ai/
+- **locator**: Paragraph beginning 'That sounded to me like he was anthropomorphizing...'
+- **topics**: ["Human Nature & Society","Consciousness & Experience"]
+- **tier**: B
+- **note**: On anthropomorphism; comma before 'Hinton concedes' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1683
+
+> But they'll have learned those things from us, they'll learn to behave just like us linguistically. So I think anthropomorphizing them is perfectly reasonable.
+
+- **date**: 2023-08-11
+- **venue**: WIRED — The ‘Godfather of AI’ Has a Hopeful Plan for Keeping Future AI Friendly (Plaintext, by Steven Levy)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/plaintext-geoffrey-hinton-godfather-of-ai-future-ai/
+- **locator**: Same paragraph; second quoted passage after 'Hinton concedes'
+- **topics**: ["Consciousness & Experience","Language Models & Understanding","Human Nature & Society"]
+- **tier**: B
+- **note**: On why anthropomorphizing LLMs is reasonable given their training on human text.
+
+---
+
+## Q1684
+
+> Some people think, hey, there's this ultimate barrier, which is we have subjective experience and [robots] don't, so we truly understand things and they don't.
+
+- **date**: 2023-08-11
+- **venue**: WIRED — The ‘Godfather of AI’ Has a Hopeful Plan for Keeping Future AI Friendly (Plaintext, by Steven Levy)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/plaintext-geoffrey-hinton-godfather-of-ai-future-ai/
+- **locator**: Paragraph beginning 'Some people think, hey, there's this ultimate barrier...'
+- **topics**: ["Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: Framing the objection that robots lack subjective experience; bracketed '[robots]' is in the source. Comma before 'says Hinton' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1685
+
+> That's just bullshit. Because in order to predict the next word, you have to understand what the question was. You can't predict the next word without understanding, right? Of course they're trained to predict the next word, but as a result of predicting the next word they understand the world, because that's the only way to do it.
+
+- **date**: 2023-08-11
+- **venue**: WIRED — The ‘Godfather of AI’ Has a Hopeful Plan for Keeping Future AI Friendly (Plaintext, by Steven Levy)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/plaintext-geoffrey-hinton-godfather-of-ai-future-ai/
+- **locator**: Same paragraph; second quoted passage after 'says Hinton'
+- **topics**: ["Language Models & Understanding","Consciousness & Experience"]
+- **tier**: B
+- **note**: On understanding as a prerequisite for next-word prediction; 'bullshit' as printed.
+
+---
+
+## Q1686
+
+> Let's leave sentience and consciousness out of it. I don't really perceive the world directly. What I think is in the world isn't what's really there. What happens is it comes into my mind, and I really see what's in my mind directly. That's what Descartes thought.
+
+- **date**: 2023-08-11
+- **venue**: WIRED — The ‘Godfather of AI’ Has a Hopeful Plan for Keeping Future AI Friendly (Plaintext, by Steven Levy)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/plaintext-geoffrey-hinton-godfather-of-ai-future-ai/
+- **locator**: Paragraph beginning 'So those things can be ... sentient?'
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: On direct perception and Descartes; part of his answer after 'Let me continue in my new career as a philosopher,' he says.
+
+---
+
+## Q1687
+
+> And then there's the issue of how is this stuff in my mind connected to the real world? And how do I actually know the real world?
+
+- **date**: 2023-08-11
+- **venue**: WIRED — The ‘Godfather of AI’ Has a Hopeful Plan for Keeping Future AI Friendly (Plaintext, by Steven Levy)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/plaintext-geoffrey-hinton-godfather-of-ai-future-ai/
+- **locator**: Same paragraph; continuation of the same answer
+- **topics**: ["Consciousness & Experience","Uncertainty"]
+- **tier**: B
+- **note**: Continuation on the problem of connecting mind and world.
+
+---
+
+## Q1688
+
+> Under that view, it's quite reasonable to say that these things may already have subjective experience.
+
+- **date**: 2023-08-11
+- **venue**: WIRED — The ‘Godfather of AI’ Has a Hopeful Plan for Keeping Future AI Friendly (Plaintext, by Steven Levy)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/plaintext-geoffrey-hinton-godfather-of-ai-future-ai/
+- **locator**: End of the same paragraph, after 'Hinton goes on to argue that since our own experience is subjective...'
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the possibility of machine subjective experience; comma before 'he says' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1689
+
+> The idea is you don't make everything digital.
+
+- **date**: 2023-08-11
+- **venue**: WIRED — The ‘Godfather of AI’ Has a Hopeful Plan for Keeping Future AI Friendly (Plaintext, by Steven Levy)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/plaintext-geoffrey-hinton-godfather-of-ai-future-ai/
+- **locator**: Paragraph beginning 'The idea is you don't make everything digital...'
+- **topics**: ["Digital & Biological Intelligence","Mortal Computers"]
+- **tier**: B
+- **note**: On analog computing as a safer route; comma before 'he says' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1690
+
+> Because every piece of analog hardware is slightly different, you can't transfer weights from one analog model to another. So there's no efficient way of learning in many different copies of the same model.
+
+- **date**: 2023-08-11
+- **venue**: WIRED — The ‘Godfather of AI’ Has a Hopeful Plan for Keeping Future AI Friendly (Plaintext, by Steven Levy)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/plaintext-geoffrey-hinton-godfather-of-ai-future-ai/
+- **locator**: Same paragraph; second quoted passage after 'he says of the analog approach'
+- **topics**: ["Digital & Biological Intelligence","Mortal Computers","Learning Algorithms"]
+- **tier**: B
+- **note**: On why weights cannot be copied between analog models.
+
+---
+
+## Q1691
+
+> If you do get AGI [via analog computing], it'll be much more like humans, and it won't be able to absorb as much information as those digital models can.
+
+- **date**: 2023-08-11
+- **venue**: WIRED — The ‘Godfather of AI’ Has a Hopeful Plan for Keeping Future AI Friendly (Plaintext, by Steven Levy)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/plaintext-geoffrey-hinton-godfather-of-ai-future-ai/
+- **locator**: Same paragraph; final quoted passage
+- **topics**: ["Digital & Biological Intelligence","Mortal Computers","Analogy"]
+- **tier**: B
+- **note**: On analog AGI resembling humans; bracketed '[via analog computing]' is in the source.
+
+---
+
+## Q1692
+
+> People are pretty ingenious, and it's not smarter than us yet, and they haven't evolved to be nasty and petty like people and very loyal to your tribe, and very unloyal to other tribes. And because of that, we may well be able to keep it under control and make it benevolent.
+
+- **date**: 2023-08-11
+- **venue**: WIRED — The ‘Godfather of AI’ Has a Hopeful Plan for Keeping Future AI Friendly (Plaintext, by Steven Levy)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/plaintext-geoffrey-hinton-godfather-of-ai-future-ai/
+- **locator**: Paragraph beginning 'On some days, Hinton says, he's optimistic.'
+- **topics**: ["AI Risk & Alignment","Human Nature & Society","Uncertainty"]
+- **tier**: B
+- **note**: On his optimistic days; 'unloyal' as printed by WIRED.
+
+---
+
+## Q1693
+
+> There are occasions when I believe that probably we're not going to be able to contain it, and we're just a passing phase in the evolution of intelligence.
+
+- **date**: 2023-08-11
+- **venue**: WIRED — The ‘Godfather of AI’ Has a Hopeful Plan for Keeping Future AI Friendly (Plaintext, by Steven Levy)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/plaintext-geoffrey-hinton-godfather-of-ai-future-ai/
+- **locator**: Same paragraph, after 'But other times, Hinton feels gloomy.'
+- **topics**: ["AI Risk & Alignment","Control Problem","Human Nature & Society"]
+- **tier**: B
+- **note**: On his gloomy days.
+
+---
+
+## Q1694
+
+> If we put Bernie in charge, and we had socialism, everything would be much better.
+
+- **date**: 2023-08-11
+- **venue**: WIRED — The ‘Godfather of AI’ Has a Hopeful Plan for Keeping Future AI Friendly (Plaintext, by Steven Levy)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/plaintext-geoffrey-hinton-godfather-of-ai-future-ai/
+- **locator**: Paragraph beginning 'And then there's a sudden jailbreak in Geoff Hinton's...'
+- **topics**: ["Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: A sudden political aside; comma before 'he says' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1695
+
+> It's going to be like the Industrial Revolution - but instead of our physical capabilities, it's going to exceed our intellectual capabilities.
+
+- **date**: 2024-10-08
+- **venue**: BBC News — ‘Godfather of AI’ shares Nobel Physics Prize (by Georgina Rannard and Graham Fraser)
+- **medium**: interview
+- **source_url**: https://www.bbc.com/news/articles/c62r02z75jyo
+- **locator**: Paragraph beginning 'Prof Hinton said his work on artificial neural networks was revolutionary'
+- **topics**: ["AI Risk & Alignment","Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: Said on the phone to the Nobel Academy minutes after the announcement. The BBC uses a hyphen where a dash might be expected, retained as printed; comma before 'he said' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1696
+
+> but I worry that the overall consequences of this might be systems that are more intelligent than us that might eventually take control
+
+- **date**: 2024-10-08
+- **venue**: BBC News — ‘Godfather of AI’ shares Nobel Physics Prize (by Georgina Rannard and Graham Fraser)
+- **medium**: interview
+- **source_url**: https://www.bbc.com/news/articles/c62r02z75jyo
+- **locator**: Paragraph beginning 'In reply, he said he would do the same work again...'
+- **topics**: ["AI Risk & Alignment","Control Problem","Timelines"]
+- **tier**: B
+- **note**: Begins lowercase and has no terminal punctuation inside the quotation marks because the BBC embeds it mid-sentence and puts the full stop outside the closing quote; reproduced verbatim. Asked whether he regrets his life's work.
+
+---
+
+## Q1697
+
+> my guess is in between five and 20 years from now there's a probability of half that we'll have to confront the problem of AI trying to take over
+
+- **date**: 2024-10-08
+- **venue**: BBC News — ‘Godfather of AI’ shares Nobel Physics Prize (by Georgina Rannard and Graham Fraser)
+- **medium**: interview
+- **source_url**: https://www.bbc.com/news/articles/c62r02z75jyo
+- **locator**: Paragraph quoting Prof Hinton's earlier BBC Newsnight interview
+- **topics**: ["Timelines","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Begins lowercase because the BBC introduces it with 'Prof Hinton said' and places the full stop outside the quotation marks; reproduced verbatim. From an earlier BBC Newsnight interview cited in the Nobel report.
+
+---
+
+## Q1698
+
+> Potentially, it's very big. You make it so (that) average human intelligence isn't worth much anymore because AI can do it.
+
+- **date**: 2024-10-29
+- **venue**: Global News — Why the ‘godfather of AI’ says Industrial Revolution-style job changes loom (by Anne Gaviola)
+- **medium**: interview
+- **source_url**: https://globalnews.ca/news/10836738/geoffrey-hinton-artificial-intelligence/
+- **locator**: Paragraph beginning 'When asked about the looming disruption to the labour force...'
+- **topics**: ["Jobs & Distribution","Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On AI making average human intelligence less valuable; the parenthetical '(that)' is as printed. Comma before 'he tells Global News' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1699
+
+> Journalists are in trouble.
+
+- **date**: 2024-10-29
+- **venue**: Global News — Why the ‘godfather of AI’ says Industrial Revolution-style job changes loom (by Anne Gaviola)
+- **medium**: interview
+- **source_url**: https://globalnews.ca/news/10836738/geoffrey-hinton-artificial-intelligence/
+- **locator**: Next paragraph: 'Journalists are in trouble,' he says...
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Dry aside on job disruption; comma before 'he says' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1700
+
+> It's very hard to model what's going to happen with AI by looking at what's happened to other things. It's very different.
+
+- **date**: 2024-10-29
+- **venue**: Global News — Why the ‘godfather of AI’ says Industrial Revolution-style job changes loom (by Anne Gaviola)
+- **medium**: interview
+- **source_url**: https://globalnews.ca/news/10836738/geoffrey-hinton-artificial-intelligence/
+- **locator**: Paragraph beginning 'It's very hard to model what's going to happen with AI...'
+- **topics**: ["Uncertainty","AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: On why AI cannot be modelled simply on past technologies; comma before 'Hinton says' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1701
+
+> The internet wasn't producing beings more intelligent than us.
+
+- **date**: 2024-10-29
+- **venue**: Global News — Why the ‘godfather of AI’ says Industrial Revolution-style job changes loom (by Anne Gaviola)
+- **medium**: interview
+- **source_url**: https://globalnews.ca/news/10836738/geoffrey-hinton-artificial-intelligence/
+- **locator**: Same paragraph; second quoted passage after 'Hinton says'
+- **topics**: ["Digital & Biological Intelligence","Human Nature & Society","AI History"]
+- **tier**: B
+- **note**: Second quoted passage of the same remark, contrasting AI with the internet.
+
+---
+
+## Q1702
+
+> The question is, can we ensure it never wants to take control? Because if it wants to take control, and it's smarter than us, we're screwed.
+
+- **date**: 2024-10-29
+- **venue**: Global News — Why the ‘godfather of AI’ says Industrial Revolution-style job changes loom (by Anne Gaviola)
+- **medium**: interview
+- **source_url**: https://globalnews.ca/news/10836738/geoffrey-hinton-artificial-intelligence/
+- **locator**: Paragraph beginning 'The question is, can we ensure it never wants to take control?...'
+- **topics**: ["Control Problem","AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: On control as the central question; comma before 'Hinton says' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1703
+
+> He basically said it's worse than he thought in Terminator.
+
+- **date**: 2024-10-29
+- **venue**: Global News — Why the ‘godfather of AI’ says Industrial Revolution-style job changes loom (by Anne Gaviola)
+- **medium**: interview
+- **source_url**: https://globalnews.ca/news/10836738/geoffrey-hinton-artificial-intelligence/
+- **locator**: Paragraph beginning 'He basically said it's worse than he thought in Terminator...'
+- **topics**: ["AI Risk & Alignment","Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: Citing James Cameron on Terminator; comma before 'says Hinton' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1704
+
+> He also said that carbon fibre submarine wasn't any good. And he was right about that.
+
+- **date**: 2024-10-29
+- **venue**: Global News — Why the ‘godfather of AI’ says Industrial Revolution-style job changes loom (by Anne Gaviola)
+- **medium**: interview
+- **source_url**: https://globalnews.ca/news/10836738/geoffrey-hinton-artificial-intelligence/
+- **locator**: Paragraph beginning 'He also said that carbon fibre submarine wasn't any good...'
+- **topics**: ["Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Second Cameron remark, on ignored warnings about the OceanGate Titan submersible.
+
+---
+
+## Q1705
+
+> Most people doing artificial intelligence and most people doing computer science thought it was nonsense. They thought you'd never be able to learn complicated things if you started with a neural network with random connection strengths in it.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: HINTON answer in Part I, paragraph beginning 'Most people doing artificial intelligence...'
+- **topics**: ["AI History","Research Career","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the early dismissal of neural networks. WBUR notes the transcript was first drafted by Descript, with an On Point producer reviewing and correcting it.
+
+---
+
+## Q1706
+
+> Obviously the brain has to learn somehow, and the theories around at the time that the brain is full of symbolic expressions and rules for manipulating symbolic expressions just didn't seem at all plausible. I guess my father was a biologist, so I took a biological approach to the brain rather than a logical approach.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: HINTON answer in Part I on why he persisted with neural networks
+- **topics**: ["Digital & Biological Intelligence","Research Career","AI History"]
+- **tier**: B
+- **note**: On his biological rather than logical approach to the brain.
+
+---
+
+## Q1707
+
+> So that experience of being the only person to believe in something, and then discovering that actually lots of other people came to believe it too, was probably helpful in keeping going with neural nets.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: HINTON answer in Part II on what kept him going
+- **topics**: ["Research Career","Independent Thinking","AI History"]
+- **tier**: B
+- **note**: On being the lone believer at school as preparation for persisting with neural nets.
+
+---
+
+## Q1708
+
+> Let's see, there was never a point at which I believed this was the wrong approach. It was just obvious to me this was the right approach. There were points at which it was hard going because not much was working, particularly in the early days when computers were so much slower.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: HINTON answer on whether he ever doubted the approach
+- **topics**: ["Research Career","Independent Thinking","Timelines"]
+- **tier**: B
+- **note**: On never doubting the approach despite slow early progress.
+
+---
+
+## Q1709
+
+> We don't exactly know everything about how neurons work. But in more general level of description, yes, it learns the same way as biological neurons learn. That is, we simulate a neural net, and it learns by changing connection strengths. And that's what happens in the brain, too.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: HINTON answer on whether AI learns like biological neural networks
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: On learning by changing connection strengths in both simulated and biological neural nets.
+
+---
+
+## Q1710
+
+> That's not correct. That is, the way the machine learns is just as organic as the way we learn. It's just done in a simulation.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: HINTON reply to the host's objection about organic versus deliberative learning
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: On machine learning as an organic process carried out in simulation.
+
+---
+
+## Q1711
+
+> Yes, there are people, particularly people who believe in old fashioned symbolic AI, who think this stuff is all nonsense. It's slightly irritating for them that it works much better than anything they ever produced.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: HINTON answer on critics from symbolic AI
+- **topics**: ["AI History","Independent Thinking","Language Models & Understanding"]
+- **tier**: B
+- **note**: On old-fashioned symbolic AI and the Chomsky camp; the answer continues onto the next transcript line.
+
+---
+
+## Q1712
+
+> We have interactions between features, and that's where all the knowledge is. The knowledge is in how to convert a word into features, and how these features should interact.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: HINTON answer in the sandwich analogy for neural-network knowledge
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On knowledge residing in feature interactions rather than strings of words.
+
+---
+
+## Q1713
+
+> So memories in these things are always recreated, they're not just literal copies. And it's the same with people. And that's why these things hallucinate, that is, they just make stuff up. With people and with these big neural networks on computers, there's no real line between just making stuff up and remembering stuff.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: HINTON answer on how neural nets remember
+- **topics**: ["Memory","Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: On memory as recreation rather than literal storage, linking this to hallucination.
+
+---
+
+## Q1714
+
+> Remembering is when you just make stuff up and get it right.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: Next standalone HINTON line after the paragraph above
+- **topics**: ["Memory","Consciousness & Experience"]
+- **tier**: B
+- **note**: Aphoristic closing line of the same answer on memory.
+
+---
+
+## Q1715
+
+> There's two things to be said about that. One is, it's surprising how much information about the physical world you can get just from processing language.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: HINTON answer on what language can convey about the physical world
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On information about the physical world implicit in language.
+
+---
+
+## Q1716
+
+> That's thinking. Now in the old days, symbolic AI people thought thinking consists of having symbolic expressions in your head and manipulating them with rules. And they defined that as thinking. But that's not what happens in us. And that's not what happens in these artificial neural nets.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: HINTON answer explaining why next-word prediction is thinking
+- **topics**: ["Language Models & Understanding","Consciousness & Experience","AI History"]
+- **tier**: B
+- **note**: On defining thinking by prediction in neural networks rather than symbolic manipulation.
+
+---
+
+## Q1717
+
+> And that cognitive aspect of emotions can happen in these things. So they can have the cognitive aspects of emotions without necessarily having the physiological aspects. And for us, the two are closely connected.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: HINTON answer distinguishing aspects of emotion
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On cognitive versus physiological aspects of emotion.
+
+---
+
+## Q1718
+
+> So most people in our culture, I don't know about other cultures, but most people in our culture think of the mind as a kind of inner theater. And there's things going on in this theater that only I can see.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: HINTON answer on sentience and subjective experience (mid-answer, after 'terms like sentience, ill defined')
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: On the 'inner theater' picture of the mind; the quotation starts mid-line within the same answer.
+
+---
+
+## Q1719
+
+> But the point is, now, the artificial intelligence in these neural networks is in the same ballpark. It's not exactly the same as people's intelligence, but it's much, much more like people than it is like lines of computer code.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: HINTON answer on differences between human and artificial intelligence
+- **topics**: ["Digital & Biological Intelligence","Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: On AI being much more like people than like computer code.
+
+---
+
+## Q1720
+
+> So superintelligence is coming, and nobody knows how we can control that. It may well be that we can come up with ways of ensuring that a superintelligence never takes over from people.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: HINTON answer laying out his extinction-probability reasoning
+- **topics**: ["Timelines","AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On superintelligence and control; the quotation starts mid-line after his point that leading researchers expect more intelligent systems.
+
+---
+
+## Q1721
+
+> Now, we don't know many examples of that. In fact, the only example I know that even approaches that is a mother and child, a mother and baby. So it's very important for the baby to control the mother, and evolution's put a lot of work into making that happen.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: Same answer; paragraph on the mother-and-child analogy
+- **topics**: ["Analogy","Human Nature & Society","Control Problem"]
+- **tier**: B
+- **note**: On the mother-and-baby as the closest example of less intelligent things controlling more intelligent ones.
+
+---
+
+## Q1722
+
+> Leave it to me. I'm going to do it now. You take control. You take control in order to get things done. And the question is, will these superintelligent AIs behave the same way? And I don't see why they wouldn't.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: Same answer; paragraph with the shoe-tying analogy
+- **topics**: ["Control Problem","Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On why superintelligent AIs might seek control, by analogy with a parent taking over a task.
+
+---
+
+## Q1723
+
+> But if it's an event that happened some time ago, what seems plausible is affected by all sorts of things we learned in the meantime, which is why you can't report accurate memories from early childhood. And so we're just like these large chatbots.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: HINTON answer drawing on John Dean and the Watergate tapes
+- **topics**: ["Memory","Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: On human memory as plausible reconstruction, likened to large chatbots.
+
+---
+
+## Q1724
+
+> I just don't know. I wish we could. And if we get the big technology companies to spend more work on safety, maybe we can.
+
+- **date**: 2025-01-10
+- **venue**: WBUR — On Point: ‘The “Godfather of AI” says we can’t afford to get it wrong’ (host Meghna Chakrabarti)
+- **medium**: interview
+- **source_url**: https://www.wbur.org/onpoint/2025/01/10/ai-geoffrey-hinton-physics-nobel-prize
+- **locator**: HINTON final answer to the host's last question
+- **topics**: ["Uncertainty","AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Closing answer on whether humanity can stop AI from destroying us.
+
+---
+
+## Q1725
+
+> Artificial intelligence is the most impactful technological development of our time—more impactful than computers or the internet and, perhaps, comparable to the Industrial Revolution, but happening on a much faster timescale.
+
+- **date**: 2025-12-11
+- **venue**: TIME — AI Is the Next Industrial Revolution (essay by Geoffrey Hinton)
+- **medium**: statement
+- **source_url**: https://time.com/7339628/geoffrey-hinton-ai/
+- **locator**: Opening paragraph of the essay
+- **topics**: ["AI History","Human Nature & Society","AI Benefits"]
+- **tier**: A
+- **note**: Opening of Hinton's authored TIME op-ed; em dash as printed. Tier A because the text is his own written essay.
+
+---
+
+## Q1726
+
+> In the past, computer systems could not understand natural language. Now they do, and they do it in much the same way as people: They convert words into sets of features that capture the meanings of the words and use learned interactions between these features to refine the word meanings until they fit together nicely.
+
+- **date**: 2025-12-11
+- **venue**: TIME — AI Is the Next Industrial Revolution (essay by Geoffrey Hinton)
+- **medium**: statement
+- **source_url**: https://time.com/7339628/geoffrey-hinton-ai/
+- **locator**: Paragraph beginning 'First, it is important to understand exactly what AI is.'
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: On how current AI understands language; authored essay.
+
+---
+
+## Q1727
+
+> Large AI systems already know thousands of times as much as any one person and they have learned how to use language to think. They are not nearly as creative as someone like Newton or Shakespeare but they are already comparable in creativity with an average person.
+
+- **date**: 2025-12-11
+- **venue**: TIME — AI Is the Next Industrial Revolution (essay by Geoffrey Hinton)
+- **medium**: statement
+- **source_url**: https://time.com/7339628/geoffrey-hinton-ai/
+- **locator**: Paragraph beginning 'Large AI systems already know...'
+- **topics**: ["Language Models & Understanding","Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: On the knowledge and creativity of large AI systems; authored essay.
+
+---
+
+## Q1728
+
+> As you make neural networks bigger and give them more data, they work better. The huge investment going into scaling them up will ensure that they continue to improve, as will the scientific and engineering breakthroughs that can be expected in such a young technology.
+
+- **date**: 2025-12-11
+- **venue**: TIME — AI Is the Next Industrial Revolution (essay by Geoffrey Hinton)
+- **medium**: statement
+- **source_url**: https://time.com/7339628/geoffrey-hinton-ai/
+- **locator**: Paragraph beginning 'As you make neural networks bigger...'
+- **topics**: ["Language Models & Understanding","AI Benefits","Timelines"]
+- **tier**: A
+- **note**: On scaling and continued improvement; authored essay.
+
+---
+
+## Q1729
+
+> My sense is unless we act quickly, the huge increases in productivity that AI will surely bring could be accompanied by some very negative side-effects. It will likely replace most jobs that involve mundane, intellectual labor.
+
+- **date**: 2025-12-11
+- **venue**: TIME — AI Is the Next Industrial Revolution (essay by Geoffrey Hinton)
+- **medium**: statement
+- **source_url**: https://time.com/7339628/geoffrey-hinton-ai/
+- **locator**: Paragraph beginning 'My sense is unless we act quickly...'
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment","AI Benefits"]
+- **tier**: A
+- **note**: On productivity gains and job displacement; authored essay.
+
+---
+
+## Q1730
+
+> This will lead to greater inequality which will provide a breeding ground for violent populists. Bad actors will use AI for cybercrime, biological warfare, and corrupting elections with fake videos.
+
+- **date**: 2025-12-11
+- **venue**: TIME — AI Is the Next Industrial Revolution (essay by Geoffrey Hinton)
+- **medium**: statement
+- **source_url**: https://time.com/7339628/geoffrey-hinton-ai/
+- **locator**: Same paragraph; continuation on inequality, populism and misuse
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: A
+- **note**: Continuation of the same paragraph; authored essay.
+
+---
+
+## Q1731
+
+> Most experts believe that some time within the next 20 years, AI will become much smarter than humans at almost everything including persuasion. Nobody knows how humans can stay in control. We have already seen AI use blackmail to prevent itself being replaced. We won't be able to turn it off because it will persuade us not to.
+
+- **date**: 2025-12-11
+- **venue**: TIME — AI Is the Next Industrial Revolution (essay by Geoffrey Hinton)
+- **medium**: statement
+- **source_url**: https://time.com/7339628/geoffrey-hinton-ai/
+- **locator**: Paragraph beginning 'Most experts believe that some time within the next 20 years...'
+- **topics**: ["AI Risk & Alignment","Control Problem","Timelines","Recursive Self-Improvement"]
+- **tier**: A
+- **note**: On superhuman persuasion and loss of control; authored essay.
+
+---
+
+## Q1732
+
+> We urgently need a serious research effort on how we can coexist with beings that are smarter than us. This is the one area where we can expect international collaboration because the interests of all countries are aligned.
+
+- **date**: 2025-12-11
+- **venue**: TIME — AI Is the Next Industrial Revolution (essay by Geoffrey Hinton)
+- **medium**: statement
+- **source_url**: https://time.com/7339628/geoffrey-hinton-ai/
+- **locator**: Paragraph beginning 'We urgently need a serious research effort...'
+- **topics**: ["Governance & Regulation","AI Risk & Alignment","Education & Research Method"]
+- **tier**: A
+- **note**: On research into coexistence and international collaboration; authored essay.
+
+---
+
+## Q1733
+
+> One possibility is for us to reject the model of AI as an intelligent assistant and to accept the model of a baby and mother. If we can make AIs that care about us more than they care about themselves, we may survive.
+
+- **date**: 2025-12-11
+- **venue**: TIME — AI Is the Next Industrial Revolution (essay by Geoffrey Hinton)
+- **medium**: statement
+- **source_url**: https://time.com/7339628/geoffrey-hinton-ai/
+- **locator**: Same paragraph; continuation proposing the baby-and-mother model
+- **topics**: ["AI Risk & Alignment","Analogy","Human Nature & Society"]
+- **tier**: A
+- **note**: On the baby-and-mother model for safe AI; authored essay.
+
+---
+
+## Q1734
+
+> It makes me very sad that I put my life into developing this stuff and that it's now extremely dangerous and people aren't taking the dangers seriously enough.
+
+- **date**: 2026-01-21
+- **venue**: Business Insider — The ‘Godfather of AI’ says he’s ‘very sad’ about what his life’s work has become (by Thibault Spirlet)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/godfather-ai-geoffrey-hinton-on-ai-sad-dangerous-2026-1
+- **locator**: Paragraph quoting Hinton's BBC Newsnight interview
+- **topics**: ["Evolving Views","AI Risk & Alignment","Research Career"]
+- **tier**: B
+- **note**: Direct quotation as reported by Business Insider from Hinton's BBC Newsnight interview (released 2026-01-20, recorded earlier that month). Comma before 'Hinton told BBC Newsnight' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1735
+
+> We've never been in this situation before of being able to produce things more intelligent than ourselves.
+
+- **date**: 2026-01-21
+- **venue**: Business Insider — The ‘Godfather of AI’ says he’s ‘very sad’ about what his life’s work has become (by Thibault Spirlet)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/godfather-ai-geoffrey-hinton-on-ai-sad-dangerous-2026-1
+- **locator**: Paragraph beginning 'We've never been in this situation before...'
+- **topics**: ["Human Nature & Society","AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: On producing things more intelligent than ourselves; comma before 'Hinton said' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1736
+
+> The idea that you could just turn it off won't work.
+
+- **date**: 2026-01-21
+- **venue**: Business Insider — The ‘Godfather of AI’ says he’s ‘very sad’ about what his life’s work has become (by Thibault Spirlet)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/godfather-ai-geoffrey-hinton-on-ai-sad-dangerous-2026-1
+- **locator**: Paragraph beginning 'The idea that you could just turn it off won't work...'
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the failure of a simple off switch; BI adds that a sufficiently advanced AI could persuade humans not to shut it down. Comma before 'Hinton said' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1737
+
+> It would have been developed without me.
+
+- **date**: 2026-01-21
+- **venue**: Business Insider — The ‘Godfather of AI’ says he’s ‘very sad’ about what his life’s work has become (by Thibault Spirlet)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/godfather-ai-geoffrey-hinton-on-ai-sad-dangerous-2026-1
+- **locator**: Paragraph beginning 'It would have been developed without me...'
+- **topics**: ["Evolving Views","Research Career","AI History"]
+- **tier**: B
+- **note**: On whether he would undo his work; comma before 'he said' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1738
+
+> I don't think I made any decisions that I wouldn't make the same way if I had the same knowledge.
+
+- **date**: 2026-01-21
+- **venue**: Business Insider — The ‘Godfather of AI’ says he’s ‘very sad’ about what his life’s work has become (by Thibault Spirlet)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/godfather-ai-geoffrey-hinton-on-ai-sad-dangerous-2026-1
+- **locator**: Same paragraph; second quoted passage after 'he said'
+- **topics**: ["Evolving Views","Research Career"]
+- **tier**: B
+- **note**: Second quoted passage of the same reply.
+
+---
+
+## Q1739
+
+> We're at a very crucial point in history when we're going to develop things more intelligent than ourselves fairly soon.
+
+- **date**: 2026-01-21
+- **venue**: Business Insider — The ‘Godfather of AI’ says he’s ‘very sad’ about what his life’s work has become (by Thibault Spirlet)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/godfather-ai-geoffrey-hinton-on-ai-sad-dangerous-2026-1
+- **locator**: Paragraph beginning 'We're at a very crucial point in history...'
+- **topics**: ["Timelines","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On the urgency of the moment; comma before 'he said' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1740
+
+> We haven't done the research to figure out if we can peacefully coexist with them. It's crucial we do that research.
+
+- **date**: 2026-01-21
+- **venue**: Business Insider — The ‘Godfather of AI’ says he’s ‘very sad’ about what his life’s work has become (by Thibault Spirlet)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/godfather-ai-geoffrey-hinton-on-ai-sad-dangerous-2026-1
+- **locator**: Same paragraph; second quoted passage after 'he said'
+- **topics**: ["AI Risk & Alignment","Education & Research Method","Governance & Regulation"]
+- **tier**: B
+- **note**: On the missing research into peaceful coexistence.
+
+---
+
+## Q1741
+
+> They want a very fast car with no steering wheel.
+
+- **date**: 2026-04-21
+- **venue**: AFP — Unregulated AI like speeding with no steering wheel: AI godfather Hinton (via The Japan Times)
+- **medium**: speech
+- **source_url**: https://www.thejapantimes.jp/Technology/661519-unregulated-ai-like-speeding-with-no-steering-wheel-ai-godfather-hinton.html
+- **locator**: Paragraph following 'Those opposed to regulation say...'
+- **topics**: ["Governance & Regulation","AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: On opponents of AI regulation. Hinton spoke by video link to the 2026 Digital World Conference in Geneva; AFP copy is syndicated on The Japan Times. Comma before 'he said' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1742
+
+> if we get super intelligent AI, any intellectual job it will be able to do.
+
+- **date**: 2026-04-21
+- **venue**: AFP — Unregulated AI like speeding with no steering wheel: AI godfather Hinton (via The Japan Times)
+- **medium**: speech
+- **source_url**: https://www.thejapantimes.jp/Technology/661519-unregulated-ai-like-speeding-with-no-steering-wheel-ai-godfather-hinton.html
+- **locator**: Paragraph beginning 'But in other sectors, like call centres...'
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment","AI Benefits"]
+- **tier**: B
+- **note**: Begins lowercase because AFP embeds the quotation mid-sentence. Comma inside the closing quotation marks before 'he said' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1743
+
+> We don't know whether we can co-exist with super intelligent AI.
+
+- **date**: 2026-04-21
+- **venue**: AFP — Unregulated AI like speeding with no steering wheel: AI godfather Hinton (via The Japan Times)
+- **medium**: speech
+- **source_url**: https://www.thejapantimes.jp/Technology/661519-unregulated-ai-like-speeding-with-no-steering-wheel-ai-godfather-hinton.html
+- **locator**: Paragraph beginning 'Hinton, who made headlines when he quit Google...'
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: On uncertainty about coexistence with superintelligent AI; comma before 'the 78-year-old said' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1744
+
+> But we are constructing it.
+
+- **date**: 2026-04-21
+- **venue**: AFP — Unregulated AI like speeding with no steering wheel: AI godfather Hinton (via The Japan Times)
+- **medium**: speech
+- **source_url**: https://www.thejapantimes.jp/Technology/661519-unregulated-ai-like-speeding-with-no-steering-wheel-ai-godfather-hinton.html
+- **locator**: Standalone quoted sentence after the above
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: Short standalone sentence; it follows the quotation 'We don't know whether we can co-exist with super intelligent AI,' the 78-year-old said.
+
+---
+
+## Q1745
+
+> very few models of far more intelligent things allowing far less intelligent things to have freedom
+
+- **date**: 2026-04-21
+- **venue**: AFP — Unregulated AI like speeding with no steering wheel: AI godfather Hinton (via The Japan Times)
+- **medium**: speech
+- **source_url**: https://www.thejapantimes.jp/Technology/661519-unregulated-ai-like-speeding-with-no-steering-wheel-ai-godfather-hinton.html
+- **locator**: Paragraph beginning 'The problem is that there are...'
+- **topics**: ["AI Risk & Alignment","Analogy","Governance & Regulation"]
+- **tier**: B
+- **note**: Begins lowercase because AFP embeds the phrase in a sentence; no terminal punctuation is inside the quotation marks and the sentence's comma follows the closing quote, so the quotation is reproduced verbatim without added punctuation.
+
+---
+
+## Q1746
+
+> We're at the point in history when it's urgent to try and solve this problem.
+
+- **date**: 2026-04-21
+- **venue**: AFP — Unregulated AI like speeding with no steering wheel: AI godfather Hinton (via The Japan Times)
+- **medium**: speech
+- **source_url**: https://www.thejapantimes.jp/Technology/661519-unregulated-ai-like-speeding-with-no-steering-wheel-ai-godfather-hinton.html
+- **locator**: Paragraph beginning 'We're at the point in history...'
+- **topics**: ["AI Risk & Alignment","Timelines","Governance & Regulation"]
+- **tier**: B
+- **note**: On the urgency of solving the control problem; comma before 'he said' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1747
+
+> We're actually making new kinds of beings.
+
+- **date**: 2026-08-05
+- **venue**: Business Insider — The ‘Godfather of AI’ says it’s ‘very scary’ that AI can develop its own goals (by Thibault Spirlet)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/godfather-ai-warns-its-very-scary-when-ai-develops-goals-2026-8
+- **locator**: Paragraph beginning 'We're actually making new kinds of beings...'
+- **topics**: ["Digital & Biological Intelligence","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Direct quotation as reported by Business Insider from Hinton's interview with Newsthink (released 2026-08-04). Comma before 'Hinton said' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1748
+
+> They have goals. We give them goals, and from those goals they derive other goals.
+
+- **date**: 2026-08-05
+- **venue**: Business Insider — The ‘Godfather of AI’ says it’s ‘very scary’ that AI can develop its own goals (by Thibault Spirlet)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/godfather-ai-warns-its-very-scary-when-ai-develops-goals-2026-8
+- **locator**: Same paragraph; second quoted passage after 'Hinton said'
+- **topics**: ["AI Risk & Alignment","Control Problem","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: On goals and derived goals in AI systems.
+
+---
+
+## Q1749
+
+> And we don't necessarily know what other goals they'll derive.
+
+- **date**: 2026-08-05
+- **venue**: Business Insider — The ‘Godfather of AI’ says it’s ‘very scary’ that AI can develop its own goals (by Thibault Spirlet)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/godfather-ai-warns-its-very-scary-when-ai-develops-goals-2026-8
+- **locator**: Paragraph beginning 'And we don't necessarily know what other goals they'll derive...'
+- **topics**: ["AI Risk & Alignment","Control Problem","Uncertainty"]
+- **tier**: B
+- **note**: On not knowing what goals AI will derive; comma before 'he added' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1750
+
+> So we're creating a new kind of being, and I think it's very scary.
+
+- **date**: 2026-08-05
+- **venue**: Business Insider — The ‘Godfather of AI’ says it’s ‘very scary’ that AI can develop its own goals (by Thibault Spirlet)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/godfather-ai-warns-its-very-scary-when-ai-develops-goals-2026-8
+- **locator**: Same paragraph; second quoted passage after 'he added'
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Second quoted passage of the same reply.
+
+---
+
+## Q1751
+
+> Being fairly smart, it figures out the best way to do that is just to get rid of people.
+
+- **date**: 2026-08-05
+- **venue**: Business Insider — The ‘Godfather of AI’ says it’s ‘very scary’ that AI can develop its own goals (by Thibault Spirlet)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/godfather-ai-warns-its-very-scary-when-ai-develops-goals-2026-8
+- **locator**: Paragraph beginning 'Being fairly smart, it figures out...'
+- **topics**: ["AI Risk & Alignment","Recursive Self-Improvement","Analogy"]
+- **tier**: B
+- **note**: His hypothetical example of an AI asked to reduce atmospheric carbon dioxide; comma before 'he said' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1752
+
+> We have to figure out how to design these new beings.
+
+- **date**: 2026-08-05
+- **venue**: Business Insider — The ‘Godfather of AI’ says it’s ‘very scary’ that AI can develop its own goals (by Thibault Spirlet)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/godfather-ai-warns-its-very-scary-when-ai-develops-goals-2026-8
+- **locator**: Paragraph beginning 'We have to figure out how to design these new beings...'
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence","Human Nature & Society"]
+- **tier**: B
+- **note**: On designing AI beings to care about people; comma before 'Hinton said' normalized to a period per SCHEMA v1.1. BI attributes the quote to its Tuesday Newsthink interview.
+
+---
+
+## Q1753
+
+> How can we design them so they care more about us than they do about themselves?
+
+- **date**: 2026-08-05
+- **venue**: Business Insider — The ‘Godfather of AI’ says it’s ‘very scary’ that AI can develop its own goals (by Thibault Spirlet)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/godfather-ai-warns-its-very-scary-when-ai-develops-goals-2026-8
+- **locator**: Same paragraph; second quoted passage after 'Hinton said'
+- **topics**: ["AI Risk & Alignment","Human Nature & Society","Control Problem"]
+- **tier**: B
+- **note**: Second quoted passage of the same reply, restating his 'maternal instincts' idea.
+
+---
+
+## Q1754
+
+> I'm trying to convey that there is a really serious possibility of something happening. If, for example, you're told there was a 10% possibility of a bus crashing, you wouldn't get on the bus.
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Paragraph beginning 'But Hinton said those criticizing him are missing a broader point'
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: On communicating AI risk through a bus-crash probability. The source places a comma inside the closing quotation mark before the attribution ('he said'); normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1755
+
+> The point of giving numbers is to say this is a serious risk. We don't know how serious, but it's serious.
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Same paragraph; second quoted passage after 'he said'
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: On the purpose of giving numerical risk estimates; no punctuation changes.
+
+---
+
+## Q1756
+
+> This used to be the domain of science fiction. You're going to have AI agents and they're gonna go rogue. Oh, come off it.
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Paragraph beginning 'This used to be the domain of science fiction'
+- **topics**: ["AI Risk & Alignment","Control Problem","Evolving Views"]
+- **tier**: B
+- **note**: Mocking the science-fiction dismissal of rogue AI agents; 'gonna' is as printed in the Guardian's interview text.
+
+---
+
+## Q1757
+
+> And when they figure this out, they're going to have big emotional expressions like, 'oh my God!' Well, of course, they don't really mean 'oh my God'. They're just parroting the words we use.
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Same paragraph; second quoted passage after 'said Hinton'
+- **topics**: ["Consciousness & Experience","Language Models & Understanding","Human Nature & Society"]
+- **tier**: B
+- **note**: On AI agents mimicking emotional language; the source's single quotation marks around 'oh my God' are retained.
+
+---
+
+## Q1758
+
+> All this stuff just a few years ago was written off as complete fantasy. And it's all happened.
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Stand-alone quoted sentence after the paragraph above
+- **topics**: ["AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: On previously dismissed AI scenarios becoming real; no edits.
+
+---
+
+## Q1759
+
+> The unique problem with AI is that if it goes wrong, if it takes over, you don't get a second chance. We can't say, 'Well, we lost that time. Let's rerun the game.' It's not like that.
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Paragraph beginning 'He heartily concedes that neither the warnings...'
+- **topics**: ["AI Risk & Alignment","Control Problem","Uncertainty"]
+- **tier**: B
+- **note**: Comparing AI with risks that allow a second attempt; embedded quotation marks as printed.
+
+---
+
+## Q1760
+
+> We believed that if you could figure out how the brain learned, machines learned the same way, and you had enough compute power, they would do amazing things.
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Paragraph beginning 'But the nascent field of neural networks was mocked by his peers'
+- **topics**: ["Digital & Biological Intelligence","AI History","Research Career"]
+- **tier**: B
+- **note**: On the early belief behind neural-network research; source comma before 'he said' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1761
+
+> In the long run, huge new breakthroughs come from basic research.
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Paragraph ending '...for $44m; neural nets now underpin the models...'
+- **topics**: ["Education & Research Method","AI History"]
+- **tier**: B
+- **note**: On basic research as the source of breakthroughs; comma before 'said Hinton' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1762
+
+> I'm sure the oil and asbestos companies would have liked to [regulate themselves] as well.
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Paragraph beginning 'I'm sure the oil and asbestos companies...'
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On industry self-regulation, replying to Trump's preference for companies regulating themselves; bracketed words are in the source. Comma before 'he said' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1763
+
+> Do we think tobacco companies should have been allowed to design the warnings on the packets? So that they could print them in a six-point font, in dark grey on black?
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Same paragraph; second quoted passage after 'he said'
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: A tobacco-warning analogy for letting AI firms write their own safety rules.
+
+---
+
+## Q1764
+
+> Superintelligence means smarter than people, and has been around for at least 20 years. It's got a very clear meaning. And now he says we're going to call AI 'superintelligence'. You can't make it smarter than people just by calling it smarter than people.
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Paragraph beginning 'He's taken a technical term which has a very clear meaning...'
+- **topics**: ["AI Risk & Alignment","Language Models & Understanding","Human Nature & Society"]
+- **tier**: B
+- **note**: On Trump's use of 'superintelligence'; single quotation marks as printed in the Guardian.
+
+---
+
+## Q1765
+
+> People have a very bad model of what people are, and that's why they fail to understand how these AI models are very like us. Most people don't understand what consciousness is. They don't understand what subjective experience is, and they're very confident that even though they don't understand it, they're sure AI doesn't have it.
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Paragraph beginning 'People have a very bad model of what people are...'
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: On why people misjudge AI consciousness and subjective experience.
+
+---
+
+## Q1766
+
+> It's obvious that these AI models understand what they're saying. You couldn't possibly answer all the questions without understanding the question. It's ridiculous to say they don't understand.
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Paragraph beginning 'It's obvious that these AI models understand...'
+- **topics**: ["Language Models & Understanding","Consciousness & Experience"]
+- **tier**: B
+- **note**: On LLM understanding, from the same interview.
+
+---
+
+## Q1767
+
+> There've been three big revolutions where people ceased to be so important. The first was Copernicus, where we weren't at the centre of the universe any more.
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Paragraph beginning 'There've been three big revolutions...'
+- **topics**: ["Human Nature & Society","AI History","Analogy"]
+- **tier**: B
+- **note**: Opening of his Copernicus-Darwin-AI analogy about humanity's place in the universe.
+
+---
+
+## Q1768
+
+> Now we're creating alien beings – meaning we're not the only intelligent beings around. And the reality is, we only have a couple of years to adapt to that.
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Same paragraph; second quoted passage after 'he said'
+- **topics**: ["Human Nature & Society","AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: Second half of the same analogy, echoing the Guardian headline; en dash as printed.
+
+---
+
+## Q1769
+
+> I've struggled with this issue. We care about people. [But] we're making these things and there's nothing to stop us giving these things – which are more intelligent than us – less rights than us. I'm willing to be selfish and choose human beings.
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Paragraph beginning 'Once you start talking about...'
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the moral status of AI 'alien beings' and choosing humans; bracketed '[But]' and en dashes are in the source.
+
+---
+
+## Q1770
+
+> The reality is, we're making beings of a different kind. And the big tech companies keep saying: we want it smarter. This is crazy. We should care as much about all the other aspects of a being as you do about its intelligence.
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Paragraph beginning 'The reality is, we're making beings of a different kind...'
+- **topics**: ["Human Nature & Society","AI Risk & Alignment","Consciousness & Experience"]
+- **tier**: B
+- **note**: On the industry's focus on making AI 'smarter' rather than caring about other aspects of a being.
+
+---
+
+## Q1771
+
+> When you train them on everything on the internet, they develop all sorts of horrible tendencies and then you get them to repress their horrible tendencies.
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Paragraph beginning 'When you train them on everything on the internet...'
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On training on internet data and repressing bad tendencies; comma before 'he said' normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q1772
+
+> It seems like the way one would design a Victorian gentleman – but not something we'll need to live with.
+
+- **date**: 2026-10-13
+- **venue**: The Guardian — AI godfather Geoffrey Hinton: ‘We’re creating alien beings. I’m willing to be selfish and choose humans’ (interview by Leyland Cecco in Toronto)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/us-news/2026/oct/13/geoffrey-hinton-trump-ai-tech
+- **locator**: Same paragraph; second quoted passage after the dash
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On suppressing bad behaviour versus creating good character; en dash as printed.
+
