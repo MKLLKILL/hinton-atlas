@@ -1,4 +1,4 @@
-# Verified Sources (v1.9: 644 quotes)
+# Verified Sources (v1.10: 669 quotes)
 
 > Verification date: 2026-12-28. This table lists only the sources actually cited in `quotes.md`. Every quote was compared verbatim against the fetched page, transcript or paper text; the full quote text is stored only in `quotes.md` (whitespace and curly quotes/apostrophes normalized; individual attribution-comma normalizations are noted in the corresponding `note`). Other sources from the research draft were not added until verified.
 
@@ -38,6 +38,7 @@
 | Machine Learning: How Did We Get Here? (Stanford Digital Economy Lab) — *Five Decades of Neural Networks with Geoffrey Hinton* | 2026-02-23 | Speech-recognized transcript on the episode page (sorted back into continuous turns) | B | <https://share.transistor.fm/s/bdf7111e> | Q0057–Q0060, Q0086–Q0096 |
 | Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — *Study on matters related to the impact of artificial intelligence in Canada* (official parliamentary transcript; CPAC full-hearing video linked) | 2026-02-26 | Official testimony transcript | A | <https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480> | Q0311–Q0328 |
 | International Association for Safe & Ethical AI — *Geoffrey Hinton on AI Safety Risks and the Future of AI | IASEAI '26* | 2026-03-16 | Official video, auto-generated captions | B | <https://www.youtube.com/watch?v=AUGHMx7iAxk> | Q0595–Q0619 |
+| Alex Kantrowitz — *AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried* | 2026-06-04 | Official video, auto-generated captions | B | <https://www.youtube.com/watch?v=p7t1Q_p2gZs> | Q0645–Q0669 |
 | NBC News — "Godfather of AI" warns Congress has "maybe a year" left to regulate AI | Remarks 2026-09-16 / report 2026-09-17 | Direct quotes in a media report | B | <https://www.nbcnews.com/politics/congress/godfather-ai-warns-congress-maybe-year-left-regulate-ai-rcna598330> | Q0013–Q0014 |
 | The Atlantic — *What the 'Godfather of AI' Thinks Humanity Should Do* | 2026-09-24 | Official video, auto-generated captions | B | <https://www.youtube.com/watch?v=QkwKn1qhTtQ> | Q0398–Q0422 |
 | Nayeema Raza — Geoffrey Hinton Explains AI & Beetles | 2026-10-06 | Official video, auto-generated captions | B | <https://www.youtube.com/watch?v=Vm-E1kgHXig> | Q0423–Q0447 |

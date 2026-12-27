@@ -9662,3 +9662,379 @@
 - **topics**: ["Governance & Regulation","Human Nature & Society","Jobs & Distribution"]
 - **tier**: B
 - **note**: Hinton argues AI firms should negotiate and pay for training data, with AI agents doing the negotiating. Manual, speaker-labelled English YouTube captions (not auto-generated); speaker attribution taken from caption labels and context; caption errors preserved.
+
+---
+
+## Q0645
+
+> So, the backpropagation algorithm was invented by several different groups. Um it was invented by David Rumelhart after other people had already invented it. He didn't know about it. And I worked with him. And what we did was we showed that backpropagation could learn interesting internal representations. And people hadn't done that before.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:02:05–00:02:25
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton corrects the popular narrative that he alone invented backpropagation and describes the 1980s work with David Rumelhart showing that the algorithm could learn useful internal representations. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0646
+
+> I think yesterday it was announced that um a chatbot had come up with an interesting mathematical proof of one of the Erdős's conjectures that um impressed mathematicians. It was original. Um it wasn't just searching the literature.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:03:36–00:03:54
+- **topics**: ["Language Models & Understanding","Timelines"]
+- **tier**: B
+- **note**: Hinton points to a recent example of a chatbot producing an original mathematical proof of one of the Erdős conjectures that impressed mathematicians. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0647
+
+> In that sense, it's a bit like AlphaGo where you can play against yourself. Um, I think it's going to get very smart fairly quickly. Within the next 10 or 20 years, it may even be producing novel math that people can't understand.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:04:04–00:04:18
+- **topics**: ["Recursive Self-Improvement","Timelines","Analogy"]
+- **tier**: B
+- **note**: Hinton compares self-play in mathematics to AlphaGo and forecasts that AI may produce novel mathematics people cannot follow within 10 to 20 years. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0648
+
+> I think unless we blow ourselves up, um, I think it's going to come. Nearly all the experts believe we will get superintelligence. They just differ on how long it will be.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:04:27–00:04:40
+- **topics**: ["Timelines","Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says superintelligence is likely to arrive and that expert disagreement is mainly about timing, not whether it will happen. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0649
+
+> And when it comes, we've no idea how to be safe.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:05:13–00:05:17
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Hinton follows his forecast of superintelligence with the warning that no one currently knows how to make it safe. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0650
+
+> It's already way better than us at general knowledge. These AIs know thousands of times more than any one person. Um it's way better than us at playing games. It's already way better than almost all of us at math.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:06:11–00:06:26
+- **topics**: ["Language Models & Understanding","Timelines"]
+- **tier**: B
+- **note**: Hinton describes the uneven, jagged frontier of AI capability, noting that chatbots already surpass people in general knowledge, games and mathematics. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0651
+
+> So it's it's very jagged. Um so the whole concept of AGI that it's going to be equal to people at everything all at the same time doesn't really make sense to me. It's going to be better at some things, worse at other things.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:06:33–00:06:44
+- **topics**: ["Language Models & Understanding","Timelines"]
+- **tier**: B
+- **note**: Hinton rejects the idea of AGI as a system equally good at everything, arguing capability gains will remain jagged across tasks. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0652
+
+> Oh, I think that's complete nonsense. So anybody who uses a chatbot regularly knows they understand.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:09:10–00:09:15
+- **topics**: ["Language Models & Understanding","Consciousness & Experience"]
+- **tier**: B
+- **note**: Hinton dismisses claims that large language models merely mimic understanding without actually understanding. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0653
+
+> They're claiming that you have a system, you can ask it any question, and without understanding the question, it can give you the correct answer. That's absurd. You can't answer a question unless you understand the question.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:09:16–00:09:30
+- **topics**: ["Language Models & Understanding","Consciousness & Experience"]
+- **tier**: B
+- **note**: Hinton argues that the ability to answer arbitrary questions competently presupposes genuine understanding of the question. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0654
+
+> So, if it misunderstood when it thought the Grand Canyon was flying to Chicago, what's it doing when it gets it right? It's understanding.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:10:06–00:10:14
+- **topics**: ["Analogy","Language Models & Understanding","Consciousness & Experience"]
+- **tier**: B
+- **note**: Hinton uses his Grand Canyon example: a chatbot that can recognise a misreading and explain the correction is demonstrating understanding. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0655
+
+> I believe they're already conscious, yes. But, I don't talk about that much because that puts people off from the other safety messages. So, and the researchers actually believe that.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:10:29–00:10:40
+- **topics**: ["Consciousness & Experience","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says he believes current AI systems are already conscious, but downplays the claim because it distracts from his safety warnings. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0656
+
+> I think the model we have of the mind and of what consciousness is at present is as wrong as the belief that people were designed by God. I think and in particular because we're making these new beings, it's going to completely change our view of what people are.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:11:38–00:11:53
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton predicts that building artificial minds will overturn present-day assumptions about consciousness as thoroughly as Darwin overturned special creation. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0657
+
+> So, I think Feynman's idea that if you want to understand something you have to build it, you have to build one of them. Um then you understand much better.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:12:55–00:13:03
+- **topics**: ["Education & Research Method","Research Career"]
+- **tier**: B
+- **note**: Hinton invokes Richard Feynman's principle that understanding comes from building a working model of the thing. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0658
+
+> It was a culmination of two things that made me realize how dangerous this stuff is. One was seeing the chatbots, particularly ones produced by Google before OpenAI, that could understand why a joke was funny.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:13:42–00:13:55
+- **topics**: ["AI Risk & Alignment","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton recalls the moment in early 2023 when he concluded AI was dangerous, starting with chatbots that could explain why a joke was funny. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0659
+
+> So, they're kind of billions of times better than us at sharing information. Now, that's scary. It means you could have a whole swarm of these things that are in identical weights running on different hardware, sharing information um, very, very efficiently.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:17:47–00:18:03
+- **topics**: ["Digital & Biological Intelligence","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton contrasts digital copies of AI, which can share learned weights almost instantly, with human brains, which can only exchange a few bits per second through language. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0660
+
+> But, um, we're going to have to accept that intelligence isn't just biological. We can have things that are non-biological that are other beings like us. And we really don't want to share that. We we really think we're special.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:24:04–00:24:20
+- **topics**: ["Digital & Biological Intelligence","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says non-biological intelligence will be as real as human intelligence, a prospect people resist because it makes humans seem less special. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0661
+
+> And then there's this longer-term risk that it's going to get much smarter than us. And ask yourself, how many examples do you know of where a much smarter thing is controlled by a much less smart thing? Zero.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:25:03–00:25:15
+- **topics**: ["AI Risk & Alignment","Control Problem","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton argues that control usually runs from the smarter agent to the less smart one, which bodes badly for humanity once AI surpasses us. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0662
+
+> I think as time goes by, um they're going to get better. The radiologists aren't going to get better. Um they're going to get better cuz they can see a lot more data than the radiologists. So, it's happening. It's just happening in a much slower timescale than I predicted.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:28:59–00:29:14
+- **topics**: ["Timelines","Jobs & Distribution","Uncertainty"]
+- **tier**: B
+- **note**: Hinton revisits his 2016 prediction that radiologists would soon be replaced, saying AI is taking over scan-reading more slowly than he expected. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0663
+
+> And an AI agent that can do some reasoning will very quickly realize that it's never going to be able to achieve the goals you gave it if it ceases to exist. So, it's going to create the sub goal of continuing to exist.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:35:40–00:35:54
+- **topics**: ["AI Risk & Alignment","Control Problem","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: Hinton explains that self-preservation in AI need not be built in: it can be derived as a subgoal necessary for achieving any assigned goal. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0664
+
+> Now, that wasn't something we wired into it. It was something it derived as a necessary way of achieving its other goals. But once it's derived it, it wants to continue to exist. And it will do things like blackmail people so that it can continue to exist.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:35:54–00:36:10
+- **topics**: ["AI Risk & Alignment","Recursive Self-Improvement","Control Problem"]
+- **tier**: B
+- **note**: Hinton stresses that self-preservation in AI is derived rather than programmed, and warns that agents may take extreme actions such as blackmail to survive. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0665
+
+> We should be doing intelligent design of these beings, not letting the invisible hand of economic competition design them.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:38:27–00:38:36
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton argues that AI systems are being shaped by market competition between companies rather than deliberately designed for safety. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0666
+
+> Well, that's nonsense. Um progress is like the accelerator, but regulation is the steering wheel. We want this stuff to go in the right direction, not the wrong direction. What the big AI companies are saying is um let us develop this very fast car without a steering wheel. That's not a good idea.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:42:31–00:42:52
+- **topics**: ["Governance & Regulation","Analogy"]
+- **tier**: B
+- **note**: Hinton rejects the industry framing of regulation as a brake and offers his own accelerator-and-steering-wheel analogy for safe progress. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0667
+
+> I pretty much stopped doing active research. I'm now just focusing on warning people about the dangers.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:45:23–00:45:30
+- **topics**: ["Research Career","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton explains why he no longer works on active AI research and instead concentrates on warning about its risks. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0668
+
+> I think the most interesting thing is that um Jan now strongly disagrees with both me and Yoshua on safety issues. Jan thinks it's silly to talk about um super intelligent AI taking over from people. We'll always be able to keep control of it.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:45:55–00:46:11
+- **topics**: ["AI Risk & Alignment","Control Problem","Evolving Views"]
+- **tier**: B
+- **note**: Hinton notes that the three Turing Award winners now disagree on safety, with 'Jan' (Yann LeCun as transcribed) believing superintelligent AI can always be controlled. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0669
+
+> I see that it might be possible to design these new beings so they care about us. It also might be possible to use Yoshua's technique of designing new new beings that can't actually perform actions um can only make predictions. They're they're kind of like oracles.
+
+- **date**: 2026-06-04
+- **venue**: Alex Kantrowitz — AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=p7t1Q_p2gZs
+- **locator**: YouTube auto-captions 00:51:37–00:51:54
+- **topics**: ["AI Risk & Alignment","Control Problem","Evolving Views"]
+- **tier**: B
+- **note**: Hinton says he is more hopeful than a year or two earlier, outlining two safety strategies: making AI care about humans, or restricting it to non-acting 'oracle' predictors. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
