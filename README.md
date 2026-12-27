@@ -6,7 +6,7 @@
 
 This repository is built around **verbatim English quotes**. Every quote can be traced back to a primary transcript, a lecture or paper, or a word-for-word media record, and comes with a date, venue, locator, source tier, and topic tags. The repo also ships [`SKILL.md`](SKILL.md) so that an AI agent searches the corpus before answering "what did Hinton say": if there is a match, it quotes the English text with its source; if not, it says so.
 
-**Current release: v1.8 corpus — 494 quotes (99 tier A, 395 tier B; each checked against the source text)**, drawn from 37 verified sources, covering 13 thematic clusters plus 9 cross-cutting tags (22 tags in total) and spanning 1986-10-09 → 2026-12-18. The field spec, validator, topic/timeline views, and Skill rules are all in place.
+**Current release: v1.9 corpus — 644 quotes (99 tier A, 545 tier B; each checked against the source text)**, drawn from 43 verified sources, covering 13 thematic clusters plus 9 cross-cutting tags (22 tags in total) and spanning 1986-10-09 → 2026-12-18. The field spec, validator, topic/timeline views, and Skill rules are all in place.
 
 ## Language policy
 
@@ -85,7 +85,7 @@ python3 scripts/validate.py     # structure, fields, enums, word limit, duplicat
 python3 scripts/build_views.py  # regenerate the topic and timeline views from quotes.md
 ```
 
-Current statistics: 494 quotes (99 tier A, 395 tier B), 37 verified sources, 22 topics (13 clusters + 9 cross-cutting tags), 1986-10-09 to 2026-12-18. See [`references/quotes-by-topic.md`](references/quotes-by-topic.md), [`references/timeline.md`](references/timeline.md), and [`references/sources.md`](references/sources.md).
+Current statistics: 644 quotes (99 tier A, 545 tier B), 43 verified sources, 22 topics (13 clusters + 9 cross-cutting tags), 1986-10-09 to 2026-12-18. See [`references/quotes-by-topic.md`](references/quotes-by-topic.md), [`references/timeline.md`](references/timeline.md), and [`references/sources.md`](references/sources.md).
 
 ## Use as an Agent Skill
 
@@ -109,7 +109,8 @@ Use this repository directory as a skill directory (or copy `SKILL.md`, `quotes.
 - [x] v1.6 expansion: 348 quotes from 31 sources; added the 2019 Turing Award lecture, 2023 PBS NewsHour and CNN Amanpour interviews, the 2026 Canadian Senate testimony, and the 2026 Maxwell Lecture
 - [x] v1.7 expansion: 469 quotes from 36 sources; added CBS Mornings, both Nayeema Raza interviews, The Atlantic interview, and PBS Firing Line
 - [x] v1.8 expansion: 494 quotes from 37 sources; added the Channel 4 News interview (2026-12-18)
-- [ ] Keep expanding beyond 494 quotes: YouTube interviews, X posts, congressional testimony transcripts, more lectures, and earlier decades
+- [x] v1.9 expansion: 644 quotes from 43 sources; added six official YouTube talks and lectures (Martin Lecture, IASEAI 2025, Royal Institution, Ewan Lecture, IASEAI 2026, TED)
+- [ ] Keep expanding beyond 644 quotes: YouTube interviews, X posts, congressional testimony transcripts, more lectures, and earlier decades
 - [ ] Audit X and new interviews monthly; append new quotes with new IDs and version them
 - [ ] If Chinese translations are wanted later, add them in a separate field or file, never mixed into the English quote entry
 
