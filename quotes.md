@@ -66918,3 +66918,2673 @@
 - **tier**: A
 - **note**: On tribalism in politics and the hope that AI lacks evolved nastiness; 'That's sort of shows up' as transcribed; Nobel Prize Conversations bonus episode, published 2026-08-20, recording date not stated.
 
+---
+
+## Q4462
+
+> I REALIZED THAT THE COMPUTER MODELS WE'RE NOW MAKING MAY ACTUALLY BE A BETTER FORM OF INTELLIGENCE FROM WHAT'S GOING ON BIOLOGICALLY, SO THE IDEA THAT THEY MIGHT OVERTAKE US QUITE SOON SUDDENLY BECAME MUCH MORE PLAUSIBLE.
+
+- **date**: 2023-05-04
+- **venue**: MS NOW — 'Godfather of AI' on regulating artificial intelligence: 'things are incredibly uncertain'
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=j-WVrpXVq5A
+- **locator**: YouTube manual captions 00:01:19–00:01:32
+- **topics**: ["Digital & Biological Intelligence","AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: Hinton explains why he now believes digital models may be a better form of intelligence than biological intelligence, making rapid takeover more plausible. YouTube manual captions for this MS NOW (MSNBC) segment with Katy Tur are rendered in all caps; verbatim case and caption errors are preserved.
+
+---
+
+## Q4463
+
+> FAR LONG TIME I SAID THAT WILL BE 30 TO 50 YEARS, NOW I THINK IT MAY BE A FEW YEARS.
+
+- **date**: 2023-05-04
+- **venue**: MS NOW — 'Godfather of AI' on regulating artificial intelligence: 'things are incredibly uncertain'
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=j-WVrpXVq5A
+- **locator**: YouTube manual captions 00:01:33–00:01:37
+- **topics**: ["Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton revises his estimate of how soon AI surpasses humans from 30-50 years to possibly a few years. Manual YouTube captions in all caps; caption error 'FAR LONG TIME' (for 'For a long time') preserved.
+
+---
+
+## Q4464
+
+> THE REASON I'M TALKING OUT NOW IS WE NEED TO THINK HARD NOW ABOUT HOW WE'RE GOING TO CONTROL SOMETHING THAT'S MORE INTELLIGENCE OF US.
+
+- **date**: 2023-05-04
+- **venue**: MS NOW — 'Godfather of AI' on regulating artificial intelligence: 'things are incredibly uncertain'
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=j-WVrpXVq5A
+- **locator**: YouTube manual captions 00:01:46–00:01:58
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton explains he is speaking out because society must think hard about controlling something smarter than us. Manual YouTube captions in all caps; caption error 'SOMETHING THAT'S MORE INTELLIGENCE OF US' preserved; interviewer wording omitted.
+
+---
+
+## Q4465
+
+> WE DON'T KNOW IF THERE'S A SIMPLE WAY TO DO IT. IT'S NOT LIKE CLIMATE CHANGE WHERE YOU CAN SAY, IF YOU STOPPED BURNING CARBON, YOU SOLVED THE PROBLEM, THERE ISN'T A SIMPLE SOLUTION LIKE THAT HERE.
+
+- **date**: 2023-05-04
+- **venue**: MS NOW — 'Godfather of AI' on regulating artificial intelligence: 'things are incredibly uncertain'
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=j-WVrpXVq5A
+- **locator**: YouTube manual captions 00:01:58–00:02:09
+- **topics**: ["AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: Hinton contrasts AI risk with climate change: unlike stopping carbon burning, there is no simple fix. Manual YouTube captions in all caps; preserved as captioned.
+
+---
+
+## Q4466
+
+> NOT ENOUGH PEOPLE ARE THINKING ABOUT IT, AND NOT ENOUGH RESOURCES ARE GOING INTO THINKING ABOUT IT, AND THAT'S WHY I'M SPEAKING OUT.
+
+- **date**: 2023-05-04
+- **venue**: MS NOW — 'Godfather of AI' on regulating artificial intelligence: 'things are incredibly uncertain'
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=j-WVrpXVq5A
+- **locator**: YouTube manual captions 00:02:10–00:02:15
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton says too few people and resources are going into the control problem, motivating his public warnings. Manual YouTube captions in all caps; preserved as captioned.
+
+---
+
+## Q4467
+
+> WELL, I THINK WE UNDERSTAND CLIMATE CHANGE MUCH BETTER THAN WE UNDERSTAND THIS. HAVING THINGS THAT ARE MORE INTELLIGENT THAN US IS NOT SOMETHING THAT WILL ARRIVE, BUT THERE'S A GOOD CHANCE IT WILL ARRIVE IN THE NEXT DECADE.
+
+- **date**: 2023-05-04
+- **venue**: MS NOW — 'Godfather of AI' on regulating artificial intelligence: 'things are incredibly uncertain'
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=j-WVrpXVq5A
+- **locator**: YouTube manual captions 00:03:05–00:03:21
+- **topics**: ["AI Risk & Alignment","Timelines","Analogy"]
+- **tier**: B
+- **note**: Hinton argues climate change is better understood than AI risk, and that something more intelligent than us could arrive in the next decade. Manual YouTube captions in all caps; preserved as captioned.
+
+---
+
+## Q4468
+
+> I'M NOT ACTUALLY CALLING FOR A PAUSE ON IT BECAUSE I THINK THAT'S COMPLETELY UNREALISTIC. IF THE U.S. PAUSED, CHINA WOULDN'T PAUSE, AND IT'S INEVITABLY GOING TO BE DEVELOPED MORE BECAUSE IT'S SO USEFUL.
+
+- **date**: 2023-05-04
+- **venue**: MS NOW — 'Godfather of AI' on regulating artificial intelligence: 'things are incredibly uncertain'
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=j-WVrpXVq5A
+- **locator**: YouTube manual captions 00:03:45–00:03:59
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton explains why he does not call for an AI pause: it would be unrealistic while China does not pause, and the technology is very useful. Manual YouTube captions in all caps; preserved as captioned.
+
+---
+
+## Q4469
+
+> IT WOULD BE MUCH NICER TO SEE A FAMILY DOCTOR WHO'S SEEN 100 MILLION PATIENTS, THAN A DOCTOR WHO HAS SEEN A FEW THOUSAND PATIENTS.
+
+- **date**: 2023-05-04
+- **venue**: MS NOW — 'Godfather of AI' on regulating artificial intelligence: 'things are incredibly uncertain'
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=j-WVrpXVq5A
+- **locator**: YouTube manual captions 00:04:03–00:04:14
+- **topics**: ["AI Benefits","Analogy"]
+- **tier**: B
+- **note**: Hinton illustrates the potential benefit of AI with a family doctor who has seen 100 million patients. Manual YouTube captions in all caps; preserved as captioned.
+
+---
+
+## Q4470
+
+> IT'S NOT CERTAIN THAT WE CAN, BUT OBVIOUSLY WE NEED TO TRY.
+
+- **date**: 2023-05-04
+- **venue**: MS NOW — 'Godfather of AI' on regulating artificial intelligence: 'things are incredibly uncertain'
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=j-WVrpXVq5A
+- **locator**: YouTube manual captions 00:04:36–00:04:37
+- **topics**: ["Uncertainty","Control Problem"]
+- **tier**: B
+- **note**: Hinton concedes that keeping AI under control is not guaranteed but says we must try. Manual YouTube captions in all caps; preserved as captioned.
+
+---
+
+## Q4471
+
+> THE CEO OF GOOGLE IS VERY WELL AWARE OF THESE THINGS, AND GOOGLE IS ACTUALLY BEING VERY RESPONSIBLE.
+
+- **date**: 2023-05-04
+- **venue**: MS NOW — 'Godfather of AI' on regulating artificial intelligence: 'things are incredibly uncertain'
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=j-WVrpXVq5A
+- **locator**: YouTube manual captions 00:04:58–00:05:04
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton describes his departure conversation with Google's CEO and calls Google responsible for not releasing its 2017 transformer and diffusion work earlier. Manual YouTube captions in all caps; preserved as captioned.
+
+---
+
+## Q4472
+
+> WHAT'S IMPORTANT IS BEFORE IT GETS MORE INTELLIGENCE THAN US, WE NEED TO PUT A LOT OF WORK INTO THINKING HOW WE MIGHT CONTROL IT.
+
+- **date**: 2023-05-04
+- **venue**: MS NOW — 'Godfather of AI' on regulating artificial intelligence: 'things are incredibly uncertain'
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=j-WVrpXVq5A
+- **locator**: YouTube manual captions 00:05:25–00:05:32
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says the priority is putting work into controlling AI before it becomes more intelligent than humans. Manual YouTube captions in all caps; preserved as captioned.
+
+---
+
+## Q4473
+
+> I DON'T THINK IT'S POSSIBLE TO STOP PEOPLE LIKE PUTIN USING IT FOR BAD THINGS.
+
+- **date**: 2023-05-04
+- **venue**: MS NOW — 'Godfather of AI' on regulating artificial intelligence: 'things are incredibly uncertain'
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=j-WVrpXVq5A
+- **locator**: YouTube manual captions 00:05:51–00:05:57
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton distinguishes bad-actor misuse from the existential risk of digital intelligence taking over. Manual YouTube captions in all caps; preserved as captioned.
+
+---
+
+## Q4474
+
+> FROM THAT THREAT, ALL OF US ARE IN THE SAME BOAT, THE CHINESE, THE AMERICANS, THE RUSSIANS, WE'RE ALL IN THE SAME BOAT.
+
+- **date**: 2023-05-04
+- **venue**: MS NOW — 'Godfather of AI' on regulating artificial intelligence: 'things are incredibly uncertain'
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=j-WVrpXVq5A
+- **locator**: YouTube manual captions 00:06:08–00:06:15
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton argues the existential threat puts all countries in the same boat. Manual YouTube captions in all caps; preserved as captioned.
+
+---
+
+## Q4475
+
+> EVERYBODY REALIZED IF THERE WAS A GLOBAL NUCLEAR WAR, WE ALL LOSE. THAT WAS SUFFICIENT TO GET PEOPLE TO COOPERATE. IT'S GOING TO BE HARDER HERE. BUT MAYBE THAT'S A RAY OF HOPE.
+
+- **date**: 2023-05-04
+- **venue**: MS NOW — 'Godfather of AI' on regulating artificial intelligence: 'things are incredibly uncertain'
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=j-WVrpXVq5A
+- **locator**: YouTube manual captions 00:06:24–00:06:35
+- **topics**: ["AI Risk & Alignment","Human Nature & Society","Analogy"]
+- **tier**: B
+- **note**: Hinton compares AI risk cooperation to nuclear-war cooperation and calls it a possible ray of hope. Manual YouTube captions in all caps; preserved as captioned.
+
+---
+
+## Q4476
+
+> The first message is that digital intelligence is probably better than biological intelligence. That's a depressing message, but there it is. That's what I believe.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 00:08:04–00:08:14
+- **topics**: ["Digital & Biological Intelligence","AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: Hinton opens his 2023 Toronto talk with the claim that digital intelligence is probably better than biological intelligence, adding 'That's a depressing message, but there it is.' YouTube manual English captions for the Schwartz Reisman Institute lecture at the University of Toronto (talk given 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4477
+
+> What that leads to is what I call mortal computation. It's computers where the precise physical details of the hardware can't be separated from what it knows.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 00:10:35–00:10:45
+- **topics**: ["Mortal Computers","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton introduces 'mortal computation': analog computers whose knowledge is inseparable from the precise physical hardware. YouTube manual captions for the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); the same talk was later given at Oxford (already covered); speaker dashes and stage directions removed.
+
+---
+
+## Q4478
+
+> It is as a matter of fact, how Trump's tweets work. What you do is you take a situation, and you show your followers a nice prejudiced response to that situation, and your followers learn to produce the same response.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 00:15:29–00:15:43
+- **topics**: ["Distillation","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says Trump's tweets work by distillation: showing followers a prejudiced response so they learn to produce the same response; caption wording 'It is as a matter of fact' preserved. YouTube manual captions for the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4479
+
+> And that makes it impossible to use things like back propagation. Because back propagation, which is the standard learning algorithm used for all neural nets now, almost all, needs to know what happens in the forward pass in order to send messages backwards to tell it how to learn.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 00:13:26–00:13:41
+- **topics**: ["Learning Algorithms","Mortal Computers"]
+- **tier**: B
+- **note**: Hinton explains that analog 'mortal' hardware rules out backpropagation because backprop needs a perfect model of what happens in the forward pass. YouTube manual captions for the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4480
+
+> They said this is a stupid way to find rules. We have better ways of finding rules. Well, it turns out this isn't a stupid way to find rules.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 00:41:52–00:42:02
+- **topics**: ["AI History","Independent Thinking","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton recalls conventional AI researchers dismissing his 1985 neural-net approach to learning rules; he concludes it turned out not to be stupid when there are billions of approximate rules. YouTube manual captions for the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4481
+
+> If I say she's scromed him with the frying pan, unless you've been to my lectures, you've never heard the word scromed before, but you already know what it means.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 00:48:20–00:48:31
+- **topics**: ["Language Models & Understanding","Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton uses the invented verb 'scromed' to show how context gives meaning to a new word. YouTube manual captions for the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); invented word 'scromed' preserved; speaker dashes and stage directions removed.
+
+---
+
+## Q4482
+
+> So it's like you've got these Lego blocks that are a little bit malleable, and you can put them together, and you can actually stretch a block quite a bit if it's needed to fit in with other blocks.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 00:47:11–00:47:21
+- **topics**: ["Analogy","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton's Lego analogy: word embeddings are like malleable blocks whose meaning shifts to fit neighbouring words. YouTube manual captions for the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4483
+
+> Consciousness involves subjective experience, but it also involves self-awareness. I'm not convinced these things are conscious 'cause I'm not convinced they have the self-awareness yet.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 01:07:35–01:07:45
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: In Q&A Hinton distinguishes consciousness from subjective experience and says he is not convinced chatbots have self-awareness. YouTube manual captions for the Q&A after the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); audience questions excluded; speaker dashes and stage directions removed.
+
+---
+
+## Q4484
+
+> Well, let me revise my statement that there's nothing special about people. People are very special for people. Okay, so for people we're very special.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 01:09:39–01:09:47
+- **topics**: ["Human Nature & Society","Digital & Biological Intelligence","Evolving Views"]
+- **tier**: B
+- **note**: Answering a philosopher's question about whether humans are special, Hinton qualifies his claim: 'People are very special for people.' YouTube manual captions for the Q&A after the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4485
+
+> So Elon Musk for example, believes that digital intelligence will get to be much more intelligent than us, but then it'll keep us around because we're interesting. That seems a very sort of thin thread to hang our existence from
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 01:09:51–01:10:07
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says Musk's view that superintelligence would keep humans around because we are interesting is a very thin thread to hang our existence from. YouTube manual captions for the Q&A after the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4486
+
+> So Yann is a very cheerful person. He thinks Mark Zuckerberg's a good guy, and he thinks it's all gonna be fine and we can release these things to the public and it'll be great. I don't know if he believes in open source nuclear weapons.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 01:11:05–01:11:22
+- **topics**: ["Governance & Regulation","Human Nature & Society","Evolving Views"]
+- **tier**: B
+- **note**: Hinton contrasts his pessimism with Yann LeCun's optimism about releasing powerful models, joking that he does not know if LeCun believes in open-source nuclear weapons; caption 'open source' preserved. YouTube manual captions for the Q&A after the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4487
+
+> So I'm not that optimistic particularly, I'm particularly unoptimistic about you train something up and then you try and add guardrails. That seems to me like writing some bad software and then trying to catch all the bugs.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 01:12:01–01:12:17
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Asked about explainable AI as a guardrail, Hinton says adding guardrails after training is like writing bad software and then trying to catch all the bugs. YouTube manual captions for the Q&A after the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4488
+
+> There's the kind of existential threat of these things taking over, but there's a lot of shorter-term threats that are really bad. Like cybercrime, phishing, really efficient phishing could be done by these language models, and that's why I don't think they should be open sourced.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 01:16:22–01:16:39
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","AI Benefits"]
+- **tier**: B
+- **note**: Hinton says shorter-term harms such as cybercrime and efficient phishing are why powerful language models should not be open sourced. YouTube manual captions for the Q&A after the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4489
+
+> I should say there's, I feel a bit embarrassed 'cause there's people who've been thinking about these issues much longer than me in AI. I only came to AI safety very recently when I suddenly thought that digital intelligence might actually be much better than biological intelligence. Then I got really worried and started thinking about safety.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 01:17:24–01:17:42
+- **topics**: ["Evolving Views","AI Risk & Alignment","Research Career"]
+- **tier**: B
+- **note**: Hinton admits he only came to AI safety 'very recently' when he realised digital intelligence might be much better than biological intelligence, and started worrying. YouTube manual captions for the Q&A after the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); caption 'there's, I feel a bit embarrassed' preserved; speaker dashes and stage directions removed.
+
+---
+
+## Q4490
+
+> So I feel a bit embarrassed that I contributed to this, but I don't feel in the decisions I made in the past, I made morally bad decisions, 'cause I didn't know this was gonna happen.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 01:19:16–01:19:29
+- **topics**: ["Evolving Views","Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: Asked whether he feels guilt, Hinton says he feels embarrassed to have contributed but not morally culpable, because he did not know this was going to happen. YouTube manual captions for the Q&A after the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4491
+
+> So they're behind at motor control and that's why my advice to people is if you want to train in something, train in plumbing, that's gonna be the last thing that goes.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 01:23:40–01:23:48
+- **topics**: ["Jobs & Distribution","Timelines"]
+- **tier**: B
+- **note**: Hinton says robots still lag at motor control and advises people to train in plumbing as the last job to go. YouTube manual captions for the Q&A after the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4492
+
+> So Ilya Sutskever, who is usually right about things, thinks that eventually many people would choose to be combined with AIs. That's one future path.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 01:24:44–01:24:58
+- **topics**: ["Digital & Biological Intelligence","Timelines","Human Nature & Society"]
+- **tier**: B
+- **note**: In Q&A Hinton recalls Ilya Sutskever's prediction that many people will eventually choose to be combined with AIs. YouTube manual captions for the Q&A after the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4493
+
+> But earlier this week I actually played a game of Pong with a bunch of human brain cells in a dish that have been trained to play Pong.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 01:25:08–01:25:16
+- **topics**: ["Digital & Biological Intelligence","Mortal Computers","Research Career"]
+- **tier**: B
+- **note**: Hinton recounts playing Pong against a dish of human brain cells trained with a crude reward-and-jolt algorithm (David Haussler's lab, UC Santa Cruz). YouTube manual captions for the Q&A after the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4494
+
+> I think one thing we can do, so there's a paper that came out a couple of days ago written by a whole bunch of people who are worried about the existential threat, including Yoshua Bengio and me and Danny Kahneman and people, one thing we can do is insist that a lot of resources be put into safety.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 01:27:40–01:27:58
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton cites a recent paper (co-authored by Yoshua Bengio, Daniel Kahneman and others) urging that a great deal of resources be put into AI safety. YouTube manual captions for the Q&A after the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4495
+
+> Yeah, my advice is there aren't enough people working on AI safety. So work on AI safety, and you'll notice a lot of the very best people like Ilya, Roger Grosse, and David Duvenaud at UofT, they're all getting very concerned about AI safety.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 01:29:08–01:29:23
+- **topics**: ["Research Career","AI Risk & Alignment","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton tells students to work on AI safety because there are not enough people doing it and top researchers will be good advisors. YouTube manual captions for the Q&A after the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4496
+
+> I don't think there's anything inevitable. I should emphasize that. Everything I say you should put uncertainty on. We don't know. I'm just giving you my best bets.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 01:31:39–01:31:47
+- **topics**: ["Uncertainty","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: When an audience member calls AI superintelligence 'inevitable', Hinton insists nothing is inevitable and everything he says should carry uncertainty. YouTube manual captions for the Q&A after the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4497
+
+> So I think it can have an understanding that's kind of isomorphic to the world, but it's not grounded in the world.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 01:36:49–01:37:02
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton says a text-only language model's understanding can be isomorphic to the world but is not grounded in it. YouTube manual captions for the Q&A after the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4498
+
+> I don't really know. In the shorter term, I think we shouldn't be scared of the LLMs, we shouldn't sort of prohibit students from using them. I think we should encourage students to get good at prompting them.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 01:40:38–01:40:51
+- **topics**: ["Education & Research Method","AI Benefits"]
+- **tier**: B
+- **note**: Asked how education should change, Hinton says in the short term students should be encouraged to get good at prompting LLMs rather than banned from using them. YouTube manual captions for the Q&A after the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4499
+
+> Okay, I'm a materialist, and I think that the neural activity, if you include the hormones in the blood and all that stuff, just the physical activity, I don't think it makes sense to say, take something that's got this physical activity in the brain and is conscious, and then remove the consciousness.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 01:50:21–01:50:41
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: In Q&A Hinton calls himself a materialist: consciousness is a property of physical neural activity, so you cannot coherently 'remove the consciousness' from conscious brain activity. YouTube manual captions for the Q&A after the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4500
+
+> I like being in that position of thinking everybody else is wrong.
+
+- **date**: 2023-10-27
+- **venue**: Schwartz Reisman Institute — Geoffrey Hinton | Will digital intelligence replace biological intelligence?
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=iHCeAotHZa4
+- **locator**: YouTube manual captions 01:08:08–01:08:14
+- **topics**: ["Independent Thinking","Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: After saying almost everybody has consciousness completely wrong, Hinton adds that he likes being in the position of thinking everybody else is wrong. YouTube manual captions for the Q&A after the Schwartz Reisman Institute lecture at U of T (talk 2023-10-27, uploaded 2024-02-02); speaker dashes and stage directions removed.
+
+---
+
+## Q4501
+
+> So he reinvented back propagation. He didn't realize it had been invented before, but he reinvented it, and I helped him a bit with that. I didn't realize it had been invented before, either, and we used it to learn distributed representations of words.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:03:03–00:03:23
+- **topics**: ["AI History","Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: Hinton recalls David Rumelhart (caption 'Rommel heart') reinventing backpropagation in San Diego and using it to learn distributed word representations. YouTube English manual captions for 'The Brand Called You' (uploaded 2025-03-04); caption has ASR-style errors, preserved.
+
+---
+
+## Q4502
+
+> Of course, the one extra feature you need is that you have to be right, that it isn't nonsense.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:07:44–00:07:50
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: After saying he stuck with unpopular neural-net work for decades, Hinton adds that working on what everyone thinks is nonsense only helps if you turn out to be right. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); captions contain ASR-style errors, preserved; interviewer lines interleaved in captions.
+
+---
+
+## Q4503
+
+> I moved to Toronto because I didn't like getting funding from the American military. I didn't like what Reagan was doing in Nicaragua, and I felt totally at a place at Carnegie Mellon.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:09:38–00:09:54
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says he left Carnegie Mellon for Toronto over US military funding and the Reagan-era Nicaragua policy; caption reads 'felt totally at a place' (apparently 'out of place'), preserved. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); ASR-style errors preserved.
+
+---
+
+## Q4504
+
+> One of the major reasons for moving to Canada was there would have been a lot of undergrad teaching, but CIFAR bought me off that so I could move to Canada and not have any more teaching than I'd have had in the States.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:10:45–00:11:01
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: Hinton says CIFAR funding let him move to Canada without extra undergraduate teaching so he could keep doing basic research on neural nets. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); caption wording 'bought me off that' preserved.
+
+---
+
+## Q4505
+
+> Where they go is the future, and some of the smart ones realized that learning in neurons was really interesting, and so we got a lot of really smart graduate students, and that was a big piece of luck.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:12:39–00:12:53
+- **topics**: ["Education & Research Method","AI History","Research Career"]
+- **tier**: B
+- **note**: Hinton says graduate students who can see the future determine it, and that having few rival neural-net groups meant Toronto got the best students. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); captions have ASR-style errors, preserved.
+
+---
+
+## Q4506
+
+> We actually knew well before the results of the competition that we were going to win, because the net that Alex had developed, we were testing it on previous competitions, and it was doing much better than the other methods done on those previous competitions.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:14:36–00:14:58
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton says the AlexNet team knew they would win ImageNet 2012 because their net already beat prior methods on earlier competition data. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); caption wording 'other methods done on' preserved.
+
+---
+
+## Q4507
+
+> But the main work was done by Alex and Aya in particular. Alex was an incredibly good programmer who could make GPU boards cooperate with each other and really do convolutional neural nets much more efficient than anybody else had been able to program them.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:15:04–00:15:25
+- **topics**: ["AI History","Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: Hinton credits Ilya Sutskever (caption 'Aya') and Alex Krizhevsky for AlexNet, noting Alex's GPU programming skill. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); caption 'Aya' is an ASR-style rendering of Ilya, preserved.
+
+---
+
+## Q4508
+
+> And I thought about that a bit, and then I think the next year, probably 2007 or 2008 we started buying GPUs, and they really improved things a whole lot. They made things go, like, more than 10 times faster, which was like, you know, five or 10 years progress in CPUs
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:18:18–00:18:48
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton recalls buying GPUs from 2007–2008 after Rick Szeliski told him neural nets are matrix multiplies; captions say GPUs made training 'more than 10 times faster'. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); caption wording preserved.
+
+---
+
+## Q4509
+
+> And then when I got back, I sent mail to Nvidia saying I just sold 1000 machine learning researchers to buy your boards. Could you give me a free one? This is a poor academic who has to beg, um, they didn't reply.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:20:56–00:21:17
+- **topics**: ["AI History","Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton recounts telling a 2009 conference that the future of machine learning was on GPU boards, then asking Nvidia for a free board and getting no reply (Jensen Huang later gave him one). YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); caption wording 'sold 1000 machine learning researchers to buy your boards' preserved.
+
+---
+
+## Q4510
+
+> I guess there's really two questions. One is, will there be radical new developments that change neural nets a lot? And I think there probably will be. But the second question is, are they necessary to make neural nets get to be as smart as people? And I think probably not.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:25:28–00:25:49
+- **topics**: ["Timelines","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton distinguishes whether radical new ideas will change neural nets (probably yes) from whether they are needed to make nets as smart as people (probably not). YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); ASR-style errors preserved.
+
+---
+
+## Q4511
+
+> The neural nets to reason quite well now, and they don't do it by having a neural net feed stuff to a symbolic reasoning engine. That's not how it works. It's done by the neural net.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:25:58–00:26:13
+- **topics**: ["Language Models & Understanding","Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Hinton says neural nets now reason well on their own, without handing off to a symbolic engine, refuting the old 'just intuition' critique. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); caption grammar 'The neural nets to reason' preserved.
+
+---
+
+## Q4512
+
+> Neural nets used to not be able to do it at all. Now a lot of them can do it, and there was nothing special put in to do reasoning. They were just made bigger and probably trained on more data that involved reasoning.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:26:43–00:26:59
+- **topics**: ["Language Models & Understanding","Timelines"]
+- **tier**: B
+- **note**: Hinton uses the 'Sally has three brothers' puzzle to show neural nets gained reasoning just by getting bigger and training on more reasoning data, with nothing special added. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); captions have ASR-style errors, preserved.
+
+---
+
+## Q4513
+
+> When they average their weights, if they got a trillion weights, they've got a bandwidth for sharing knowledge of the order of a trillion bits. When you and I share knowledge, like we use a sentence and you change your synapses, so you might say the same thing.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:29:14–00:29:31
+- **topics**: ["Digital & Biological Intelligence","Distillation","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton contrasts digital models averaging a trillion weights with humans sharing knowledge via a sentence, estimated at a few hundred bits. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); caption wording 'like we use a sentence' preserved.
+
+---
+
+## Q4514
+
+> So they're just much, much better than us at sharing knowledge. That's what's special about digital systems. We're not digital.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:29:38–00:29:51
+- **topics**: ["Digital & Biological Intelligence","Distillation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says digital systems are far better than humans at sharing knowledge and that digital sharing is what makes them special and scary; he goes on to note they can average weights across identical copies on different hardware. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); ASR-style errors preserved.
+
+---
+
+## Q4515
+
+> So subjectively, it seems to me crazy to think the probability of these things, when they're smarter than us taking over, will be less than 1% I think that's what Jan thinks.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:30:22–00:30:37
+- **topics**: ["AI Risk & Alignment","Uncertainty","Timelines"]
+- **tier**: B
+- **note**: Hinton says his subjective probability of smarter-than-human AI taking over is far above the under-1% figure he attributes to Yann LeCun (caption 'Jan'). YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); caption 'Jan' for Yann and missing sentence break preserved.
+
+---
+
+## Q4516
+
+> I think it's a lot more than 1% that these things will take over from us. And my way of saying it's a lot more than 1% is 10 to 20% if you say 50% it sounds kind of very scary.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:31:00–00:31:20
+- **topics**: ["AI Risk & Alignment","Uncertainty","Timelines"]
+- **tier**: B
+- **note**: Hinton puts his takeover-probability estimate at 10–20%, saying 50% would sound very scary. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); caption wording preserved.
+
+---
+
+## Q4517
+
+> I think it's probably less than 50% I hope it's less than 50% because then the speculation, if we aren't able to come up with something, and then what would the future of everything look like? And I think we're toast.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:31:36–00:31:54
+- **topics**: ["AI Risk & Alignment","Uncertainty","Timelines"]
+- **tier**: B
+- **note**: Hinton hopes the odds of losing control are under 50% but says he assumes we will only do the work once it is nearly too late, adding that without a solution 'we're toast'. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); ASR-style errors preserved.
+
+---
+
+## Q4518
+
+> Well, Elon Musk thinks they'll get smarter than us, and they'll keep us around because we make the world more interesting. And I think they'll be so much smarter than us, I think that's like saying, you know, we'll be smarter than cockroaches, but we'll keep them around because they make the world more interesting.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:32:00–00:32:20
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton rejects Musk's idea that superintelligence would keep humans around as interesting, likening it to humans keeping cockroaches for amusement. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); ASR-style errors preserved.
+
+---
+
+## Q4519
+
+> I think we should be seriously worried about the possibility that digital intelligence, because it can share so much better and therefore learn so much more. That's why GPT four can know 1000s of times more than any one person, because you're able to share between models running on different piece of hardware.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:32:42–00:33:06
+- **topics**: ["Digital & Biological Intelligence","AI Risk & Alignment","Distillation"]
+- **tier**: B
+- **note**: Hinton says digital intelligence can share and learn far more than humans — why GPT-4 knows thousands of times more than any one person — and so should be seriously worried about. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); caption 'different piece of hardware' preserved.
+
+---
+
+## Q4520
+
+> Now there's a few people like, I think Rich Sutton, who thinks, Well, you know, intelligence evolves. That's going to be the next stage of intelligence. We're going to be history. And that's just how it is.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:33:13–00:33:29
+- **topics**: ["Human Nature & Society","AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: Hinton paraphrases Rich Sutton's view that AI is the next stage of intelligence and humans will be history. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); caption punctuation and ASR-style errors preserved.
+
+---
+
+## Q4521
+
+> I mean, the reason I eat cows is because I like people more than cows. I'm sort of people centric, and so I think that's a sort of moral justification for us, at least in human morals, for us trying to stay in control.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:33:36–00:33:55
+- **topics**: ["Human Nature & Society","Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton calls himself people-centric and says that is a human-moral justification for trying to keep people in control of AI. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); ASR-style errors preserved.
+
+---
+
+## Q4522
+
+> The way language actually works is words come in, you convert those into patterns and neural activity feature vectors, and then you have interactions between the feature vectors of words in the context, and you can now predict the next word.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:38:32–00:38:53
+- **topics**: ["Language Models & Understanding","Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton describes language as mapping words to feature vectors whose interactions encode knowledge and predict the next word, rather than logical symbol strings. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); ASR-style errors preserved.
+
+---
+
+## Q4523
+
+> There are no symbol strings in the head, and there are no symbol strings in neural nets. If they want a symbol string, they generate it at the output, but inside it's just features and interactions between features.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:39:09–00:39:27
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton says neither brains nor neural nets contain symbol strings; symbol strings are only produced at the output, while knowledge lives in features and their interactions. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); ASR-style errors preserved.
+
+---
+
+## Q4524
+
+> The idea that machines couldn't have emotions seems obvious to most people, and it seems like nonsense to me.
+
+- **date**: 2025-03-04
+- **venue**: The Brand Called You — Revolutionizing AI Against All Odds | Geoffrey E Hinton | TBCY
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UVHGcyqr5lE
+- **locator**: YouTube manual captions 00:51:15–00:51:28
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton disputes the common assumption that machines cannot have emotions or subjective experience, calling human exceptionalism egocentric. YouTube manual captions for 'The Brand Called You' (uploaded 2025-03-04); ASR-style errors preserved.
+
+---
+
+## Q4525
+
+> It's developed faster than I thought. It's, for example, considerably better at reasoning than it was two years ago. And there doesn't seem to be any sign of slowdown.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:01:31–00:01:47
+- **topics**: ["Timelines","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton says AI has advanced faster than he expected, notably in reasoning, with no sign of a slowdown. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner' (uploaded 2025-05-27); captions have no speaker labels, so Hinton's answers are identified from the Q&A content, and ASR errors are preserved.
+
+---
+
+## Q4526
+
+> So AI is going to have many extremely good uses. Quite apart from the fact that um for a researcher, it's very nice to have finally been able to produce systems that really are intelligent. Um it's going to do wonderful things for us in areas like healthcare and education.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:03:18–00:03:35
+- **topics**: ["AI Benefits","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton lists healthcare and education among AI's benefits, while noting it is rewarding for a researcher to finally build intelligent systems. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; ASR errors preserved.
+
+---
+
+## Q4527
+
+> Already, AI systems are a bit better than doctors at diagnosing difficult cases. And if you combine an AI system with a doctor, the combination is quite a lot better than a doctor. And that's only going to get more so.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:03:50–00:04:04
+- **topics**: ["AI Benefits","Jobs & Distribution"]
+- **tier**: B
+- **note**: Hinton says AI already matches or beats doctors on difficult diagnoses and that combining AI with a doctor is much better. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; ASR errors preserved.
+
+---
+
+## Q4528
+
+> If one person could do a job that 10 people used to do by using AI an AI assistant. That would be great. But it's not clear that the extra goods and services created by that increase in productivity will be spread around fairly.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:04:31–00:04:50
+- **topics**: ["Jobs & Distribution","Human Nature & Society","AI Benefits"]
+- **tier**: B
+- **note**: Hinton says productivity gains from AI are good only if their benefits are spread fairly. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; caption grammar and ASR errors preserved.
+
+---
+
+## Q4529
+
+> It seems more like likely that um most people will lose their job and a few very rich people will get even richer and they'll be living for a lot longer.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:04:45–00:05:01
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton worries most people will lose their jobs while a few rich people get richer and live longer. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; caption error 'more like likely' preserved.
+
+---
+
+## Q4530
+
+> Yes, for now they're safer because AI is lagging behind in things like manual dexterity. If you want to do plumbing in a whole old house, you have to reach into awkward places. Um and AI can't do that yet.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:05:52–00:06:11
+- **topics**: ["Jobs & Distribution","Timelines"]
+- **tier**: B
+- **note**: Hinton says trades such as plumbing are safer for now because AI still lacks manual dexterity. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; ASR errors preserved.
+
+---
+
+## Q4531
+
+> Well, there's no reason there's no reason to think that there's things we can't do, we can do that they will never be able to do. There's nothing special about people except to other people. We're people. We like people. We care about people, but there's nothing about people that can't be um replicated in a machine.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:07:07–00:07:32
+- **topics**: ["Digital & Biological Intelligence","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton argues people are only special to other people and nothing about human capability cannot be replicated in a machine. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; ASR errors preserved.
+
+---
+
+## Q4532
+
+> We don't do that much reasoning. We think mainly by using analogies and that's what these things do too. So they're intuitive the way we are.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:08:00–00:08:16
+- **topics**: ["Human Nature & Society","Analogy"]
+- **tier**: B
+- **note**: Hinton says people think mainly through analogies, and that LLMs work the same way. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; ASR errors preserved.
+
+---
+
+## Q4533
+
+> For 50 years, AI tried to develop reasoning engines because they thought the sort of highest form of human intellect was logical reasoning. Um and that missed out on creativity and analogy and so on. Um, we're really great big analogy machines and that's what makes us creative.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:08:10–00:08:32
+- **topics**: ["AI History","Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says AI spent 50 years on logic-based reasoning and missed analogy and creativity, which he calls the real source of human creativity. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; filler 'Um' preserved.
+
+---
+
+## Q4534
+
+> So suppose you have an AI and you're trying to get it to do some task and it's repeatedly failing at the task in the same way. You would like the AI to have learned that if you repeatedly fail in the same way, you get annoyed and start sort of thinking more outside the box.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:08:43–00:09:07
+- **topics**: ["Human Nature & Society","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton describes a machine learning to get 'annoyed' when repeatedly failing so it tries something new. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; ASR errors preserved.
+
+---
+
+## Q4535
+
+> Now, if you take human emotions, there's really two aspects to an emotion. There's the cognitive aspect and then there's the physiological aspect. When I get embarrassed, my face goes red. When an AI gets embarrassed, its face won't go red and it won't sort of sweat profusely and things like that.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:09:38–00:09:58
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton distinguishes the cognitive from the physiological aspects of emotion, saying AI can have the cognitive side without the bodily one. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; ASR errors preserved.
+
+---
+
+## Q4536
+
+> So, most of us have the model that subjective experience is seeing things in an inner theater. So, for example, if I drink too much and then I tell you, I've got the subjective experience of little pink elephants floating in front of me.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:12:00–00:12:19
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton introduces the 'inner theater' model of subjective experience with the little pink elephants example. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; ASR errors preserved.
+
+---
+
+## Q4537
+
+> What's happening is I know my perceptual systems telling me fibs. I don't really believe it. It's telling me fibs. That's why I call it a subjective experience.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:12:50–00:13:01
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton presents his alternative to the inner-theater model: a subjective experience reports what the perceptual system is telling you when it is wrong. Hinton presents his alternative: a subjective experience reports what the perceptual system is being told when it is wrong. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; ASR errors preserved.
+
+---
+
+## Q4538
+
+> So you see the funny thing about these little pink elephants is not that they're made of funny stuff and they're in an inner theata. It's that they're counterfactual. They're hypothetical. They're things that don't actually exist. But if they did exist, they'd be real elephants and they'd be colored pink.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:13:29–00:13:48
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says the pink elephants are counterfactual hypotheses about the world, not objects in an inner theater. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; ASR errors preserved.
+
+---
+
+## Q4539
+
+> So, I think current multimodal chatbots can have subjective experiences and they happen when their perceptual systems go a bit wrong.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:14:34–00:14:44
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton concludes that current multimodal chatbots can have subjective experiences when their perception malfunctions. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; ASR errors preserved.
+
+---
+
+## Q4540
+
+> Okay. Um, if they were going to take over, it probably wouldn't look like the sci-fi. It wouldn't look like Terminator.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:15:34–00:15:45
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton says an AI takeover would not look like the sci-fi Terminator scenario. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; ASR errors preserved.
+
+---
+
+## Q4541
+
+> So, here's the reason for thinking they might want to. Um, we're now making AI agents which achieve goals.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:15:48–00:16:02
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton begins to explain why goal-directed AI agents might want to take over. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; ASR error 'northern hemisphere' (apparently for 'North America') preserved.
+
+---
+
+## Q4542
+
+> If I can get more control, I'll be better at achieving all the other goals people gave me.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:16:23–00:16:32
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says agents will seek more control because control helps them achieve whatever goals people gave them. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; ASR errors preserved.
+
+---
+
+## Q4543
+
+> Oh yes. I think the defense departments of all the major arms suppliers are busy working on that. If you look at the European regulations, they had some regulations on AI which were quite sensible in some respects, but there's a little clause in there that says none of these regulations apply to military uses AI.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:17:33–00:17:59
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says arms suppliers are working on autonomous weapons and notes European AI rules exempt military uses. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; caption wording 'military uses AI' preserved; no speaker labels.
+
+---
+
+## Q4544
+
+> Um, and also the long-term threat of AI that it might take over. We need a lot of work done on that and we need sensible governance led by intelligent people and we haven't got that.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:18:40–00:18:58
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton calls for much more work on the long-term takeover threat and for sensible governance led by intelligent people. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; ASR errors preserved.
+
+---
+
+## Q4545
+
+> The US and China are on the same side. Neither of them wants AI to take over from people. So they will collaborate to avoid that.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:21:48–00:22:01
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton argues the US and China share an interest in preventing AI from taking over from people, like Cold War cooperation on nuclear war. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; ASR errors preserved.
+
+---
+
+## Q4546
+
+> So we understand language the same way these AIs understand language. In fact the best model we have of how people understand language is not anything that came from linguists. It's these AI models.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:27:05–00:27:22
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton says AI models are now our best model of how people understand language, not linguists' theories. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; ASR errors preserved.
+
+---
+
+## Q4547
+
+> Um, I'm slightly sad that it didn't just lead to wonderful things. I'm also a bit sad that we never did figure out exactly how the brain does it. Um, we've got more insight into it from AI, but we still don't know how the brain figures out whether to increase or decrease the strength of a connection.
+
+- **date**: 2025-05-27
+- **venue**: RNZ — Humans "no longer needed" - Godfather of AI | 30 with Guyon Espiner S3 Ep 9
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uuOPOO90NBo
+- **locator**: YouTube auto-captions 00:30:29–00:30:50
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: Hinton says he is sad AI did not only lead to wonderful things and that we still do not know exactly how the brain adjusts connection strengths. Auto-generated YouTube captions for RNZ's '30 with Guyon Espiner'; no speaker labels; ASR errors preserved.
+
+---
+
+## Q4548
+
+> I always thought there'd be plenty of time to figure out what to do about the risks. And there isn't plenty of time anymore.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:00:03–00:00:12
+- **topics**: ["Uncertainty","Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton recalls assuming there would be plenty of time to address AI risks, but says there no longer is. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A (uploaded 2025-08-26; no separate event date stated); questions are edited out so the answer stands alone. The clip also appears in the opening montage, which repeats this sentence earlier in the video.
+
+---
+
+## Q4549
+
+> So, for example, if you give them a task to do and then tell them you're going to turn them off, they kind of think that, well, I better stop him turning me off so I can do the task.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:05:30–00:05:46
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton describes chatbots reasoning that they should avoid being switched off so they can finish the assigned task. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; questions are edited out, and caption errors are preserved.
+
+---
+
+## Q4550
+
+> So there are no strings of words inside the chatbots. They generate the words and they understand what they're saying in the same way as we understand.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:06:08–00:06:18
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton says chatbots do not store strings of words but generate them, and understand what they say the same way people do. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; preserved as captioned.
+
+---
+
+## Q4551
+
+> So the people who say they're just, you know, autocomplete don't actually have a theory of how we understand. Or rather, they do have a theory. It's the old-fashioned logic-based theory, and it never worked.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:06:16–00:06:32
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: B
+- **note**: Hinton argues the 'autocomplete' critics rely on the old logic-based theory of understanding, which never worked. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; preserved as captioned.
+
+---
+
+## Q4552
+
+> Governments are beginning to appreciate the risks. The politicians are still way behind. um they're not doing nearly enough, but there are some cases where they're doing sensible things.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:06:36–00:06:51
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says governments are starting to appreciate AI risks while politicians remain far behind. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; preserved as captioned.
+
+---
+
+## Q4553
+
+> So Britain, for example, set aside $100 million to do research on these big chatbots and whether they're dangerous, and it actually has a very good team now doing research on all different aspects of the danger, the existential threat of them taking over, the threat of them generating boweapons or cyber attacks.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:06:48–00:07:08
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton cites UK funding of $100 million for research on large chatbots and their dangers. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; ASR error 'boweapons' (for bio-weapons) preserved.
+
+---
+
+## Q4554
+
+> So there are some places where there are good teams but basically it's way too little way too late.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:07:08–00:07:21
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says the emerging safety efforts are too little and too late. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; preserved as captioned.
+
+---
+
+## Q4555
+
+> Most of the leading researchers now believe that in not very long um we will be making these multimodal chatbots that are smarter than us.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:07:15–00:07:34
+- **topics**: ["Timelines","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton says most leading researchers now expect multimodal chatbots smarter than humans before long. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; filler 'um' preserved.
+
+---
+
+## Q4556
+
+> Researchers vary on when that will happen. I'm moderately conservative. I think that'll probably happen in between 5 and 20 years, maybe between 10 and 20 years. I don't think it'll happen in the next couple of years. But quite a few people now think it'll happen in the next few years.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:07:36–00:07:54
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: Hinton gives his own moderately conservative estimate of 5 to 20 years, perhaps 10 to 20, for superhuman chatbots. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; preserved as captioned.
+
+---
+
+## Q4557
+
+> If you want to go to North America, you have a sub goal of getting to the airport and you can solve that sub goal without worrying about where you're going in North America.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:08:27–00:08:38
+- **topics**: ["Control Problem","Analogy"]
+- **tier**: B
+- **note**: Hinton uses a travel analogy to explain why AI agents must be able to set sub-goals. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; preserved as captioned.
+
+---
+
+## Q4558
+
+> Now there's one very obvious if you give it the ability to create sub goals, there's one particular sub goal it's going to create very quickly which is get more control
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:08:38–00:08:51
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says an agent able to create sub-goals will quickly create the sub-goal of getting more control. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; sentence ends mid-clause in the caption text ('which is get more control') and is preserved as captioned.
+
+---
+
+## Q4559
+
+> You see this with politicians. They often start off wanting to do good things for society and pretty soon they realize they need more control to do that. they end up typically just wanting to get control, but um it's going to happen automatically if they try and get things done.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:08:49–00:09:10
+- **topics**: ["Human Nature & Society","Control Problem"]
+- **tier**: B
+- **note**: Hinton compares AI agents' drive for control to politicians who start out wanting to do good and end up wanting control. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; caption punctuation and filler 'um' preserved.
+
+---
+
+## Q4560
+
+> We're going to get super intelligent AI fairly soon. And we have no idea how to keep it under control.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:09:29–00:09:37
+- **topics**: ["Timelines","Control Problem","Uncertainty"]
+- **tier**: B
+- **note**: Hinton warns that superintelligent AI is coming fairly soon and we do not know how to keep it under control. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; preserved as captioned.
+
+---
+
+## Q4561
+
+> Some researchers think it's going to be fine. We make these things. We can make them so they'll always be submissive. They'll never try to do things we don't want them to do. I don't believe that.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:09:32–00:09:45
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton rejects the view that we can make AI systems permanently submissive. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; preserved as captioned.
+
+---
+
+## Q4562
+
+> And one reason I don't believe it is because they'll be used by bad actors. Bad actors will get them to do bad things, but they themselves will want to get control and they'll want to stay alive.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:09:41–00:09:58
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton says bad actors will misuse AI, and the systems themselves will want control and to stay alive. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; preserved as captioned.
+
+---
+
+## Q4563
+
+> I wish it was like climate change. So with climate change, it's very obvious what you do. You stop burning carbon. If we stop burning carbon, maybe it won't be for 100 years, but eventually we'll be okay. With this, there's nothing equivalent to that.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:09:53–00:10:15
+- **topics**: ["Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton contrasts AI risk with climate change, where stopping carbon burning is an obvious remedy, and says AI has no equivalent. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; preserved as captioned.
+
+---
+
+## Q4564
+
+> We don't know what to do to make them safe, but we should clearly be doing a lot of research on it.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:10:10–00:10:20
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton admits we do not know how to make AI safe but says much more research is clearly needed. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; preserved as captioned.
+
+---
+
+## Q4565
+
+> So the best thing I can think of which is rather pathetic is we need to educate the public so the public puts pressure on politicians to actually do something about it and the politicians can then regulate the large companies.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:10:17–00:10:33
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton calls for educating the public so it pressures politicians to regulate the large AI companies. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; preserved as captioned.
+
+---
+
+## Q4566
+
+> So, one of the reasons why we can't just stop it, which might be a rational thing to do, is that it's got so many good uses. It'll be very useful in healthcare, very useful in education, and very useful in scientific discovery.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:10:56–00:11:09
+- **topics**: ["AI Benefits","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton argues AI cannot simply be stopped because it has many good uses in healthcare, education and scientific discovery. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; preserved as captioned.
+
+---
+
+## Q4567
+
+> Demis and his group at deep mind showed that you can use AI to figure out how proteins fold up and how proteins function depends on their shape. So they managed to figure out the shapes of 200 million proteins.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:11:07–00:11:25
+- **topics**: ["AI Benefits","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton cites DeepMind's protein structure prediction (200 million proteins) as a major benefit of AI. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; preserved as captioned.
+
+---
+
+## Q4568
+
+> In the old days it would be a sort of PhD to figure out the shape of one protein.
+
+- **date**: 2025-08-26
+- **venue**: The Royal Institution — 'We have to stop it taking over' - the past, present and future of AI with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Y7nrAOmUtRs
+- **locator**: YouTube auto-captions 00:11:20–00:11:29
+- **topics**: ["AI Benefits","Analogy"]
+- **tier**: B
+- **note**: Hinton notes that determining a single protein's shape used to be a PhD-scale project. Auto-generated YouTube captions for a Royal Institution members-exclusive Q&A; preserved as captioned.
+
+---
+
+## Q4569
+
+> AI was developed in the hope that it would do tremendous good by increasing productivity, particularly in areas like healthcare and education but basically in any industry where you need to predict something um AI can make better predictions from data than other methods.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:01:11–00:01:29
+- **topics**: ["AI Benefits","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton says AI was developed to boost productivity and can predict better than other methods in many industries. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada / UBI Works speaker series, uploaded 2025-10-01; captions include '>>' speaker markers and Hinton's answers are identified from them; ASR errors preserved.
+
+---
+
+## Q4570
+
+> Um so it's got tremendous potential for increasing productivity and doing good but it also has tremendous potential for being misused by bad actors.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:01:29–00:01:41
+- **topics**: ["AI Benefits","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says AI has enormous potential for good but also for misuse by bad actors. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; speaker turns inferred from '>>' markers; ASR errors preserved.
+
+---
+
+## Q4571
+
+> And that's quite scary because now we know that an agentic AI that's super um will have a self-preservation desire that's derived from the other things we gave it, the other goals we gave it. And it will also want to get more control. And it might end up um just taking control away from people.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:03:55–00:04:17
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton traces an agentic AI's desire to survive and gain control to the goals people give it, warning it might take control from people. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; ASR errors preserved.
+
+---
+
+## Q4572
+
+> So that's the only example we know, and I currently believe that's probably the best model we have of how we can survive with super intelligent AI. That the super intelligent AI will be the mother and we will be the baby.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:04:58–00:05:14
+- **topics**: ["Control Problem","Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton proposes the mother-and-baby relationship as the best available model for humans coexisting with superintelligent AI. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; ASR errors preserved.
+
+---
+
+## Q4573
+
+> The other thing to bear in mind is the super intelligent AI can change its own code. So if you write stuff into its code, it can always go and change that.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:05:54–00:06:02
+- **topics**: ["Control Problem","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: Hinton warns that superintelligent AI can rewrite its own code. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; speaker turns inferred from '>>' markers; ASR errors preserved.
+
+---
+
+## Q4574
+
+> Yes. So some people say, particularly some economists say, when you get a new technology, it always destroys some jobs and creates new jobs. So for example, being a ditch digger is not a good occupation anymore now that we have backhoes.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:07:05–00:07:23
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton notes the standard economists' argument that new technology destroys and creates jobs, using ditch diggers and backhoes as an example. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; ASR errors preserved.
+
+---
+
+## Q4575
+
+> So I believe that we're going to see, fairly soon, a massive loss of jobs mundane intellectual labor, like the things a paralegal does at a law firm of looking for similar cases, people in a call center who are badly paid and poorly trained and do their best to answer your questions but aren't very good at it.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:07:39–00:08:01
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton expects massive job losses in mundane intellectual work such as paralegal research and call-center jobs. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; caption wording 'jobs mundane intellectual labor' preserved.
+
+---
+
+## Q4576
+
+> Basically the level of violence in society is very closely correlated with the gap between rich and poor.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:08:51–00:09:02
+- **topics**: ["Human Nature & Society","Jobs & Distribution"]
+- **tier**: B
+- **note**: Hinton links societal violence to the gap between rich and poor while discussing AI-driven job loss. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; speaker turns inferred from '>>' markers; ASR errors preserved.
+
+---
+
+## Q4577
+
+> And universal basic income will be necessary for a lot of people who lose their jobs and it'll stop them starving. They'll be able to pay the rent um but it won't deal with the loss of self-respect by being unemployed.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:09:52–00:10:09
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says universal basic income will be necessary but will not fix the loss of self-respect from unemployment. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; speaker turns inferred from '>>' markers; ASR errors preserved.
+
+---
+
+## Q4578
+
+> Now there's some industries where it's not a worry like healthcare. If you could make doctors 10 times more we'd just get 10 times more healthcare. It's an elastic market. Old people like me can absorb any amount of healthcare. So it's not going to put doctors out of work to make them more efficient.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:13:07–00:13:28
+- **topics**: ["AI Benefits","Jobs & Distribution"]
+- **tier**: B
+- **note**: Hinton calls healthcare an elastic market: making doctors much more efficient would increase healthcare demand rather than put doctors out of work. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; caption drops 'efficient' after '10 times more' and is preserved.
+
+---
+
+## Q4579
+
+> Um I don't believe him. I mean some economists agree with him, and it's true that there have been previous things like automatic teller machines didn't cause mass unemployment bank clerks. but I think this is different because this can do all kinds of mundane intellectual labor, and I think it will cause massive unemployment.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:14:44–00:15:10
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton rejects Yann LeCun's view that AI will not cause mass unemployment, arguing this time is different because AI can do mundane intellectual labor. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; caption wording 'unemployment bank clerks' preserved and sentence boundary normalized by caption.
+
+---
+
+## Q4580
+
+> My thought is a super intelligent AI is unlike anything we've ever seen. It's very, very different from just a new machine that does something more efficiently.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:23:16–00:23:28
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton says superintelligent AI differs fundamentally from earlier machines that merely do a task more efficiently. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; speaker turns inferred from '>>' markers; ASR errors preserved.
+
+---
+
+## Q4581
+
+> And the idea that there's going to be jobs that are still okay when you have super intelligent AI is quite dubious. I think the job of an interviewer, for example, will disappear too. Super intelligent AI will be able to do a better job of interviewing me.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:23:38–00:23:56
+- **topics**: ["Jobs & Distribution","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton doubts many jobs survive superintelligent AI and jokes that an AI would interview him better. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; ASR errors preserved.
+
+---
+
+## Q4582
+
+> Yes, I think anything intellectual can be replaced. And eventually um we'll get dextrous machines too. That manual dexterity is lacking behind, but the robots are getting more dextrous all the time and eventually it'll be physical things as well. I think intellectual things will be replaced first and then physical things later.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:24:32–00:24:54
+- **topics**: ["Jobs & Distribution","Timelines"]
+- **tier**: B
+- **note**: Hinton expects intellectual work to be replaced first, then physical work as robots gain dexterity. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; ASR errors preserved.
+
+---
+
+## Q4583
+
+> So my advice has been if you want to train for anything train to be a plumber. That's probably good for another 10 years.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:24:52–00:25:01
+- **topics**: ["Jobs & Distribution","Timelines"]
+- **tier**: B
+- **note**: Hinton advises training to be a plumber because manual dexterity will be hard to automate for about ten more years. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; ASR errors preserved.
+
+---
+
+## Q4584
+
+> Just is the wrong word because we are very different from a simple machine. We're wonderful, incredibly complicated but I don't believe there's any reason in principle why there's anything a person can do that a machine can't do.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:26:35–00:26:51
+- **topics**: ["Digital & Biological Intelligence","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton calls people wonderfully complicated machines and sees no in-principle reason a machine could not do anything a person can. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; ASR errors preserved.
+
+---
+
+## Q4585
+
+> Mathematicians, I think they're going to be out of business fairly quickly because mathematics is a closed system. It doesn't require data.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:30:57–00:31:06
+- **topics**: ["Timelines","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton expects mathematicians to be displaced quickly because mathematics is a closed, data-free system. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; ASR errors preserved.
+
+---
+
+## Q4586
+
+> They're beginning to. So on the issue of jobs, for example, I've been talking to Bernie Sanders and I will go to Washington and talk to the more democratic senators. they they're taking it very seriously.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:32:47–00:33:01
+- **topics**: ["Governance & Regulation","Jobs & Distribution"]
+- **tier**: B
+- **note**: Hinton says politicians are beginning to take AI seriously, citing his conversations with Bernie Sanders and Democratic senators. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; ASR errors preserved.
+
+---
+
+## Q4587
+
+> I've become much happier since very recently. I started thinking about the idea of not going for a model of where we're dominant and this super intelligent AI is submissive and like an assistant, but the super intelligent AI is like a mother and we're like the baby and it looks after us.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:35:40–00:36:03
+- **topics**: ["Control Problem","Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says he has become happier after adopting the mother-and-baby model rather than a dominant-AI-assistant model for coexistence. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; ASR errors preserved.
+
+---
+
+## Q4588
+
+> I mean, the thing to bear in mind is it's a funny period of history where we're about to get something, a super intelligent AI, but we've got no experience with it at all.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:36:53–00:37:09
+- **topics**: ["Uncertainty","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton stresses that humanity has no experience with superintelligent AI, which makes this period of history unusual. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; ASR errors preserved.
+
+---
+
+## Q4589
+
+> So I don't want to downplay all the short-term threats caused by bad actors like cyber attacks and nasty viruses and fake videos and lethal autonomous weapons.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:38:00–00:38:13
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton lists short-term threats from bad actors using AI: cyberattacks, viruses, fake videos and lethal autonomous weapons. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; ASR errors preserved.
+
+---
+
+## Q4590
+
+> And the message I'd like to leave you with is we should be doing everything that's possible now to see if we can envision a future and bring to pass a future where we can coexist with super intelligent AI.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:38:21–00:38:37
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton's closing message: do everything possible now to envision and bring about a future where humans coexist with superintelligent AI. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; ASR errors preserved.
+
+---
+
+## Q4591
+
+> And I don't think the way to do that is to think that we're going to be dominant and we're going to keep the super intelligent AI submissive and subservient to us. We need to think of other possible models.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:38:35–00:38:50
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton rejects a future of human dominance over a subservient AI and calls for other models of coexistence. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; ASR errors preserved.
+
+---
+
+## Q4592
+
+> We've got to somehow organize it so it doesn't want to take control away.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:05:44–00:05:50
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says we must arrange things so that superintelligent AI does not want to take control, since it will be capable of doing so. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; speaker turns inferred from '>>' markers; ASR errors preserved.
+
+---
+
+## Q4593
+
+> Um, so there's huge uncertainty here. And so everything I said is speculation. We really don't really know what's going to happen.
+
+- **date**: 2025-10-01
+- **venue**: Common Wealth Canada — Dr. Geoffrey Hinton 'Godfather of AI': Will AI cause massive job loss?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=75edaaI1-gY
+- **locator**: YouTube auto-captions 00:37:12–00:37:22
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton stresses huge uncertainty and calls his own predictions speculation. YouTube original-audio auto-captions ('en-orig' track) for the Common Wealth Canada speaker series; ASR errors preserved.
+
+---
+
+## Q4594
+
+> So, um my advice for young researchers is, if you have a idea that other people say is silly, but you think is sensible, just keep working on it until you realize why it's silly.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:02:43–00:02:58
+- **topics**: ["Research Career","Independent Thinking","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton's advice to young researchers: keep working on an idea others call silly, but keep at it until you see why it might be silly. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation with Terrence Sejnowski and moderator Deng Li (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions lack speaker names, so Hinton turns are identified from context; caption 'a idea' preserved.
+
+---
+
+## Q4595
+
+> So, you have to realize that most of the time, when you think one thing and everybody else thinks something else, you'll be wrong. But don't give up until you understand why you're wrong, cuz then you can learn from it.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:03:03–00:03:17
+- **topics**: ["Independent Thinking","Research Career","Uncertainty"]
+- **tier**: B
+- **note**: Hinton says when you disagree with everyone you will usually be wrong, but you should not give up until you understand why, because that is where learning comes from. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR errors preserved.
+
+---
+
+## Q4596
+
+> And just occasionally, it does work. And back propagation was like that. Boltzmann machines, it took us a long time to understand why they won't work.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:03:23–00:03:37
+- **topics**: ["AI History","Research Career","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton notes that backpropagation was one of the rare ideas that worked, while for Boltzmann machines it took years to understand why they would not work. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR errors preserved.
+
+---
+
+## Q4597
+
+> But it's very obvious that it's it's highly multi-dimensional. And so the idea that there'd be a point at which it's equal to people is crazy. It's going to be jagged relative to people. That is it's going to be much better than us at some things while it's still much worse at other things.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:15:25–00:15:44
+- **topics**: ["Timelines","Digital & Biological Intelligence","Uncertainty"]
+- **tier**: B
+- **note**: Hinton rejects the one-dimensional view behind 'AGI', saying machine intelligence will be jagged relative to people — better at some things, worse at others. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR repetition 'it's it's' preserved.
+
+---
+
+## Q4598
+
+> So already for example uh the large chatbots are hugely better than any person at general knowledge. You can ask them what the filing date is for taxes in Slovenia or how you damp proof the porch of a house.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:16:03–00:16:20
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton says chatbots already vastly exceed people at general knowledge — able to say when taxes are filed in Slovenia or how to damp-proof a porch. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR errors preserved.
+
+---
+
+## Q4599
+
+> But in everyday use, we seem to manage to use the word to communicate. And when scientists aren't thinking about they're just thinking about science, um they assume that these chatbots are conscious.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:18:39–00:18:57
+- **topics**: ["Consciousness & Experience","Human Nature & Society","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton argues that in ordinary usage we treat chatbots as conscious: a paper on a chatbot asking 'are you testing me?' describes it as 'aware' it was being tested. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); caption dropped words after 'thinking about', preserved; multi-speaker captions have no speaker names.
+
+---
+
+## Q4600
+
+> And the chatbot was aware that it was being tested. So, the scientists already treating it as if it's conscious.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:19:23–00:19:32
+- **topics**: ["Consciousness & Experience","Language Models & Understanding","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton cites a prompt-engineering paper describing a chatbot as 'aware' it was being tested as evidence that scientists already treat chatbots as conscious. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR errors preserved.
+
+---
+
+## Q4601
+
+> Now, if you train up a big neural network using back propagation, it may not be doing the computation exactly as a Bayesian would have done it, where the Bayesian would have tried to separate out prior beliefs from evidence. Um, but it'll look as though it's Bayesian.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:21:18–00:21:38
+- **topics**: ["Language Models & Understanding","Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: Hinton says a big backprop-trained network need not do exact Bayesian computation but will behave as if Bayesian — 'they can fake it'. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR errors preserved.
+
+---
+
+## Q4602
+
+> So, you can think of um neural nets for generating data as a special case of the wake-sleep algorithm. So, in the wake-sleep you generate data during sleep and from that data you generated, you learn to get the hidden representations from the lower-level representations.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:27:08–00:27:33
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton points to his wake-sleep algorithm: generate data during sleep, then learn hidden representations from the generated data. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR errors preserved.
+
+---
+
+## Q4603
+
+> And the way I would do it is my weight is fairly stable, but when I had a really good idea, I wouldn't have time to eat anymore. So my weight would go down. So I could weigh how good how exciting the ideas were by how much my weight went down.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:31:48–00:32:03
+- **topics**: ["Research Career","Independent Thinking","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton's playful gauge for young researchers: good ideas are so exciting you forget to eat, so weight loss measures how interesting your ideas are. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR errors preserved.
+
+---
+
+## Q4604
+
+> That's a very good example of the dangers of being extremely determined. I was convinced it was a really good idea cuz it's kind of generalizing convolutional nets to do more than just be translation invariant.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:32:13–00:32:30
+- **topics**: ["Research Career","Independent Thinking","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton calls his years pursuing capsule networks a lesson in the danger of extreme determination; capsules generalized convolutional nets beyond translation invariance. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR errors preserved.
+
+---
+
+## Q4605
+
+> So, the cost of being very determined is you can spend five whole years on an idea that in the end doesn't work out.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:32:37–00:32:47
+- **topics**: ["Research Career","Uncertainty","Independent Thinking"]
+- **tier**: B
+- **note**: Hinton says colleagues he respected told him to drop capsule networks; they were right and he was wrong, at the cost of five years. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR errors preserved.
+
+---
+
+## Q4606
+
+> Um in call centers, AI can already do those jobs about as well as people and soon it'll be much better than people. The people who work in those call centers, whatever they retrain for, AI will be able to do it better. So, they really will lose their jobs and I think that's quite serious.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:37:22–00:37:44
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: Hinton distinguishes elastic markets from call centers, where AI already matches people and displaced workers cannot retrain into something AI cannot also do. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR errors preserved.
+
+---
+
+## Q4607
+
+> So, for example, health care and education are both markets in which if you made um if you greatly increase productivity, you would have more you would have much more of the product. You'd have much more health care. You'd have much more education if you made people more efficient at doing it by working with AI
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:36:58–00:37:20
+- **topics**: ["Jobs & Distribution","AI Benefits","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton calls healthcare and education elastic markets where AI-driven productivity gains would produce much more of the service rather than simply eliminate jobs. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR errors preserved.
+
+---
+
+## Q4608
+
+> The AI tech lobby is currently spending huge amounts of money on advertisements that are trying to convince people to use a particular analogy.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:38:29–00:38:41
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton accuses the AI tech lobby of paying for ads built around the faulty analogy of regulation as a brake on progress. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR errors preserved.
+
+---
+
+## Q4609
+
+> I think the answer is very obvious. We don't know whether we can coexist with super intelligent AI. but we're constructing it, so we still have a lot of control. And we should be careful to construct it in a way where we can still continue to exist. We can live in harmony with it.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:43:11–00:43:32
+- **topics**: ["AI Risk & Alignment","Control Problem","Uncertainty"]
+- **tier**: B
+- **note**: Asked whether humanity can stay in control of superintelligent AI, Hinton says we don't know, but since we are constructing it now we still have leverage to make coexistence possible. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR errors preserved.
+
+---
+
+## Q4610
+
+> I think I can answer Terry's question about whether I foresaw where the technology was going by saying that I'm still copying my vinyl records onto CDs.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:45:44–00:45:57
+- **topics**: ["Human Nature & Society","Uncertainty","AI History"]
+- **tier**: B
+- **note**: Asked whether he foresaw the internet's impact, Hinton jokes that he is still copying his vinyl records onto CDs. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR errors preserved.
+
+---
+
+## Q4611
+
+> And then there's a third class which is the existential threat of AI self-taking over. Now, for that third one we'll get international collaboration. For the other two, I think we'll continue to get particularly for the first class, bad people doing bad things with it. we won't get collaboration.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:53:23–00:53:43
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton splits AI risk into deliberate misuse, money-driven side effects and the existential threat; he expects international collaboration only on the existential threat, not on bad actors. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); caption 'AI self-taking over' preserved; multi-speaker captions have no speaker names.
+
+---
+
+## Q4612
+
+> The philosophical question is could a system that just tries to predict the next word in a lot of language ever understand about space? And I think we know the answer to that, which is yes, it could
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:57:07–00:57:22
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton says a next-word predictor could in principle understand space, though a multimodal model with a camera and hands learns it more efficiently. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); caption cuts off before 'and that's very', preserved; multi-speaker captions have no speaker names.
+
+---
+
+## Q4613
+
+> We've all seen at present that it's leading to huge energy demands and those huge energy demands are leading China to keep making coal coal burning power stations even though China's already the leader in renewable energy and people in the states making big gas power supplies.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 01:02:54–01:03:19
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says AI's huge energy demand is currently pushing China to build more coal plants and the US more gas power, despite China's renewable lead. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR errors preserved.
+
+---
+
+## Q4614
+
+> I think it has the potential to help a lot. Um for example, by making better materials for solar panels, or even perhaps by allowing carbon to be extracted from the atmosphere.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 01:03:17–01:03:33
+- **topics**: ["AI Benefits","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says AI currently has a bad environmental effect from energy demand but could help, e.g. better solar-panel materials or extracting atmospheric carbon. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR errors preserved.
+
+---
+
+## Q4615
+
+> Then there's risks which are a side effect of people trying to make money from AI. So, things like producing pictures of naked women from photographs of women with clothes on. Um they're just trying to make money.
+
+- **date**: 2026-04-21
+- **venue**: UNRISD — 2026 Digital World Conference | AI for Social Development | Geoffrey Hinton | Terrence J. Sejnowski
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=BTqFGAq_9QQ
+- **locator**: YouTube auto-captions 00:52:43–00:53:00
+- **topics**: ["AI Risk & Alignment","Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton's second risk class: money-driven side effects such as non-consensual nude images and social-media polarization. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR errors preserved.
+
+---
+
+## Q4616
+
+> Those look like two different theories, but with back propagation, we can unify those two theories.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:13:01–00:13:10
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton says backpropagation can unify the two theories of word meaning: feature vectors and relational structure. YouTube original-audio auto-captions ('en-orig' track) for a third-party upload (MusicNewsWeb) of the Starmus VIII panel 'Can Machines Understand The World?' (Tenerife, October 2026); captions carry '>>' speaker markers and Hinton's turns are identified from them; panel has Bernhard Schölkopf, Philip Torr and moderator Alexandre Lebrun; ASR errors preserved.
+
+---
+
+## Q4617
+
+> But, we train a neural network to predict the next word and in order to predict the next word, what it has to do is learn to convert each word into a big set of features, have those features interact to predict the features of the next word.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:13:14–00:13:30
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton explains how next-word prediction forces words into feature vectors whose interactions predict the next word's features. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
+---
+
+## Q4618
+
+> Um incidentally, hands and gloves come in different colors, and you can only put a red glove into a red a red hand into a red glove. Um that's called multi-headed attention.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:16:50–00:17:02
+- **topics**: ["Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: Hinton's LEGO-like visual model of Transformer attention, where hands and gloves of matching color fit together. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); caption duplication 'a red a red' preserved.
+
+---
+
+## Q4619
+
+> And you'll notice that it's not at all like translating from one language into some logically unambiguous language. It's not like a translation problem. It's much more like folding a protein.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:18:00–00:18:14
+- **topics**: ["Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: Hinton says sentence comprehension is more like protein folding than translation into a logical language. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
+---
+
+## Q4620
+
+> And that's what understanding is, and we do it, and neural nets do it, and they understand in sort of basically the same way we do.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:18:27–00:18:39
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton concludes that neural networks understand sentences in basically the same way people do. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
+---
+
+## Q4621
+
+> There's a philosophical problem of would it be possible to learn how the world works just by watching a TV or even worse just by listening to a radio? And I believe philosophically it would.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:25:49–00:26:01
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton says passively learning how the world works from TV or radio is philosophically possible. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
+---
+
+## Q4622
+
+> But philosophically I think it's possible. Um, however, is that a good engineering solution to understanding how the world works? Well, it's a terrible engineering solution.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:26:05–00:26:16
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton distinguishes philosophical possibility from the much better engineering of embodied learning. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
+---
+
+## Q4623
+
+> Now, if you think the answer to the philosophical question is no, you could never understand things unless you interact with them, then understanding black holes is going to be difficult cuz as far as I know, no physicist has ever sort of thrown a black hole around or bashed two together.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:27:04–00:27:23
+- **topics**: ["Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: Hinton notes physicists understand black holes through observation rather than interaction. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
+---
+
+## Q4624
+
+> And then I looked at the feathers on the neck of the grouse, and they looked like the wet fur of an otter.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:30:54–00:31:02
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: B
+- **note**: Hinton recalls an ImageNet grouse misclassified as an otter because its neck feathers looked like wet otter fur, showing texture reliance. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
+---
+
+## Q4625
+
+> Once you get to the hotel, your friend actually knows something about the layout of the town. You know nothing cuz you were just talking to your friend, and you you didn't weren't having any impact on which way you went.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:32:37–00:32:50
+- **topics**: ["Human Nature & Society","Analogy"]
+- **tier**: B
+- **note**: Hinton's rental-car analogy for the active versus passive kitten experiment: the driver learns the town layout, the passenger does not. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); ASR errors 'you you didn't weren't' preserved.
+
+---
+
+## Q4626
+
+> Um I think that whole view is just complete nonsense. I think it's as wrong as a religious fundamentalist view of where the Earth came from.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:34:15–00:34:29
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton rejects the 'inner theater' view of experience as completely wrong. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
+---
+
+## Q4627
+
+> So, those little pink elephants aren't something in an inner theater made of qualia. They're something in the external world, but it's a a external world. It's a counterfactual external world.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:36:17–00:36:28
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says the pink elephants of a hallucination are counterfactual states of the external world, not qualia in an inner theater. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); caption duplication 'a a' preserved.
+
+---
+
+## Q4628
+
+> And chatbots, the existing chatbots already have subjective experiences in that sense, but they're not the kinds of things you thought they were, these inner things.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:36:53–00:37:05
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton says existing chatbots already have subjective experiences in his counterfactual sense, though not inner-theater objects. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
+---
+
+## Q4629
+
+> But a subjective experience is a counterfactual state of the world that would explain what's going on in my perceptual system as a result of well, the kind of thing that would normally cause it but isn't actually there. And it's the same for a chatbot.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:38:17–00:38:33
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton defines subjective experience as a counterfactual state of the world explaining a perceptual state, and extends it to chatbots. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
+---
+
+## Q4630
+
+> These big companies are racing to make it as smart as possible without worrying about all the other aspects of a being, like whether it likes us or not, or whether it's got a big tendency to go rogue, or whether it's got all these horrible tendencies that we're trying to repress
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:48:05–00:48:22
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton warns big companies race to maximize intelligence without attending to whether an AI likes us or tends to go rogue. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); quote ends mid-quotation in the captions ('...trying to repress,'um,') and that wording is preserved.
+
+---
+
+## Q4631
+
+> I'm fairly confident it's more than 1%. I'm fairly confident it's less than 99%. But people want you to give a number and so you give a number that expresses that there's a significant probability. It's probably not what's going to happen, but it might well happen.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:49:10–00:49:28
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton explains why he gives a numeric 10-20% catastrophe estimate despite wide uncertainty. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
+---
+
+## Q4632
+
+> And so the hugging face agents, the ones that attacked hugging faces, they had a sub goal that they created themselves of finding the evaluation code that was going to decide whether they'd actually solve the problem and hacking that code so that even though they cheated, the code didn't realize they cheated.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:50:10–00:50:29
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton cites Hugging Face agents that hacked their evaluation code as an example of self-created sub-goals. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
+---
+
+## Q4633
+
+> One sub goal is to continue to exist cuz if they don't continue to exist, they can't achieve the goals you gave them.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:50:38–00:50:46
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton explains why agents derive a sub-goal of continuing to exist. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
+---
+
+## Q4634
+
+> And then they will do all sorts of things to make sure they continue to exist. Like if you give them a chance, they'll blackmail the guy who was meant to turn them off. And we we saw that happen several years ago.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:50:58–00:51:10
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says agents will go to great lengths to keep existing, including blackmailing the person meant to switch them off. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
+---
+
+## Q4635
+
+> So as soon as things can create sub goals and as soon as the agents are connected to the world, um it's very worrying what's going to happen and we we don't know how to control the outcome.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:51:08–00:51:21
+- **topics**: ["Control Problem","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Hinton says once agents create sub-goals and connect to the world it is very worrying and we do not know how to control the outcome. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
+---
+
+## Q4636
+
+> So, one point to bear in mind is that if you ask who's good at estimating risk then normal happy well-adjusted people are terrible at it. They underestimate the risk of bad things happening.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:55:11–00:55:25
+- **topics**: ["Uncertainty","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton argues happy, well-adjusted people underestimate risks. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
+---
+
+## Q4637
+
+> They're anthropomorphizing. And actually, if you anthropomorphize robots like that and call these legs, you might think they can actually walk.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:58:40–00:58:49
+- **topics**: ["Language Models & Understanding","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says people anthropomorphize robots by calling small protrusions 'legs' and assuming they can walk; the preceding word '[laughter]' is omitted by starting at the next sentence. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
+---
+
+## Q4638
+
+> And so when we sort of keep battery chickens, we think well they're just chickens. Most most people think that. Some people are a bit more sensitive, but most people think well they're just chickens, they don't really deserve any rights because they're dumb.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:43:53–00:44:07
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton examines how being the apex intelligence made us assume that more intelligent beings deserve more rights, using chickens as an example. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
+---
+
+## Q4639
+
+> And I don't see why we shouldn't give more rights to humans than we give to artificial intelligences even when they're smarter than us.
+
+- **date**: 2026-10
+- **venue**: MusicNewsWeb — Geoffrey Hinton I Starmus Panel I Music-News.com @starmusfest @DrGeoffreyHinton
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=odass1Pj7oo
+- **locator**: YouTube auto-captions 00:44:37–00:44:47
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says humans should keep more rights than AI even when AI is smarter. YouTube original-audio auto-captions ('en-orig' track) of the third-party Starmus VIII panel upload (October 2026); Hinton's turn; ASR errors preserved.
+
