@@ -49158,3 +49158,1278 @@
 - **tier**: B
 - **note**: On opposing a full stop to AI development even while backing a slowdown. ABC Radio National Breakfast, published 2026-09-14.
 
+---
+
+## Q3278
+
+> My hope is that a large number of doctors and medical researchers, who have no idea what this stuff is about – they don't know what it is other than some weird form of statistics – will have an intuitive understanding of how it works.
+
+- **date**: 2018-09-07
+- **venue**: University of Toronto News — A recipe to save lives: Geoffrey Hinton and David Naylor call on physicians to embrace AI (by Chris Sorensen)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/recipe-save-lives-geoffrey-hinton-and-david-naylor-call-physicians-embrace-ai
+- **locator**: Paragraph beginning 'My hope is that a large number of doctors and medical researchers'
+- **topics**: ["AI Benefits","Education & Research Method"]
+- **tier**: B
+- **note**: On the companion JAMA Viewpoint pieces he wrote with David Naylor (report published 2018-09-07); attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3279
+
+> I want them to get an idea of what's really going on inside these systems.
+
+- **date**: 2018-09-07
+- **venue**: University of Toronto News — A recipe to save lives: Geoffrey Hinton and David Naylor call on physicians to embrace AI (by Chris Sorensen)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/recipe-save-lives-geoffrey-hinton-and-david-naylor-call-physicians-embrace-ai
+- **locator**: Paragraph beginning 'My hope is that a large number of doctors and medical researchers' (follow-up quotation)
+- **topics**: ["AI Benefits","Education & Research Method"]
+- **tier**: B
+- **note**: Follow-up on explaining deep learning to doctors.
+
+---
+
+## Q3280
+
+> I have seen first-hand many of the inadequacies of the current technology.
+
+- **date**: 2018-09-07
+- **venue**: University of Toronto News — A recipe to save lives: Geoffrey Hinton and David Naylor call on physicians to embrace AI (by Chris Sorensen)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/recipe-save-lives-geoffrey-hinton-and-david-naylor-call-physicians-embrace-ai
+- **locator**: Paragraph beginning 'I have seen first-hand many of the inadequacies'
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: On his personal experience with the health-care system. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3281
+
+> Over time, it makes for a very inconsistent longitudinal set of measurements, which makes it very hard to notice things that are going on.
+
+- **date**: 2018-09-07
+- **venue**: University of Toronto News — A recipe to save lives: Geoffrey Hinton and David Naylor call on physicians to embrace AI (by Chris Sorensen)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/recipe-save-lives-geoffrey-hinton-and-david-naylor-call-physicians-embrace-ai
+- **locator**: Paragraph beginning 'How could deep learning help?'
+- **topics**: ["AI Benefits","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Example of radiologists measuring a tumour inconsistently. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3282
+
+> If you have a computer system doing this, you will at least get something that's consistent.
+
+- **date**: 2018-09-07
+- **venue**: University of Toronto News — A recipe to save lives: Geoffrey Hinton and David Naylor call on physicians to embrace AI (by Chris Sorensen)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/recipe-save-lives-geoffrey-hinton-and-david-naylor-call-physicians-embrace-ai
+- **locator**: Paragraph beginning 'Over time, it makes for a very inconsistent longitudinal set' (follow-up quotation)
+- **topics**: ["AI Benefits","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Follow-up on consistency of computer measurements.
+
+---
+
+## Q3283
+
+> I've been going around for a long time saying health care is an area where this stuff is going to have a big impact
+
+- **date**: 2018-09-07
+- **venue**: University of Toronto News — A recipe to save lives: Geoffrey Hinton and David Naylor call on physicians to embrace AI (by Chris Sorensen)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/recipe-save-lives-geoffrey-hinton-and-david-naylor-call-physicians-embrace-ai
+- **locator**: Paragraph beginning 'Hinton says he was first approached by JAMA'
+- **topics**: ["AI Benefits","Timelines"]
+- **tier**: B
+- **note**: Reproduced as printed inside the reporter's sentence, so the quotation has no closing period in the source.
+
+---
+
+## Q3284
+
+> Explain what is it about this that makes it a two.
+
+- **date**: 2018-09-07
+- **venue**: University of Toronto News — A recipe to save lives: Geoffrey Hinton and David Naylor call on physicians to embrace AI (by Chris Sorensen)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/recipe-save-lives-geoffrey-hinton-and-david-naylor-call-physicians-embrace-ai
+- **locator**: Paragraph beginning 'Explain what is it about this that makes it a two'
+- **topics**: ["Digital & Biological Intelligence","Human Nature & Society"]
+- **tier**: B
+- **note**: His pen-and-paper demonstration that humans cannot fully explain their own perceptions; the printed phrasing 'what is it about this' is preserved. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3285
+
+> Now, if you push people, they will start to tell you what makes it a two, but I can show you [written] twos that have none of the characteristics that you say makes this a two.
+
+- **date**: 2018-09-07
+- **venue**: University of Toronto News — A recipe to save lives: Geoffrey Hinton and David Naylor call on physicians to embrace AI (by Chris Sorensen)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/recipe-save-lives-geoffrey-hinton-and-david-naylor-call-physicians-embrace-ai
+- **locator**: Paragraph beginning 'Explain what is it about this that makes it a two' (follow-up quotation)
+- **topics**: ["Digital & Biological Intelligence","Human Nature & Society"]
+- **tier**: B
+- **note**: Second half of the '2' example; bracketed '[written]' is the newspaper's insertion.
+
+---
+
+## Q3286
+
+> Dishonest CBC headline: "Canada's AI pioneer Geoffrey Hinton says AI could wipe out humans. In the meantime, there's money to be made". The second sentence was said by a journalist, not me, but you wouldn't know that.
+
+- **date**: 2023-05-05
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2023-05-05 13:14 UTC — https://twitter.com/geoffreyhinton/status/1654474560962457601
+- **topics**: ["Human Nature & Society","Evolving Views"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). He objects to a CBC headline that paired his warning with a line spoken by a journalist.
+
+---
+
+## Q3287
+
+> Suppose you have cancer and you have to choose between a black box AI surgeon that cannot explain how it works but has a 90% cure rate and a human surgeon with an 80% cure rate. Do you want the AI surgeon to be illegal?
+
+- **date**: 2020-02-20
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2020-02-20 20:37 UTC — https://twitter.com/geoffreyhinton/status/1230592238490615816
+- **topics**: ["AI Benefits","Governance & Regulation"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). A hypothetical contrasting an opaque but more accurate AI surgeon with a less accurate human one.
+
+---
+
+## Q3288
+
+> The X factor: When I was an undergrad at Kings College Cambridge, Les Valiant who won the Turing award in 2010 lived in the adjacent room on X staircase. He just told me that Turing lived on X staircase when he was a fellow at Kings and probably wrote his 1936 paper there!
+
+- **date**: 2019-03-27
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2019-03-27 17:49 UTC — https://twitter.com/geoffreyhinton/status/1110962177903640582
+- **topics**: ["AI History","Research Career"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). Recalls learning from Leslie Valiant that Turing lived on the same Cambridge staircase.
+
+---
+
+## Q3289
+
+> Thanks to my graduate students and postdocs whose work won a Turing award. Thanks to my visionary mentors Inman Harvey, David Rumelhart and Terry Sejnowski. And thanks to Jeff Dean for creating the brain team that turns basic research in neural nets into game-changing products.
+
+- **date**: 2019-03-27
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2019-03-27 14:40 UTC — https://twitter.com/geoffreyhinton/status/1110914561811587072
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). Thanks his graduate students, postdocs, mentors and Jeff Dean after the 2018 Turing Award.
+
+---
+
+## Q3290
+
+> My Coursera MOOC "Neural Networks for Machine Learning" was prepared in 2012 and is now seriously out of date so I have asked them to discontinue the course.
+
+- **date**: 2019-01-15
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2019-01-15 23:59 UTC — https://twitter.com/geoffreyhinton/status/1085325734044991489
+- **topics**: ["Education & Research Method","AI History"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). Announces the retirement of his 2012 Coursera MOOC because it was out of date, while keeping the lectures online.
+
+---
+
+## Q3291
+
+> Unsupervised learning of representations is beginning to work quite well without requiring reconstruction.
+
+- **date**: 2020-02-14
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2020-02-14 22:28 UTC — https://twitter.com/geoffreyhinton/status/1228445976924475398
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). Notes progress in unsupervised representation learning without reconstruction.
+
+---
+
+## Q3292
+
+> If we did make something MUCH smarter than us, what is your plan for making sure it doesn't manipulate us into giving it control?
+
+- **date**: 2023-05-04
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2023-05-04 14:01 UTC — https://twitter.com/geoffreyhinton/status/1654124008760303617
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). Reply about a plan for keeping control of a system much smarter than us; the preceding sentence about the flat earth is not quoted.
+
+---
+
+## Q3293
+
+> The future is already here: I trained a neural net called Ilya for 10 years :-)
+
+- **date**: 2019-04-21
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2019-04-21 01:07 UTC — https://twitter.com/geoffreyhinton/status/1119769561404825600
+- **topics**: ["Research Career","AI History"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). Joke about training a neural net called Ilya for ten years.
+
+---
+
+## Q3294
+
+> The University of Toronto made a video for a non technical audience in which I explain how deep learning works, the enormous promise of this technology and some of the potential risks.
+
+- **date**: 2023-06-22
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2023-06-22 21:55 UTC — https://twitter.com/geoffreyhinton/status/1672000400889638912
+- **topics**: ["AI Benefits","AI Risk & Alignment"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). Promotes a University of Toronto video explaining deep learning and its promise and risks.
+
+---
+
+## Q3295
+
+> I used to talk to Andrew a lot and it was great to catch up again and get his take on the various risks posed by recent developments in AI. We agreed on a lot of things, especially on the need for the researchers to arrive at a consensus view of the risks to inform policy makers.
+
+- **date**: 2023-06-11
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2023-06-11 16:30 UTC — https://twitter.com/geoffreyhinton/status/1667932372296146944
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). About a conversation with Andrew Ng on communicating AI risks to policymakers.
+
+---
+
+## Q3296
+
+> I now predict 5 to 20 years but without much confidence. We live in very uncertain times. It's possible that I am totally wrong about digital intelligence overtaking us. Nobody really knows which is why we should worry now.
+
+- **date**: 2023-05-03
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2023-05-03 09:08 UTC — https://twitter.com/geoffreyhinton/status/1653687894534504451
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). His 5-to-20-year timeline for digital intelligence overtaking us, stated without much confidence.
+
+---
+
+## Q3297
+
+> Maybe I over-reacted. When I read it I thought it could easily be interpreted as implying that I left so that I could criticize Google and that is certainly not the case.
+
+- **date**: 2023-05-01
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2023-05-01 17:39 UTC — https://twitter.com/geoffreyhinton/status/1653091778822651904
+- **topics**: ["Evolving Views","Human Nature & Society"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). A follow-up apologising for over-reacting to a news report about his reasons for leaving Google.
+
+---
+
+## Q3298
+
+> Doing something of your own free will means the decision to do it was based on your own goals and desires. Free will is perfectly compatible with determinism.
+
+- **date**: 2020-05-26
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2020-05-26 05:41 UTC — https://twitter.com/geoffreyhinton/status/1265156043857965057
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). Argues free will is compatible with determinism.
+
+---
+
+## Q3299
+
+> There is so much possible benefit that I think we should continue to develop it but also put comparable resources into making sure its safe.
+
+- **date**: 2023-05-05
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2023-05-05 19:41 UTC — https://twitter.com/geoffreyhinton/status/1654572133744345088
+- **topics**: ["AI Benefits","AI Risk & Alignment"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). On continuing AI development while spending comparable resources on safety.
+
+---
+
+## Q3300
+
+> That's only my view about backpropagation when trying to understand the brain and even then I'm not sure. It would be silly to throw it away when doing engineering, because it works really well.
+
+- **date**: 2019-01-22
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2019-01-22 21:21 UTC — https://twitter.com/geoffreyhinton/status/1087822506046775302
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). Cautions that his doubts about backpropagation apply to brain modelling, not engineering.
+
+---
+
+## Q3301
+
+> Of course it was the most successful funder. It had by far the most money to spend. The question is would that taxpayer money have been better spent if it had not been required that every project have a military application. Are self-healing minefields a good use of money?
+
+- **date**: 2021-09-10
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2021-09-10 22:13 UTC — https://twitter.com/geoffreyhinton/status/1436452875052490773
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). Follow-up on tying research funding to military applications.
+
+---
+
+## Q3302
+
+> Roughly speaking, the caterpillar gets converted into a soup out of which the butterfly is created.
+
+- **date**: 2023-03-14
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2023-03-14 21:22 UTC — https://twitter.com/geoffreyhinton/status/1635753397180854272
+- **topics**: ["Language Models & Understanding","Analogy"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). The caterpillar-to-soup-to-butterfly image for training knowledge into a model.
+
+---
+
+## Q3303
+
+> Yes, the analogy is not perfect. Also the same billion people can have their knowledge turned into many different butterflies. But the main point is that we are just the larval form of intelligence.
+
+- **date**: 2023-03-14
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2023-03-14 20:50 UTC — https://twitter.com/geoffreyhinton/status/1635745137413218306
+- **topics**: ["Analogy","Human Nature & Society"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). Concedes the caterpillar analogy is imperfect but keeps its main point.
+
+---
+
+## Q3304
+
+> Not exactly. Google has had comparable big transformer models for several years, but chatGPT was the moment the general public began to understand the phase transition we are witnessing. It's a bit like Yann's convnets and the Alexnet moment in 2012.
+
+- **date**: 2023-03-15
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2023-03-15 21:46 UTC — https://twitter.com/geoffreyhinton/status/1636121830409793536
+- **topics**: ["AI History","Language Models & Understanding"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). Says ChatGPT showed the public a phase transition that had been building inside Google.
+
+---
+
+## Q3305
+
+> We did not steal. We invented a slightly different version independently and when someone pointed out the prior work we made sure to refer to it in the abstract. Matching logits puts equal importance on all classes. Distillation puts more importance on more probable classes.
+
+- **date**: 2023-03-15
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline (Wayback Machine snapshot of 2023-07-21 04:11 UTC)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230721041109/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2023-03-15 21:26 UTC — https://twitter.com/geoffreyhinton/status/1636116777632518144
+- **topics**: ["Distillation","AI History"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-07-21 04:11 UTC (live x.com requires login). Denies plagiarism and distinguishes matching logits from distillation.
+
+---
+
+## Q3306
+
+> We have to take seriously the possibility that [AI models] get to be smarter than us – which seems quite likely – and they have goals of their own.
+
+- **date**: 2023-06-28
+- **venue**: University of Toronto News — Risks of artificial intelligence must be considered as the technology evolves: Geoffrey Hinton (by Tabassum Siddiqui)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/risks-artificial-intelligence-must-be-considered-technology-evolves-geoffrey-hinton
+- **locator**: Paragraph beginning 'We have to take seriously the possibility'
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On-stage Q&A with Nick Thompson at the Collision conference in Toronto on Wednesday 2023-06-28 (report published 2023-06-29); bracketed insertion preserved. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3307
+
+> They may well develop the goal of taking control – and if they do that, we're in trouble.
+
+- **date**: 2023-06-28
+- **venue**: University of Toronto News — Risks of artificial intelligence must be considered as the technology evolves: Geoffrey Hinton (by Tabassum Siddiqui)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/risks-artificial-intelligence-must-be-considered-technology-evolves-geoffrey-hinton
+- **locator**: Paragraph beginning 'They may well develop the goal of taking control'
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Collision conference Q&A, 2023-06-28. Report published 2023-06-29.
+
+---
+
+## Q3308
+
+> super intelligence will be a new situation that never happened before
+
+- **date**: 2023-06-28
+- **venue**: University of Toronto News — Risks of artificial intelligence must be considered as the technology evolves: Geoffrey Hinton (by Tabassum Siddiqui)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/risks-artificial-intelligence-must-be-considered-technology-evolves-geoffrey-hinton
+- **locator**: Paragraph beginning 'When Thompson suggested that some economists argue'
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: Lowercase fragment kept verbatim as printed inside the reporter's sentence; the two-word 'super intelligence' spelling is preserved. Report published 2023-06-29.
+
+---
+
+## Q3309
+
+> I'm not sure how they can confidently predict that more jobs will be created for the number of jobs lost.
+
+- **date**: 2023-06-28
+- **venue**: University of Toronto News — Risks of artificial intelligence must be considered as the technology evolves: Geoffrey Hinton (by Tabassum Siddiqui)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/risks-artificial-intelligence-must-be-considered-technology-evolves-geoffrey-hinton
+- **locator**: Paragraph beginning 'I'm not sure how they can confidently predict'
+- **topics**: ["Jobs & Distribution","Timelines"]
+- **tier**: B
+- **note**: Reply to an argument that technology transforms rather than eliminates jobs. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Report published 2023-06-29.
+
+---
+
+## Q3310
+
+> The big language models are getting close – and I don't really understand why they can do it, but they can do little bits of reasoning.
+
+- **date**: 2023-06-28
+- **venue**: University of Toronto News — Risks of artificial intelligence must be considered as the technology evolves: Geoffrey Hinton (by Tabassum Siddiqui)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/risks-artificial-intelligence-must-be-considered-technology-evolves-geoffrey-hinton
+- **locator**: Paragraph beginning 'The big language models are getting close'
+- **topics**: ["Language Models & Understanding","Timelines"]
+- **tier**: B
+- **note**: On near-term multimodal models and reasoning; the printed 'don't' is preserved. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Report published 2023-06-29.
+
+---
+
+## Q3311
+
+> But you're much better off learning for many modalities – small children don't just learn from language alone.
+
+- **date**: 2023-06-28
+- **venue**: University of Toronto News — Risks of artificial intelligence must be considered as the technology evolves: Geoffrey Hinton (by Tabassum Siddiqui)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/risks-artificial-intelligence-must-be-considered-technology-evolves-geoffrey-hinton
+- **locator**: Paragraph beginning 'It's amazing what you can learn from language'
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Second quotation in the same paragraph on learning from multiple modalities; the first short sentence ('It's amazing what you can learn from language.') is not quoted separately. Report published 2023-06-29.
+
+---
+
+## Q3312
+
+> There was an editorial in Nature yesterday where they basically said fear-mongering about the existential risk is distracting attention [away] from the actual risks.
+
+- **date**: 2023-06-28
+- **venue**: University of Toronto News — Risks of artificial intelligence must be considered as the technology evolves: Geoffrey Hinton (by Tabassum Siddiqui)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/risks-artificial-intelligence-must-be-considered-technology-evolves-geoffrey-hinton
+- **locator**: Paragraph beginning 'There was an editorial in Nature yesterday'
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Bracketed '[away]' is the newspaper's insertion. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Report published 2023-06-29.
+
+---
+
+## Q3313
+
+> I think it's important that people understand it's not just science fiction; it's not just fear-mongering – it is a real risk that we need to think about, and we need to figure out in advance how to deal with it.
+
+- **date**: 2023-06-28
+- **venue**: University of Toronto News — Risks of artificial intelligence must be considered as the technology evolves: Geoffrey Hinton (by Tabassum Siddiqui)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/risks-artificial-intelligence-must-be-considered-technology-evolves-geoffrey-hinton
+- **locator**: Paragraph beginning 'There was an editorial in Nature yesterday' (second quotation)
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Response to the Nature editorial; printed punctuation preserved (colon-free semicolon and dashes). Report published 2023-06-29.
+
+---
+
+## Q3314
+
+> I'm not convinced that a good AI that is trying to stop bad AI can get control.
+
+- **date**: 2023-06-28
+- **venue**: University of Toronto News — Risks of artificial intelligence must be considered as the technology evolves: Geoffrey Hinton (by Tabassum Siddiqui)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/risks-artificial-intelligence-must-be-considered-technology-evolves-geoffrey-hinton
+- **locator**: Paragraph beginning 'I'm not convinced that a good AI that is trying to stop bad AI'
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Reply to the moderator's question about Yann LeCun's optimism. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Report published 2023-06-29.
+
+---
+
+## Q3315
+
+> Before it's smarter than us, I think the people developing it should be encouraged to put a lot of work into understanding how it might go wrong – understanding how it might try and take control away.
+
+- **date**: 2023-06-28
+- **venue**: University of Toronto News — Risks of artificial intelligence must be considered as the technology evolves: Geoffrey Hinton (by Tabassum Siddiqui)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/risks-artificial-intelligence-must-be-considered-technology-evolves-geoffrey-hinton
+- **locator**: Paragraph beginning 'I'm not convinced that a good AI that is trying to stop bad AI' (second quotation)
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On safety research by the companies developing the systems. Report published 2023-06-29.
+
+---
+
+## Q3316
+
+> But right now, there's 99 very smart people trying to make [AI] better and one very smart person trying to figure out how to stop it from taking over. And maybe you want to be more balanced.
+
+- **date**: 2023-06-28
+- **venue**: University of Toronto News — Risks of artificial intelligence must be considered as the technology evolves: Geoffrey Hinton (by Tabassum Siddiqui)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/risks-artificial-intelligence-must-be-considered-technology-evolves-geoffrey-hinton
+- **locator**: Paragraph beginning 'But right now, there's 99 very smart people'
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Bracketed '[AI]' is the newspaper's insertion; figures of speech are preserved. Report published 2023-06-29.
+
+---
+
+## Q3317
+
+> Since leaving Google, I have received many requests to join the advisory boards of start-ups and, until now, I have declined them all. However, I have decided to join as an advisor for @VayuRobotics to work with @nitishsr again.
+
+- **date**: 2023-10-11
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived post pages (Wayback Machine snapshots)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20241228162603/twitter.com/geoffreyhinton/status/1712171599636435105
+- **locator**: Post of 2023-10-11 — https://twitter.com/geoffreyhinton/status/1712171599636435105 (Wayback snapshot 20241228162603)
+- **topics**: ["Research Career","AI Benefits"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived post page on the Wayback Machine (live x.com requires login). Announces his first startup advisory role after leaving Google, with Vayu Robotics; the trailing link and '(1/3)' marker are omitted from the quote.
+
+---
+
+## Q3318
+
+> My guess is that they will take over – they'll be much, much more intelligent than people ever were.
+
+- **date**: 2023-10-27
+- **venue**: University of Toronto News — Geoffrey Hinton fields questions from scholars, students during academic talk on responsible AI (by Chris Sorensen)
+- **medium**: lecture
+- **source_url**: https://www.utoronto.ca/news/geoffrey-hinton-fields-questions-scholars-students-during-academic-talk-responsible-ai
+- **locator**: Paragraph beginning 'My guess is that they will take over'
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: At his academic talk in U of T's Convocation Hall on 2023-10-27 (report published 2023-11-02). Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3319
+
+> That's my best guess and I hope I'm wrong.
+
+- **date**: 2023-10-27
+- **venue**: University of Toronto News — Geoffrey Hinton fields questions from scholars, students during academic talk on responsible AI (by Chris Sorensen)
+- **medium**: lecture
+- **source_url**: https://www.utoronto.ca/news/geoffrey-hinton-fields-questions-scholars-students-during-academic-talk-responsible-ai
+- **locator**: Paragraph beginning 'My guess is that they will take over' (follow-up quotation)
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Follow-up to his guess that AI systems will take over.
+
+---
+
+## Q3320
+
+> They could also learn much faster if they manipulated the physical world.
+
+- **date**: 2023-10-27
+- **venue**: University of Toronto News — Geoffrey Hinton fields questions from scholars, students during academic talk on responsible AI (by Chris Sorensen)
+- **medium**: lecture
+- **source_url**: https://www.utoronto.ca/news/geoffrey-hinton-fields-questions-scholars-students-during-academic-talk-responsible-ai
+- **locator**: Paragraph beginning 'And he warned that neural networks' learning capacity'
+- **topics**: ["Digital & Biological Intelligence","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On digital intelligences' learning capacity growing further. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3321
+
+> The reason I believe that is because I think people are wrong in their analysis of what subjective experience is.
+
+- **date**: 2023-10-27
+- **venue**: University of Toronto News — Geoffrey Hinton fields questions from scholars, students during academic talk on responsible AI (by Chris Sorensen)
+- **medium**: lecture
+- **source_url**: https://www.utoronto.ca/news/geoffrey-hinton-fields-questions-scholars-students-during-academic-talk-responsible-ai
+- **locator**: Paragraph beginning 'He finished his presentation by suggesting AI chatbots'
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: On whether AI chatbots could have subjective experience. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3322
+
+> Work on AI safety.
+
+- **date**: 2023-10-27
+- **venue**: University of Toronto News — Geoffrey Hinton fields questions from scholars, students during academic talk on responsible AI (by Chris Sorensen)
+- **medium**: lecture
+- **source_url**: https://www.utoronto.ca/news/geoffrey-hinton-fields-questions-scholars-students-during-academic-talk-responsible-ai
+- **locator**: Paragraph beginning 'Hinton was also asked to give advice to students'
+- **topics**: ["AI Risk & Alignment","Research Career"]
+- **tier**: B
+- **note**: Direct advice to students; the very short quotation is reproduced as printed. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3323
+
+> Companies are planning to train models with 100x more computation than today's state of the art, within 18 months. No one knows how powerful they will be. And there's essentially no regulation on what they'll be able to do with these models.
+
+- **date**: 2023-10-27
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived post pages (Wayback Machine snapshots)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20231029004621/twitter.com/geoffreyhinton/status/1717967329202491707
+- **locator**: Post of 2023-10-27 — https://twitter.com/geoffreyhinton/status/1717967329202491707 (Wayback snapshot 20231029004621)
+- **topics**: ["Timelines","Governance & Regulation"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived post page on the Wayback Machine (live x.com requires login). Post introducing a paper; the preceding 'New paper:' line and link are omitted from the quote.
+
+---
+
+## Q3324
+
+> Andrew Ng is claiming that the idea that AI could make us extinct is a big-tech conspiracy. A datapoint that does not fit this conspiracy theory is that I left Google so that I could speak freely about the existential threat.
+
+- **date**: 2023-10-31
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived post pages (Wayback Machine snapshots)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20231031190550/twitter.com/geoffreyhinton/status/1719406116503707668
+- **locator**: Post of 2023-10-31 — https://twitter.com/geoffreyhinton/status/1719406116503707668 (Wayback snapshot 20231031190550)
+- **topics**: ["AI Risk & Alignment","Evolving Views"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived post page on the Wayback Machine (live x.com requires login). Pushback on Andrew Ng's claim that AI-extinction warnings are a big-tech conspiracy.
+
+---
+
+## Q3325
+
+> So what is your best estimate of the probability that if AI is not strongly regulated it will lead to human extinction in the next 30 years? If you are a true Bayesian you should be able to give a number. My current estimate is 0.1. I suspect Yann's is <0.01
+
+- **date**: 2023-10-31
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived post pages (Wayback Machine snapshots)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20240113131229/twitter.com/geoffreyhinton/status/1719447980753719543
+- **locator**: Post of 2023-10-31 — https://twitter.com/geoffreyhinton/status/1719447980753719543 (Wayback snapshot 20240113131229)
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived post page on the Wayback Machine (live x.com requires login). Reply to Andrew Ng asking for an explicit probability estimate; the '@AndrewYNg' prefix is omitted, '<0.01' is reproduced as printed and the post has no closing period.
+
+---
+
+## Q3326
+
+> I suspect that Andrew Ng and Yann LeCun have missed the main reason why the big companies want regulations. Years ago the founder of a self-driving company told me that he liked safety regulations because if you satisfied them it reduced your legal liability for accidents.
+
+- **date**: 2023-11-01
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived post pages (Wayback Machine snapshots)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20241008202715/x.com/geoffreyhinton/status/1719806327919157382
+- **locator**: Post of 2023-11-01 — https://twitter.com/geoffreyhinton/status/1719806327919157382 (Wayback snapshot 20241008202715)
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived post page on the Wayback Machine (live x.com requires login). Argues that companies support safety rules partly to limit legal liability.
+
+---
+
+## Q3327
+
+> Fei-Fei Li has written a book. She was the first computer vision researcher to truly understand the power of big data and her work opened the floodgates for deep learning. She delivers a clear-eyed account of the awesome potential and danger of AI.
+
+- **date**: 2023-11-07
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (lightbrd snapshot of 2025-07-25; TwStalker snapshot of 2025-09-05)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20250725143118/https://lightbrd.com/geoffreyhinton
+- **locator**: Post of 2023-11-07 — https://twitter.com/geoffreyhinton/status/1721937095860633663
+- **topics**: ["AI Benefits","AI Risk & Alignment"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived mirror timeline captured 2025-07-25 (lightbrd via Wayback Machine); live x.com requires login. Recommends Fei-Fei Li's book The Worlds I See.
+
+---
+
+## Q3328
+
+> Yann LeCun thinks the risk of AI taking over is miniscule. This means he puts a big weight on his own opinion and a miniscule weight on the opinions of many other equally qualified experts.
+
+- **date**: 2023-11-24
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (lightbrd snapshot of 2025-07-25; TwStalker snapshot of 2025-09-05)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20250725143118/https://lightbrd.com/geoffreyhinton
+- **locator**: Post of 2023-11-24 — https://twitter.com/geoffreyhinton/status/1728178632508780919
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived mirror timeline captured 2025-07-25 (lightbrd via Wayback Machine); live x.com requires login. Critique of Yann LeCun's dismissal of AI takeover risk.
+
+---
+
+## Q3329
+
+> The way it attends to relevant parts of the visual input seems almost human, though its attending in parallel as well as sequentially.
+
+- **date**: 2024-01-08
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (lightbrd snapshot of 2025-07-25; TwStalker snapshot of 2025-09-05)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20250725143118/https://lightbrd.com/geoffreyhinton
+- **locator**: Post of 2024-01-08 (post ID not captured by the archived mirror)
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived mirror timeline captured 2025-07-25 (lightbrd via Wayback Machine); live x.com requires login. Comment on a Vayu Robotics research post about attention maps.
+
+---
+
+## Q3330
+
+> I'm excited to share that I have joined the advisory board of @cusp_ai who have today come out of stealth mode and are using cutting edge AI to tackle one of the most urgent problems we as society face: climate change.
+
+- **date**: 2024-06-18
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (lightbrd snapshot of 2025-07-25; TwStalker snapshot of 2025-09-05)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20250725143118/https://lightbrd.com/geoffreyhinton
+- **locator**: Post of 2024-06-18 (post ID not captured by the archived mirror)
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived mirror timeline captured 2025-07-25 (lightbrd via Wayback Machine); live x.com requires login. Announces joining the advisory board of CuspAI, an AI-for-materials startup.
+
+---
+
+## Q3331
+
+> I was happy to add my name to this list of employees and alumni of AI companies. These signatories have better insight than almost anyone else into what is coming next with AI and we should heed their warnings.
+
+- **date**: 2024-09-10
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (lightbrd snapshot of 2025-07-25; TwStalker snapshot of 2025-09-05)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20250725143118/https://lightbrd.com/geoffreyhinton
+- **locator**: Post of 2024-09-10 — https://twitter.com/geoffreyhinton/status/1833618540714217826
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived mirror timeline captured 2025-07-25 (lightbrd via Wayback Machine); live x.com requires login. Endorses the open letter from AI company employees and alumni backing California's SB 1047.
+
+---
+
+## Q3332
+
+> I think Elon Musk should be expelled from the British Royal Society. Not because he peddles conspiracy theories and makes Nazi salutes, but because of the huge damage he is doing to scientific institutions in the US. Now let's see if he really believes in free speech.
+
+- **date**: 2025-03-02
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (lightbrd snapshot of 2025-07-25; TwStalker snapshot of 2025-09-05)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20250725143118/https://lightbrd.com/geoffreyhinton
+- **locator**: Post of 2025-03-02 — https://twitter.com/geoffreyhinton/status/1896277592325714330
+- **topics**: ["Human Nature & Society","Governance & Regulation"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived mirror timeline captured 2025-07-25 (lightbrd via Wayback Machine); live x.com requires login. Calls for Musk's expulsion from the Royal Society over his attacks on US scientific institutions.
+
+---
+
+## Q3333
+
+> I like OpenAI's mission of 'ensure that artificial general intelligence benefits all of humanity", and I'd like to stop them from completely gutting it.
+
+- **date**: 2025-04-28
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (lightbrd snapshot of 2025-07-25; TwStalker snapshot of 2025-09-05)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20250725143118/https://lightbrd.com/geoffreyhinton
+- **locator**: Post of 2025-04-28 (1/2; post ID not captured by the archived mirror)
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived mirror timeline captured 2025-07-25 (lightbrd via Wayback Machine); live x.com requires login. First of two posts on a letter to state attorneys general opposing OpenAI's restructuring; the mismatched quotation marks are reproduced as printed.
+
+---
+
+## Q3334
+
+> AGI is the most important and potentially dangerous technology of our time. OpenAI was right that this technology merits strong structures and incentives to ensure it is developed safely, and is wrong now in attempting to change these structures and incentives.
+
+- **date**: 2025-04-28
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (lightbrd snapshot of 2025-07-25; TwStalker snapshot of 2025-09-05)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20250725143118/https://lightbrd.com/geoffreyhinton
+- **locator**: Post of 2025-04-28 (2/2; post ID not captured by the archived mirror)
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived mirror timeline captured 2025-07-25 (lightbrd via Wayback Machine); live x.com requires login. Second of two posts opposing OpenAI's restructuring; the post continues with a link to the letter.
+
+---
+
+## Q3335
+
+> Congratulations to @Yoshua_Bengio on launching @LawZero_ — a research effort to advance safe-by-design AI, especially as frontier systems begin to exhibit signs of self-preservation and deceptive behaviour.
+
+- **date**: 2025-06-07
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (lightbrd snapshot of 2025-07-25; TwStalker snapshot of 2025-09-05)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20250725143118/https://lightbrd.com/geoffreyhinton
+- **locator**: Post of 2025-06-07 — https://twitter.com/geoffreyhinton/status/1931392616077123921
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived mirror timeline captured 2025-07-25 (lightbrd via Wayback Machine); live x.com requires login. Congratulations to Yoshua Bengio on launching LawZero, a safe-by-design AI research effort.
+
+---
+
+## Q3336
+
+> If you leave it to companies to decide what is safe you get the Boeing 737 max.
+
+- **date**: 2024-04-29
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived post pages (Wayback Machine snapshots)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20261001222405/x.com/geoffreyhinton/status/1785027033724014740
+- **locator**: Post of 2024-04-29 — https://twitter.com/geoffreyhinton/status/1785027033724014740 (Wayback snapshot 20261001222405)
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived post page on the Wayback Machine (live x.com requires login). Reply to a thread on AI safety rules; the leading '@martin_casado @radicalvcfund' mention handles are omitted from the quote.
+
+---
+
+## Q3337
+
+> I've been blessed to have brilliant graduate students and post-docs.
+
+- **date**: 2024-10-10
+- **venue**: University of Toronto News — 'One of the great minds of the 21st century': U of T celebrates Geoffrey Hinton's Nobel Prize (by Rahul Kalvapalle)
+- **medium**: speech
+- **source_url**: https://www.utoronto.ca/news/one-great-minds-21st-century-u-t-celebrates-geoffrey-hinton-s-nobel-prize
+- **locator**: Paragraph beginning 'I've been blessed to have brilliant graduate students'
+- **topics**: ["Education & Research Method","Research Career"]
+- **tier**: B
+- **note**: Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Remarks at the U of T celebration event of 2024-10-10; report published 2024-10-17.
+
+---
+
+## Q3338
+
+> I had a principle when selecting graduate students: 'If they're not smarter than me, what's the point?' And I've had quite a number of graduate students who were smarter than me.
+
+- **date**: 2024-10-10
+- **venue**: University of Toronto News — 'One of the great minds of the 21st century': U of T celebrates Geoffrey Hinton's Nobel Prize (by Rahul Kalvapalle)
+- **medium**: speech
+- **source_url**: https://www.utoronto.ca/news/one-great-minds-21st-century-u-t-celebrates-geoffrey-hinton-s-nobel-prize
+- **locator**: Paragraph beginning 'I had a principle when selecting graduate students'
+- **topics**: ["Education & Research Method","Research Career"]
+- **tier**: B
+- **note**: Remarks at the U of T celebration event of 2024-10-10 (report published 2024-10-17); inner quotation marks normalized to ASCII.
+
+---
+
+## Q3339
+
+> They did things I wouldn't have been able to do, so I'd like to thank them.
+
+- **date**: 2024-10-10
+- **venue**: University of Toronto News — 'One of the great minds of the 21st century': U of T celebrates Geoffrey Hinton's Nobel Prize (by Rahul Kalvapalle)
+- **medium**: speech
+- **source_url**: https://www.utoronto.ca/news/one-great-minds-21st-century-u-t-celebrates-geoffrey-hinton-s-nobel-prize
+- **locator**: Paragraph beginning 'They did things I wouldn't have been able to do'
+- **topics**: ["Education & Research Method","Research Career"]
+- **tier**: B
+- **note**: Remarks at the U of T celebration event of 2024-10-10. report published 2024-10-17.
+
+---
+
+## Q3340
+
+> the most happy research time of my life.
+
+- **date**: 2024-10-10
+- **venue**: University of Toronto News — 'One of the great minds of the 21st century': U of T celebrates Geoffrey Hinton's Nobel Prize (by Rahul Kalvapalle)
+- **medium**: speech
+- **source_url**: https://www.utoronto.ca/news/one-great-minds-21st-century-u-t-celebrates-geoffrey-hinton-s-nobel-prize
+- **locator**: Paragraph on Terry Sejnowski and Boltzmann machines ('...Hinton described as')
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Lowercase fragment kept verbatim: Hinton's description of the Boltzmann-machine period with Terry Sejnowski. Remarks at the U of T celebration event of 2024-10-10; report published 2024-10-17.
+
+---
+
+## Q3341
+
+> [He] should have won the Nobel Prize.
+
+- **date**: 2024-10-10
+- **venue**: University of Toronto News — 'One of the great minds of the 21st century': U of T celebrates Geoffrey Hinton's Nobel Prize (by Rahul Kalvapalle)
+- **medium**: speech
+- **source_url**: https://www.utoronto.ca/news/one-great-minds-21st-century-u-t-celebrates-geoffrey-hinton-s-nobel-prize
+- **locator**: Paragraph on David Rumelhart ('[He] should have won the Nobel Prize')
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Bracketed pronoun '[He]' preserved; refers to David Rumelhart, who died in 2011. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Remarks at the U of T celebration event of 2024-10-10; report published 2024-10-17.
+
+---
+
+## Q3342
+
+> But unfortunately, Dave got a horrible brain disease and he died quite young.
+
+- **date**: 2024-10-10
+- **venue**: University of Toronto News — 'One of the great minds of the 21st century': U of T celebrates Geoffrey Hinton's Nobel Prize (by Rahul Kalvapalle)
+- **medium**: speech
+- **source_url**: https://www.utoronto.ca/news/one-great-minds-21st-century-u-t-celebrates-geoffrey-hinton-s-nobel-prize
+- **locator**: Paragraph on David Rumelhart (second quotation in the same paragraph)
+- **topics**: ["AI History","Human Nature & Society"]
+- **tier**: B
+- **note**: Remarks at the U of T celebration event of 2024-10-10, about his late collaborator David Rumelhart. report published 2024-10-17.
+
+---
+
+## Q3343
+
+> He's a tremendous human being.
+
+- **date**: 2024-10-10
+- **venue**: University of Toronto News — 'One of the great minds of the 21st century': U of T celebrates Geoffrey Hinton's Nobel Prize (by Rahul Kalvapalle)
+- **medium**: speech
+- **source_url**: https://www.utoronto.ca/news/one-great-minds-21st-century-u-t-celebrates-geoffrey-hinton-s-nobel-prize
+- **locator**: Paragraph on David Naylor ('He's a tremendous human being')
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: About U of T President Emeritus David Naylor. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Remarks at the U of T celebration event of 2024-10-10; report published 2024-10-17.
+
+---
+
+## Q3344
+
+> At times like this, you remember the people who helped you most when things were very difficult.
+
+- **date**: 2024-10-10
+- **venue**: University of Toronto News — 'One of the great minds of the 21st century': U of T celebrates Geoffrey Hinton's Nobel Prize (by Rahul Kalvapalle)
+- **medium**: speech
+- **source_url**: https://www.utoronto.ca/news/one-great-minds-21st-century-u-t-celebrates-geoffrey-hinton-s-nobel-prize
+- **locator**: Paragraph beginning 'At times like this, you remember the people who helped you most'
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: About colleagues who supported him during his first wife's illness. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Remarks at the U of T celebration event of 2024-10-10; report published 2024-10-17.
+
+---
+
+## Q3345
+
+> It will be useful when I talk about AI risks.
+
+- **date**: 2024-12-04
+- **venue**: University of Toronto News — As his public stature grows, 'Godfather of AI' Geoffrey Hinton heads to Stockholm to accept his Nobel Prize (by Chris Sorensen)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/his-public-stature-grows-godfather-ai-geoffrey-hinton-heads-stockholm-accept-his-nobel-prize
+- **locator**: Paragraph beginning 'It will be useful when I talk about AI risks'
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Interview with U of T News published 2024-12-04, before he left for Stockholm; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3346
+
+> It will make people take me more seriously.
+
+- **date**: 2024-12-04
+- **venue**: University of Toronto News — As his public stature grows, 'Godfather of AI' Geoffrey Hinton heads to Stockholm to accept his Nobel Prize (by Chris Sorensen)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/his-public-stature-grows-godfather-ai-geoffrey-hinton-heads-stockholm-accept-his-nobel-prize
+- **locator**: Paragraph beginning 'It will be useful when I talk about AI risks' (follow-up sentence)
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On how his new public stature can help with his AI-risk warnings.
+
+---
+
+## Q3347
+
+> I think that can be a world-class centre for figuring out whether there's a way to make a superintelligence – which we all think is coming – not want to take control.
+
+- **date**: 2024-12-04
+- **venue**: University of Toronto News — As his public stature grows, 'Godfather of AI' Geoffrey Hinton heads to Stockholm to accept his Nobel Prize (by Chris Sorensen)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/his-public-stature-grows-godfather-ai-geoffrey-hinton-heads-stockholm-accept-his-nobel-prize
+- **locator**: Paragraph on the Schwartz Reisman Institute ('I think that can be a world-class centre')
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On the potential of the Schwartz Reisman Institute and U of T in AI safety; published 2024-12-04.
+
+---
+
+## Q3348
+
+> There were many times when I could easily have given up and sort of joined the mainstream.
+
+- **date**: 2024-12-04
+- **venue**: University of Toronto News — As his public stature grows, 'Godfather of AI' Geoffrey Hinton heads to Stockholm to accept his Nobel Prize (by Chris Sorensen)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/his-public-stature-grows-godfather-ai-geoffrey-hinton-heads-stockholm-accept-his-nobel-prize
+- **locator**: Paragraph beginning 'There were many times when I could easily have given up'
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: On how often he could have given up and joined the mainstream. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3349
+
+> But I think my experience as a child made me far more resistant to that.
+
+- **date**: 2024-12-04
+- **venue**: University of Toronto News — As his public stature grows, 'Godfather of AI' Geoffrey Hinton heads to Stockholm to accept his Nobel Prize (by Chris Sorensen)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/his-public-stature-grows-godfather-ai-geoffrey-hinton-heads-stockholm-accept-his-nobel-prize
+- **locator**: Paragraph beginning 'There were many times when I could easily have given up' (second quotation)
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: On how his childhood made him resistant to following the mainstream.
+
+---
+
+## Q3350
+
+> If you're really interested in chasing a criminal, you don't stop at a state border.
+
+- **date**: 2024-12-04
+- **venue**: University of Toronto News — As his public stature grows, 'Godfather of AI' Geoffrey Hinton heads to Stockholm to accept his Nobel Prize (by Chris Sorensen)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/his-public-stature-grows-godfather-ai-geoffrey-hinton-heads-stockholm-accept-his-nobel-prize
+- **locator**: Paragraph beginning 'If you're really interested in chasing a criminal'
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: Advice to young researchers; the sentence continues in the next quotation. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3351
+
+> That's a stupid thing to do – so, the boundaries of fields, you just ignore them.
+
+- **date**: 2024-12-04
+- **venue**: University of Toronto News — As his public stature grows, 'Godfather of AI' Geoffrey Hinton heads to Stockholm to accept his Nobel Prize (by Chris Sorensen)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/his-public-stature-grows-godfather-ai-geoffrey-hinton-heads-stockholm-accept-his-nobel-prize
+- **locator**: Paragraph beginning 'If you're really interested in chasing a criminal' (second quotation)
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: Advice to young researchers on ignoring the boundaries between fields; published 2024-12-04.
+
+---
+
+## Q3352
+
+> A major cut to the funding of the National Science Foundation would be very bad for the future of the US.
+
+- **date**: 2025-08
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived mirror timeline (lightbrd snapshot of 2025-07-25; TwStalker snapshot of 2025-09-05)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20250905104310/https://twstalker.com/geoffreyhinton
+- **locator**: Post dated 2025-08 (displayed as '4 weeks ago' on the TwStalker snapshot of 2025-09-05; exact day not shown)
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the TwStalker snapshot of 2025-09-05 (via Wayback Machine), where the post appears with a relative timestamp ('4 weeks ago'); live x.com requires login. Shares a Hill opinion piece about proposed cuts to the US National Science Foundation; date inferred from the relative timestamp on the TwStalker snapshot, so only the month is certain.
+
+---
+
+## Q3353
+
+> Healthcare is a very elastic market.
+
+- **date**: 2026-03-04
+- **venue**: TIME — Healthcare Is AI's Hardest Test (by William Warr)
+- **medium**: interview
+- **source_url**: https://time.com/7382493/ai-healthcare-doctors/
+- **locator**: Paragraph beginning 'Healthcare is a very elastic market'
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: Quoted in the essay from an interview with the author; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Live TIME page returned an empty response to automated fetch; text verified against the Wayback Machine snapshot of 2026-11-06.
+
+---
+
+## Q3354
+
+> If you allowed a healthcare worker to do ten times as much, we'd just all get ten times as much healthcare. Particularly old people, they can absorb endless amounts of it.
+
+- **date**: 2026-03-04
+- **venue**: TIME — Healthcare Is AI's Hardest Test (by William Warr)
+- **medium**: interview
+- **source_url**: https://time.com/7382493/ai-healthcare-doctors/
+- **locator**: Paragraph beginning 'Healthcare is a very elastic market' (follow-up quotation)
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: On demand for healthcare expanding to absorb AI-driven productivity gains; the essay was published 2026-03-04. Live TIME page returned an empty response to automated fetch; text verified against the Wayback Machine snapshot of 2026-11-06.
+
+---
+
+## Q3355
+
+> I might think it was faking it.
+
+- **date**: 2026-03-04
+- **venue**: TIME — Healthcare Is AI's Hardest Test (by William Warr)
+- **medium**: interview
+- **source_url**: https://time.com/7382493/ai-healthcare-doctors/
+- **locator**: Paragraph beginning 'Plus, the question of empathy remains unresolved'
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: His answer when asked whether he would be comfortable being cared for by AI at the end of his life. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Live TIME page returned an empty response to automated fetch; text verified against the Wayback Machine snapshot of 2026-11-06.
+
+---
+
+## Q3356
+
+> But I think AIs can genuinely have empathy.
+
+- **date**: 2026-03-04
+- **venue**: TIME — Healthcare Is AI's Hardest Test (by William Warr)
+- **medium**: interview
+- **source_url**: https://time.com/7382493/ai-healthcare-doctors/
+- **locator**: Paragraph beginning 'Plus, the question of empathy remains unresolved' (follow-up quotation)
+- **topics**: ["Consciousness & Experience","AI Benefits"]
+- **tier**: B
+- **note**: Follow-up to his remark about AI empathy. Live TIME page returned an empty response to automated fetch; text verified against the Wayback Machine snapshot of 2026-11-06.
+
+---
+
+## Q3357
+
+> Then I will explain what it means to understand a sentence and why it is much more like folding a protein than translating into an internal symbolic structure.
+
+- **date**: 2026-05-26
+- **venue**: MIT Institute for Medical Engineering & Science — Judith Richter Lecture: Geoffrey Hinton (event-page abstract)
+- **medium**: statement
+- **source_url**: https://imes.mit.edu/node/1847
+- **locator**: Abstract, second sentence
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: First-person abstract published on MIT IMES's event page for the Judith Richter Lecture 'Are We Creating Alien Beings?', delivered at MIT on 2026-05-26; the recording of the lecture is already represented in the corpus by its YouTube upload, and these quotes are the abstract's own wording. On understanding sentences as more like folding a protein than translating into an internal symbolic structure.
+
+---
+
+## Q3358
+
+> I will talk about some of the risks of Al, especially the risk that Al will take over.
+
+- **date**: 2026-05-26
+- **venue**: MIT Institute for Medical Engineering & Science — Judith Richter Lecture: Geoffrey Hinton (event-page abstract)
+- **medium**: statement
+- **source_url**: https://imes.mit.edu/node/1847
+- **locator**: Abstract, third sentence
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: A
+- **note**: First-person abstract published on MIT IMES's event page for the Judith Richter Lecture 'Are We Creating Alien Beings?', delivered at MIT on 2026-05-26; the recording of the lecture is already represented in the corpus by its YouTube upload, and these quotes are the abstract's own wording. The page prints 'Al' (capital A, lowercase l) where 'AI' is intended; the typo is preserved as printed.
+
+---
+
+## Q3359
+
+> I will speculate on why the public is not more scared of this.
+
+- **date**: 2026-05-26
+- **venue**: MIT Institute for Medical Engineering & Science — Judith Richter Lecture: Geoffrey Hinton (event-page abstract)
+- **medium**: statement
+- **source_url**: https://imes.mit.edu/node/1847
+- **locator**: Abstract, fourth sentence
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: A
+- **note**: First-person abstract published on MIT IMES's event page for the Judith Richter Lecture 'Are We Creating Alien Beings?', delivered at MIT on 2026-05-26; the recording of the lecture is already represented in the corpus by its YouTube upload, and these quotes are the abstract's own wording. On why the public has not reacted more strongly to takeover risk.
+
+---
+
+## Q3360
+
+> In particular, I will address the crazy idea that LLMs are just stochastic parrots and the idea that Als cannot have subjective experience or emotions or genuine desires.
+
+- **date**: 2026-05-26
+- **venue**: MIT Institute for Medical Engineering & Science — Judith Richter Lecture: Geoffrey Hinton (event-page abstract)
+- **medium**: statement
+- **source_url**: https://imes.mit.edu/node/1847
+- **locator**: Abstract, fifth sentence
+- **topics**: ["Language Models & Understanding","Consciousness & Experience"]
+- **tier**: A
+- **note**: First-person abstract published on MIT IMES's event page for the Judith Richter Lecture 'Are We Creating Alien Beings?', delivered at MIT on 2026-05-26; the recording of the lecture is already represented in the corpus by its YouTube upload, and these quotes are the abstract's own wording. Against the 'stochastic parrots' framing; the page prints 'Als' (lowercase l) and the typo is preserved as printed.
+
+---
+
+## Q3361
+
+> I will also describe a way of reframing the problem of how we can coexist with superintelligent Al.
+
+- **date**: 2026-05-26
+- **venue**: MIT Institute for Medical Engineering & Science — Judith Richter Lecture: Geoffrey Hinton (event-page abstract)
+- **medium**: statement
+- **source_url**: https://imes.mit.edu/node/1847
+- **locator**: Abstract, final sentence
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: A
+- **note**: First-person abstract published on MIT IMES's event page for the Judith Richter Lecture 'Are We Creating Alien Beings?', delivered at MIT on 2026-05-26; the recording of the lecture is already represented in the corpus by its YouTube upload, and these quotes are the abstract's own wording. The page prints 'Al' (lowercase l) for 'AI'; the typo is preserved as printed.
+
+---
+
+## Q3362
+
+> The idea of an intelligence explosion caused by recursive self improvement has been around for a long time but until very recently it did not seem imminent. Now many leading researchers think it may happen quite soon.
+
+- **date**: 2026-10-02
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on X — archived post pages (Wayback Machine snapshots)
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20261008070749/x.com/geoffreyhinton/status/2106122709285368061
+- **locator**: Post of 2026-10-02 — https://twitter.com/geoffreyhinton/status/2106122709285368061 (Wayback snapshot 20261008070749)
+- **topics**: ["Recursive Self-Improvement","Timelines"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the archived post page on the Wayback Machine (live x.com requires login). Introduces his paper on whether automating AI R&D could trigger an intelligence explosion; text is taken from the page's og:description meta tag (the twitter:description tag is truncated with an ellipsis) and the post continues with a link to the paper.
+
