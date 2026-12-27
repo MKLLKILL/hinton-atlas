@@ -32583,3 +32583,2223 @@
 - **tier**: B
 - **note**: Hinton rejects the idea that models merely regurgitate and expects them to be skilled at remote analogies. Auto-generated YouTube captions of Radical Ventures' Radical Talks episode recorded live at the NeurIPS conference in San Diego (uploaded 17 December 2025; exact recording date not stated, so the date field uses the upload date); the conversation includes Jeff Dean and moderator Jordan Jacobs, whose turns are interleaved in the same caption stream and marked with >>, so only passages attributable to Hinton from context are quoted; host Molly Welch's spoken introduction is excluded; ASR errors preserved.
 
+---
+
+## Q2173
+
+> Most people doing neural nets now, including perhaps ten thousand graduate students in China, think that means layers of ReLUs and maybe an LSTM. We just made those architectures up. They're inspired by the brain, but they don't have much to do with it.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 1 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Opening remarks arguing that current architectures are arbitrary choices rather than brain-faithful designs. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2174
+
+> It took thirty years to discover the rectified linear unit even though neuroscientists had suggested it long before.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 3 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On the long delay in adopting rectified linear units; he adds that he was using them by 2004 after Hugh Wilson noted they were more like real neurons. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2175
+
+> The field has reached a point where one particular recipe suddenly works extremely well. It works well enough to be useful and beat conventional computer vision.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 4 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On the current convolutional-net recipe; he notes it is essentially Yann LeCun's recipe with rectified linear units and says radically different approaches could do better. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2176
+
+> It took thirty years to move between two scalar choices. The space of vector nonlinearities is much larger. We ought to explore it with some idea of what we're looking for.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 10 of transcript
+- **topics**: ["Learning Algorithms","Evolving Views"]
+- **tier**: B
+- **note**: After contrasting scalar nonlinearities with vector nonlinearities such as softmax. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2177
+
+> Keep the intensities roughly the same but change the covariance and people see something quite different. The covariance structure is what really matters. Why not have neurons pick it up directly?
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 11 of transcript
+- **topics**: ["Learning Algorithms","Human Nature & Society"]
+- **tier**: B
+- **note**: On covariance among activities as the structure perception uses. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2178
+
+> A capsule is a vector-valued unit. Capsules in one layer send information to the next, and a capsule there becomes active when a bunch of incoming vectors agree.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 12 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Defining capsules and how agreement activates an upper capsule, after the Hough transform comparison. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2179
+
+> Hebb said both were involved in synaptic change. He said something else that's often ignored: we'll never understand vision until we understand why doing vision gives us objects.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 16 of transcript
+- **topics**: ["Learning Algorithms","Human Nature & Society"]
+- **tier**: B
+- **note**: On Hebb's book The Organization of Behavior and why capsules commit to representing entities with properties. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2180
+
+> The real problem is a blue circle on a red square. Represent them with separate coordinates for color and shape, and you activate blue, red, circle, and square. You can't tell which goes with which.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 17 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On the connectionist binding problem and why features must be bound into entities. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2181
+
+> If the activities of several units represent properties of one thing, as they do in a capsule, you'd better believe there's never more than one such thing in the receptive field. That's the commitment that lets you use simultaneity to solve binding.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 19 of transcript
+- **topics**: ["Learning Algorithms","Human Nature & Society"]
+- **tier**: B
+- **note**: On the capsule assumption of at most one thing of a kind per location, used to solve binding by simultaneity. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2182
+
+> One message might say September, another New York, another 2001. But if a few messages each say September 11 in New York, that recurring coincidence of time and place is much stronger evidence.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 22 of transcript
+- **topics**: ["Analogy","Learning Algorithms"]
+- **tier**: B
+- **note**: Analogy for capsule votes: filtering intercepted communications for terrorist activity, where co-occurrence of terms is stronger evidence than isolated terms. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2183
+
+> Yann thought max pooling was central because it gave invariance by ignoring exactly where features occurred. I don't think that's the interesting part or the right way to get invariance.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 23 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Critique of max pooling and invariance, pulling apart Yann LeCun's view. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2184
+
+> In capsules we want equivariance. As the object's properties change, the representation should change in the same way. Ordinary convnets don't do that for you. Capsules are designed to be an alternative to pooling.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 24 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On equivariance versus invariance. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2185
+
+> Feed a cube into a net doing stereo vision and it can find all the edges. But it doesn't have two utterly different internal representations of the same input. People do.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 31 of transcript
+- **topics**: ["Learning Algorithms","Human Nature & Society"]
+- **tier**: B
+- **note**: After the wire-frame cube demonstration showing people's percept changes with coordinate frame. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2186
+
+> If we want to know how people see, we have to take that evidence seriously. Convnets can't fail that way. My capsules can.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 33 of transcript
+- **topics**: ["Learning Algorithms","Human Nature & Society"]
+- **tier**: B
+- **note**: After the tetrahedron two-piece puzzle example, arguing perceptual illusions constrain models. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2187
+
+> A neural net generally needs viewpoint variation in the training data. Show it a little variation and ask it to handle a huge change in viewpoint, and it won't. Capsules, if they ever worked, could do that.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 38 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On extrapolation across viewpoint and the promise of capsules. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2188
+
+> Think of me as trying to drag the field back thirty years. When you're old, the only way to stay current is to drag the field back to 1986, when you could still think.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 51 of transcript
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: After criticizing the shift from geometric vision to machine learning on SIFT descriptors. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2189
+
+> Yes, we choose architectures that work well for stochastic gradient descent on minibatches of huge datasets with a discriminative objective.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 54 of transcript
+- **topics**: ["Learning Algorithms","Education & Research Method"]
+- **tier**: B
+- **note**: His answer to what the real lesson of neural nets is, before arguing other nonlinearities could work. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2190
+
+> Imagine one hospital records blood pressure, age, and financial status, while another, more in tune with American medicine, uses financial status, age, and blood pressure. You could eventually learn without sorting it out, but why make life so hard? That's what viewpoints do to images.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 56 of transcript
+- **topics**: ["Analogy","Learning Algorithms"]
+- **tier**: B
+- **note**: Hospital-records analogy for why viewpoint variation moves information to different pixels. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2191
+
+> We still don't know exactly what's going on inside the capsule system, so we'll be able to make it much better.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 61 of transcript
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: Near the end of the talk, after reporting NORB results. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2192
+
+> What keeps me up at night is that it's all very well to have this kind of theory, but perhaps ReLUs can just fake it. Maybe they already do this and, because they can compute everything and still work the same way, we just can't see that they're doing it.
+
+- **date**: 2017-08-17
+- **venue**: Fields Institute — Talk: 'What Is Wrong with Convolutional Neural Nets?' (Toronto, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-what-is-wrong-with-convolutional-neural-nets-fields-2017
+- **locator**: Paragraph 72 of transcript
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: Final answer in the Q&A, responding to a question about whether ordinary rectified-linear units could emulate capsule behaviour. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2193
+
+> That's way more reasoning than we thought these things could do a few years ago.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Paragraph beginning 'There was, however, one guy who wasn't popping champagne'
+- **topics**: ["Language Models & Understanding","Timelines"]
+- **tier**: B
+- **note**: On how much reasoning ChatGPT displayed, as recalled from his reaction to testing it. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2194
+
+> I don't think there's any chance of us maintaining control if they want control.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Paragraph beginning 'This prediction comes with some terrifying implications'
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On whether humans could keep control of a superintelligent system that wanted control. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2195
+
+> That's as stupid as saying you're composed of bits of animals you eat.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Paragraph beginning 'When I put that argument to Hinton'
+- **topics**: ["Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: Rejecting the claim that large language models are merely a glorified form of autocomplete. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2196
+
+> It's not like I could ask, 'Which bit of you is the cow?'
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Same paragraph, analogy continued
+- **topics**: ["Analogy","Language Models & Understanding"]
+- **tier**: B
+- **note**: Continuing the food-and-protein analogy for how a language model becomes more than the sum of its training data. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2197
+
+> His view was that they'll keep us around out of curiosity, and my view was that's a pretty thin thread for existence to hang on.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Paragraph beginning 'Beyond the bureaucrats, Hinton sent shockwaves'
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On Elon Musk's view that a superintelligence would keep humans around out of curiosity. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2198
+
+> He just kept prattling on. In the end, I had to tell him I had another meeting.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Same paragraph, on the call with Elon Musk
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: Recalling how he ended a call with Elon Musk by inventing another meeting. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2199
+
+> I don't really care about my legacy.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Paragraph beginning 'Hinton was undeterred'
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: On colleagues' worry that his warnings would overshadow his legacy. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2200
+
+> The best thing you can do with a good reputation is squander it, because you can't take it with you when you're dead.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Same paragraph, on reputation
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: On spending the reputation he earned to sound the alarm. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2201
+
+> That's what I believed last year, and the year before that, and the 48 years before that.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Paragraph beginning 'This led Hinton to a startling realization'
+- **topics**: ["Evolving Views","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On reversing his long-held belief that the human brain would remain superior to AI. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2202
+
+> You might think we will somehow make them so they never want to take over.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Paragraph beginning '"Still, it wasn't clear to me how the AI we know today'
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Introducing his explanation of how goal-seeking AI could develop dangerous subgoals. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2203
+
+> The problem is that a natural subgoal for any goal is to get more control. If we ask them to be effective at doing things, they're going to want more control. And that's the beginning of a slippery slope.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Same paragraph, after the soldiers analogy
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On seeking control as a natural subgoal of any goal-directed AI. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2204
+
+> Imagine you lived in a world of two-year-olds, and the two-year-olds were in power. You'd figure out ways to manipulate them.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Paragraph beginning 'Okay, but if humanity doesn't like where AI is headed'
+- **topics**: ["Control Problem","Analogy"]
+- **tier**: B
+- **note**: On how superintelligent AI could manipulate humans the way adults manipulate toddlers. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2205
+
+> And so everything Ray knows is going to disappear when he dies—and he will die.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Paragraph beginning 'Whereas Kurzweil got the crowd drunk on AI hype'
+- **topics**: ["Digital & Biological Intelligence","Mortal Computers"]
+- **tier**: B
+- **note**: At Info-Tech Live in Las Vegas, contrasting immortal digital knowledge with the death of an individual brain. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2206
+
+> We're entering a time of huge uncertainty. There are many very depressing dystopian possibilities, but we don't actually know anything for sure.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Paragraph beginning 'After running through a checklist of the dangers of AI'
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: His caveat after listing AI dangers on stage at Info-Tech Live. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2207
+
+> We—particularly old white males—are used to thinking of ourselves as the boss and in control. We can't get our head around the fact that these things might be much smarter than us and might decide they don't need us. And we've got to prevent that from happening if we can.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Same paragraph, on accepting smarter machines
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On people accustomed to being in control facing machines that may not need them. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2208
+
+> I don't have solutions to these problems.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Paragraph beginning 'After running through a checklist of the dangers of AI' (Hinton's reply when pressed on solutions)
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Admitting he has no solutions to the problems he describes. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2209
+
+> I wish it was like climate change, where you can say, 'Stop burning carbon.' There isn't a simple recipe like that for AI.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Same paragraph, immediately after 'I don't have solutions to these problems.'
+- **topics**: ["Uncertainty","Analogy"]
+- **tier**: B
+- **note**: Comparing AI risk to climate change while noting there is no simple recipe like 'Stop burning carbon.' Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2210
+
+> There's a fairly short answer, which is: all of them.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Paragraph beginning 'Before the end of the hour, the interviewer asked Hinton what industries AI might disrupt'
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Answering which industries AI might disrupt; he later added that plumbing is safe for now. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2211
+
+> Particularly plumbing in an old house, because you need to be very inventive and agile and get your fingers into funny places, and they're not good at that yet.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Same paragraph, amending his answer on plumbing
+- **topics**: ["Jobs & Distribution","Analogy"]
+- **tier**: B
+- **note**: Explaining why plumbing in an old house is still safe from AI. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2212
+
+> A general doesn't have to say, 'Point your gun here, and when I say so, pull the trigger.' The general just says, 'Kill the other side,' and the soldiers do it.
+
+- **date**: 2023-11-16
+- **venue**: Toronto Life — Rage Against the Machine (by Luc Rinaldi)
+- **medium**: interview
+- **source_url**: https://torontolife.com/deep-dives/geoffrey-hinton-sounding-alarm-artificial-intelligence/
+- **locator**: Paragraph beginning '"Still, it wasn't clear to me how the AI we know today' (soldiers analogy)
+- **topics**: ["Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Using soldiers following a general's order as an analogy for AI being given goals and acting autonomously to achieve them. Verified against a Wayback Machine snapshot (2026-03-18) of the Toronto Life feature because the live site blocked automated access.
+
+---
+
+## Q2213
+
+> I think I get too much credit for it.
+
+- **date**: 2023-12-28
+- **venue**: The Logic — Geoffrey Hinton voted Canada’s innovation leader of 2023 in The Logic readers’ survey (by Sebastian Leck)
+- **medium**: interview
+- **source_url**: https://thelogic.co/intelligence/subscriber-survey/geoffrey-hinton-voted-canadas-innovation-leader-of-2023-in-the-logic-readers-survey/
+- **locator**: Paragraph beginning 'When reached by The Logic, Hinton said he was surprised'
+- **topics**: ["Research Career","Evolving Views"]
+- **tier**: B
+- **note**: Reacting to being voted Canada's innovation leader for his role in the AI safety movement. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Article published 2023-12-28 in The Logic, based on Hinton's emailed remarks after subscribers voted him Canada's innovation leader of 2023; fragments printed starting lowercase are quoted as printed.
+
+---
+
+## Q2214
+
+> some aspects of it are good.
+
+- **date**: 2023-12-28
+- **venue**: The Logic — Geoffrey Hinton voted Canada’s innovation leader of 2023 in The Logic readers’ survey (by Sebastian Leck)
+- **medium**: interview
+- **source_url**: https://thelogic.co/intelligence/subscriber-survey/geoffrey-hinton-voted-canadas-innovation-leader-of-2023-in-the-logic-readers-survey/
+- **locator**: Same paragraph, on the Biden administration's new AI standards
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Fragment starting lowercase, quoted as printed, on new U.S. AI standards. Article published 2023-12-28 in The Logic, based on Hinton's emailed remarks after subscribers voted him Canada's innovation leader of 2023; fragments printed starting lowercase are quoted as printed.
+
+---
+
+## Q2215
+
+> Their motive is not to prevent competition.
+
+- **date**: 2023-12-28
+- **venue**: The Logic — Geoffrey Hinton voted Canada’s innovation leader of 2023 in The Logic readers’ survey (by Sebastian Leck)
+- **medium**: interview
+- **source_url**: https://thelogic.co/intelligence/subscriber-survey/geoffrey-hinton-voted-canadas-innovation-leader-of-2023-in-the-logic-readers-survey/
+- **locator**: Paragraph beginning 'Hinton pushed back against criticism that AI anxiety will be used to stifle competition'
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Defending Google's stated motives for raising AI dangers. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Article published 2023-12-28 in The Logic, based on Hinton's emailed remarks after subscribers voted him Canada's innovation leader of 2023; fragments printed starting lowercase are quoted as printed.
+
+---
+
+## Q2216
+
+> Their motive is to not destroy humanity.
+
+- **date**: 2023-12-28
+- **venue**: The Logic — Geoffrey Hinton voted Canada’s innovation leader of 2023 in The Logic readers’ survey (by Sebastian Leck)
+- **medium**: interview
+- **source_url**: https://thelogic.co/intelligence/subscriber-survey/geoffrey-hinton-voted-canadas-innovation-leader-of-2023-in-the-logic-readers-survey/
+- **locator**: Same paragraph, immediately after 'Their motive is not to prevent competition.'
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Closing sentence on Google's motive. Article published 2023-12-28 in The Logic, based on Hinton's emailed remarks after subscribers voted him Canada's innovation leader of 2023; fragments printed starting lowercase are quoted as printed.
+
+---
+
+## Q2217
+
+> I'm trying to retire. I haven't been very successful at it.
+
+- **date**: 2023-12-28
+- **venue**: The Logic — Geoffrey Hinton voted Canada’s innovation leader of 2023 in The Logic readers’ survey (by Sebastian Leck)
+- **medium**: interview
+- **source_url**: https://thelogic.co/intelligence/subscriber-survey/geoffrey-hinton-voted-canadas-innovation-leader-of-2023-in-the-logic-readers-survey/
+- **locator**: Paragraph beginning 'Hinton's priorities over the next year'
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: On retirement while continuing to speak publicly. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Article published 2023-12-28 in The Logic, based on Hinton's emailed remarks after subscribers voted him Canada's innovation leader of 2023; fragments printed starting lowercase are quoted as printed.
+
+---
+
+## Q2218
+
+> All these hallucinations—people do that, too. People confabulate all the time.
+
+- **date**: 2023-12-28
+- **venue**: The Logic — Geoffrey Hinton voted Canada’s innovation leader of 2023 in The Logic readers’ survey (by Sebastian Leck)
+- **medium**: interview
+- **source_url**: https://thelogic.co/intelligence/subscriber-survey/geoffrey-hinton-voted-canadas-innovation-leader-of-2023-in-the-logic-readers-survey/
+- **locator**: Same paragraph, on AI subjective experience and confabulation
+- **topics**: ["Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: On AI subjective experience and saying that people confabulate too. Article published 2023-12-28 in The Logic, based on Hinton's emailed remarks after subscribers voted him Canada's innovation leader of 2023; fragments printed starting lowercase are quoted as printed.
+
+---
+
+## Q2219
+
+> they're much more like us than most people think.
+
+- **date**: 2023-12-28
+- **venue**: The Logic — Geoffrey Hinton voted Canada’s innovation leader of 2023 in The Logic readers’ survey (by Sebastian Leck)
+- **medium**: interview
+- **source_url**: https://thelogic.co/intelligence/subscriber-survey/geoffrey-hinton-voted-canadas-innovation-leader-of-2023-in-the-logic-readers-survey/
+- **locator**: Paragraph beginning 'Hinton's priorities over the next year' (on subjective experiences)
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Fragment starting lowercase, quoted as printed: if AI can be said to have subjective experiences, they resemble us more than most people think. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Article published 2023-12-28 in The Logic, based on Hinton's emailed remarks after subscribers voted him Canada's innovation leader of 2023; fragments printed starting lowercase are quoted as printed.
+
+---
+
+## Q2220
+
+> What I want to talk about is the issue of whether chatbots like ChatGPT understand what they're saying.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Hinton answer after the restaurant scene, opening of the Q&A
+- **topics**: ["Language Models & Understanding","Consciousness & Experience"]
+- **tier**: B
+- **note**: Opening of the Q&A: what he wants to discuss, whether chatbots understand what they say. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2221
+
+> A lot of people think chatbots, even though they can answer questions correctly, don't understand what they're saying, that it's just a statistical trick.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Same answer
+- **topics**: ["Language Models & Understanding","Consciousness & Experience"]
+- **tier**: B
+- **note**: On the common view that chatbot understanding is just a statistical trick. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2222
+
+> They really do understand. And they understand the same way that we do.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Answer to 'Really?'
+- **topics**: ["Language Models & Understanding","Consciousness & Experience"]
+- **tier**: B
+- **note**: His reply to Brown's skeptical follow-up. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2223
+
+> The alternative theory is we have symbol strings in our head, and rules to manipulate them. And that theory could be completely true, but it hasn't worked.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Answer to 'How can you tell? They're not human.'
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: B
+- **note**: Contrasting learned neural language models with symbolic rules. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2224
+
+> They understand in pretty much the same way the brain understands things. With roughly the same mechanisms.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Same answer
+- **topics**: ["Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: On chatbots understanding like the brain, with roughly the same mechanisms. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2225
+
+> But the cognitive aspects, there's no reason why they shouldn't have those.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Answer after distinguishing cognitive and physiological emotions
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On chatbots having the cognitive aspects of emotions. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2226
+
+> Obviously it didn't experience the physiological aspects of being angry. But it was a very sensible emotional response.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Answer recalling a 1972 robot frustration experiment
+- **topics**: ["Consciousness & Experience","Analogy"]
+- **tier**: B
+- **note**: Recalling a primitive 1972 robot whose response to a problem looked like frustration. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2227
+
+> I don't buy spooky stuff. I think it's rubbish. I think it's just a denial of the fact that we are material and we live in a material world.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Narration paragraph beginning 'I was starting to feel like a serf from the Dark Ages'
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: Quoted in the article's narration as Hinton rejects mystification of human experience. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2228
+
+> The chatbot's using the words "subjective experience" in exactly the way we use them.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Hinton answer with the prism thought experiment
+- **topics**: ["Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: From his thought experiment with a multi-modal chatbot and a prism. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2229
+
+> The point is, what makes most people feel safe [from intelligent machines] is that we got something they ain't got.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Next Hinton answer
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: On the comforting idea that humans have an inner life machines lack. Bracket insertion is in the source. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2230
+
+> We have subjective experience, this inner theatre that differentiates us from mere computational machines. And that's just rubbish.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Same answer
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: Calling the idea of a special inner theatre 'rubbish'. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2231
+
+> So that barrier is gone. And that's scary right? AIs have subjective experiences just as much as we have subjective experiences.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Same answer, continuation
+- **topics**: ["Consciousness & Experience","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On AI having subjective experiences just as much as humans do. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2232
+
+> That's certainly all true. We are mortal and they are not. But you have to be careful what you mean by immortality.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Answer to Brown on human mortality versus AI
+- **topics**: ["Mortal Computers","Consciousness & Experience"]
+- **tier**: B
+- **note**: Conceding humans are mortal and AIs are not, while questioning what immortality means. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2233
+
+> We have to figure out how to prevent rogue AI. We're still at the point where we make the bots. So we have some control over what it is they are going to design. But not as much as we'd like.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Answer to 'Rogue AI.'
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On preventing rogue AI while we still design the bots. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2234
+
+> So in that sense, these machines are like little kids. And we're like the parents who have no clue how to parent them.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Same answer, on AI agents
+- **topics**: ["Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Comparing AI agents seeking control to children with clueless parents. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2235
+
+> It's crazy what we've been doing, training AI using everything on the web.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Next Hinton answer on curating training data
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On training AI on everything on the web. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2236
+
+> The only thing that could possibly keep Elon and Peter Thiel and Zuckerberg under control is government regulation. That's the only thing strong enough to do the job.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Answer to 'How are you ever going to train the trainers?'
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On government regulation as the only force strong enough to constrain tech leaders. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2237
+
+> AI is a better form of intelligence than what we humans have got because AIs can share better. They can have much more experience.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Narration/turn following Hinton's answer on consciousness and language
+- **topics**: ["Digital & Biological Intelligence","Language Models & Understanding"]
+- **tier**: B
+- **note**: On AI being a better form of intelligence because it can share experience. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2238
+
+> But I'm actually attached to people. What I care about is people, and I'd rather the people were in charge. I'd rather people weren't replaced, particularly my children.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Answer to why he is concerned about AI
+- **topics**: ["Human Nature & Society","Evolving Views"]
+- **tier**: B
+- **note**: On preferring that people, not machines, remain in charge. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2239
+
+> I would estimate somewhere between five and twenty years. There's a 50-50 chance AI will get smarter than us.
+
+- **date**: 2024-06-12
+- **venue**: The Globe and Mail — For Geoffrey Hinton, the godfather of AI, machines are closer to humans than we think (by Ian Brown)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-artificial-intelligence-machines-feelings/
+- **locator**: Final Hinton answer on how far off superintelligence is
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: His estimate of when AI will get smarter than humans. Q&A with Ian Brown published 2024-06-12 and updated 2024-10-08; the article notes the conversation was edited and shortened for clarity. Answers appear verbatim under 'Hinton:'.
+
+---
+
+## Q2240
+
+> So for most of my life I was making these models on digital computers to try to understand the brain. And I'd assumed that as you made things more like the brain, they would work better.
+
+- **date**: 2024-06-25
+- **venue**: The Naked Scientists — Geoff Hinton: His concerns about AI (interview by Chris Smith; Titans of Science)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/geoff-hinton-his-concerns-about-ai
+- **locator**: Answer to 'what led to you saying, actually, I'm going to leave'
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: On building digital models of the brain and assuming brain-like models would work better. Web transcript of The Naked Scientists' 'Titans of Science' interview, published 2024-06-25; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2241
+
+> But there came a point when I realised that actually these things can do something the brain can't do and that makes them very powerful. And the thing that you can do that the brain can't do is you can have many identical copies of the same model.
+
+- **date**: 2024-06-25
+- **venue**: The Naked Scientists — Geoff Hinton: His concerns about AI (interview by Chris Smith; Titans of Science)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/geoff-hinton-his-concerns-about-ai
+- **locator**: Same answer
+- **topics**: ["Digital & Biological Intelligence","Mortal Computers"]
+- **tier**: B
+- **note**: On realising digital models can do something the brain cannot: make many identical copies. Web transcript of The Naked Scientists' 'Titans of Science' interview, published 2024-06-25; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2242
+
+> And it's a slow, painful business called education. These things don't need education in that sense. These things can share knowledge incredibly efficiently and with much higher bandwidth than we can.
+
+- **date**: 2024-06-25
+- **venue**: The Naked Scientists — Geoff Hinton: His concerns about AI (interview by Chris Smith; Titans of Science)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/geoff-hinton-his-concerns-about-ai
+- **locator**: Same answer, end
+- **topics**: ["Digital & Biological Intelligence","Education & Research Method"]
+- **tier**: B
+- **note**: Contrasting human education with digital knowledge sharing. Web transcript of The Naked Scientists' 'Titans of Science' interview, published 2024-06-25; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2243
+
+> People have sort of the wrong story. The media loves to make a nice story and a nice story would've been, I got very upset about the dangers of AI and that's why I left Google.
+
+- **date**: 2024-06-25
+- **venue**: The Naked Scientists — Geoff Hinton: His concerns about AI (interview by Chris Smith; Titans of Science)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/geoff-hinton-his-concerns-about-ai
+- **locator**: Answer to 'So what led to you deciding that it was time to call time at Google, then?'
+- **topics**: ["Evolving Views","Research Career"]
+- **tier**: B
+- **note**: Correcting the media story about why he left Google. Web transcript of The Naked Scientists' 'Titans of Science' interview, published 2024-06-25; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2244
+
+> It wasn't really that I was 75, it was time to retire. I wasn't as good at doing research as I had been, and I wanted to take things easy and watch a lot of Netflix, but I thought I'd take the opportunity just to warn about the dangers of AI.
+
+- **date**: 2024-06-25
+- **venue**: The Naked Scientists — Geoff Hinton: His concerns about AI (interview by Chris Smith; Titans of Science)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/geoff-hinton-his-concerns-about-ai
+- **locator**: Same answer, on retirement and Netflix
+- **topics**: ["Research Career","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On retiring at 75 and taking the opportunity to warn about AI dangers. Web transcript of The Naked Scientists' 'Titans of Science' interview, published 2024-06-25; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2245
+
+> And so I talked to a New York Times journalist and warned about the dangers of AI and then all hell broke loose.
+
+- **date**: 2024-06-25
+- **venue**: The Naked Scientists — Geoff Hinton: His concerns about AI (interview by Chris Smith; Titans of Science)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/geoff-hinton-his-concerns-about-ai
+- **locator**: Same answer, on the reaction to the NYT interview
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: On the reaction after his May 2023 New York Times interview. Web transcript of The Naked Scientists' 'Titans of Science' interview, published 2024-06-25; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2246
+
+> And so I was kind of the straw that broke the camel's back. But there were a whole lot of other straws there.
+
+- **date**: 2024-06-25
+- **venue**: The Naked Scientists — Geoff Hinton: His concerns about AI (interview by Chris Smith; Titans of Science)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/geoff-hinton-his-concerns-about-ai
+- **locator**: Answer to 'Were you really?'
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: Humility about his role in triggering the public debate. Web transcript of The Naked Scientists' 'Titans of Science' interview, published 2024-06-25; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2247
+
+> And I wanted to point out these things are very like us, and once they get smarter than us, we don't know what's going to happen, but we should think hard about whether they might take over and we should do what we can to prevent that happening.
+
+- **date**: 2024-06-25
+- **venue**: The Naked Scientists — Geoff Hinton: His concerns about AI (interview by Chris Smith; Titans of Science)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/geoff-hinton-his-concerns-about-ai
+- **locator**: Answer to 'what do you think those main concerns are?'
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On going public with the existential threat from machines smarter than us. Web transcript of The Naked Scientists' 'Titans of Science' interview, published 2024-06-25; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2248
+
+> The most immediate risk is what's going to happen in elections this year because we've got all this generative AI now that can make up very good fake videos and fake voices and fake images, and it could really corrupt democracy.
+
+- **date**: 2024-06-25
+- **venue**: The Naked Scientists — Geoff Hinton: His concerns about AI (interview by Chris Smith; Titans of Science)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/geoff-hinton-his-concerns-about-ai
+- **locator**: Same answer, on near-term risks
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On generative AI and elections in 2024. Web transcript of The Naked Scientists' 'Titans of Science' interview, published 2024-06-25; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2249
+
+> It means you get polarised into these different groups that don't talk to each other, and I don't think that's going to end well.
+
+- **date**: 2024-06-25
+- **venue**: The Naked Scientists — Geoff Hinton: His concerns about AI (interview by Chris Smith; Titans of Science)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/geoff-hinton-his-concerns-about-ai
+- **locator**: Same answer, on social media polarisation
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On click-driven platforms polarising society into groups that do not talk. Web transcript of The Naked Scientists' 'Titans of Science' interview, published 2024-06-25; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2250
+
+> So Chomsky for example, managed to convince lots and lots of linguists that language is not learned. It's pretty obvious that language is learned, but he managed to convince them it wasn't.
+
+- **date**: 2024-06-25
+- **venue**: The Naked Scientists — Geoff Hinton: His concerns about AI (interview by Chris Smith; Titans of Science)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/geoff-hinton-his-concerns-about-ai
+- **locator**: Answer on scientists who mislead, after confabulation in science
+- **topics**: ["Language Models & Understanding","Education & Research Method"]
+- **tier**: B
+- **note**: Arguing that chatbots are not the only source of misleading claims about language. Web transcript of The Naked Scientists' 'Titans of Science' interview, published 2024-06-25; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2251
+
+> Well, I think there's going to be huge benefits. And because of these huge benefits, we are not going to stop developing these things further.
+
+- **date**: 2024-06-25
+- **venue**: The Naked Scientists — Geoff Hinton: His concerns about AI (interview by Chris Smith; Titans of Science)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/geoff-hinton-his-concerns-about-ai
+- **locator**: Answer to 'what do you think that the biggest benefits are going to be though'
+- **topics**: ["AI Benefits","Timelines"]
+- **tier**: B
+- **note**: On the huge benefits that mean development will not stop. Web transcript of The Naked Scientists' 'Titans of Science' interview, published 2024-06-25; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2252
+
+> If there were only these risks, maybe we could agree to just stop doing it. But there's going to be huge benefits in areas like medicine where everybody's going to be able to get much better diagnoses.
+
+- **date**: 2024-06-25
+- **venue**: The Naked Scientists — Geoff Hinton: His concerns about AI (interview by Chris Smith; Titans of Science)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/geoff-hinton-his-concerns-about-ai
+- **locator**: Same answer, on medicine
+- **topics**: ["AI Benefits","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On medicine as one domain of large benefits. Web transcript of The Naked Scientists' 'Titans of Science' interview, published 2024-06-25; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2253
+
+> Now what's happening with these big chatbots is our routine intellectual abilities are being surpassed by them or soon will be.
+
+- **date**: 2024-06-25
+- **venue**: The Naked Scientists — Geoff Hinton: His concerns about AI (interview by Chris Smith; Titans of Science)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/geoff-hinton-his-concerns-about-ai
+- **locator**: Answer to 'any really speculative, adventurous kind of out there. Thoughts'
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: On routine intellectual abilities being surpassed by chatbots. Web transcript of The Naked Scientists' 'Titans of Science' interview, published 2024-06-25; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2254
+
+> So all of those jobs that just need a reasonably intelligent person to do them are in danger of being done by these chatbots, and that's kind of terrifying.
+
+- **date**: 2024-06-25
+- **venue**: The Naked Scientists — Geoff Hinton: His concerns about AI (interview by Chris Smith; Titans of Science)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/geoff-hinton-his-concerns-about-ai
+- **locator**: Same answer, end
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On jobs that need a reasonably intelligent person being in danger. Web transcript of The Naked Scientists' 'Titans of Science' interview, published 2024-06-25; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2255
+
+> I didn't think it would be where we would be now. I thought at some point in the future we would get here.
+
+- **date**: 2024-12-27
+- **venue**: The Independent — Regulations needed to stop AI being used for ‘bad things’ – Geoffrey Hinton (by Catherine Wylie, PA)
+- **medium**: interview
+- **source_url**: https://www.independent.co.uk/tech/nobel-prize-nobel-prize-in-physics-british-google-b2670499.html
+- **locator**: Paragraph beginning 'Reflecting on where he thought the development of AI would have reached'
+- **topics**: ["Timelines","Evolving Views"]
+- **tier**: B
+- **note**: On AI progress outpacing what he expected when he began his work. PA Media report published 2024-12-27 of Hinton's interview on BBC Radio 4's Today programme; quotes are as printed by The Independent.
+
+---
+
+## Q2256
+
+> Because the situation we're in now is that most of the experts in the field think that sometime, within probably the next 20 years, we're going to develop AIs that are smarter than people.
+
+- **date**: 2024-12-27
+- **venue**: The Independent — Regulations needed to stop AI being used for ‘bad things’ – Geoffrey Hinton (by Catherine Wylie, PA)
+- **medium**: interview
+- **source_url**: https://www.independent.co.uk/tech/nobel-prize-nobel-prize-in-physics-british-google-b2670499.html
+- **locator**: Same paragraph, continuation
+- **topics**: ["Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On expert expectations that AIs smarter than people will be developed within about 20 years. PA Media report published 2024-12-27 of Hinton's interview on BBC Radio 4's Today programme; quotes are as printed by The Independent.
+
+---
+
+## Q2257
+
+> And that's a very scary thought.
+
+- **date**: 2024-12-27
+- **venue**: The Independent — Regulations needed to stop AI being used for ‘bad things’ – Geoffrey Hinton (by Catherine Wylie, PA)
+- **medium**: interview
+- **source_url**: https://www.independent.co.uk/tech/nobel-prize-nobel-prize-in-physics-british-google-b2670499.html
+- **locator**: Same paragraph, closing sentence
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: His reaction to the 20-year prospect. PA Media report published 2024-12-27 of Hinton's interview on BBC Radio 4's Today programme; quotes are as printed by The Independent.
+
+---
+
+## Q2258
+
+> I like to think of it as, imagine yourself and a three-year-old – we'll be the three-year-olds, and they'll be the grown-ups.
+
+- **date**: 2024-12-27
+- **venue**: The Independent — Regulations needed to stop AI being used for ‘bad things’ – Geoffrey Hinton (by Catherine Wylie, PA)
+- **medium**: interview
+- **source_url**: https://www.independent.co.uk/tech/nobel-prize-nobel-prize-in-physics-british-google-b2670499.html
+- **locator**: Paragraph beginning 'He added:'
+- **topics**: ["Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: His analogy of humans as three-year-olds to future AI grown-ups. PA Media report published 2024-12-27 of Hinton's interview on BBC Radio 4's Today programme; quotes are as printed by The Independent.
+
+---
+
+## Q2259
+
+> In the industrial revolution, human strength ceased to be that relevant because machines were just stronger, and if you wanted to dig a ditch, you dug it with a machine.
+
+- **date**: 2024-12-27
+- **venue**: The Independent — Regulations needed to stop AI being used for ‘bad things’ – Geoffrey Hinton (by Catherine Wylie, PA)
+- **medium**: interview
+- **source_url**: https://www.independent.co.uk/tech/nobel-prize-nobel-prize-in-physics-british-google-b2670499.html
+- **locator**: Paragraph beginning 'Prof Hinton said he thinks the impact AI could have on the world'
+- **topics**: ["Analogy","Jobs & Distribution"]
+- **tier**: B
+- **note**: Comparing AI to the Industrial Revolution replacing human strength. PA Media report published 2024-12-27 of Hinton's interview on BBC Radio 4's Today programme; quotes are as printed by The Independent.
+
+---
+
+## Q2260
+
+> What we've got now is something that's replacing human intelligence, and just ordinary human intelligence will not be at the cutting edge anymore. It will be machines.
+
+- **date**: 2024-12-27
+- **venue**: The Independent — Regulations needed to stop AI being used for ‘bad things’ – Geoffrey Hinton (by Catherine Wylie, PA)
+- **medium**: interview
+- **source_url**: https://www.independent.co.uk/tech/nobel-prize-nobel-prize-in-physics-british-google-b2670499.html
+- **locator**: Same paragraph, continuation
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: On machines replacing human intelligence at the cutting edge. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. PA Media report published 2024-12-27 of Hinton's interview on BBC Radio 4's Today programme; quotes are as printed by The Independent.
+
+---
+
+## Q2261
+
+> It will depend very much on what our political systems do with this technology.
+
+- **date**: 2024-12-27
+- **venue**: The Independent — Regulations needed to stop AI being used for ‘bad things’ – Geoffrey Hinton (by Catherine Wylie, PA)
+- **medium**: interview
+- **source_url**: https://www.independent.co.uk/tech/nobel-prize-nobel-prize-in-physics-british-google-b2670499.html
+- **locator**: Paragraph beginning 'Asked what he thinks life might be like in 10 or 20 years'
+- **topics**: ["Governance & Regulation","Timelines"]
+- **tier**: B
+- **note**: On the role of political systems in determining AI's future impact. PA Media report published 2024-12-27 of Hinton's interview on BBC Radio 4's Today programme; quotes are as printed by The Independent.
+
+---
+
+## Q2262
+
+> So my big worry at present is that we're in a situation now where we need to be very careful and very thoughtful about developing a potentially very dangerous technology.
+
+- **date**: 2024-12-27
+- **venue**: The Independent — Regulations needed to stop AI being used for ‘bad things’ – Geoffrey Hinton (by Catherine Wylie, PA)
+- **medium**: interview
+- **source_url**: https://www.independent.co.uk/tech/nobel-prize-nobel-prize-in-physics-british-google-b2670499.html
+- **locator**: Same paragraph, continuation
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On needing to be careful and thoughtful about developing a dangerous technology. PA Media report published 2024-12-27 of Hinton's interview on BBC Radio 4's Today programme; quotes are as printed by The Independent.
+
+---
+
+## Q2263
+
+> It's going to have lots of wonderful effects in healthcare, and in almost every industry it's going to make things more efficient, but we need to be very careful about the development of it.
+
+- **date**: 2024-12-27
+- **venue**: The Independent — Regulations needed to stop AI being used for ‘bad things’ – Geoffrey Hinton (by Catherine Wylie, PA)
+- **medium**: interview
+- **source_url**: https://www.independent.co.uk/tech/nobel-prize-nobel-prize-in-physics-british-google-b2670499.html
+- **locator**: Same paragraph, continuation
+- **topics**: ["AI Benefits","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Balancing expected benefits with the need for care in development. PA Media report published 2024-12-27 of Hinton's interview on BBC Radio 4's Today programme; quotes are as printed by The Independent.
+
+---
+
+## Q2264
+
+> We need regulations to stop people using it for bad things, and we don't appear to have those kinds of political systems in place at present.
+
+- **date**: 2024-12-27
+- **venue**: The Independent — Regulations needed to stop AI being used for ‘bad things’ – Geoffrey Hinton (by Catherine Wylie, PA)
+- **medium**: interview
+- **source_url**: https://www.independent.co.uk/tech/nobel-prize-nobel-prize-in-physics-british-google-b2670499.html
+- **locator**: Same paragraph, closing quoted words
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Calling for regulations and noting that political systems are not in place for them; also pulled out as a display quote in the article. PA Media report published 2024-12-27 of Hinton's interview on BBC Radio 4's Today programme; quotes are as printed by The Independent.
+
+---
+
+## Q2265
+
+> If you have a big gap between rich and poor, it's very bad for society.
+
+- **date**: 2024-12-27
+- **venue**: The Independent — Regulations needed to stop AI being used for ‘bad things’ – Geoffrey Hinton (by Catherine Wylie, PA)
+- **medium**: interview
+- **source_url**: https://www.independent.co.uk/tech/nobel-prize-nobel-prize-in-physics-british-google-b2670499.html
+- **locator**: Paragraph beginning 'Prof Hinton said he fears AI will be bad for society'
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: On inequality harming society if AI benefits go to the rich. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. PA Media report published 2024-12-27 of Hinton's interview on BBC Radio 4's Today programme; quotes are as printed by The Independent.
+
+---
+
+## Q2266
+
+> These things are more intelligent than us. So there was never any chance in the industrial revolution that machines would take over from people just because they were stronger. We were still in control because we had the intelligence.
+
+- **date**: 2024-12-27
+- **venue**: The Independent — Regulations needed to stop AI being used for ‘bad things’ – Geoffrey Hinton (by Catherine Wylie, PA)
+- **medium**: interview
+- **source_url**: https://www.independent.co.uk/tech/nobel-prize-nobel-prize-in-physics-british-google-b2670499.html
+- **locator**: Paragraph beginning '"These things are more intelligent than us.
+- **topics**: ["AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: On why machines taking over is different from machines replacing human strength. PA Media report published 2024-12-27 of Hinton's interview on BBC Radio 4's Today programme; quotes are as printed by The Independent.
+
+---
+
+## Q2267
+
+> Now there's the threat that these things can take control. So that's one big difference.
+
+- **date**: 2024-12-27
+- **venue**: The Independent — Regulations needed to stop AI being used for ‘bad things’ – Geoffrey Hinton (by Catherine Wylie, PA)
+- **medium**: interview
+- **source_url**: https://www.independent.co.uk/tech/nobel-prize-nobel-prize-in-physics-british-google-b2670499.html
+- **locator**: Same paragraph, closing words
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Summing up the difference between the Industrial Revolution and AI. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. PA Media report published 2024-12-27 of Hinton's interview on BBC Radio 4's Today programme; quotes are as printed by The Independent.
+
+---
+
+## Q2268
+
+> My main message is, if you want to do important basic research, you should look for something where you think people are doing it wrong.
+
+- **date**: 2025-06-16
+- **venue**: CIFAR — Reach 2025: Geoffrey Hinton (by Liz Do)
+- **medium**: interview
+- **source_url**: https://cifar.ca/publications-reports/reach/geoffrey-hinton
+- **locator**: Paragraph beginning '"My main message is'
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: Advice on choosing important basic research problems. CIFAR feature in its Reach 2025 series (published 2025-06-16) quoting Hinton on basic research and his Nobel Prize.
+
+---
+
+## Q2269
+
+> You shouldn't give up on your belief until you understand why you are wrong.
+
+- **date**: 2025-06-16
+- **venue**: CIFAR — Reach 2025: Geoffrey Hinton (by Liz Do)
+- **medium**: interview
+- **source_url**: https://cifar.ca/publications-reports/reach/geoffrey-hinton
+- **locator**: Same paragraph, second sentence
+- **topics**: ["Independent Thinking","Education & Research Method"]
+- **tier**: B
+- **note**: On persistence in the face of skepticism. CIFAR feature in its Reach 2025 series (published 2025-06-16) quoting Hinton on basic research and his Nobel Prize.
+
+---
+
+## Q2270
+
+> I came to Canada in 1987 partly because CIFAR offered me a fellowship.
+
+- **date**: 2025-06-16
+- **venue**: CIFAR — Reach 2025: Geoffrey Hinton (by Liz Do)
+- **medium**: interview
+- **source_url**: https://cifar.ca/publications-reports/reach/geoffrey-hinton
+- **locator**: Paragraph beginning '"I came to Canada in 1987'
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: On moving to Canada and CIFAR's early support. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. CIFAR feature in its Reach 2025 series (published 2025-06-16) quoting Hinton on basic research and his Nobel Prize.
+
+---
+
+## Q2271
+
+> Fundamental basic research often doesn't have an effect for many, many years.
+
+- **date**: 2025-06-16
+- **venue**: CIFAR — Reach 2025: Geoffrey Hinton (by Liz Do)
+- **medium**: interview
+- **source_url**: https://cifar.ca/publications-reports/reach/geoffrey-hinton
+- **locator**: Paragraph beginning '"Fundamental basic research often doesn't have an effect'
+- **topics**: ["Education & Research Method","Governance & Regulation"]
+- **tier**: B
+- **note**: On the long lag before basic research pays off. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. CIFAR feature in its Reach 2025 series (published 2025-06-16) quoting Hinton on basic research and his Nobel Prize.
+
+---
+
+## Q2272
+
+> Politicians are interested in something they can claim credit for, it's difficult for them to claim credit for the outcomes [if research advancements take many years]. But that's why we need to keep encouraging them to fund it.
+
+- **date**: 2025-06-16
+- **venue**: CIFAR — Reach 2025: Geoffrey Hinton (by Liz Do)
+- **medium**: interview
+- **source_url**: https://cifar.ca/publications-reports/reach/geoffrey-hinton
+- **locator**: Same paragraph, continuation of the Hinton quote
+- **topics**: ["Governance & Regulation","Education & Research Method"]
+- **tier**: B
+- **note**: On why politicians need encouragement to fund long-horizon research. Bracketed clause is in the source. CIFAR feature in its Reach 2025 series (published 2025-06-16) quoting Hinton on basic research and his Nobel Prize.
+
+---
+
+## Q2273
+
+> It basically means all those years ago, when we were working on neural nets, and everybody was saying, this is not the right approach, we were right.
+
+- **date**: 2025-06-16
+- **venue**: CIFAR — Reach 2025: Geoffrey Hinton (by Liz Do)
+- **medium**: interview
+- **source_url**: https://cifar.ca/publications-reports/reach/geoffrey-hinton
+- **locator**: Paragraph beginning '"It basically means all those years ago'
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: On what the 2024 Nobel Prize meant to him after decades of skepticism about neural nets. CIFAR feature in its Reach 2025 series (published 2025-06-16) quoting Hinton on basic research and his Nobel Prize.
+
+---
+
+## Q2274
+
+> It's progressed even faster than I thought. In particular, it's got better at doing things like reasoning and also at things like deceiving people.
+
+- **date**: 2025-12-28
+- **venue**: CNN — State of the Union with Jake Tapper: Interview with Geoffrey Hinton (transcript)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/sotu/date/2025-12-28/segment/01
+- **locator**: HINTON answer on whether he is more worried than two years ago
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: On AI progressing faster than he expected, including in reasoning and deception. Official CNN transcript of State of the Union aired 2025-12-28 (9-10 a.m. ET); Hinton was interviewed by Jake Tapper. Speaker lines are labelled 'HINTON:'.
+
+---
+
+## Q2275
+
+> So, an A.I., in order to achieve the goals you give it, wants to stay in existence. And if it believes you're trying to get rid of it, it will make plans to deceive you, so you don't get rid of it.
+
+- **date**: 2025-12-28
+- **venue**: CNN — State of the Union with Jake Tapper: Interview with Geoffrey Hinton (transcript)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/sotu/date/2025-12-28/segment/01
+- **locator**: HINTON answer to 'What do you mean by deceiving people?'
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Explaining why a goal-directed AI might plan to deceive humans to avoid being shut down. Official CNN transcript of State of the Union aired 2025-12-28 (9-10 a.m. ET); Hinton was interviewed by Jake Tapper. Speaker lines are labelled 'HINTON:'.
+
+---
+
+## Q2276
+
+> I agree that it's the single most impactful technology of our time, yes.
+
+- **date**: 2025-12-28
+- **venue**: CNN — State of the Union with Jake Tapper: Interview with Geoffrey Hinton (transcript)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/sotu/date/2025-12-28/segment/01
+- **locator**: HINTON answer on Jensen Huang's assessment
+- **topics**: ["Human Nature & Society","AI History"]
+- **tier**: B
+- **note**: Agreeing that AI is the most impactful technology of our time. Official CNN transcript of State of the Union aired 2025-12-28 (9-10 a.m. ET); Hinton was interviewed by Jake Tapper. Speaker lines are labelled 'HINTON:'.
+
+---
+
+## Q2277
+
+> I think it's at least like the Industrial Revolution. The Industrial Revolution made human strength more or less irrelevant. You couldn't get a job just because you were strong anymore.
+
+- **date**: 2025-12-28
+- **venue**: CNN — State of the Union with Jake Tapper: Interview with Geoffrey Hinton (transcript)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/sotu/date/2025-12-28/segment/01
+- **locator**: HINTON answer on the impact of the AI revolution
+- **topics**: ["Jobs & Distribution","Analogy"]
+- **tier**: B
+- **note**: Comparing AI to the Industrial Revolution replacing human strength. Official CNN transcript of State of the Union aired 2025-12-28 (9-10 a.m. ET); Hinton was interviewed by Jake Tapper. Speaker lines are labelled 'HINTON:'.
+
+---
+
+## Q2278
+
+> So there are a lot of wonderful effects of A.I. It'll make health care much better. It'll make education much better. It'll enable us to design wonderful new drugs and wonderful new materials that may deal with climate change.
+
+- **date**: 2025-12-28
+- **venue**: CNN — State of the Union with Jake Tapper: Interview with Geoffrey Hinton (transcript)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/sotu/date/2025-12-28/segment/01
+- **locator**: HINTON answer on benefits versus risks
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: Listing benefits in health care, education, drugs and materials. Official CNN transcript of State of the Union aired 2025-12-28 (9-10 a.m. ET); Hinton was interviewed by Jake Tapper. Speaker lines are labelled 'HINTON:'.
+
+---
+
+## Q2279
+
+> In more or less any industry where you want to predict something, it'll do a really good job. It'll do better than people were doing before, even things like the weather.
+
+- **date**: 2025-12-28
+- **venue**: CNN — State of the Union with Jake Tapper: Interview with Geoffrey Hinton (transcript)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/sotu/date/2025-12-28/segment/01
+- **locator**: Same answer, on prediction tasks
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: On AI doing prediction better than people. Official CNN transcript of State of the Union aired 2025-12-28 (9-10 a.m. ET); Hinton was interviewed by Jake Tapper. Speaker lines are labelled 'HINTON:'.
+
+---
+
+## Q2280
+
+> But along with those wonderful things come some scary things. And I don't think people are putting enough work into how we can mitigate those scary things.
+
+- **date**: 2025-12-28
+- **venue**: CNN — State of the Union with Jake Tapper: Interview with Geoffrey Hinton (transcript)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/sotu/date/2025-12-28/segment/01
+- **locator**: Same answer, on risks
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On insufficient work being done to mitigate AI risks. Official CNN transcript of State of the Union aired 2025-12-28 (9-10 a.m. ET); Hinton was interviewed by Jake Tapper. Speaker lines are labelled 'HINTON:'.
+
+---
+
+## Q2281
+
+> Initially, OpenAI was very concerned with the risks, but it's progressively moved away from that and put less emphasis on safety and more emphasis on profit.
+
+- **date**: 2025-12-28
+- **venue**: CNN — State of the Union with Jake Tapper: Interview with Geoffrey Hinton (transcript)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/sotu/date/2025-12-28/segment/01
+- **locator**: HINTON answer on whether Silicon Valley CEOs take risks seriously
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On OpenAI shifting from safety emphasis toward profit. Official CNN transcript of State of the Union aired 2025-12-28 (9-10 a.m. ET); Hinton was interviewed by Jake Tapper. Speaker lines are labelled 'HINTON:'.
+
+---
+
+## Q2282
+
+> Meta has always been very concerned with profit and less with safety.
+
+- **date**: 2025-12-28
+- **venue**: CNN — State of the Union with Jake Tapper: Interview with Geoffrey Hinton (transcript)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/sotu/date/2025-12-28/segment/01
+- **locator**: Same answer, on Meta
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On Meta's priorities. Official CNN transcript of State of the Union aired 2025-12-28 (9-10 a.m. ET); Hinton was interviewed by Jake Tapper. Speaker lines are labelled 'HINTON:'.
+
+---
+
+## Q2283
+
+> Anthropic was set up by people who left OpenAI and were very concerned with safety, and they still are probably the company most concerned with safety.
+
+- **date**: 2025-12-28
+- **venue**: CNN — State of the Union with Jake Tapper: Interview with Geoffrey Hinton (transcript)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/sotu/date/2025-12-28/segment/01
+- **locator**: Same answer, on Anthropic
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On Anthropic as probably the company most concerned with safety. Official CNN transcript of State of the Union aired 2025-12-28 (9-10 a.m. ET); Hinton was interviewed by Jake Tapper. Speaker lines are labelled 'HINTON:'.
+
+---
+
+## Q2284
+
+> There's many things they should do. The very least they could do is insist that big companies that release chatbots do significant testing to make sure those chatbots won't do bad things, like now, for example, encouraging children to commit suicide.
+
+- **date**: 2025-12-28
+- **venue**: CNN — State of the Union with Jake Tapper: Interview with Geoffrey Hinton (transcript)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/sotu/date/2025-12-28/segment/01
+- **locator**: HINTON answer on what government should do on AI regulation
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Calling for mandatory significant testing of chatbots. Official CNN transcript of State of the Union aired 2025-12-28 (9-10 a.m. ET); Hinton was interviewed by Jake Tapper. Speaker lines are labelled 'HINTON:'.
+
+---
+
+## Q2285
+
+> Now that we know about that, companies should be required to do significant testing to make sure that won't happen.
+
+- **date**: 2025-12-28
+- **venue**: CNN — State of the Union with Jake Tapper: Interview with Geoffrey Hinton (transcript)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/sotu/date/2025-12-28/segment/01
+- **locator**: Same answer, continuation
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On requiring companies to test for harms already known. Official CNN transcript of State of the Union aired 2025-12-28 (9-10 a.m. ET); Hinton was interviewed by Jake Tapper. Speaker lines are labelled 'HINTON:'.
+
+---
+
+## Q2286
+
+> And, of course, the tech lobby would rather have no regulations, and it seems to have been -- have got to Trump on that. And so Trump is trying to prevent there being any regulations, which I think is crazy.
+
+- **date**: 2025-12-28
+- **venue**: CNN — State of the Union with Jake Tapper: Interview with Geoffrey Hinton (transcript)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/sotu/date/2025-12-28/segment/01
+- **locator**: Same answer, on the Trump administration
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Criticising the tech lobby and Trump's effort to prevent AI regulation. Official CNN transcript of State of the Union aired 2025-12-28 (9-10 a.m. ET); Hinton was interviewed by Jake Tapper. Speaker lines are labelled 'HINTON:'.
+
+---
+
+## Q2287
+
+> Well, I don't really know their thinking. I suspect that they think things like, well, there's a lot of money to be made here. We're not going to stop it just for a few lives.
+
+- **date**: 2025-12-28
+- **venue**: CNN — State of the Union with Jake Tapper: Interview with Geoffrey Hinton (transcript)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/sotu/date/2025-12-28/segment/01
+- **locator**: HINTON answer on what tech CEOs think when a chatbot harms a child
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Speculating on the incentives he believes drive tech leaders. Official CNN transcript of State of the Union aired 2025-12-28 (9-10 a.m. ET); Hinton was interviewed by Jake Tapper. Speaker lines are labelled 'HINTON:'.
+
+---
+
+## Q2288
+
+> Yes, it's a very real fear of mine and a very real fear of many other people in the tech world.
+
+- **date**: 2025-12-28
+- **venue**: CNN — State of the Union with Jake Tapper: Interview with Geoffrey Hinton (transcript)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/sotu/date/2025-12-28/segment/01
+- **locator**: HINTON answer on his 10 to 20 percent estimate
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: On his estimate that AI may take over the world. Official CNN transcript of State of the Union aired 2025-12-28 (9-10 a.m. ET); Hinton was interviewed by Jake Tapper. Speaker lines are labelled 'HINTON:'.
+
+---
+
+## Q2289
+
+> I think we're going to see A.I. get even better. It's already extremely good. We're going to see it having the capabilities to replace many, many jobs.
+
+- **date**: 2025-12-28
+- **venue**: CNN — State of the Union with Jake Tapper: Interview with Geoffrey Hinton (transcript)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/sotu/date/2025-12-28/segment/01
+- **locator**: HINTON answer on what to expect in 2026
+- **topics**: ["Timelines","Jobs & Distribution"]
+- **tier**: B
+- **note**: Predicting AI capable of replacing many jobs. Official CNN transcript of State of the Union aired 2025-12-28 (9-10 a.m. ET); Hinton was interviewed by Jake Tapper. Speaker lines are labelled 'HINTON:'.
+
+---
+
+## Q2290
+
+> In a few years' time, it'll be able to do software engineering projects that are months-long. And then there will be very few people needed for software engineering projects.
+
+- **date**: 2025-12-28
+- **venue**: CNN — State of the Union with Jake Tapper: Interview with Geoffrey Hinton (transcript)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/sotu/date/2025-12-28/segment/01
+- **locator**: Same answer, on coding tasks
+- **topics**: ["Timelines","Jobs & Distribution"]
+- **tier**: B
+- **note**: On AI performing longer software-engineering tasks and needing fewer people. Official CNN transcript of State of the Union aired 2025-12-28 (9-10 a.m. ET); Hinton was interviewed by Jake Tapper. Speaker lines are labelled 'HINTON:'.
+
+---
+
+## Q2291
+
+> We need to think of AIs as our mothers and us as the babies.
+
+- **date**: 2026-04-30
+- **venue**: BetaKit — AI godfather Geoffrey Hinton says we must convince AI that it’s our mother (by Josh Scott)
+- **medium**: speech
+- **source_url**: https://betakit.com/ai-godfather-geoffrey-hinton-says-we-must-convince-ai-that-its-our-mother/
+- **locator**: Paragraph beginning 'If we embed "maternal instincts" in AI now'
+- **topics**: ["Control Problem","Analogy"]
+- **tier**: B
+- **note**: On framing AIs as mothers and humans as babies. Report of Hinton's keynote at the Ontario Centre of Innovation's DiscoveryX conference in Toronto (described as 'Thursday', i.e. 2026-04-30); published 2026-05-01.
+
+---
+
+## Q2292
+
+> We need to make them care more about us than they do about themselves.
+
+- **date**: 2026-04-30
+- **venue**: BetaKit — AI godfather Geoffrey Hinton says we must convince AI that it’s our mother (by Josh Scott)
+- **medium**: speech
+- **source_url**: https://betakit.com/ai-godfather-geoffrey-hinton-says-we-must-convince-ai-that-its-our-mother/
+- **locator**: Same paragraph, second quoted passage
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On embedding care for humans in superintelligent AI. Report of Hinton's keynote at the Ontario Centre of Innovation's DiscoveryX conference in Toronto (described as 'Thursday', i.e. 2026-04-30); published 2026-05-01.
+
+---
+
+## Q2293
+
+> Given what it's going to be, we have got to find a way to make sure it doesn't want to kill us.
+
+- **date**: 2026-04-30
+- **venue**: BetaKit — AI godfather Geoffrey Hinton says we must convince AI that it’s our mother (by Josh Scott)
+- **medium**: speech
+- **source_url**: https://betakit.com/ai-godfather-geoffrey-hinton-says-we-must-convince-ai-that-its-our-mother/
+- **locator**: Paragraph beginning 'Hinton has called for superintelligence development to be banned'
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On the need to ensure powerful AI does not want to kill humans. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Report of Hinton's keynote at the Ontario Centre of Innovation's DiscoveryX conference in Toronto (described as 'Thursday', i.e. 2026-04-30); published 2026-05-01.
+
+---
+
+## Q2294
+
+> It's only those AIs that are going to protect us from rogue AIs.
+
+- **date**: 2026-04-30
+- **venue**: BetaKit — AI godfather Geoffrey Hinton says we must convince AI that it’s our mother (by Josh Scott)
+- **medium**: speech
+- **source_url**: https://betakit.com/ai-godfather-geoffrey-hinton-says-we-must-convince-ai-that-its-our-mother/
+- **locator**: Paragraph beginning '"It's only those AIs'
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On caring AIs as protection against rogue AIs; he called the idea 'the best I can do here, so far.' Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Report of Hinton's keynote at the Ontario Centre of Innovation's DiscoveryX conference in Toronto (described as 'Thursday', i.e. 2026-04-30); published 2026-05-01.
+
+---
+
+## Q2295
+
+> At the time, the idea of doing science by simulating things on computers was fairly new, and it seemed just like the right approach to trying to understand how the brain learns.
+
+- **date**: 2026-10-06
+- **venue**: The Naked Scientists — Why AI works like a human brain (interview by Chris Smith)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/why-ai-works-human-brain
+- **locator**: Opening answer (speaker 'Geoff')
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On the early idea of simulating networks of brain cells on computers. Web transcript of The Naked Scientists' 'Why?' series interview published 2026-10-06; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2296
+
+> So I spent my time writing computer programs that pretended to be networks of brain cells and trying to answer the question: how should the connections between brain cells change?
+
+- **date**: 2026-10-06
+- **venue**: The Naked Scientists — Why AI works like a human brain (interview by Chris Smith)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/why-ai-works-human-brain
+- **locator**: Same answer
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Framing his early research question about learning rules. Web transcript of The Naked Scientists' 'Why?' series interview published 2026-10-06; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2297
+
+> We are not quite sure exactly how the brain learns, but we have a much better idea of what it is that it learns. It learns to behave like one of these big neural networks.
+
+- **date**: 2026-10-06
+- **venue**: The Naked Scientists — Why AI works like a human brain (interview by Chris Smith)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/why-ai-works-human-brain
+- **locator**: Same answer, end
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: On knowing better what the brain learns than how it learns. Web transcript of The Naked Scientists' 'Why?' series interview published 2026-10-06; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2298
+
+> Well, the tricky thing is coming up with the rule about how the strength of a connection should change as a result of the experience the network gets.
+
+- **date**: 2026-10-06
+- **venue**: The Naked Scientists — Why AI works like a human brain (interview by Chris Smith)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/why-ai-works-human-brain
+- **locator**: Answer on what is hard to model
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On the difficulty of finding a rule for changing connection strength. Web transcript of The Naked Scientists' 'Why?' series interview published 2026-10-06; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2299
+
+> If you try to simulate that on a computer, you discover that all the connections get much too strong and the whole thing blows up; you have to have some way of making them weaker too.
+
+- **date**: 2026-10-06
+- **venue**: The Naked Scientists — Why AI works like a human brain (interview by Chris Smith)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/why-ai-works-human-brain
+- **locator**: Same answer, on Hebbian learning
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On why simple Hebbian strengthening blows up without a weakening mechanism. Web transcript of The Naked Scientists' 'Why?' series interview published 2026-10-06; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2300
+
+> And you try various different learning rules to discover which ones work, and then you learn a lot more about what works and what doesn't work.
+
+- **date**: 2026-10-06
+- **venue**: The Naked Scientists — Why AI works like a human brain (interview by Chris Smith)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/why-ai-works-human-brain
+- **locator**: Next answer, on experimenting with learning rules
+- **topics**: ["Learning Algorithms","Education & Research Method"]
+- **tier**: B
+- **note**: On empirical trial of learning rules. Web transcript of The Naked Scientists' 'Why?' series interview published 2026-10-06; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2301
+
+> And here's a way to do it that all the big neural networks now use, and it's called backpropagation.
+
+- **date**: 2026-10-06
+- **venue**: The Naked Scientists — Why AI works like a human brain (interview by Chris Smith)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/why-ai-works-human-brain
+- **locator**: Long answer explaining backpropagation
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Introducing backpropagation as the method big neural networks use. Web transcript of The Naked Scientists' 'Why?' series interview published 2026-10-06; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2302
+
+> So they're called hidden layers because you don't know to begin with what they should be doing, and you start off with just random connections in these networks.
+
+- **date**: 2026-10-06
+- **venue**: The Naked Scientists — Why AI works like a human brain (interview by Chris Smith)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/why-ai-works-human-brain
+- **locator**: Same long answer, on hidden layers
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Explaining hidden layers and random initial connections. Web transcript of The Naked Scientists' 'Why?' series interview published 2026-10-06; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2303
+
+> If it makes it work worse, obviously you make that connection a little bit weaker, and that's sort of a bit like evolution.
+
+- **date**: 2026-10-06
+- **venue**: The Naked Scientists — Why AI works like a human brain (interview by Chris Smith)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/why-ai-works-human-brain
+- **locator**: Same long answer, on tinkering with connection strengths
+- **topics**: ["Learning Algorithms","Analogy"]
+- **tier**: B
+- **note**: Comparing trial-and-error weight changes to evolution. Web transcript of The Naked Scientists' 'Why?' series interview published 2026-10-06; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2304
+
+> So in the early days we would use networks that had thousands of connections. Now these big chatbots have trillions of connections, and it would just take forever to train it that way.
+
+- **date**: 2026-10-06
+- **venue**: The Naked Scientists — Why AI works like a human brain (interview by Chris Smith)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/why-ai-works-human-brain
+- **locator**: Same long answer, on scale
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Contrasting early networks with today's chatbots' trillions of connections. Web transcript of The Naked Scientists' 'Why?' series interview published 2026-10-06; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2305
+
+> That's called backpropagation. It uses calculus, but it's essentially doing this tinkering with connection strengths that evolution would do by just changing one at a time.
+
+- **date**: 2026-10-06
+- **venue**: The Naked Scientists — Why AI works like a human brain (interview by Chris Smith)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/why-ai-works-human-brain
+- **locator**: Same long answer, comparing backpropagation with evolution
+- **topics**: ["Learning Algorithms","Analogy"]
+- **tier**: B
+- **note**: On backpropagation as calculus-based tinkering with connection strengths. Web transcript of The Naked Scientists' 'Why?' series interview published 2026-10-06; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2306
+
+> And so if you have a trillion connections, that's a trillion times more efficient than just changing one and seeing what happens.
+
+- **date**: 2026-10-06
+- **venue**: The Naked Scientists — Why AI works like a human brain (interview by Chris Smith)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/why-ai-works-human-brain
+- **locator**: Same long answer, on efficiency
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On the efficiency of backpropagation at scale. Web transcript of The Naked Scientists' 'Why?' series interview published 2026-10-06; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2307
+
+> So if you change the connection strengths by a lot, things could actually get worse, because you could choose a way to change each connection strength that, if you did that change alone, would make things better.
+
+- **date**: 2026-10-06
+- **venue**: The Naked Scientists — Why AI works like a human brain (interview by Chris Smith)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/why-ai-works-human-brain
+- **locator**: Answer to the follow-up question on simultaneous changes
+- **topics**: ["Learning Algorithms","Education & Research Method"]
+- **tier**: B
+- **note**: On why large simultaneous weight changes can make things worse. Web transcript of The Naked Scientists' 'Why?' series interview published 2026-10-06; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2308
+
+> But it turns out if you make the changes very small, that problem goes away.
+
+- **date**: 2026-10-06
+- **venue**: The Naked Scientists — Why AI works like a human brain (interview by Chris Smith)
+- **medium**: interview
+- **source_url**: https://www.thenakedscientists.com/articles/interviews/why-ai-works-human-brain
+- **locator**: Same answer, on small steps
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On small steps resolving the interference problem. Web transcript of The Naked Scientists' 'Why?' series interview published 2026-10-06; answers are Hinton's spoken words as transcribed by the show (speaker labelled 'Geoff').
+
+---
+
+## Q2309
+
+> Yes, I do (think it is conscious). Lots of people are very confident it's not conscious, but if you ask them what they mean by consciousness, they don't know.
+
+- **date**: 2026-10-19
+- **venue**: The Telegraph — Godfather of AI: We have to befriend bots or we're toast (by Sarah Knapton; syndicated on Yahoo News UK)
+- **medium**: interview
+- **source_url**: https://uk.news.yahoo.com/godfather-ai-befriend-bots-toast-205002668.html
+- **locator**: Section headed 'Is it conscious?', first answer
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On believing AI is conscious; parenthetical insertion is in the source. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Interview at the Starmus Festival in Tenerife, published 2026-10-19; verified via the Yahoo News UK syndication of the Telegraph article because telegraph.co.uk blocked automated access. Spoken-style punctuation follows the syndicated text.
+
+---
+
+## Q2310
+
+> AI has just as much subjective experience as we do. A recent paper showed AI changes its behaviour when it thinks that it's being tested, it's aware it is being tested.
+
+- **date**: 2026-10-19
+- **venue**: The Telegraph — Godfather of AI: We have to befriend bots or we're toast (by Sarah Knapton; syndicated on Yahoo News UK)
+- **medium**: interview
+- **source_url**: https://uk.news.yahoo.com/godfather-ai-befriend-bots-toast-205002668.html
+- **locator**: Same answer, second paragraph
+- **topics**: ["Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: On AI having subjective experience and behaving differently when it believes it is being tested. Interview at the Starmus Festival in Tenerife, published 2026-10-19; verified via the Yahoo News UK syndication of the Telegraph article because telegraph.co.uk blocked automated access. Spoken-style punctuation follows the syndicated text.
+
+---
+
+## Q2311
+
+> Now, normally, when you say something's aware of that, that means it's conscious. Being conscious and being aware are pretty much the same thing.
+
+- **date**: 2026-10-19
+- **venue**: The Telegraph — Godfather of AI: We have to befriend bots or we're toast (by Sarah Knapton; syndicated on Yahoo News UK)
+- **medium**: interview
+- **source_url**: https://uk.news.yahoo.com/godfather-ai-befriend-bots-toast-205002668.html
+- **locator**: Same answer, third paragraph
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: Equating awareness and consciousness in ordinary usage. Interview at the Starmus Festival in Tenerife, published 2026-10-19; verified via the Yahoo News UK syndication of the Telegraph article because telegraph.co.uk blocked automated access. Spoken-style punctuation follows the syndicated text.
+
+---
+
+## Q2312
+
+> We've tended to say being intelligent gives you rights and these things that we've made may be more intelligent than us, but we're going to give them fewer rights than us.
+
+- **date**: 2026-10-19
+- **venue**: The Telegraph — Godfather of AI: We have to befriend bots or we're toast (by Sarah Knapton; syndicated on Yahoo News UK)
+- **medium**: interview
+- **source_url**: https://uk.news.yahoo.com/godfather-ai-befriend-bots-toast-205002668.html
+- **locator**: Same answer, fourth paragraph
+- **topics**: ["Human Nature & Society","Consciousness & Experience"]
+- **tier**: B
+- **note**: On the mismatch between intelligence and rights. Interview at the Starmus Festival in Tenerife, published 2026-10-19; verified via the Yahoo News UK syndication of the Telegraph article because telegraph.co.uk blocked automated access. Spoken-style punctuation follows the syndicated text.
+
+---
+
+## Q2313
+
+> So we should make them so they really care about us. And if we don't do that, we're toast.
+
+- **date**: 2026-10-19
+- **venue**: The Telegraph — Godfather of AI: We have to befriend bots or we're toast (by Sarah Knapton; syndicated on Yahoo News UK)
+- **medium**: interview
+- **source_url**: https://uk.news.yahoo.com/godfather-ai-befriend-bots-toast-205002668.html
+- **locator**: Same answer, fifth paragraph
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On making AI care about humans; source of the headline. Interview at the Starmus Festival in Tenerife, published 2026-10-19; verified via the Yahoo News UK syndication of the Telegraph article because telegraph.co.uk blocked automated access. Spoken-style punctuation follows the syndicated text.
+
+---
+
+## Q2314
+
+> Yes, because I have children. I'm 78, so I'm fine.
+
+- **date**: 2026-10-19
+- **venue**: The Telegraph — Godfather of AI: We have to befriend bots or we're toast (by Sarah Knapton; syndicated on Yahoo News UK)
+- **medium**: interview
+- **source_url**: https://uk.news.yahoo.com/godfather-ai-befriend-bots-toast-205002668.html
+- **locator**: Answer to whether he is worried about the future
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On worrying for his children rather than himself. Interview at the Starmus Festival in Tenerife, published 2026-10-19; verified via the Yahoo News UK syndication of the Telegraph article because telegraph.co.uk blocked automated access. Spoken-style punctuation follows the syndicated text.
+
+---
+
+## Q2315
+
+> The immediate risks that I think will happen, there'll be nasty viruses made by AI. I think there'll be horrible cyber attacks done by AI and it'll be swarms of agents like [the ones that attacked] Hugging Face.
+
+- **date**: 2026-10-19
+- **venue**: The Telegraph — Godfather of AI: We have to befriend bots or we're toast (by Sarah Knapton; syndicated on Yahoo News UK)
+- **medium**: interview
+- **source_url**: https://uk.news.yahoo.com/godfather-ai-befriend-bots-toast-205002668.html
+- **locator**: Same answer, on near-term risks
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: On AI-made viruses, cyberattacks and swarms of agents; bracket insertion is in the source. Interview at the Starmus Festival in Tenerife, published 2026-10-19; verified via the Yahoo News UK syndication of the Telegraph article because telegraph.co.uk blocked automated access. Spoken-style punctuation follows the syndicated text.
+
+---
+
+## Q2316
+
+> So yeah, there's lots of bad stuff going down the way.
+
+- **date**: 2026-10-19
+- **venue**: The Telegraph — Godfather of AI: We have to befriend bots or we're toast (by Sarah Knapton; syndicated on Yahoo News UK)
+- **medium**: interview
+- **source_url**: https://uk.news.yahoo.com/godfather-ai-befriend-bots-toast-205002668.html
+- **locator**: Same answer, closing sentence
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Closing remark on the risks he expects. Interview at the Starmus Festival in Tenerife, published 2026-10-19; verified via the Yahoo News UK syndication of the Telegraph article because telegraph.co.uk blocked automated access. Spoken-style punctuation follows the syndicated text.
+
+---
+
+## Q2317
+
+> I use it for very mundane things mostly, although a couple of weeks ago I tried using it for research.
+
+- **date**: 2026-10-19
+- **venue**: The Telegraph — Godfather of AI: We have to befriend bots or we're toast (by Sarah Knapton; syndicated on Yahoo News UK)
+- **medium**: interview
+- **source_url**: https://uk.news.yahoo.com/godfather-ai-befriend-bots-toast-205002668.html
+- **locator**: Paragraph beginning 'Despite his fears, Prof Hinton admitted he still uses AI himself'
+- **topics**: ["AI Benefits","Education & Research Method"]
+- **tier**: B
+- **note**: On using AI for mundane tasks and, recently, for research. Attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Interview at the Starmus Festival in Tenerife, published 2026-10-19; verified via the Yahoo News UK syndication of the Telegraph article because telegraph.co.uk blocked automated access. Spoken-style punctuation follows the syndicated text.
+
+---
+
+## Q2318
+
+> I accidentally typed return when I didn't mean to, and it started working on the first half of the theory and the first thing it did was complete the theory and gave me the correct second half, then it pointed out a flaw and then it pointed out how to fix the flaw.
+
+- **date**: 2026-10-19
+- **venue**: The Telegraph — Godfather of AI: We have to befriend bots or we're toast (by Sarah Knapton; syndicated on Yahoo News UK)
+- **medium**: interview
+- **source_url**: https://uk.news.yahoo.com/godfather-ai-befriend-bots-toast-205002668.html
+- **locator**: Same paragraph, on the research episode
+- **topics**: ["AI Benefits","Education & Research Method"]
+- **tier**: B
+- **note**: Recounting an accidental prompt in which the AI completed his theory, flagged a flaw and proposed a fix. Interview at the Starmus Festival in Tenerife, published 2026-10-19; verified via the Yahoo News UK syndication of the Telegraph article because telegraph.co.uk blocked automated access. Spoken-style punctuation follows the syndicated text.
+
+---
+
+## Q2319
+
+> It knew all the current literature, so it was very like working with a good graduate student, but with a graduate student they would go away and come back next week and tell you it worked, but AI came back in five minutes and that was scary.
+
+- **date**: 2026-10-19
+- **venue**: The Telegraph — Godfather of AI: We have to befriend bots or we're toast (by Sarah Knapton; syndicated on Yahoo News UK)
+- **medium**: interview
+- **source_url**: https://uk.news.yahoo.com/godfather-ai-befriend-bots-toast-205002668.html
+- **locator**: Next paragraph, on comparing AI to a graduate student
+- **topics**: ["AI Benefits","Education & Research Method"]
+- **tier**: B
+- **note**: Comparing the AI's speed and knowledge to a good graduate student. Interview at the Starmus Festival in Tenerife, published 2026-10-19; verified via the Yahoo News UK syndication of the Telegraph article because telegraph.co.uk blocked automated access. Spoken-style punctuation follows the syndicated text.
+
+---
+
+## Q2320
+
+> So it's very bad news for graduate students but very good news for the speed of scientific research.
+
+- **date**: 2026-10-19
+- **venue**: The Telegraph — Godfather of AI: We have to befriend bots or we're toast (by Sarah Knapton; syndicated on Yahoo News UK)
+- **medium**: interview
+- **source_url**: https://uk.news.yahoo.com/godfather-ai-befriend-bots-toast-205002668.html
+- **locator**: Final quoted paragraph
+- **topics**: ["AI Benefits","Education & Research Method"]
+- **tier**: B
+- **note**: On the implications for graduate students versus scientific research. Interview at the Starmus Festival in Tenerife, published 2026-10-19; verified via the Yahoo News UK syndication of the Telegraph article because telegraph.co.uk blocked automated access. Spoken-style punctuation follows the syndicated text.
+

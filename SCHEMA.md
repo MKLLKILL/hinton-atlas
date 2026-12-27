@@ -1,4 +1,4 @@
-# Data Specification (Schema v1.34)
+# Data Specification (Schema v1.35)
 
 This file describes the structure, fields, values, and validation rules of `quotes.md`. The validator is `scripts/validate.py`.
 
@@ -176,3 +176,4 @@ Validation must pass before committing. A change to fields or the vocabulary is 
 - **v1.32 (2026-12-28)**: Corpus expanded from 1946 to 2014 quotes across 168 verified sources; added a 2017 BBVA Foundation acceptance speech, a 2022 Robot Brains Podcast episode, and 2026 CBC News and euronews interviews (all auto-captioned YouTube sources). No schema fields or vocabulary changed.
 - **v1.33 (2026-12-28)**: Corpus expanded from 2014 to 2127 quotes across 174 verified sources; added a 2014 MIT colloquium video, a 2019 CACM Q&A, a 2021 IIT Bombay convocation address (tier A PDF), 2023 Cambridge and MIT lecture transcripts, and a 2026 Scientific American interview. No schema fields or vocabulary changed.
 - **v1.34 (2026-12-28)**: Corpus expanded from 2127 to 2172 quotes across 176 verified sources; added Hinton's 2019 Royal Society of Edinburgh President's Lecture (SpeechLib transcript) and a 2025 Radical Talks conversation with Jeff Dean moderated by Jordan Jacobs. No schema fields or vocabulary changed.
+- **v1.35 (2026-12-28)**: Corpus expanded from 2172 to 2320 quotes across 187 verified sources; added a 2017 Fields Institute lecture transcript and ten text sources spanning 2023–2026. No schema fields or vocabulary changed.
