@@ -40,10 +40,10 @@ This Skill lets an agent answer "what did Hinton say" from this repository's cor
 
 ## Boundaries and honesty
 
-- The corpus currently holds **134 tier A/B English quotes (2015-03-09 to 2026-11-09; 50 tier A, 84 tier B) from 14 verified sources**, covering 13 thematic clusters and 9 cross-cutting tags. It **does not represent the full range of Hinton's views**; handle anything outside it under rule 3.
+- The corpus currently holds **215 tier A/B English quotes (2015-03-09 to 2026-11-09; 60 tier A, 155 tier B) from 17 verified sources**, covering 13 thematic clusters and 9 cross-cutting tags. It **does not represent the full range of Hinton's views**; handle anything outside it under rule 3.
 - If an ellipsis `...` appears, check `note`: it may be the source's own omission; do not fill in omitted words yourself.
 - `tier C` is media paraphrase without context and should be presented with that caveat; tier `D` lives only in `appendix.md` and must not be quoted as his words.
-- Several sources are speech-recognized or third-party transcripts (e.g. the Stanford Digital Economy Lab page, Singju Post); `note` flags these. Do not treat transcription errors as Hinton's own wording.
+- Several sources are speech-recognized or third-party transcripts (e.g. the Stanford Digital Economy Lab page, Singju Post, Digital Watch Observatory, and YouTube auto-captions); `note` flags these. Do not treat transcription errors as Hinton's own wording.
 - For very recent events or remarks after 2026-11 (and anything absent from the corpus), do not fill in from memory; tell the user the corpus does not cover it and suggest checking a primary source.
 - When citing, give the original `source_url` only; never claim this repository stores audio or video.
 

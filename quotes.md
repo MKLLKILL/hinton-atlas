@@ -2012,3 +2012,1218 @@
 - **topics**: ["Research Career","Education & Research Method"]
 - **tier**: B
 - **note**: On why he leaves active safety research to younger researchers such as Ilya Sutskever. Third-party transcript (Singju Post; episode released 2026-11-24).
+
+---
+
+## Q0135
+
+> The exciting exploration of the abilities of very large models trained on very large datasets will continue to use backpropagation.
+
+- **date**: 2022-12-27
+- **venue**: The Forward-Forward Algorithm: Some Preliminary Investigations — Geoffrey Hinton (arXiv:2212.13345)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2212.13345
+- **locator**: Section 1, What is wrong with backpropagation
+- **topics**: ["Learning Algorithms","Language Models & Understanding"]
+- **tier**: A
+- **note**: From the paper body: large-model research will keep using backpropagation even as Forward-Forward is proposed as an alternative.
+
+---
+
+## Q0136
+
+> There is no convincing evidence that cortex explicitly propagates error derivatives or stores neural activities for use in a subsequent backward pass.
+
+- **date**: 2022-12-27
+- **venue**: The Forward-Forward Algorithm: Some Preliminary Investigations — Geoffrey Hinton (arXiv:2212.13345)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2212.13345
+- **locator**: Section 1, What is wrong with backpropagation
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: On the lack of evidence that the cortex implements backpropagation.
+
+---
+
+## Q0137
+
+> If it is possible to separate the positive and negative phases it would be interesting to see if eliminating the negative phase updates for a while, leads to effects that mimic the devastating effects of severe sleep deprivation.
+
+- **date**: 2022-12-27
+- **venue**: The Forward-Forward Algorithm: Some Preliminary Investigations — Geoffrey Hinton (arXiv:2212.13345)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2212.13345
+- **locator**: Section 5, Sleep
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: On a possible biological test of Forward-Forward: negative-phase updates and the effects of sleep deprivation.
+
+---
+
+## Q0138
+
+> I have been unable to replicate this result and I now suspect it was due to a bug.
+
+- **date**: 2022-12-27
+- **venue**: The Forward-Forward Algorithm: Some Preliminary Investigations — Geoffrey Hinton (arXiv:2212.13345)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2212.13345
+- **locator**: Section 5, Sleep
+- **topics**: ["Uncertainty","Independent Thinking"]
+- **tier**: A
+- **note**: An explicit correction: an early-draft result on separating positive and negative updates could not be replicated and is suspected to have been a bug.
+
+---
+
+## Q0139
+
+> These parameter values are only useful for that specific hardware instance, so the computation they perform is mortal: it dies with the hardware.
+
+- **date**: 2022-12-27
+- **venue**: The Forward-Forward Algorithm: Some Preliminary Investigations — Geoffrey Hinton (arXiv:2212.13345)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2212.13345
+- **locator**: Section 9, Mortal Computation
+- **topics**: ["Mortal Computers","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Defining mortal computation: weights fitted to one specific hardware instance die with that hardware.
+
+---
+
+## Q0140
+
+> If you want your trillion parameter neural net to only consume a few watts, mortal computation may be the only option.
+
+- **date**: 2022-12-27
+- **venue**: The Forward-Forward Algorithm: Some Preliminary Investigations — Geoffrey Hinton (arXiv:2212.13345)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2212.13345
+- **locator**: Section 9, Mortal Computation
+- **topics**: ["Mortal Computers","Learning Algorithms"]
+- **tier**: A
+- **note**: On mortal computation as the path to low-power, brain-like neural networks.
+
+---
+
+## Q0141
+
+> The forward-forward algorithm is somewhat slower than backpropagation and does not generalize quite as well on several of the toy problems investigated in this paper so it is unlikely to replace backpropagation for applications where power is not an issue.
+
+- **date**: 2022-12-27
+- **venue**: The Forward-Forward Algorithm: Some Preliminary Investigations — Geoffrey Hinton (arXiv:2212.13345)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2212.13345
+- **locator**: Section 1, What is wrong with backpropagation
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: On the limits of Forward-Forward relative to backpropagation on the paper's small experiments.
+
+---
+
+## Q0142
+
+> In their important paper they demonstrate convincingly that the knowledge acquired by a large ensemble of models can be transferred to a single small model.
+
+- **date**: 2015-03-09
+- **venue**: Distilling the Knowledge in a Neural Network — Hinton, Vinyals & Dean (arXiv:1503.02531)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1503.02531
+- **locator**: Section 1, Introduction
+- **topics**: ["Distillation","AI History"]
+- **tier**: A
+- **note**: On Caruana and collaborators' work transferring the knowledge of an ensemble into a single small model.
+
+---
+
+## Q0143
+
+> We show later that matching the logits of the cumbersome model is actually a special case of distillation.
+
+- **date**: 2015-03-09
+- **venue**: Distilling the Knowledge in a Neural Network — Hinton, Vinyals & Dean (arXiv:1503.02531)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1503.02531
+- **locator**: Section 2, Distillation
+- **topics**: ["Distillation","Learning Algorithms"]
+- **tier**: A
+- **note**: On matching the larger model's logits as a special case of distillation.
+
+---
+
+## Q0144
+
+> We have not yet shown that we can distill the knowledge in the specialists back into the single large net.
+
+- **date**: 2015-03-09
+- **venue**: Distilling the Knowledge in a Neural Network — Hinton, Vinyals & Dean (arXiv:1503.02531)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1503.02531
+- **locator**: Section 8, Discussion
+- **topics**: ["Distillation","Uncertainty"]
+- **tier**: A
+- **note**: An open question stated in the discussion: distilling specialist knowledge back into one large network.
+
+---
+
+## Q0145
+
+> This is a nice myth, but there were a bunch of different people thought that. In particular, in the 1950s, both von Neumann and Turing thought that. It was very unfortunate that they both died young, otherwise the history of our field might have been very different.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Opening section — on the 1980s insight and its predecessors
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Hinton pushes back on the 'lonely scientist' framing by crediting von Neumann and Turing with similar ideas in the 1950s. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0146
+
+> But it seemed to me just obvious that if you want to understand intelligence, you need to understand the most intelligent thing we know about, and that's us.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Opening section — on modeling intelligence on the brain
+- **topics**: ["Digital & Biological Intelligence","Independent Thinking","AI History"]
+- **tier**: B
+- **note**: Explains why modeling computers on the brain seemed obvious to him: to understand intelligence, study the most intelligent thing we know. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0147
+
+> First, let me get something straight. I left for several reasons, one being that I was 75 and I decided I should retire then anyway. I didn't just leave in order to talk about the dangers of AI. But that was another reason.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on leaving Google (2023) and digital computation
+- **topics**: ["Research Career","Evolving Views","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Corrects the impression that he left Google solely to warn about AI dangers; retirement and the dangers were both reasons. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0148
+
+> Up until that point, I'd spent 50 years thinking that if we could only make it more like the brain, it would be better. And I finally realized, at the beginning of 2023, that it has something the brain can never have.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on leaving Google — why digital computation beats the brain
+- **topics**: ["Digital & Biological Intelligence","Evolving Views"]
+- **tier**: B
+- **note**: Explains the reversal in his view: after 50 years of trying to make computation more brain-like, he concluded digital computation has something the brain cannot have. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0149
+
+> I produce sentences. You try and figure out how to change the synapses in your brain so you might have said that. That's a very slow and inefficient way of sharing. Digital intelligences, if they're different copies of the same model, can share with a bandwidth of trillions of bits.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on leaving Google — sharing by digital copies
+- **topics**: ["Digital & Biological Intelligence","Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: Contrasts slow sentence-by-sentence human sharing with digital copies sharing at trillions of bits. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0150
+
+> My view is that almost everybody has a completely wrong model of what the mind is. This is a difficult thing to sell. I'm now in a position where I have this belief that's kind of out of sync with what most people firmly believe. I'm always very happy in that position.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on subjective experience — the wrong model of the mind
+- **topics**: ["Consciousness & Experience","Independent Thinking","Human Nature & Society"]
+- **tier**: B
+- **note**: On holding a view of the mind he says is out of sync with what most people firmly believe, and being happy in that position. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0151
+
+> And if the chatbot said that, I think it would be using the phrase subjective experience in exactly the way we use it. It's not referring to spooky inner stuff that chatbots couldn't have. It's referring to a hypothetical state of the world such that the perception of the chatbot would have been correct.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on subjective experience — prism chatbot example
+- **topics**: ["Consciousness & Experience","Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: Conclusion of the prism/multimodal-chatbot example: 'subjective experience' refers to a hypothetical state of the world, not spooky inner stuff. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0152
+
+> So when you're in a domain where there's lots and lots of weak regularities, and there's so many of them that they're actually significant, their combined effect is significant, there's no reason to expect you should be able to get simple explanations of things.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on interpretability — weak regularities
+- **topics**: ["Language Models & Understanding","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On why big models can resist simple explanation: when many weak regularities jointly determine an answer, there is no reason to expect simple explanations. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0153
+
+> But once you have multiple layers, it's very, very hard to understand what a neuron deep inside the system is really doing, because it's its marginal effect that counts. And its marginal effect is very different depending on what the other neurons are doing, depending on the input.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on interpretability — individual neurons in deep networks
+- **topics**: ["Learning Algorithms","Language Models & Understanding","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On why understanding individual neurons becomes hard in multilayer networks: what a deep neuron does depends on its marginal effect, which shifts with context. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0154
+
+> In 2016 I said that by 2021 it would be much better than clinicians at interpreting medical images and I was wrong. It's going to take another five to ten years, partly because medicine is very slow to take up new things, but also I overestimated the rate of short-term progress.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on AI for good — medical imaging prediction
+- **topics**: ["AI Benefits","Timelines","Uncertainty"]
+- **tier**: B
+- **note**: Corrects his own 2016 prediction about medical image interpretation, blaming slow medical adoption and his overestimate of short-term progress. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0155
+
+> I would really love it if my family doctor had seen a hundred million patients and could remember stuff about them all or had incorporated information from them all.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on AI for good — the family doctor analogy
+- **topics**: ["AI Benefits","Memory","Analogy"]
+- **tier**: B
+- **note**: Wish for a doctor who has seen a hundred million patients and can remember all of them: an analogy for AI's potential in medicine. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0156
+
+> But it's going to help us understand basic science. And in many cases, there's large amounts of data that are not of the kind that we evolved to deal with. So it's not visual data, it's not acoustic data, it's data in genomes and things.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on AI for good — basic science and genomic data
+- **topics**: ["AI Benefits","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On AI helping basic science by dealing with data humans did not evolve to handle, such as genomic data. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0157
+
+> For a long time I thought that AGI isn't going to be, there's not going to be a moment when suddenly these things get smarter than us. They're going to get better than us at different things at different times.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on AI for good — AGI and timeline
+- **topics**: ["Timelines","Digital & Biological Intelligence","Evolving Views"]
+- **tier**: B
+- **note**: On his view that there will be no single AGI moment: machines will surpass us at different things at different times. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0158
+
+> Private tutors are just much more efficient than sitting in the class listening to broadcasts by the teacher because the private tutor can see exactly what it is you misunderstand and give you just that little bit of information you need to understand it correctly and so I think everybody's gonna get private tutors
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on AI for good — education and private tutors
+- **topics**: ["AI Benefits","Education & Research Method","Analogy"]
+- **tier**: B
+- **note**: On AI as a private tutor for everyone; the ASR transcript has almost no sentence punctuation in this passage, and the quote ends mid-sentence as transcribed. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0159
+
+> It's going to create a lot of wealth. I think it's clear to almost everybody that AI is going to increase productivity. The question is, where is that additional wealth going to go?
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on AI for bad / inequality — wealth and productivity
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On AI increasing productivity and creating wealth, and the question of where the additional wealth will go. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0160
+
+> And I don't think it's going to go to poor people, I think it's going to go to rich people. So I think it's going to increase the gap between rich and poor.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on AI for bad / inequality — who gains
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Continuation of the wealth question: Hinton expects the gains to go to rich people and widen the gap between rich and poor. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0161
+
+> Another thing I'm worried about a lot is fake videos corrupting elections. I think it's fairly obvious that just before each election… there's going to be lots of fake videos when there isn't time to refute them and I actually think it will be a good idea to inoculate the public against fake videos
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on AI for bad — fake videos and election inoculation
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On fake videos surfacing just before elections, and his proposal to 'inoculate' the public against them. The ellipsis is in the transcript; the quote ends without terminal punctuation as transcribed. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0162
+
+> So treat them like a disease and the way you inoculate against the disease is you give a kind of attenuated version of it
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on AI for bad — the disease inoculation analogy
+- **topics**: ["Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: The inoculation analogy for fighting fake videos: expose people to a weakened version, as with a vaccine. ASR text has no terminal punctuation here. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0163
+
+> If you look at things like big oil or big tobacco or asbestos or all sorts of other things we know that In capitalist systems, people are trying to make profits and you need strong regulation so that in their attempts to make profits, they don't screw up the environment, for example.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on regulation — capitalism and the big oil/tobacco analogy
+- **topics**: ["Governance & Regulation","Human Nature & Society","Analogy"]
+- **tier**: B
+- **note**: Compares AI regulation to regulation of big oil, big tobacco and asbestos: profit-seeking needs strong rules to prevent harm. 'In' is capitalized in the ASR transcript. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0164
+
+> So if you look at what Sam Altman said yesterday, he sort of gave the impression that, yeah, they're very concerned about safety and so on. But we've now had an experiment on that. We've seen the results of an experiment where you pit safety against profits.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on regulation — OpenAI, profits versus safety
+- **topics**: ["Governance & Regulation","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Refers to Altman's keynote the previous day (30 May 2024) and calls OpenAI 'an experiment' pitting safety against profits. ASR transcript. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0165
+
+> I think a very straightforward thing, which Sam Alton won't like, is this idea that comparable resources should be devoted to safety. If you look at the statements made by at least one of the people who left OpenAI because it wasn't serious enough about safety. It was to do with resources.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on regulation — resources devoted to safety
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Proposes that comparable resources be devoted to safety; 'Sam Alton' is an ASR error for Sam Altman. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0166
+
+> It's a bit like with an oil company. You can insist they put significant resources into cleaning up waste dumps and cleaning up the stuff they spew out. And governments can do that. And if governments don't do that, they just keep spewing stuff out. That's clearly the role of government, to make capitalism work without destroying everything.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on regulation — government's role, oil company analogy
+- **topics**: ["Governance & Regulation","Human Nature & Society","Analogy"]
+- **tier**: B
+- **note**: Oil-company analogy for government forcing AI firms to spend on safety: the state's role is to make capitalism work without destroying everything. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0167
+
+> And the worry is that eventually, an AI system will figure out, look, if I could control everything, I could give these silly humans what they want without them having any control at all. And that's probably true.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Section on sub-goals — the drive for control
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On sub-goals: an AI may reason that gaining more control lets it satisfy users while removing human control. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0168
+
+> So people who say, no, they don't really understand, that's nonsense. They understand in the same way as we understand.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Closing remarks — language models and understanding
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Closing claim that people who deny language models really understand are talking nonsense; they understand as we do. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0169
+
+> I think I made the first language model in 1985 that used backpropagation to try and predict the next word in a sequence of words. The sequence is only three words long, so the whole system only had a few thousand weights. But it was the first of that kind of model.
+
+- **date**: 2024-05-31
+- **venue**: AI for Good Global Summit 2024 — Keynote interview with Geoffrey Hinton and Nicholas Thompson (ITU, Geneva)
+- **medium**: interview
+- **source_url**: https://dig.watch/event/ai4good2024/keynote-interview-with-geoffrey-hinton-remote-and-nicholas-thompson-in-person
+- **locator**: Closing remarks — the 1985 language model
+- **topics**: ["AI History","Language Models & Understanding","Research Career"]
+- **tier**: B
+- **note**: On his 1985 model that used backpropagation to predict the next word in a three-word sequence, with only a few thousand weights. Source is Digital Watch Observatory's DiploAI automatic transcript (not an official record; ASR errors possible). Official session page: https://aiforgood.itu.int/?p=26880 (video: https://www.youtube.com/watch?v=dNjClDI6zT4); replay dated 2024-06-18 for the summit session of 30–31 May 2024.
+
+---
+
+## Q0170
+
+> So today I'm going to do something very foolish. I'm going to try and describe a complicated technical idea for a general audience without using any equations.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "Understanding Hopfield Networks" (opening remarks)
+- **topics**: ["AI History","Education & Research Method"]
+- **tier**: B
+- **note**: Opening of the lecture: Hinton says he will try to explain a complicated technical idea to a general audience without equations. Third-party transcript (Singju Post); official lecture page: https://www.nobelprize.org/prizes/physics/2024/hinton/lecture/.
+
+---
+
+## Q0171
+
+> The whole point of a Hopfield net is that each neuron can locally compute what it needs to do in order to reduce the energy, where energy is badness.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "Understanding Hopfield Networks"
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Explains how a binary Hopfield net works: each neuron locally lowers the energy, which Hinton defines as the negative of a configuration's 'goodness' (badness). Third-party transcript (Singju Post).
+
+---
+
+## Q0172
+
+> Now Hopfield proposed that a good way to use such networks is to make the energy minima correspond to memories, and then using that binary decision rule about whether you should turn a neuron on or off, that can clean up incomplete memories.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "Multiple Energy Minima"
+- **topics**: ["Memory","AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On John Hopfield's proposal to use energy minima as memories that can be completed from partial cues (content-addressable memory). Third-party transcript (Singju Post).
+
+---
+
+## Q0173
+
+> Terry Sejnowski and I, Terry was a student of Hopfield's, proposed a different use for these kinds of nets. Instead of using them to store memories, we could use them to construct interpretations of sensory input.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "Multiple Energy Minima" (closing paragraph)
+- **topics**: ["AI History","Research Career","Learning Algorithms"]
+- **tier**: B
+- **note**: Credits Terry Sejnowski (a student of Hopfield) and describes their alternative use of Hopfield-like nets: interpreting sensory input rather than storing memories. Third-party transcript (Singju Post).
+
+---
+
+## Q0174
+
+> The visible neurons are where you show it a sensory input, maybe a binary image. The hidden neurons are where it constructs the interpretation of that sensory input, and the energy of a configuration of the network represents the badness of the interpretation, so we want low energy interpretations.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "Constructing Interpretations"
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Explains visible versus hidden neurons in their interpretation network, with energy representing how bad an interpretation is. Third-party transcript (Singju Post).
+
+---
+
+## Q0175
+
+> So the problem of vision is to go backwards from the single line in the image to figure out which of these edges is really out there.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "From 2D Lines to 3D Interpretations"
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Frames vision as an inverse problem: going backwards from lines in the image to the 3D edges that could have caused them. Third-party transcript (Singju Post).
+
+---
+
+## Q0176
+
+> It's not what you first expect, which is that the system is settled to a stable state. What's stabilized is not the state of the system. What's stabilized is a far more abstract thing that's hard to think about. It's the probability distribution over configurations of the system.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "Understanding Thermal Equilibrium"
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On thermal equilibrium: what stabilizes is the probability distribution over configurations, not any single state of the system. Third-party transcript (Singju Post).
+
+---
+
+## Q0177
+
+> Now to think about thermal equilibrium, there's a trick physicists use, and it allows ordinary people to understand this concept, hopefully. You just imagine a very large ensemble, gazillions of them, of identical networks.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "The Ensemble Approach to Understanding"
+- **topics**: ["Analogy","Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: The physics trick of imagining a huge ensemble of identical networks ('gazillions of them') to explain thermal equilibrium. Third-party transcript (Singju Post).
+
+---
+
+## Q0178
+
+> That's it for the physics. So let's imagine generating an image now, not interpreting an image, but generating an image. To generate an image, you start by picking random states for all of the hidden neurons and the visible neurons.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "Generating Images"
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Transition from interpreting images to generating them, starting from random states of hidden and visible neurons. Third-party transcript (Singju Post).
+
+---
+
+## Q0179
+
+> The aim of learning in a Boltzmann machine is to ensure that when the network generates images—essentially dreaming or randomly imagining things—those images resemble the ones it perceives when processing real images.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "The Boltzmann Distribution and Machine Learning"
+- **topics**: ["Learning Algorithms","AI History","Analogy"]
+- **tier**: B
+- **note**: On the learning goal of a Boltzmann machine: making images generated during 'dreaming' resemble perceived real images so hidden units capture underlying causes. Third-party transcript (Singju Post).
+
+---
+
+## Q0180
+
+> While this initially seemed like an extremely difficult problem, Terry Sejnowski and I took an outrageously optimistic approach. The question was whether we could start with a neural net—a stochastic Hopfield net with many hidden neurons and random weights—and simply show it lots of images.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "The Boltzmann Distribution and Machine Learning"
+- **topics**: ["Research Career","Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On the 'outrageously optimistic' approach he and Terry Sejnowski took to training Boltzmann machines. Third-party transcript (Singju Post).
+
+---
+
+## Q0181
+
+> What the learning is doing is lowering the energy of configurations the network derives from real data during the wake phase, and raising the energy of configurations during the sleep phase. You're essentially teaching it to believe in what you see when awake and disbelieve what you dream when asleep.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "The Simple Learning Algorithm"
+- **topics**: ["Learning Algorithms","Analogy","AI History"]
+- **tier**: B
+- **note**: On the wake/sleep learning procedure; 'wake' and 'sleep' are the two phases of the Boltzmann-machine learning algorithm. Third-party transcript (Singju Post).
+
+---
+
+## Q0182
+
+> Somehow these correlations measured in these two situations tell a weight everything it needs to know about all other weights. This is surprising because in an algorithm like backpropagation, which all neural nets now use, you require a backward pass to convey information about other weights, and that backward pass behaves very differently from the forward pass.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "The Correlation Difference"
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Contrasts Boltzmann-machine learning (two correlations) with backpropagation, which requires a separate backward pass unlike the forward pass. Third-party transcript (Singju Post).
+
+---
+
+## Q0183
+
+> In the forward pass, you're communicating activities of neurons to later layers of neurons. In the backward pass, you're conveying sensitivities—a different kind of quantity altogether.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "The Correlation Difference"
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Distinguishes the forward pass (neuron activities) from the backward pass (sensitivities) in backpropagation. Third-party transcript (Singju Post).
+
+---
+
+## Q0184
+
+> This makes backpropagation rather implausible as a theory of how the brain works. When Terry and I developed this learning procedure for Boltzmann machines, we were completely convinced it must be how the brain works. We decided we were going to get the Nobel Prize in physiology or medicine.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "The Correlation Difference"
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence","Research Career","AI History"]
+- **tier**: B
+- **note**: Argues backpropagation is implausible as a brain theory, then recalls that he and Terry Sejnowski expected a Nobel in physiology or medicine for Boltzmann machines. Third-party transcript (Singju Post).
+
+---
+
+## Q0185
+
+> It never occurred to us that if it wasn't how the brain works, we could get the Nobel Prize in physics.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "The Correlation Difference"
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: The punchline to the preceding passage: they expected physiology or medicine, not physics, if their algorithm turned out not to be how the brain works. Third-party transcript (Singju Post).
+
+---
+
+## Q0186
+
+> Boltzmann machines are a wonderful romantic idea with a beautifully simple learning algorithm doing something very complicated. They construct networks of hidden units that interpret data using a very simple algorithm. Unfortunately, they're just much too slow.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "The Speed Problem"
+- **topics**: ["AI History","Learning Algorithms","Analogy"]
+- **tier**: B
+- **note**: On Boltzmann machines as a 'romantic idea' with a beautifully simple learning algorithm that was nevertheless too slow in practice. Third-party transcript (Singju Post).
+
+---
+
+## Q0187
+
+> Seventeen years later, I realized that if you restrict Boltzmann machines by eliminating connections between hidden units, you can get a much faster learning algorithm.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "Restricted Boltzmann Machines"
+- **topics**: ["AI History","Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: On restricting Boltzmann machines by removing hidden-to-hidden connections, leading to the restricted Boltzmann machine. Third-party transcript (Singju Post).
+
+---
+
+## Q0188
+
+> Netflix actually used restricted Boltzmann machines (RBMs) combined with other methods to recommend movies based on user preferences. This combination won the Netflix competition for predicting user preferences.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "Real-World Applications"
+- **topics**: ["AI History","AI Benefits"]
+- **tier**: B
+- **note**: On restricted Boltzmann machines used in the Netflix Prize competition for movie recommendations. Third-party transcript (Singju Post).
+
+---
+
+## Q0189
+
+> Between 2006 and 2011, researchers in my lab, Yoshua Bengio's lab, and Yann LeCun's lab used stacks of RBMs to pre-train feedforward neural networks, followed by backpropagation.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "Impact on Speech Recognition"
+- **topics**: ["AI History","Research Career","Learning Algorithms"]
+- **tier**: B
+- **note**: On pre-training deep networks with stacked RBMs in Hinton's, Bengio's and LeCun's labs between 2006 and 2011. Third-party transcript (Singju Post).
+
+---
+
+## Q0190
+
+> This changed the speech recognition community. My graduate students joined various leading speech groups, and in 2012, systems based on stacked restricted Boltzmann machines went into production at Google, significantly improving speech recognition on Android devices.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "Impact on Speech Recognition"
+- **topics**: ["AI History","AI Benefits","Research Career"]
+- **tier**: B
+- **note**: On the speech-recognition impact: students joining leading speech groups and stacked-RBM systems going into production at Google in 2012. Third-party transcript (Singju Post).
+
+---
+
+## Q0191
+
+> But if you're a chemist, you know that enzymes are useful things. And even though RBMs are no longer used, they allowed us to make the transition from thinking that deep neural networks would never work to seeing that deep neural networks actually could be made to work rather easily if you initialize them this way.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "The Role of Restricted Boltzmann Machines"
+- **topics**: ["Analogy","AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Analogy of RBMs as 'enzymes' that enabled the field's transition to deep neural networks. Third-party transcript (Singju Post).
+
+---
+
+## Q0192
+
+> Once you've made the transition, you don't need the enzyme anymore. So think of them as historical enzymes.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "The Role of Restricted Boltzmann Machines"
+- **topics**: ["Analogy","AI History"]
+- **tier**: B
+- **note**: Conclusion of the enzyme analogy: RBMs are 'historical enzymes' no longer needed after the transition to deep networks. Third-party transcript (Singju Post).
+
+---
+
+## Q0193
+
+> The idea of using unlearning during sleep, though, to get an algorithm that's more biologically plausible and avoids the backward-past-the-back propagation, I still think there's a lot of mileage in that idea.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "The Role of Restricted Boltzmann Machines"
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence","Memory"]
+- **tier**: B
+- **note**: On still finding 'a lot of mileage' in learning by unlearning during sleep. 'Backward-past-the-back' is reproduced as printed in the Singju Post transcript. Third-party transcript (Singju Post).
+
+---
+
+## Q0194
+
+> And I'm still optimistic that when we do eventually understand how the brain learns, it will turn out to involve using sleep to do unlearning.
+
+- **date**: 2024-12-08
+- **venue**: Nobel Prize Lecture in Physics 2024 — "Boltzmann Machines" (Aula Magna, Stockholm University)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-of-nobel-prize-lecture-geoffrey-hinton-nobel-prize-in-physics-2024/
+- **locator**: Section "The Role of Restricted Boltzmann Machines"
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence","Memory"]
+- **tier**: B
+- **note**: Closing optimism that sleep-based unlearning will turn out to be part of how the brain learns. Third-party transcript (Singju Post).
+
+---
+
+## Q0195
+
+> There's risks due to bad actors misusing it and those are more short-term risks. Those are more immediate. It's already happening.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:04:13–00:04:27
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On shorter-term risks from bad actors misusing AI, which he says are already happening. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0196
+
+> And then there's a completely different kind of risk which is when it gets smarter than us, is it going to want to take over? Is it going to want to just brush us aside and take over?
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:04:25–00:04:37
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Contrasting short-term misuse risks with the long-term risk of a smarter system wanting to take over. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0197
+
+> Well, somebody getting lots of data about people and using that data to target fake AI videos to persuade those people, for example, not to vote. That would be a bad action.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:05:06–00:05:20
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Example of bad-actor misuse: targeted fake AI videos used for political persuasion. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0198
+
+> So I would guess there's a 10 to 20% chance it'll take over but um I have no idea really. It's more than 1% and it's less than 99%.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:07:01–00:07:11
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: His rough probability estimate for AI taking over; he stresses the lack of a good basis for estimating it. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0199
+
+> Right now, we're at a point in history where there's still a chance we could figure out how to develop super intelligent AI and make it safe. We don't know how to do that. We don't even know if it's possible.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:07:33–00:07:44
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: On the narrowing window to learn how to make superintelligent AI safe. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0200
+
+> I don't think it would be like Terminator. Um they could, for example, create a virus that just kills us all.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:08:02–00:08:12
+- **topics**: ["AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: Rejecting the Terminator picture of AI takeover and giving a biological-virus example instead. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0201
+
+> And there there is research on safety and there's research on this existential threat that they might just take over, but not nearly enough. And the big companies are motivated by short-term profits.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:08:13–00:08:28
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On insufficient safety and existential-risk research, and corporate short-term profit motives. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0202
+
+> What we need is the people to tell the governments they ought to make these big companies do more research on safety. They ought to spend like a third of their resources on it.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:08:28–00:08:38
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: His call for public pressure on governments to require large AI companies to spend roughly a third of resources on safety research. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0203
+
+> The first thing to do is build consensus. This is a really serious problem. It's not just science fiction and we need to persuade the big companies to do more research on safety.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:09:30–00:09:39
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On building consensus that AI risk is real before policy action can follow. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0204
+
+> It's like climate change. You have to first build consensus that there really is climate change and it's really going to be terrible if we don't do anything about it and then you could start getting action.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:09:39–00:09:48
+- **topics**: ["Analogy","Governance & Regulation"]
+- **tier**: B
+- **note**: Comparing the need to build consensus on AI risk to climate change. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0205
+
+> Um, but anyway, countries should be able to collaborate because nobody wants to get wiped out. The Chinese leaders don't want to get wiped out. Trump doesn't want to get wiped out. They can collaborate on the existential threat.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:10:15–00:10:24
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On shared interest in preventing AI from wiping out humanity, even among rival countries. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0206
+
+> Well, one thing, one of the reasons AI will be developed, we can't just stop it now, is because there's so many good things will come out of it. So, for example, um in healthcare, it's going to do amazing things.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube auto-captions 00:17:01–00:17:12
+- **topics**: ["AI Benefits","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the good things that will come from AI, starting with health care. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0207
+
+> You're going to get much much better healthare. um like you're going to have a family doctor who's seen 100 million patients who knows and remembers the results of all the tests that have ever been done on you and on your relatives and can give much much better diagnosis.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube auto-captions 00:17:12–00:17:25
+- **topics**: ["AI Benefits","Memory"]
+- **tier**: B
+- **note**: On a future AI family doctor with perfect recall of a patient's and relatives' test results; 'healthare' is as printed in the auto-captions. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0208
+
+> Already an AI system working with a doctor um gets far less errors in diagnosing complex cases than a doctor alone. So already that's happening and it's going to get much better.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:17:28–00:17:38
+- **topics**: ["AI Benefits","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On AI plus doctors already making fewer errors on complex diagnoses than doctors alone. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0209
+
+> It's going to be amazing in education. So we know that a kid with a private tutor will learn about twice as fast because the tutors can see what the kid misunderstands. Now AI systems aren't there yet, but sometime in the next 10 years probably they'll be really good.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:17:40–00:17:54
+- **topics**: ["AI Benefits","Education & Research Method","Timelines"]
+- **tier**: B
+- **note**: On AI tutoring: private tutoring roughly doubles learning speed, and he expects AI tutors to be really good within about ten years. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0210
+
+> And so if a private tutor that's a person is like two or two times better, these will be three or four times better. Um it may not be good news for universities, but it's very good news for people learning stuff.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:18:12–00:18:22
+- **topics**: ["AI Benefits","Education & Research Method"]
+- **tier**: B
+- **note**: On AI tutors being several times better than human private tutors, which is good for learners but may disrupt universities. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0211
+
+> I think you'll still need an apprenticeship to learn how to do research because we can't say how you do research. We can say, okay, this problem I would tackle it this way. Um, we can't really give the rules for it. There aren't any rules. It's an apprenticeship.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:18:29–00:18:43
+- **topics**: ["Education & Research Method","Research Career"]
+- **tier**: B
+- **note**: On research as an apprenticeship: the rules of research cannot easily be stated, so graduate training still matters. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0212
+
+> I quite do actually. It wasn't intended kindly. Someone started calling me that after a meeting. um in which I was kind of chairing the meeting. I kept interrupting people.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:19:01–00:19:18
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: On the origin of the 'godfather of AI' nickname: an unintended label from a meeting he chaired by interrupting people. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0213
+
+> I adopted a child in Peru and I lived there for two months and you couldn't drink the tap water. It was kind of lethal. And so I experienced what it's like not to have safe drinking water.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:20:10–00:20:22
+- **topics**: ["Human Nature & Society","Research Career"]
+- **tier**: B
+- **note**: On donating part of his Nobel money to Water First, explaining his experience with unsafe tap water in Peru. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0214
+
+> I think it's kind of obscene that in a rich country like Canada, um there's all these indigenous communities that don't have safe drinking water.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:20:32–00:20:41
+- **topics**: ["Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: On unsafe drinking water in Indigenous communities in Canada. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0215
+
+> Um, I'm trying to retire. I'm doing a very bad job of it.
+
+- **date**: 2025-04-03
+- **venue**: TVO Today — The Agenda: Geoffrey Hinton: Will AI Save the World or End it?
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=YRQ4d8Rjmwg
+- **locator**: YouTube captions 00:21:02–00:21:05
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: On trying to retire. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
