@@ -1,4 +1,4 @@
-# Data Specification (Schema v1.51)
+# Data Specification (Schema v1.52)
 
 This file describes the structure, fields, values, and validation rules of `quotes.md`. The validator is `scripts/validate.py`.
 
@@ -193,3 +193,4 @@ Validation must pass before committing. A change to fields or the vocabulary is 
 - **v1.49 (2026-12-28)**: Corpus expanded from 3825 to 3940 quotes across 369 verified sources; added 10 transcript-page and text sources dated 2015–2026. No schema fields or vocabulary changed.
 - **v1.50 (2026-12-28)**: Corpus expanded from 3940 to 4046 quotes across 383 verified sources; added 14 pre-2023 text sources dated 2004–2022. No schema fields or vocabulary changed.
 - **v1.51 (2026-12-28)**: Corpus expanded from 4046 to 4133 quotes across 397 verified sources; added 14 regional, campus and specialist text sources dated 2024–2026. No schema fields or vocabulary changed.
+- **v1.52 (2026-12-28)**: Corpus expanded from 4133 to 4349 quotes across 407 verified sources; added 10 English-captioned YouTube sources dated 2025–2026, including one hearing transcript tagged medium=testimony. No schema fields or vocabulary changed.
