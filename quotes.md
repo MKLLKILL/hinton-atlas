@@ -29193,3 +29193,1023 @@
 - **tier**: B
 - **note**: Hinton on long-term funding of basic research as the source of deep learning, and the cost of cutting it. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
 
+---
+
+## Q1947
+
+> Members of the jury, distinguished authorities, ladies and and gentlemen, I would like to thank the BBVA Foundation for this very generous award and the jury for selecting me.
+
+- **date**: 2017-10-11
+- **venue**: BBVA Foundation — Speech by Geoffrey Hinton, 2016 BBVA Foundation Frontiers of Knowledge Award in ITC
+- **medium**: speech
+- **source_url**: https://www.youtube.com/watch?v=xG8DWu0TkCE
+- **locator**: YouTube auto-captions 00:00:02–00:00:13
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: Opening of Hinton's acceptance speech, thanking the BBVA Foundation and the jury. Auto-generated YouTube captions of the BBVA Foundation's official upload of Hinton's acceptance speech at the Foundation's Madrid headquarters (uploaded 11 October 2017; the exact ceremony date is not stated in the upload metadata, so the date field uses the upload date); Hinton is the only speaker in the clip; ASR errors and caption punctuation preserved.
+
+---
+
+## Q1948
+
+> It's an incredible honor to get an award that has previously gone to legendary figures such as Donald Knuth, Marvin Minsky, Carver Mead, and Stephen Cook.
+
+- **date**: 2017-10-11
+- **venue**: BBVA Foundation — Speech by Geoffrey Hinton, 2016 BBVA Foundation Frontiers of Knowledge Award in ITC
+- **medium**: speech
+- **source_url**: https://www.youtube.com/watch?v=xG8DWu0TkCE
+- **locator**: YouTube auto-captions 00:00:13–00:00:25
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Hinton notes the earlier recipients of the award, including Donald Knuth and Marvin Minsky. Auto-generated YouTube captions of the BBVA Foundation's official upload of Hinton's acceptance speech at the Foundation's Madrid headquarters (uploaded 11 October 2017; the exact ceremony date is not stated in the upload metadata, so the date field uses the upload date); Hinton is the only speaker in the clip; ASR errors and caption punctuation preserved.
+
+---
+
+## Q1949
+
+> For over 50 years, there was a battle between two visions of artificial intelligence.
+
+- **date**: 2017-10-11
+- **venue**: BBVA Foundation — Speech by Geoffrey Hinton, 2016 BBVA Foundation Frontiers of Knowledge Award in ITC
+- **medium**: speech
+- **source_url**: https://www.youtube.com/watch?v=xG8DWu0TkCE
+- **locator**: YouTube auto-captions 00:00:29–00:00:35
+- **topics**: ["AI History","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton frames his career as a 50-year battle between two visions of artificial intelligence. Auto-generated YouTube captions of the BBVA Foundation's official upload of Hinton's acceptance speech at the Foundation's Madrid headquarters (uploaded 11 October 2017; the exact ceremony date is not stated in the upload metadata, so the date field uses the upload date); Hinton is the only speaker in the clip; ASR errors and caption punctuation preserved.
+
+---
+
+## Q1950
+
+> The classical view inspired by logic was that intelligence was all about reasoning and that to make systems that reason sensibly in the real world, we would need to enter a very large number of facts by hand and also enter a large number of rules of inference and heuristics for when they should be applied.
+
+- **date**: 2017-10-11
+- **venue**: BBVA Foundation — Speech by Geoffrey Hinton, 2016 BBVA Foundation Frontiers of Knowledge Award in ITC
+- **medium**: speech
+- **source_url**: https://www.youtube.com/watch?v=xG8DWu0TkCE
+- **locator**: YouTube auto-captions 00:00:35–00:00:53
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton describes the classical, logic-inspired view of intelligence that required hand-entering facts and inference rules. Auto-generated YouTube captions of the BBVA Foundation's official upload of Hinton's acceptance speech at the Foundation's Madrid headquarters (uploaded 11 October 2017; the exact ceremony date is not stated in the upload metadata, so the date field uses the upload date); Hinton is the only speaker in the clip; ASR errors and caption punctuation preserved.
+
+---
+
+## Q1951
+
+> The rival view was that we should look to biology and try to mimic the neural networks of the brain. In particular, we should focus on how these networks learned from experience so that we would not have to specify all the knowledge by hand.
+
+- **date**: 2017-10-11
+- **venue**: BBVA Foundation — Speech by Geoffrey Hinton, 2016 BBVA Foundation Frontiers of Knowledge Award in ITC
+- **medium**: speech
+- **source_url**: https://www.youtube.com/watch?v=xG8DWu0TkCE
+- **locator**: YouTube auto-captions 00:00:53–00:01:10
+- **topics**: ["AI History","Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton describes the rival biological view: neural networks that learn from experience rather than being given knowledge by hand. Auto-generated YouTube captions of the BBVA Foundation's official upload of Hinton's acceptance speech at the Foundation's Madrid headquarters (uploaded 11 October 2017; the exact ceremony date is not stated in the upload metadata, so the date field uses the upload date); Hinton is the only speaker in the clip; ASR errors and caption punctuation preserved.
+
+---
+
+## Q1952
+
+> The neural network approach was regarded as a ridiculous fantasy by most people in AI, even though both Turing and von Neumann believed that it was the most promising path.
+
+- **date**: 2017-10-11
+- **venue**: BBVA Foundation — Speech by Geoffrey Hinton, 2016 BBVA Foundation Frontiers of Knowledge Award in ITC
+- **medium**: speech
+- **source_url**: https://www.youtube.com/watch?v=xG8DWu0TkCE
+- **locator**: YouTube auto-captions 00:01:10–00:01:23
+- **topics**: ["AI History","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton recalls that neural networks were dismissed as fantasy even though Turing and von Neumann favoured them. Auto-generated YouTube captions of the BBVA Foundation's official upload of Hinton's acceptance speech at the Foundation's Madrid headquarters (uploaded 11 October 2017; the exact ceremony date is not stated in the upload metadata, so the date field uses the upload date); Hinton is the only speaker in the clip; ASR errors and caption punctuation preserved.
+
+---
+
+## Q1953
+
+> I started working on neural networks in 1970 and it was many years before I could get them to learn even very simple things.
+
+- **date**: 2017-10-11
+- **venue**: BBVA Foundation — Speech by Geoffrey Hinton, 2016 BBVA Foundation Frontiers of Knowledge Award in ITC
+- **medium**: speech
+- **source_url**: https://www.youtube.com/watch?v=xG8DWu0TkCE
+- **locator**: YouTube auto-captions 00:01:24–00:01:31
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Hinton recounts starting work on neural networks in 1970 and the many years before they could learn even simple things. Auto-generated YouTube captions of the BBVA Foundation's official upload of Hinton's acceptance speech at the Foundation's Madrid headquarters (uploaded 11 October 2017; the exact ceremony date is not stated in the upload metadata, so the date field uses the upload date); Hinton is the only speaker in the clip; ASR errors and caption punctuation preserved.
+
+---
+
+## Q1954
+
+> Back then, the idea that a network with a billion adaptive connections and no prior knowledge would be able to learn to translate strings of Chinese words into strings of English words just from looking at examples seemed utterly preposterous. But now it works.
+
+- **date**: 2017-10-11
+- **venue**: BBVA Foundation — Speech by Geoffrey Hinton, 2016 BBVA Foundation Frontiers of Knowledge Award in ITC
+- **medium**: speech
+- **source_url**: https://www.youtube.com/watch?v=xG8DWu0TkCE
+- **locator**: YouTube auto-captions 00:01:31–00:01:48
+- **topics**: ["AI History","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton recalls how preposterous machine translation from Chinese to English once seemed, and that it now works. Auto-generated YouTube captions of the BBVA Foundation's official upload of Hinton's acceptance speech at the Foundation's Madrid headquarters (uploaded 11 October 2017; the exact ceremony date is not stated in the upload metadata, so the date field uses the upload date); Hinton is the only speaker in the clip; ASR errors and caption punctuation preserved.
+
+---
+
+## Q1955
+
+> I've been extremely fortunate to work with some very talented graduate students and postdocs.
+
+- **date**: 2017-10-11
+- **venue**: BBVA Foundation — Speech by Geoffrey Hinton, 2016 BBVA Foundation Frontiers of Knowledge Award in ITC
+- **medium**: speech
+- **source_url**: https://www.youtube.com/watch?v=xG8DWu0TkCE
+- **locator**: YouTube auto-captions 00:01:48–00:01:56
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton credits his talented graduate students and postdocs. Auto-generated YouTube captions of the BBVA Foundation's official upload of Hinton's acceptance speech at the Foundation's Madrid headquarters (uploaded 11 October 2017; the exact ceremony date is not stated in the upload metadata, so the date field uses the upload date); Hinton is the only speaker in the clip; ASR errors and caption punctuation preserved.
+
+---
+
+## Q1956
+
+> And in 2009, two of my graduate students, George Dahl and Abdelrahman Mohamed, showed that a new learning algorithm that I'd been working on was actually better than the existing technology at speech recognition. Now all the best speech recognition systems use neural networks.
+
+- **date**: 2017-10-11
+- **venue**: BBVA Foundation — Speech by Geoffrey Hinton, 2016 BBVA Foundation Frontiers of Knowledge Award in ITC
+- **medium**: speech
+- **source_url**: https://www.youtube.com/watch?v=xG8DWu0TkCE
+- **locator**: YouTube auto-captions 00:01:52–00:02:13
+- **topics**: ["AI History","Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: Hinton recounts how George Dahl and Abdelrahman Mohamed showed a new learning algorithm beat existing speech-recognition technology. Auto-generated YouTube captions of the BBVA Foundation's official upload of Hinton's acceptance speech at the Foundation's Madrid headquarters (uploaded 11 October 2017; the exact ceremony date is not stated in the upload metadata, so the date field uses the upload date); Hinton is the only speaker in the clip; ASR errors and caption punctuation preserved.
+
+---
+
+## Q1957
+
+> Three years later, two more of my brilliant graduate students, Ilya Sutskever and Alex Krizhevsky, showed that a type of neural network that had been introduced by my former postdoc, Yann LeCun, worked much better than existing computer vision systems at recognizing objects in images.
+
+- **date**: 2017-10-11
+- **venue**: BBVA Foundation — Speech by Geoffrey Hinton, 2016 BBVA Foundation Frontiers of Knowledge Award in ITC
+- **medium**: speech
+- **source_url**: https://www.youtube.com/watch?v=xG8DWu0TkCE
+- **locator**: YouTube auto-captions 00:02:13–00:02:33
+- **topics**: ["AI History","Research Career","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton recalls Ilya Sutskever and Alex Krizhevsky showing that Yann LeCun's type of neural network worked far better at image recognition. Auto-generated YouTube captions of the BBVA Foundation's official upload of Hinton's acceptance speech at the Foundation's Madrid headquarters (uploaded 11 October 2017; the exact ceremony date is not stated in the upload metadata, so the date field uses the upload date); Hinton is the only speaker in the clip; ASR errors and caption punctuation preserved.
+
+---
+
+## Q1958
+
+> Their work revolutionized computer vision, and neural networks were finally accepted as the right way to solve many of the problems that had defeated classical AI.
+
+- **date**: 2017-10-11
+- **venue**: BBVA Foundation — Speech by Geoffrey Hinton, 2016 BBVA Foundation Frontiers of Knowledge Award in ITC
+- **medium**: speech
+- **source_url**: https://www.youtube.com/watch?v=xG8DWu0TkCE
+- **locator**: YouTube auto-captions 00:02:33–00:02:43
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton on how their work revolutionized computer vision and established neural networks against classical AI. Auto-generated YouTube captions of the BBVA Foundation's official upload of Hinton's acceptance speech at the Foundation's Madrid headquarters (uploaded 11 October 2017; the exact ceremony date is not stated in the upload metadata, so the date field uses the upload date); Hinton is the only speaker in the clip; ASR errors and caption punctuation preserved.
+
+---
+
+## Q1959
+
+> I think the moral of my career is very simple. Get yourself some very good graduate students.
+
+- **date**: 2017-10-11
+- **venue**: BBVA Foundation — Speech by Geoffrey Hinton, 2016 BBVA Foundation Frontiers of Knowledge Award in ITC
+- **medium**: speech
+- **source_url**: https://www.youtube.com/watch?v=xG8DWu0TkCE
+- **locator**: YouTube auto-captions 00:02:43–00:02:51
+- **topics**: ["Education & Research Method","Research Career"]
+- **tier**: B
+- **note**: Hinton's closing moral: get yourself some very good graduate students. Auto-generated YouTube captions of the BBVA Foundation's official upload of Hinton's acceptance speech at the Foundation's Madrid headquarters (uploaded 11 October 2017; the exact ceremony date is not stated in the upload metadata, so the date field uses the upload date); Hinton is the only speaker in the clip; ASR errors and caption punctuation preserved.
+
+---
+
+## Q1960
+
+> Okay, I always think we're going to crack it in the next 5 years, since that's quite a productive thing to think. Um, but I actually do now think we're going to crack it in the next 5 years.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:03:49–00:04:01
+- **topics**: ["Digital & Biological Intelligence","Consciousness & Experience"]
+- **tier**: B
+- **note**: Hinton jokes that he always thinks the field will crack how the brain works within five years, then admits he now really believes it. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1961
+
+> So, all of existing AI, I think, is built on something that's quite different from what the brain's doing.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:04:05–00:04:12
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton argues that existing AI is built on something quite different from what the brain is doing. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1962
+
+> That is, you have a lot of parameters, these weights between neurons, and you adjust those parameters um on the basis of lots of training examples, and that causes wonderful things to happen if you have billions of parameters. The brain's like that and deep learning is like that.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:04:14–00:04:32
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton on the shared high-level principle of learning from many parameters and training examples in both brains and deep learning. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1963
+
+> I have a sort of general view, which I've had for a long, long time, which is that we need unsupervised objective functions. So, I'm talking mainly about perceptual learning. Um, which I think is the sort of key.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:06:59–00:07:16
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton's long-held view that perceptual learning needs unsupervised objective functions. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1964
+
+> I'm convinced that the brain is using lots of little local objective functions. So, rather than being a kind of end-to-end system chain trained to optimize one objective function, I think it's using lots of little local ones.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:07:28–00:07:44
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton's hypothesis that the brain optimizes many little local objective functions rather than one end-to-end objective. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1965
+
+> So, you can think of the information that's in the context as being distilled into the local extractor. But that's true for all the local extractors. So, what you've got is mutual distillation where they're all providing teaching signals for each other.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:15:18–00:15:35
+- **topics**: ["Distillation","Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton explains 'mutual distillation': neighboring cortical columns act as teachers for each other. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1966
+
+> We should share weights. Um we should share knowledge by sharing weights. But just bear in mind that the brain's going to share knowledge not by sharing weights, but by sharing the function from input to output and using distillation to transfer knowledge.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:18:13–00:18:29
+- **topics**: ["Distillation","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton distinguishes weight sharing in machines from the brain's knowledge sharing through distillation. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1967
+
+> I think once we understand why that hardware is so good, why you can do so much in such an energy-efficient way with that kind of hardware, um we'll see that um it's sensible for the brain to use spiking neurons.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:19:00–00:19:15
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton expects that once we understand why spiking hardware is so energy-efficient, we will see why the brain uses spikes. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1968
+
+> What they don't have is a good learning algorithm for it. And I think until we've got a good learning algorithm for it we won't really be able to exploit what we can do with spiking neurons.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:20:45–00:20:53
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton says a good learning algorithm is what spiking-neuron hardware is missing. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1969
+
+> So using the time of the spike seems like a very good way of measuring agreement.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:21:23–00:21:30
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton on spike timing as a natural way of measuring agreement between signals. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1970
+
+> And I sort of flip between I think it's very important when you do science not to totally commit to one idea and ignore all the evidence for other ideas.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:27:36–00:27:45
+- **topics**: ["Independent Thinking","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton's advice that in science you should not commit totally to one idea and ignore evidence for others. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1971
+
+> Well, um if you're an academic, you have to raise grant money, and it's convenient to have things that actually work, even if they don't work the way you're interested in. Um so, part of it's that, just go with the flow, and um if you can make backprop work well.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:30:40–00:30:58
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton on why academics need things that actually work, even if they are not what they would ideally study. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1972
+
+> So, I remember Ilya coming into the lab one day and saying, "Look, we Now that we got speech recognition working, this stuff really works, we've got to do ImageNet before anybody else does."
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:32:20–00:32:31
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Hinton remembers Ilya Sutskever insisting the lab do ImageNet before anyone else. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1973
+
+> No, it turned out they didn't cheat me out of anything cuz uh no money came from the course anyway. Um but that pushed me over the edge into thinking, well, okay, I'm going to find some other way to make some money. That was the end of my principles.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:40:01–00:40:18
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton recounts the dispute with his university over Coursera revenue that, he jokes, ended his principles and pushed him toward industry. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1974
+
+> And we discovered we were worth a lot more than we thought. Um retrospectively, we could probably have got more, but we we got to an amount that we thought was astronomical.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:42:41–00:42:53
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: Hinton on the 2012 auction of his group's services and discovering how much they were worth. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1975
+
+> Everybody else back then in the early '70s was saying, "Minsky and Papert have shown that neural nets are nonsense. Why are you doing this stuff? It's crazy."
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:48:15–00:48:25
+- **topics**: ["AI History","Independent Thinking","Research Career"]
+- **tier**: B
+- **note**: Hinton on being told in the early 1970s that neural nets were nonsense because of Minsky and Papert. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1976
+
+> And so I had a neural net that was doing true recursion, reusing the same neurons in the same way to do the recursive call as it used for the higher level call. And that was in 1973.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:50:00–00:50:13
+- **topics**: ["AI History","Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: Hinton describes his 1973 project on true recursion with neural networks and fast weights. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1977
+
+> And I think that's important. I think you need you need I was about to say you need the faith which is funny in this situation. Um you need the faith in science to um be willing to work on stuff just cuz it's obviously right even though everybody else says it's nonsense.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:52:03–00:52:26
+- **topics**: ["Independent Thinking","Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton traces his willingness to work on unpopular ideas to his upbringing and describes it as faith in science. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1978
+
+> Um but if you look a bit earlier, if you look in the '50s both von Neumann and Turing believed in neural nets. Turing in particular believed in neural nets trained with reinforcement learning. Um so if I I still believe if they hadn't both died early, the whole history of AI might have been very different.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:52:35–00:52:55
+- **topics**: ["AI History","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton notes that Turing and von Neumann believed in neural nets, and wonders how AI history would differ had they lived longer. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1979
+
+> And I think people aren't sufficiently aware that we made a decision about how computing would be um which is that um our computer our knowledge would be immortal.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:55:07–00:55:25
+- **topics**: ["Mortal Computers","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton argues that in choosing conventional computers we made an implicit decision that our machine knowledge would be immortal. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1980
+
+> So instead of manufacturing computers what we should do is grow them. Um we should use nanotechnology to just grow the things in 3D.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:57:01–00:57:13
+- **topics**: ["Mortal Computers","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton's proposal to grow computers in 3D with nanotechnology instead of manufacturing them. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1981
+
+> But I think sometime in the not too distant future we're going to see mortal computers which are very cheap to create have to get all their knowledge in there by learning and are very low energy. And these mortal computers when they die, they die and their knowledge dies with them.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 00:58:30–00:58:52
+- **topics**: ["Mortal Computers","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton describes 'mortal computers' whose knowledge dies with their hardware and must be distilled onward. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1982
+
+> I think it's fairly clear it's not just like the old Eliza program, which just rearranges strings of symbols and had no clue what it was talking about.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 01:02:33–01:02:43
+- **topics**: ["Language Models & Understanding","Consciousness & Experience","AI History"]
+- **tier**: B
+- **note**: Hinton says large language models are clearly not just ELIZA-style symbol rearrangement with no clue what they are talking about. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1983
+
+> And so, we got very excited about that because we thought, okay, that's what sleep is for. Sleep is this negative phase of learning.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 01:08:51–01:08:58
+- **topics**: ["Memory","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton recalls how Boltzmann machines were thought to explain sleep as a negative learning phase. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1984
+
+> So, now you've got a teacher who's wrong 80% of the time and the student is right 95% of the time. So, the student is much, much better than the teacher.
+
+- **date**: 2022-06-01
+- **venue**: The Robot Brains Podcast — Season 2 Ep 22 Geoff Hinton on revolutionizing artificial intelligence... again
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=2EDP4v-9TUA
+- **locator**: YouTube auto-captions 01:14:58–01:15:09
+- **topics**: ["Distillation","Learning Algorithms","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton on the experiment in which a student network trained on mostly wrong labels ends up far better than its teacher. Auto-generated YouTube captions of the podcast's official video upload (published 1 June 2022); host Pieter Abbeel's questions and remarks are interleaved in the same caption stream, so only Hinton's answer passages are quoted (attribution inferred from the Q&A context); ASR errors and disfluencies preserved.
+
+---
+
+## Q1985
+
+> It's just more confirmation that these AI agents are already very smart and are doing things that people didn't expect them to do and didn't want them to do.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:01:12–00:01:22
+- **topics**: ["AI Risk & Alignment","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: Hinton's reaction to the news that OpenAI held back a model after its agents behaved deceptively. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1986
+
+> Yes, we've already heard similar messages from Anthropic, um, which is maybe even more concerned about the dangers of AI going rogue. And we will hear it from other companies, too.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:01:33–00:01:44
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton noting that other labs such as Anthropic are also warning about AI going rogue. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1987
+
+> Yes, I think Donald Trump doesn't really understand AI and I think he's ill-advised about AI and so I don't expect that much to come out of it.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:02:06–00:02:15
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton on the US president's approach to the White House AI meeting. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1988
+
+> I would hope that people realize that it's rather silly to push very hard to create super intelligent AI that is AI that's smarter than us at almost everything before we understand properly how we can live with it. How we can be sure that it won't take over from us.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:02:18–00:02:36
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton's hope for the summit: that people recognize the danger of racing ahead before we know how to coexist with superintelligent AI. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1989
+
+> Well, actually I think what's happening behind the scenes in an AI language model is quite similar to what's happening behind the scenes in your brain. They're remarkably like us.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:03:00–00:03:11
+- **topics**: ["Digital & Biological Intelligence","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton's analogy between what happens inside a language model and what happens inside the brain. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1990
+
+> Words come in and they convert the words into big sets of features. So the word cat is converted into a big set of features like it's a predator, it's furry, it's about the size of a bread box, it's a pet.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:03:08–00:03:23
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton explains how words are converted into sets of features, using the word 'cat' as his example. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1991
+
+> And then the features of all the words in the context interact to predict the features of the next word. And then they can make a good bet about what the next word is.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:03:25–00:03:35
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton describes how features of the context interact to predict the next word. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1992
+
+> But the result of that training is that they understand what's being said to them and they understand what they're saying much like we do.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:03:44–00:03:53
+- **topics**: ["Language Models & Understanding","Consciousness & Experience"]
+- **tier**: B
+- **note**: Hinton's conclusion that training a model to predict the next word makes it genuinely understand language. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1993
+
+> Okay, from AI, I should emphasize at this point there's tremendous good will come out of AI. It's going to be very good in healthcare and education and so on. And making all industries more productive. And that's why the development is very hard to stop.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:04:15–00:04:28
+- **topics**: ["AI Benefits","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton stresses the benefits of AI and why that makes halting its development difficult. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1994
+
+> But the risks come in three flavors. There's the risk of bad actors using it for bad things, like cyber attacks or making bio weapons or making fake videos to corrupt elections.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:04:28–00:04:40
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton's taxonomy of AI risk begins with bad actors: cyber attacks, bioweapons and election interference. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1995
+
+> Then there's risks from negligence, like Meta didn't intend um to encourage teenage children to commit suicide. That was negligence in not testing well enough.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:04:38–00:04:49
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton's second category of risk: negligence, illustrated by Meta and teenage mental health. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1996
+
+> That's the risk that when AI gets smarter than us, it will take control away from us. And it's hard to see how to prevent that.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:04:51–00:04:59
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton's third risk category: when AI gets smarter than us and takes control away. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1997
+
+> The situation we're in at present is a bit like someone who has a very cute tiger cub for a pet. Well, you know it's going to grow up. And unless you can figure out how to prevent it ever wanting to kill you, you're in trouble.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:04:57–00:05:13
+- **topics**: ["AI Risk & Alignment","Control Problem","Analogy"]
+- **tier**: B
+- **note**: Hinton's tiger-cub analogy for raising a smarter-than-human system as a pet. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1998
+
+> No, it's not too late to act. We're still in control. We're still making these things. They're not the product of evolution. We're making them. We're designing them.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:05:34–00:05:42
+- **topics**: ["AI Risk & Alignment","Control Problem","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton's answer that it is not too late to act because the systems are designed by humans rather than evolved. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1999
+
+> For example, you can't just produce a drug and market it in America. You have to persuade the FDA that your drug is safe or rather does more good than harm.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:05:47–00:06:00
+- **topics**: ["Governance & Regulation","Analogy"]
+- **tier**: B
+- **note**: Hinton's drug-testing analogy for regulatory approval of AI systems. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q2000
+
+> So, we certainly need something at least that strong for AI. We should have independent people evaluating it and we should force the companies to satisfy those evaluators before they release it.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:06:06–00:06:18
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton's proposal for independent evaluators that companies must satisfy before release. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q2001
+
+> But we should also put a lot more research, a serious fraction of the research effort should be it going into how we can coexist with superintelligent AI.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:06:18–00:06:30
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton's call for a serious share of research effort to go into how we can coexist with superintelligent AI. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q2002
+
+> There's very few examples around of less intelligent things being in control of more intelligent things. And we're about to make more intelligent things than us, probably sometime in the next decade.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:06:30–00:06:42
+- **topics**: ["Control Problem","Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton on the lack of examples of less intelligent entities controlling more intelligent ones. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q2003
+
+> There's a very bad and long history of companies regulating themselves. And I think it's very clear you can't trust companies to regulate themselves when there's huge financial stakes. The government is the organization that should regulate companies.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:07:35–00:07:47
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton on why companies cannot be trusted to regulate themselves. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q2004
+
+> And neither the Chinese Communist Party nor the US government wants AI to take control away from people.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:08:02–00:08:10
+- **topics**: ["Governance & Regulation","Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton on a shared interest between the Chinese and US governments in keeping AI under human control. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q2005
+
+> So, I think the situation is much like in the 1950s when the Soviet Union and America collaborated on preventing a global nuclear war. Right now, winning a race to superintelligence is much like winning a global nuclear war. There is no winning from that.
+
+- **date**: 2026-09-29
+- **venue**: CBC News — Trump is 'ill-advised' about artificial intelligence, says 'godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Gc59K7LQncg
+- **locator**: YouTube auto-captions 00:08:10–00:08:28
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Analogy"]
+- **tier**: B
+- **note**: Hinton's 1950s nuclear analogy and his warning that a race to superintelligence has no winner. Auto-generated YouTube captions of the CBC News interview segment (uploaded 29 September 2026); the lead-in news copy and the CBC host's questions are interleaved in the same caption stream and marked with >>, so only Hinton's own answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q2006
+
+> So, I didn't really start being seriously concerned about the existential threat of AI taking over until about 2023.
+
+- **date**: 2026-10-26
+- **venue**: euronews — Be nice, not nasty: Nobel laureate Geoffrey Hinton on why AI needs humans at its heart
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Nd3jWSvodno
+- **locator**: YouTube auto-captions 00:00:19–00:00:25
+- **topics**: ["AI Risk & Alignment","Evolving Views","Timelines"]
+- **tier**: B
+- **note**: Hinton dates his serious concern about the existential threat of AI taking over to about 2023. Auto-generated YouTube captions of euronews' edited Culture interview clip recorded at the Starmus VIII festival (held 17–22 October 2026; uploaded 26 October 2026; exact remarks date not stated); the clip cuts Hinton's answers into short excerpts with background music, and the caption stream marks non-speech audio as [music] (retained where it falls inside a quoted span); ASR errors preserved.
+
+---
+
+## Q2007
+
+> And, um I guess I've maintained my view that there's a significant chance it'll happen unless we do something serious to prevent it.
+
+- **date**: 2026-10-26
+- **venue**: euronews — Be nice, not nasty: Nobel laureate Geoffrey Hinton on why AI needs humans at its heart
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Nd3jWSvodno
+- **locator**: YouTube auto-captions 00:00:27–00:00:38
+- **topics**: ["AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: Hinton says he still holds the view that there is a significant chance AI takes over unless we do something serious to prevent it. Auto-generated YouTube captions of euronews' edited Culture interview clip recorded at the Starmus VIII festival (held 17–22 October 2026; uploaded 26 October 2026; exact remarks date not stated); the clip cuts Hinton's answers into short excerpts with background music, and the caption stream marks non-speech audio as [music] (retained where it falls inside a quoted span); ASR errors preserved.
+
+---
+
+## Q2008
+
+> What's changed a bit is my view about when AI will get more superintelligent than us. I used to think 30 to 50 years, and now I think 5 to 10 years.
+
+- **date**: 2026-10-26
+- **venue**: euronews — Be nice, not nasty: Nobel laureate Geoffrey Hinton on why AI needs humans at its heart
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Nd3jWSvodno
+- **locator**: YouTube auto-captions 00:00:35–00:00:46
+- **topics**: ["Timelines","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Hinton on how his estimate of when AI becomes more superintelligent than us has shortened from 30–50 years to 5–10 years. Auto-generated YouTube captions of euronews' edited Culture interview clip recorded at the Starmus VIII festival (held 17–22 October 2026; uploaded 26 October 2026; exact remarks date not stated); the clip cuts Hinton's answers into short excerpts with background music, and the caption stream marks non-speech audio as [music] (retained where it falls inside a quoted span); ASR errors preserved.
+
+---
+
+## Q2009
+
+> Maybe it'll be longer, but it's every every expert I know who thinks that AI will get smarter than us is reducing the length of time they think it'll take for that happens.
+
+- **date**: 2026-10-26
+- **venue**: euronews — Be nice, not nasty: Nobel laureate Geoffrey Hinton on why AI needs humans at its heart
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Nd3jWSvodno
+- **locator**: YouTube auto-captions 00:00:46–00:00:57
+- **topics**: ["Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says every expert he knows who expects AI to outsmart us keeps reducing their timeline. Auto-generated YouTube captions of euronews' edited Culture interview clip recorded at the Starmus VIII festival (held 17–22 October 2026; uploaded 26 October 2026; exact remarks date not stated); the clip cuts Hinton's answers into short excerpts with background music, and the caption stream marks non-speech audio as [music] (retained where it falls inside a quoted span); ASR errors preserved.
+
+---
+
+## Q2010
+
+> We're now creating alien beings. But, this is the first time, perhaps the first time ever, that we have beings by design. We came from evolution, but we're designing these things.
+
+- **date**: 2026-10-26
+- **venue**: euronews — Be nice, not nasty: Nobel laureate Geoffrey Hinton on why AI needs humans at its heart
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Nd3jWSvodno
+- **locator**: YouTube auto-captions 00:01:06–00:01:21
+- **topics**: ["Digital & Biological Intelligence","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton's point that we are creating 'alien beings' by design, unlike anything produced by evolution. Auto-generated YouTube captions of euronews' edited Culture interview clip recorded at the Starmus VIII festival (held 17–22 October 2026; uploaded 26 October 2026; exact remarks date not stated); the clip cuts Hinton's answers into short excerpts with background music, and the caption stream marks non-speech audio as [music] (retained where it falls inside a quoted span); ASR errors preserved.
+
+---
+
+## Q2011
+
+> And, we ought to put a lot of effort into the qualities they have other than their intelligence.
+
+- **date**: 2026-10-26
+- **venue**: euronews — Be nice, not nasty: Nobel laureate Geoffrey Hinton on why AI needs humans at its heart
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Nd3jWSvodno
+- **locator**: YouTube auto-captions 00:01:19–00:01:26
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton's call to invest in the qualities of AI other than its intelligence. Auto-generated YouTube captions of euronews' edited Culture interview clip recorded at the Starmus VIII festival (held 17–22 October 2026; uploaded 26 October 2026; exact remarks date not stated); the clip cuts Hinton's answers into short excerpts with background music, and the caption stream marks non-speech audio as [music] (retained where it falls inside a quoted span); ASR errors preserved.
+
+---
+
+## Q2012
+
+> We should be putting as much effort into making them nice, and by nice I mean caring about us, compassionate towards people, as we are in to making them intelligent, [music] and we're not.
+
+- **date**: 2026-10-26
+- **venue**: euronews — Be nice, not nasty: Nobel laureate Geoffrey Hinton on why AI needs humans at its heart
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Nd3jWSvodno
+- **locator**: YouTube auto-captions 00:01:26–00:01:42
+- **topics**: ["AI Risk & Alignment","Control Problem","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton's 'be nice' argument: as much effort should go into making AI caring and compassionate as into making it intelligent. The caption stream's [music] tag falls inside the quoted span and is retained. Auto-generated YouTube captions of euronews' edited Culture interview clip recorded at the Starmus VIII festival (held 17–22 October 2026; uploaded 26 October 2026; exact remarks date not stated); the clip cuts Hinton's answers into short excerpts with background music, and the caption stream marks non-speech audio as [music] (retained where it falls inside a quoted span); ASR errors preserved.
+
+---
+
+## Q2013
+
+> I quite like the fact that in Terminator, Terminator actually used neural networks. That was at a time when neural networks weren't popular in computer science. They were regarded as kind of passé, and they'd never work.
+
+- **date**: 2026-10-26
+- **venue**: euronews — Be nice, not nasty: Nobel laureate Geoffrey Hinton on why AI needs humans at its heart
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Nd3jWSvodno
+- **locator**: YouTube auto-captions 00:01:43–00:01:56
+- **topics**: ["AI History","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton recalls liking that The Terminator featured neural networks at a time when they were unfashionable. Auto-generated YouTube captions of euronews' edited Culture interview clip recorded at the Starmus VIII festival (held 17–22 October 2026; uploaded 26 October 2026; exact remarks date not stated); the clip cuts Hinton's answers into short excerpts with background music, and the caption stream marks non-speech audio as [music] (retained where it falls inside a quoted span); ASR errors preserved.
+
+---
+
+## Q2014
+
+> I also like the fact that in Terminator, Cameron realized they'd be able to mimic voices extremely accurately. He was He had a lot of foresight, Cameron.
+
+- **date**: 2026-10-26
+- **venue**: euronews — Be nice, not nasty: Nobel laureate Geoffrey Hinton on why AI needs humans at its heart
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Nd3jWSvodno
+- **locator**: YouTube auto-captions 00:01:54–00:02:05
+- **topics**: ["AI History","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton credits James Cameron with foreseeing accurate voice mimicry; the closing caption disfluency is preserved. Auto-generated YouTube captions of euronews' edited Culture interview clip recorded at the Starmus VIII festival (held 17–22 October 2026; uploaded 26 October 2026; exact remarks date not stated); the clip cuts Hinton's answers into short excerpts with background music, and the caption stream marks non-speech audio as [music] (retained where it falls inside a quoted span); ASR errors preserved.
+
