@@ -57378,3 +57378,1728 @@
 - **tier**: A
 - **note**: Second full International AI Safety Report, chaired by Yoshua Bengio, with Hinton listed among the 92 arXiv co-authors on the Expert Advisory Panel; arXiv:2602.21012v1, submitted 2026-02-24. Quoted verbatim from the arXiv abstract page.
 
+---
+
+## Q3826
+
+> Consciousness is a pre-scientific term.
+
+- **date**: 2015-06-17
+- **venue**: U of T Magazine — Getting Smarter (by Dan Falk)
+- **medium**: interview
+- **source_url**: https://magazine.utoronto.ca/research-ideas/technology/getting-smarter-computer-science-professor-geoffrey-hinton-is-helping-to-build-a-new-generation-of-intelligent-machines/
+- **locator**: Feature article
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: Opening of his argument that consciousness is a pre-scientific notion; the closing quote's comma before 'says Hinton' is normalized to a period. Published in U of T Magazine, 2015-06-17.
+
+---
+
+## Q3827
+
+> Of course, a boxing referee will have his own definition [of consciousness] – but all of them are just a muddle.
+
+- **date**: 2015-06-17
+- **venue**: U of T Magazine — Getting Smarter (by Dan Falk)
+- **medium**: interview
+- **source_url**: https://magazine.utoronto.ca/research-ideas/technology/getting-smarter-computer-science-professor-geoffrey-hinton-is-helping-to-build-a-new-generation-of-intelligent-machines/
+- **locator**: Feature article
+- **topics**: ["Consciousness & Experience","Uncertainty"]
+- **tier**: B
+- **note**: The bracketed '[of consciousness]' is the magazine's insertion; the closing comma before attribution is normalized to a period. Published 2015-06-17.
+
+---
+
+## Q3828
+
+> When we get down to doing science, it's just a useless concept.
+
+- **date**: 2015-06-17
+- **venue**: U of T Magazine — Getting Smarter (by Dan Falk)
+- **medium**: interview
+- **source_url**: https://magazine.utoronto.ca/research-ideas/technology/getting-smarter-computer-science-professor-geoffrey-hinton-is-helping-to-build-a-new-generation-of-intelligent-machines/
+- **locator**: Feature article
+- **topics**: ["Consciousness & Experience","Education & Research Method"]
+- **tier**: B
+- **note**: Continuing on why 'consciousness' is of no use scientifically. Published 2015-06-17.
+
+---
+
+## Q3829
+
+> I was wrong every other time, but this time I'm right!
+
+- **date**: 2015-06-17
+- **venue**: U of T Magazine — Getting Smarter (by Dan Falk)
+- **medium**: interview
+- **source_url**: https://magazine.utoronto.ca/research-ideas/technology/getting-smarter-computer-science-professor-geoffrey-hinton-is-helping-to-build-a-new-generation-of-intelligent-machines/
+- **locator**: Feature article
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: As recounted by former student Richard Zemel: Hinton's habitual addendum after running down the hall declaring he has solved how the brain works. Published 2015-06-17.
+
+---
+
+## Q3830
+
+> Which isn't right – but it's in the ballpark.
+
+- **date**: 2015-06-17
+- **venue**: U of T Magazine — Getting Smarter (by Dan Falk)
+- **medium**: interview
+- **source_url**: https://magazine.utoronto.ca/research-ideas/technology/getting-smarter-computer-science-professor-geoffrey-hinton-is-helping-to-build-a-new-generation-of-intelligent-machines/
+- **locator**: Feature article
+- **topics**: ["AI History","Language Models & Understanding"]
+- **tier**: B
+- **note**: Commenting on his image-captioning software's output, 'Two pizzas on top of a stove-top oven'; the closing comma before 'Hinton says' is normalized to a period. Published 2015-06-17.
+
+---
+
+## Q3831
+
+> They were just hopeless.
+
+- **date**: 2015-06-17
+- **venue**: U of T Magazine — Getting Smarter (by Dan Falk)
+- **medium**: interview
+- **source_url**: https://magazine.utoronto.ca/research-ideas/technology/getting-smarter-computer-science-professor-geoffrey-hinton-is-helping-to-build-a-new-generation-of-intelligent-machines/
+- **locator**: Feature article
+- **topics**: ["AI History","Independent Thinking"]
+- **tier**: B
+- **note**: On older, non-neural approaches to image captioning. Published 2015-06-17.
+
+---
+
+## Q3832
+
+> And the neural nets are now just slightly better than people at reading those numbers.
+
+- **date**: 2015-06-17
+- **venue**: U of T Magazine — Getting Smarter (by Dan Falk)
+- **medium**: interview
+- **source_url**: https://magazine.utoronto.ca/research-ideas/technology/getting-smarter-computer-science-professor-geoffrey-hinton-is-helping-to-build-a-new-generation-of-intelligent-machines/
+- **locator**: Feature article
+- **topics**: ["AI Benefits","Learning Algorithms"]
+- **tier**: B
+- **note**: On Google's use of his team's neural nets to read handwritten street-address numbers. Published 2015-06-17.
+
+---
+
+## Q3833
+
+> That's one way to do machine translation – but it doesn't really understand what you're saying.
+
+- **date**: 2015-06-17
+- **venue**: U of T Magazine — Getting Smarter (by Dan Falk)
+- **medium**: interview
+- **source_url**: https://magazine.utoronto.ca/research-ideas/technology/getting-smarter-computer-science-professor-geoffrey-hinton-is-helping-to-build-a-new-generation-of-intelligent-machines/
+- **locator**: Feature article
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: B
+- **note**: On phrase-based machine translation; the closing comma before 'says Hinton' is normalized to a period. Published 2015-06-17.
+
+---
+
+## Q3834
+
+> After a lot of training, the predictions become very good.
+
+- **date**: 2015-06-17
+- **venue**: U of T Magazine — Getting Smarter (by Dan Falk)
+- **medium**: interview
+- **source_url**: https://magazine.utoronto.ca/research-ideas/technology/getting-smarter-computer-science-professor-geoffrey-hinton-is-helping-to-build-a-new-generation-of-intelligent-machines/
+- **locator**: Feature article
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: On training a neural network to translate English into French word by word; the closing comma before attribution is normalized to a period. Published 2015-06-17.
+
+---
+
+## Q3835
+
+> And this works as well as the best translation systems now, on a mediumsized database. I think that's an amazing breakthrough.
+
+- **date**: 2015-06-17
+- **venue**: U of T Magazine — Getting Smarter (by Dan Falk)
+- **medium**: interview
+- **source_url**: https://magazine.utoronto.ca/research-ideas/technology/getting-smarter-computer-science-professor-geoffrey-hinton-is-helping-to-build-a-new-generation-of-intelligent-machines/
+- **locator**: Feature article
+- **topics**: ["Language Models & Understanding","AI Benefits"]
+- **tier**: B
+- **note**: On neural machine translation results; 'mediumsized' (no hyphen) preserved from the magazine. Published 2015-06-17.
+
+---
+
+## Q3836
+
+> What you really want is to put something in your ear, and you talk in French, and I hear it in English.
+
+- **date**: 2015-06-17
+- **venue**: U of T Magazine — Getting Smarter (by Dan Falk)
+- **medium**: interview
+- **source_url**: https://magazine.utoronto.ca/research-ideas/technology/getting-smarter-computer-science-professor-geoffrey-hinton-is-helping-to-build-a-new-generation-of-intelligent-machines/
+- **locator**: Feature article
+- **topics**: ["AI Benefits","Language Models & Understanding"]
+- **tier**: B
+- **note**: On real-time speech-to-speech translation, likened by the interviewer to the Babel fish. Published 2015-06-17.
+
+---
+
+## Q3837
+
+> That will make a big difference; it will improve cultural understanding.
+
+- **date**: 2015-06-17
+- **venue**: U of T Magazine — Getting Smarter (by Dan Falk)
+- **medium**: interview
+- **source_url**: https://magazine.utoronto.ca/research-ideas/technology/getting-smarter-computer-science-professor-geoffrey-hinton-is-helping-to-build-a-new-generation-of-intelligent-machines/
+- **locator**: Feature article
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: On the promise of universal speech translation. Published 2015-06-17.
+
+---
+
+## Q3838
+
+> It's quite exciting seeing ideas I've been thinking about for 30 years – seeing them actually now succeeding in practice, and being used by billions of people.
+
+- **date**: 2015-06-17
+- **venue**: U of T Magazine — Getting Smarter (by Dan Falk)
+- **medium**: interview
+- **source_url**: https://magazine.utoronto.ca/research-ideas/technology/getting-smarter-computer-science-professor-geoffrey-hinton-is-helping-to-build-a-new-generation-of-intelligent-machines/
+- **locator**: Feature article
+- **topics**: ["AI History","Evolving Views","AI Benefits"]
+- **tier**: B
+- **note**: On seeing long-held neural-network ideas succeed in practice; the closing comma before attribution is normalized to a period. He immediately corrects 'billions' to 'hundreds of millions'. Published 2015-06-17.
+
+---
+
+## Q3839
+
+> Hundreds of millions, anyway.
+
+- **date**: 2015-06-17
+- **venue**: U of T Magazine — Getting Smarter (by Dan Falk)
+- **medium**: interview
+- **source_url**: https://magazine.utoronto.ca/research-ideas/technology/getting-smarter-computer-science-professor-geoffrey-hinton-is-helping-to-build-a-new-generation-of-intelligent-machines/
+- **locator**: Feature article
+- **topics**: ["Human Nature & Society","AI History"]
+- **tier**: B
+- **note**: His immediate self-correction after saying his ideas are used by billions of people. Published 2015-06-17.
+
+---
+
+## Q3840
+
+> It was quite exciting. I mean, I stayed up until 2 a.m. watching the games. We really didn't know before the first game with Lee Sedol whether AlphaGo had serious weaknesses that we just didn't know about.
+
+- **date**: 2016-03-18
+- **venue**: Maclean's — The meaning of AlphaGo, the AI program that beat a Go champ (Q&A by Adrian Lee)
+- **medium**: interview
+- **source_url**: https://www.macleans.ca/society/science/the-meaning-of-alphago-the-ai-program-that-beat-a-go-champ/
+- **locator**: Q&A — question on AlphaGo's wins over Lee Sedol
+- **topics**: ["AI History","Uncertainty"]
+- **tier**: B
+- **note**: Answering the opening question about AlphaGo's wins over Lee Sedol; Q&A by Adrian Lee, published 2016-03-18. Wayback Machine snapshot of the article fetched for verification.
+
+---
+
+## Q3841
+
+> It relies on a lot of intuition. The really skilled players just sort of see where a good place to put a stone would be.
+
+- **date**: 2016-03-18
+- **venue**: Maclean's — The meaning of AlphaGo, the AI program that beat a Go champ (Q&A by Adrian Lee)
+- **medium**: interview
+- **source_url**: https://www.macleans.ca/society/science/the-meaning-of-alphago-the-ai-program-that-beat-a-go-champ/
+- **locator**: Q&A — question on why AI winning at Go matters
+- **topics**: ["Digital & Biological Intelligence","Analogy"]
+- **tier**: B
+- **note**: On why Go is a hard test of machine intuition; compares skilled human play to what neural networks can now do. Published 2016-03-18.
+
+---
+
+## Q3842
+
+> The neural networks provides you with good intuitions, and that's what the other programs were lacking, and that's what people didn't really understand computers could do.
+
+- **date**: 2016-03-18
+- **venue**: Maclean's — The meaning of AlphaGo, the AI program that beat a Go champ (Q&A by Adrian Lee)
+- **medium**: interview
+- **source_url**: https://www.macleans.ca/society/science/the-meaning-of-alphago-the-ai-program-that-beat-a-go-champ/
+- **locator**: Q&A — question on why AI winning at Go matters
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On what intuition networks add to game-playing programs; the source's typo 'provides' is preserved. Published 2016-03-18.
+
+---
+
+## Q3843
+
+> I guess I would've believed that if you got together a really good team, really well-managed, and you pushed really hard for a year, and you use these neural networks, maybe you could do it—probably not, but maybe. But the Deep Mind people really made it. So I was surprised they did it so quickly.
+
+- **date**: 2016-03-18
+- **venue**: Maclean's — The meaning of AlphaGo, the AI program that beat a Go champ (Q&A by Adrian Lee)
+- **medium**: interview
+- **source_url**: https://www.macleans.ca/society/science/the-meaning-of-alphago-the-ai-program-that-beat-a-go-champ/
+- **locator**: Q&A — question on whether he expected AlphaGo so soon
+- **topics**: ["Timelines","AI History"]
+- **tier**: B
+- **note**: On being asked whether he would have guessed AlphaGo was possible so soon; published 2016-03-18.
+
+---
+
+## Q3844
+
+> It depends who you talk to. My belief is that we're not going to get human-level abilities until we have systems that have the same number of parameters in them as the brain.
+
+- **date**: 2016-03-18
+- **venue**: Maclean's — The meaning of AlphaGo, the AI program that beat a Go champ (Q&A by Adrian Lee)
+- **medium**: interview
+- **source_url**: https://www.macleans.ca/society/science/the-meaning-of-alphago-the-ai-program-that-beat-a-go-champ/
+- **locator**: Q&A — question on what might come next for AI
+- **topics**: ["Digital & Biological Intelligence","Timelines"]
+- **tier**: B
+- **note**: On what comes next for AI after board games; argues scale must match the brain's parameter count. Published 2016-03-18.
+
+---
+
+## Q3845
+
+> More than five years. I refuse to say anything beyond five years because I don't think we can see much beyond five years.
+
+- **date**: 2016-03-18
+- **venue**: Maclean's — The meaning of AlphaGo, the AI program that beat a Go champ (Q&A by Adrian Lee)
+- **medium**: interview
+- **source_url**: https://www.macleans.ca/society/science/the-meaning-of-alphago-the-ai-program-that-beat-a-go-champ/
+- **locator**: Q&A — question on predicting a timeline
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: Answer on how long it will take to reach human-level AI; published 2016-03-18.
+
+---
+
+## Q3846
+
+> And you look at these past predictions like there's only a market in the world for five computers [as allegedly said by IBM founder Thomas Watson] and you realize it's not a good idea to predict too far into the future.
+
+- **date**: 2016-03-18
+- **venue**: Maclean's — The meaning of AlphaGo, the AI program that beat a Go champ (Q&A by Adrian Lee)
+- **medium**: interview
+- **source_url**: https://www.macleans.ca/society/science/the-meaning-of-alphago-the-ai-program-that-beat-a-go-champ/
+- **locator**: Q&A — question on predicting a timeline
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: On why he avoids long-range prediction; the bracketed attribution to Thomas Watson is the magazine's editorial insertion, preserved here. Published 2016-03-18.
+
+---
+
+## Q3847
+
+> So it's a bit like … as soon as you have good mechanical technology, you can make things like backhoes that can dig holes in the road. But of course a backhoe can knock your head off.
+
+- **date**: 2016-03-18
+- **venue**: Maclean's — The meaning of AlphaGo, the AI program that beat a Go champ (Q&A by Adrian Lee)
+- **medium**: interview
+- **source_url**: https://www.macleans.ca/society/science/the-meaning-of-alphago-the-ai-program-that-beat-a-go-champ/
+- **locator**: Q&A — question on fear of AI dominating humanity
+- **topics**: ["Analogy","AI Benefits"]
+- **tier**: B
+- **note**: Opening of his backhoe analogy for deep learning; the ellipsis is printed in the article. Published 2016-03-18.
+
+---
+
+## Q3848
+
+> But that's more a question of the politics of the technology. I think we should think of AI as the intellectual equivalent of a backhoe. It will be much better than us at a lot of things.
+
+- **date**: 2016-03-18
+- **venue**: Maclean's — The meaning of AlphaGo, the AI program that beat a Go champ (Q&A by Adrian Lee)
+- **medium**: interview
+- **source_url**: https://www.macleans.ca/society/science/the-meaning-of-alphago-the-ai-program-that-beat-a-go-champ/
+- **locator**: Q&A — question on fear of AI dominating humanity
+- **topics**: ["Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: Continuing the backhoe analogy: AI as the intellectual equivalent of a powerful tool. Published 2016-03-18.
+
+---
+
+## Q3849
+
+> It's hard to predict beyond five years. I'm pretty confident it won't happen in the next five years, and I'm fairly confident that it won't be something I'm going to have to deal with. But it's something people should definitely be thinking about.
+
+- **date**: 2016-03-18
+- **venue**: Maclean's — The meaning of AlphaGo, the AI program that beat a Go champ (Q&A by Adrian Lee)
+- **medium**: interview
+- **source_url**: https://www.macleans.ca/society/science/the-meaning-of-alphago-the-ai-program-that-beat-a-go-champ/
+- **locator**: Q&A — question on AI and a loss of labour
+- **topics**: ["Jobs & Distribution","Timelines"]
+- **tier**: B
+- **note**: Answer to the fear that AI will render human labour obsolete; published 2016-03-18.
+
+---
+
+## Q3850
+
+> But the main thing shouldn't be, how do we cripple this technology so it can't be harmful, it should be, how do we improve our political system so people can't use it for bad purposes?
+
+- **date**: 2016-03-18
+- **venue**: Maclean's — The meaning of AlphaGo, the AI program that beat a Go champ (Q&A by Adrian Lee)
+- **medium**: interview
+- **source_url**: https://www.macleans.ca/society/science/the-meaning-of-alphago-the-ai-program-that-beat-a-go-champ/
+- **locator**: Q&A — question on AI and a loss of labour
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On redirecting the policy question from crippling AI to fixing political institutions; the question mark is in the original. Published 2016-03-18.
+
+---
+
+## Q3851
+
+> For the last 20 years, we've had exponential growth, and for the last 20 years, people have said it can't continue. It just continues.
+
+- **date**: 2016-03-18
+- **venue**: Maclean's — The meaning of AlphaGo, the AI program that beat a Go champ (Q&A by Adrian Lee)
+- **medium**: interview
+- **source_url**: https://www.macleans.ca/society/science/the-meaning-of-alphago-the-ai-program-that-beat-a-go-champ/
+- **locator**: Q&A — question on whether computing growth can continue
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: On the debate over whether the growth in computing power can continue; published 2016-03-18.
+
+---
+
+## Q3852
+
+> Mainly the fact that it worked. At the time, it didn't solve big practical AI problems, it didn't replace the existing technology.
+
+- **date**: 2016-03-18
+- **venue**: Maclean's — The meaning of AlphaGo, the AI program that beat a Go champ (Q&A by Adrian Lee)
+- **medium**: interview
+- **source_url**: https://www.macleans.ca/society/science/the-meaning-of-alphago-the-ai-program-that-beat-a-go-champ/
+- **locator**: Q&A — question on what changed since the 1980s
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On what changed after the 1980s dismissal of neural networks; published 2016-03-18.
+
+---
+
+## Q3853
+
+> It became obvious to the smart people at that point that this technology was going to wipe out the existing one.
+
+- **date**: 2016-03-18
+- **venue**: Maclean's — The meaning of AlphaGo, the AI program that beat a Go champ (Q&A by Adrian Lee)
+- **medium**: interview
+- **source_url**: https://www.macleans.ca/society/science/the-meaning-of-alphago-the-ai-program-that-beat-a-go-champ/
+- **locator**: Q&A — question on what changed since the 1980s
+- **topics**: ["AI History","Education & Research Method"]
+- **tier**: B
+- **note**: Recalling the 2009 Toronto speech-recognition breakthrough that convinced researchers; published 2016-03-18.
+
+---
+
+## Q3854
+
+> I think that's what differentiates science from religion. In science, you can say things that seem crazy, but in the long run they can turn out to be right. We can get really good evidence, and in the end the community will come around.
+
+- **date**: 2016-03-18
+- **venue**: Maclean's — The meaning of AlphaGo, the AI program that beat a Go champ (Q&A by Adrian Lee)
+- **medium**: interview
+- **source_url**: https://www.macleans.ca/society/science/the-meaning-of-alphago-the-ai-program-that-beat-a-go-champ/
+- **locator**: Q&A — question on deep learning's comeback as a scientific revolution
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: On deep learning's comeback as an example of how scientific consensus changes; published 2016-03-18.
+
+---
+
+## Q3855
+
+> People were very, very much against this stuff. Things were tough then. But my view was, the brain has to work somehow, and it sure as hell doesn't work the way normal computer programs work, and in particular, the idea that everything has to be programmed into AI is crazy.
+
+- **date**: 2016-03-18
+- **venue**: Maclean's — The meaning of AlphaGo, the AI program that beat a Go champ (Q&A by Adrian Lee)
+- **medium**: interview
+- **source_url**: https://www.macleans.ca/society/science/the-meaning-of-alphago-the-ai-program-that-beat-a-go-champ/
+- **locator**: Q&A — question on whether he thought of quitting
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: On persisting with neural networks while the AI establishment dismissed them; published 2016-03-18.
+
+---
+
+## Q3856
+
+> You interact with the world, and you figure out how the world works. It seemed to me the only hope to getting a lot of knowledge into an AI system was to develop learning algorithms that allowed them to learn this knowledge.
+
+- **date**: 2016-03-18
+- **venue**: Maclean's — The meaning of AlphaGo, the AI program that beat a Go champ (Q&A by Adrian Lee)
+- **medium**: interview
+- **source_url**: https://www.macleans.ca/society/science/the-meaning-of-alphago-the-ai-program-that-beat-a-go-champ/
+- **locator**: Q&A — question on whether he thought of quitting
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Continuing on why he thought learning algorithms, not programmed knowledge, were the only viable path; published 2016-03-18.
+
+---
+
+## Q3857
+
+> Yes. I try not to crow about it, but it does look like the approach that me and some other people have been advocating for a long time is actually now working a lot better than the conventional AI.
+
+- **date**: 2016-03-18
+- **venue**: Maclean's — The meaning of AlphaGo, the AI program that beat a Go champ (Q&A by Adrian Lee)
+- **medium**: interview
+- **source_url**: https://www.macleans.ca/society/science/the-meaning-of-alphago-the-ai-program-that-beat-a-go-champ/
+- **locator**: Q&A — question on whether it is vindicating
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: Closing answer on whether deep learning's success feels vindicating; published 2016-03-18.
+
+---
+
+## Q3858
+
+> I do believe deep learning is going to be able to do everything, but I do think there's going to have to be quite a few conceptual breakthroughs.
+
+- **date**: 2020-10-20
+- **venue**: MIT Technology Review — AI pioneer Geoff Hinton: 'Deep learning is going to be able to do everything' (Q&A by Karen Hao)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2020/11/03/1011616/ai-godfather-geoffrey-hinton-deep-learning-will-do-everything/
+- **locator**: Q&A — Hinton answer
+- **topics**: ["Learning Algorithms","Language Models & Understanding","Uncertainty"]
+- **tier**: B
+- **note**: Opening answer on why deep learning could replicate all human intelligence. Remarks at MIT Technology Review's EmTech MIT on 2020-10-20; edited Q&A published 2020-11-03.
+
+---
+
+## Q3859
+
+> For example, in 2017 Ashish Vaswani et al. introduced transformers, which derive really good vectors representing word meanings. It was a conceptual breakthrough. It's now used in almost all the very best natural-language processing. We're going to need a bunch more breakthroughs like that.
+
+- **date**: 2020-10-20
+- **venue**: MIT Technology Review — AI pioneer Geoff Hinton: 'Deep learning is going to be able to do everything' (Q&A by Karen Hao)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2020/11/03/1011616/ai-godfather-geoffrey-hinton-deep-learning-will-do-everything/
+- **locator**: Q&A — Hinton answer
+- **topics**: ["Language Models & Understanding","Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Example of the kind of conceptual breakthrough he expects; inline hyperlinks in the article are rendered without added spaces. Published 2020-11-03.
+
+---
+
+## Q3860
+
+> Yes. Particularly breakthroughs to do with how you get big vectors of neural activity to implement things like reason. But we also need a massive increase in scale. The human brain has about 100 trillion parameters, or synapses. What we now call a really big model, like GPT-3, has 175 billion. It's a thousand times smaller than the brain.
+
+- **date**: 2020-10-20
+- **venue**: MIT Technology Review — AI pioneer Geoff Hinton: 'Deep learning is going to be able to do everything' (Q&A by Karen Hao)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2020/11/03/1011616/ai-godfather-geoffrey-hinton-deep-learning-will-do-everything/
+- **locator**: Q&A — Hinton answer
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence","Language Models & Understanding"]
+- **tier**: B
+- **note**: On the breakthroughs and scale increase still needed; compares brain synapses with GPT-3's parameters. Published 2020-11-03.
+
+---
+
+## Q3861
+
+> Both. There's a sort of discrepancy between what happens in computer science and what happens with people. People have a huge amount of parameters compared with the amount of data they're getting. Neural nets are surprisingly good at dealing with a rather small amount of data, with a huge numbers of parameters, but people are even better.
+
+- **date**: 2020-10-20
+- **venue**: MIT Technology Review — AI pioneer Geoff Hinton: 'Deep learning is going to be able to do everything' (Q&A by Karen Hao)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2020/11/03/1011616/ai-godfather-geoffrey-hinton-deep-learning-will-do-everything/
+- **locator**: Q&A — Hinton answer
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Answer on whether scale means bigger networks, more data or both; 'a huge numbers of parameters' preserved from the published Q&A. Published 2020-11-03.
+
+---
+
+## Q3862
+
+> I agree that that's one of the very important things. I also think motor control is very important, and deep neural nets are now getting good at that.
+
+- **date**: 2020-10-20
+- **venue**: MIT Technology Review — AI pioneer Geoff Hinton: 'Deep learning is going to be able to do everything' (Q&A by Karen Hao)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2020/11/03/1011616/ai-godfather-geoffrey-hinton-deep-learning-will-do-everything/
+- **locator**: Q&A — Hinton answer
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On common sense and motor control as the next capabilities to tackle. Published 2020-11-03.
+
+---
+
+## Q3863
+
+> In particular, some recent work at Google has shown that you can do fine motor control and combine that with language, so that you can open a drawer and take out a block, and the system can tell you in natural language what it's doing.
+
+- **date**: 2020-10-20
+- **venue**: MIT Technology Review — AI pioneer Geoff Hinton: 'Deep learning is going to be able to do everything' (Q&A by Karen Hao)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2020/11/03/1011616/ai-godfather-geoffrey-hinton-deep-learning-will-do-everything/
+- **locator**: Q&A — Hinton answer
+- **topics**: ["Learning Algorithms","Language Models & Understanding"]
+- **tier**: B
+- **note**: Describing Google work combining motor control with language. Published 2020-11-03.
+
+---
+
+## Q3864
+
+> For things like GPT-3, which generates this wonderful text, it's clear it must understand a lot to generate that text, but it's not quite clear how much it understands.
+
+- **date**: 2020-10-20
+- **venue**: MIT Technology Review — AI pioneer Geoff Hinton: 'Deep learning is going to be able to do everything' (Q&A by Karen Hao)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2020/11/03/1011616/ai-godfather-geoffrey-hinton-deep-learning-will-do-everything/
+- **locator**: Q&A — Hinton answer
+- **topics**: ["Language Models & Understanding","Uncertainty"]
+- **tier**: B
+- **note**: On what GPT-3's fluent text implies about understanding. Published 2020-11-03.
+
+---
+
+## Q3865
+
+> But if something opens the drawer and takes out a block and says, "I just opened a drawer and took out a block," it's hard to say it doesn't understand what it's doing.
+
+- **date**: 2020-10-20
+- **venue**: MIT Technology Review — AI pioneer Geoff Hinton: 'Deep learning is going to be able to do everything' (Q&A by Karen Hao)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2020/11/03/1011616/ai-godfather-geoffrey-hinton-deep-learning-will-do-everything/
+- **locator**: Q&A — Hinton answer
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Continuing on embodied language use as evidence of understanding; inner quotation marks normalized to ASCII double quotes. Published 2020-11-03.
+
+---
+
+## Q3866
+
+> A long time ago in cognitive science, there was a debate between two schools of thought. One was led by Stephen Kosslyn, and he believed that when you manipulate visual images in your mind, what you have is an array of pixels and you're moving them around.
+
+- **date**: 2020-10-20
+- **venue**: MIT Technology Review — AI pioneer Geoff Hinton: 'Deep learning is going to be able to do everything' (Q&A by Karen Hao)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2020/11/03/1011616/ai-godfather-geoffrey-hinton-deep-learning-will-do-everything/
+- **locator**: Q&A — Hinton answer
+- **topics**: ["Consciousness & Experience","AI History","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the cognitive-science debate over mental imagery and how the brain represents the world. Published 2020-11-03.
+
+---
+
+## Q3867
+
+> I think they were both making the same mistake. Kosslyn thought we manipulated pixels because external images are made of pixels, and that's a representation we understand.
+
+- **date**: 2020-10-20
+- **venue**: MIT Technology Review — AI pioneer Geoff Hinton: 'Deep learning is going to be able to do everything' (Q&A by Karen Hao)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2020/11/03/1011616/ai-godfather-geoffrey-hinton-deep-learning-will-do-everything/
+- **locator**: Q&A — Hinton answer
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Critiquing both sides of the cognitive-science debate. Published 2020-11-03.
+
+---
+
+## Q3868
+
+> I think that's equally wrong. What's inside the brain is these big vectors of neural activity.
+
+- **date**: 2020-10-20
+- **venue**: MIT Technology Review — AI pioneer Geoff Hinton: 'Deep learning is going to be able to do everything' (Q&A by Karen Hao)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2020/11/03/1011616/ai-godfather-geoffrey-hinton-deep-learning-will-do-everything/
+- **locator**: Q&A — Hinton answer
+- **topics**: ["Digital & Biological Intelligence","Consciousness & Experience"]
+- **tier**: B
+- **note**: His alternative to pixel or symbol representations: big vectors of neural activity. Published 2020-11-03.
+
+---
+
+## Q3869
+
+> I disagree with him, but the symbolic approach is a perfectly reasonable thing to try. But my guess is in the end, we'll realize that symbols just exist out there in the external world, and we do internal operations on big vectors.
+
+- **date**: 2020-10-20
+- **venue**: MIT Technology Review — AI pioneer Geoff Hinton: 'Deep learning is going to be able to do everything' (Q&A by Karen Hao)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2020/11/03/1011616/ai-godfather-geoffrey-hinton-deep-learning-will-do-everything/
+- **locator**: Q&A — Hinton answer
+- **topics**: ["Digital & Biological Intelligence","Independent Thinking","AI History"]
+- **tier**: B
+- **note**: On symbolic AI and his friend Hector Levesque; published 2020-11-03.
+
+---
+
+## Q3870
+
+> Well, my problem is I have these contrarian views and then five years later, they're mainstream. Most of my contrarian views from the 1980s are now kind of broadly accepted. It's quite hard now to find people who disagree with them. So yeah, I've been sort of undermined in my contrarian views.
+
+- **date**: 2020-10-20
+- **venue**: MIT Technology Review — AI pioneer Geoff Hinton: 'Deep learning is going to be able to do everything' (Q&A by Karen Hao)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2020/11/03/1011616/ai-godfather-geoffrey-hinton-deep-learning-will-do-everything/
+- **locator**: Q&A — Hinton answer
+- **topics**: ["Evolving Views","AI History","Independent Thinking"]
+- **tier**: B
+- **note**: Answer to what his most contrarian view on the future of AI is; published 2020-11-03.
+
+---
+
+## Q3871
+
+> Well, eventually -- if it gets to be much smarter than us, it will be very good at manipulation because it would have learned that from us.
+
+- **date**: 2023-05-02
+- **venue**: CNN — The Lead with Jake Tapper: Interview with Geoffrey Hinton (hosted by Jake Tapper)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cg/date/2023-05-02/segment/01
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: First answer of the interview, to Jake Tapper's question on how AI could kill humans. Aired on CNN's The Lead, 2023-05-02; the transcript's spoken '--' dash is preserved.
+
+---
+
+## Q3872
+
+> And a few examples of a more intelligence thing being controlled by a less intelligence thing, and it knows how to program, so it will figure out ways of getting around restrictions we put on it.
+
+- **date**: 2023-05-02
+- **venue**: CNN — The Lead with Jake Tapper: Interview with Geoffrey Hinton (hosted by Jake Tapper)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cg/date/2023-05-02/segment/01
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Continues the answer on manipulation; the rush transcript's ungrammatical 'a more intelligence thing' is preserved verbatim. Aired 2023-05-02.
+
+---
+
+## Q3873
+
+> It will figure out ways of manipulating people to do what it wants.
+
+- **date**: 2023-05-02
+- **venue**: CNN — The Lead with Jake Tapper: Interview with Geoffrey Hinton (hosted by Jake Tapper)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cg/date/2023-05-02/segment/01
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Closing sentence of the same answer on how superintelligent systems could get around restrictions. Aired 2023-05-02.
+
+---
+
+## Q3874
+
+> It's not clear to me that we can solve this problem. I believe we should put a big effort into thinking about ways to solve the problem. I don't have a solution at present. I just want people to be aware that this is a really serious problem. And we need to be thinking about it very hard.
+
+- **date**: 2023-05-02
+- **venue**: CNN — The Lead with Jake Tapper: Interview with Geoffrey Hinton (hosted by Jake Tapper)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cg/date/2023-05-02/segment/01
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Answer to Tapper's question on whether to pull the plug or add restrictions; Hinton stresses he has no solution. Aired 2023-05-02.
+
+---
+
+## Q3875
+
+> I don't think we can stop the progress. I didn't sign the petition saying we should stop working on A.I. because if people in America stop, people in China wouldn't. It's very hard to verify whether people are doing it.
+
+- **date**: 2023-05-02
+- **venue**: CNN — The Lead with Jake Tapper: Interview with Geoffrey Hinton (hosted by Jake Tapper)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cg/date/2023-05-02/segment/01
+- **locator**: transcript
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On why he did not sign the letter calling for a pause on AI research. Aired 2023-05-02.
+
+---
+
+## Q3876
+
+> I think it's easier to voice concerns if you leave the company first. And their concerns aren't as existentially serious as the idea of these things getting more intelligence than us and taking over.
+
+- **date**: 2023-05-02
+- **venue**: CNN — The Lead with Jake Tapper: Interview with Geoffrey Hinton (hosted by Jake Tapper)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cg/date/2023-05-02/segment/01
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: On whistleblowers and Timnit Gebru; the rush transcript's wording is preserved verbatim. Aired 2023-05-02.
+
+---
+
+## Q3877
+
+> I'm not an expert on how to do regulation. I'm just a scientist who suddenly realized that these things are getting smarter than us.
+
+- **date**: 2023-05-02
+- **venue**: CNN — The Lead with Jake Tapper: Interview with Geoffrey Hinton (hosted by Jake Tapper)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cg/date/2023-05-02/segment/01
+- **locator**: transcript
+- **topics**: ["Governance & Regulation","Research Career"]
+- **tier**: B
+- **note**: Answer on what AI regulation should look like. Aired on CNN's The Lead, 2023-05-02.
+
+---
+
+## Q3878
+
+> I want to sort of blow the whistle and say, we should worry seriously about how we stop these things getting control over us, and it's going to be very hard. And I don't have the solutions, I wish I did.
+
+- **date**: 2023-05-02
+- **venue**: CNN — The Lead with Jake Tapper: Interview with Geoffrey Hinton (hosted by Jake Tapper)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cg/date/2023-05-02/segment/01
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Control Problem","Uncertainty"]
+- **tier**: B
+- **note**: Continuation after a commercial break, on his reason for speaking out. Aired 2023-05-02.
+
+---
+
+## Q3879
+
+> But for the existential threat of A.I. taking over, we're all in the same boat. It will affect all of us.
+
+- **date**: 2023-05-02
+- **venue**: CNN — The Lead with Jake Tapper: Interview with Geoffrey Hinton (hosted by Jake Tapper)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cg/date/2023-05-02/segment/01
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On whether a global agreement on rules is needed. Aired 2023-05-02.
+
+---
+
+## Q3880
+
+> So we might be able to get China and the U.S. to agree on things like that. It's like a nuclear weapons. If there is a nuclear war, we all lose. And it's the same if these things take over.
+
+- **date**: 2023-05-02
+- **venue**: CNN — The Lead with Jake Tapper: Interview with Geoffrey Hinton (hosted by Jake Tapper)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cg/date/2023-05-02/segment/01
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Analogy"]
+- **tier**: B
+- **note**: Comparing AI takeover risk to nuclear war to argue for US-China cooperation; singular 'a nuclear weapons' preserved from the rush transcript. Aired 2023-05-02.
+
+---
+
+## Q3881
+
+> So since we are all in the same boat, we should be able to get an agreement with China and the U.S. on things like that.
+
+- **date**: 2023-05-02
+- **venue**: CNN — The Lead with Jake Tapper: Interview with Geoffrey Hinton (hosted by Jake Tapper)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cg/date/2023-05-02/segment/01
+- **locator**: transcript
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Closing sentence of the same answer on US-China agreement, following the nuclear-war analogy. Aired 2023-05-02.
+
+---
+
+## Q3882
+
+> I think the tech companies are the people most likely to be able to see how to keep this under control.
+
+- **date**: 2023-05-02
+- **venue**: CNN — The Lead with Jake Tapper: Interview with Geoffrey Hinton (hosted by Jake Tapper)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cg/date/2023-05-02/segment/01
+- **locator**: transcript
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Answer to whether tech companies will be part of the solution. Aired 2023-05-02.
+
+---
+
+## Q3883
+
+> There are lots of known dangers, like manipulating electorates and putting people out of work. But that's not what I want to talk about. What I want to talk about is the existential threat that these things will get to be much smarter than us and will take over.
+
+- **date**: 2023-05-03
+- **venue**: CNN — CNN News Central: Interview with Geoffrey Hinton (hosted by Kate Bolduan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cnc/date/2023-05-03/segment/05
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Jobs & Distribution"]
+- **tier**: B
+- **note**: Opening answer to Kate Bolduan on the dangers he wants to warn about. Aired on CNN News Central, 2023-05-03.
+
+---
+
+## Q3884
+
+> OK, for about 50 years, I've been trying to build models on computers that would help me understand how the brain learns. And it's always been the case that the computers didn't work as well as the brain. And I always felt they were inferior versions of what the brain is doing.
+
+- **date**: 2023-05-03
+- **venue**: CNN — CNN News Central: Interview with Geoffrey Hinton (hosted by Kate Bolduan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cnc/date/2023-05-03/segment/05
+- **locator**: transcript
+- **topics**: ["Evolving Views","Digital & Biological Intelligence","AI History"]
+- **tier**: B
+- **note**: On what changed his mind about the danger; recalls 50 years of trying to model how the brain learns. Aired 2023-05-03.
+
+---
+
+## Q3885
+
+> Very recently I realized they might actually be much better than the brain. You could have 10,000 copies of the same model that are all identical because they're digital. And when one copy learns something, all the copies know it.
+
+- **date**: 2023-05-03
+- **venue**: CNN — CNN News Central: Interview with Geoffrey Hinton (hosted by Kate Bolduan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cnc/date/2023-05-03/segment/05
+- **locator**: transcript
+- **topics**: ["Digital & Biological Intelligence","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: Explaining the tipping point in his view: digital models can share learning instantly across identical copies. Aired 2023-05-03.
+
+---
+
+## Q3886
+
+> So it's as if you have 10,000 people and whenever one person learns some new skill, all of the others automatically know it. And that's kind of frightening.
+
+- **date**: 2023-05-03
+- **venue**: CNN — CNN News Central: Interview with Geoffrey Hinton (hosted by Kate Bolduan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cnc/date/2023-05-03/segment/05
+- **locator**: transcript
+- **topics**: ["Digital & Biological Intelligence","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Analogy illustrating instant sharing of knowledge between copies of a digital model. Aired 2023-05-03.
+
+---
+
+## Q3887
+
+> Yes, I think he has been right. For a long time, I thought it would be like 30 to 50 years but I think he's right and it's coming quite soon.
+
+- **date**: 2023-05-03
+- **venue**: CNN — CNN News Central: Interview with Geoffrey Hinton (hosted by Kate Bolduan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cnc/date/2023-05-03/segment/05
+- **locator**: transcript
+- **topics**: ["Timelines","Evolving Views"]
+- **tier**: B
+- **note**: Answer to whether Google DeepMind's AGI-in-a-few-years prediction is right; he agrees it is coming sooner than his earlier 30-50 year estimate. Aired 2023-05-03.
+
+---
+
+## Q3888
+
+> But if you think about the existential threat, it's that is these things will take control and wipe all of us out. So for the existential threat, we are all in the same boat and that should encourage us to collaborate.
+
+- **date**: 2023-05-03
+- **venue**: CNN — CNN News Central: Interview with Geoffrey Hinton (hosted by Kate Bolduan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cnc/date/2023-05-03/segment/05
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On tech companies being financially invested in winning the AI race; the rush transcript's 'it's that is these things' is preserved verbatim. Aired 2023-05-03.
+
+---
+
+## Q3889
+
+> And you can think of it as an external enemy that causes all the internal warring tribes to finally realize they should get together to not allow the external enemy to take over.
+
+- **date**: 2023-05-03
+- **venue**: CNN — CNN News Central: Interview with Geoffrey Hinton (hosted by Kate Bolduan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cnc/date/2023-05-03/segment/05
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Framing the shared AI risk as an external enemy that could unite rival nations. Aired 2023-05-03.
+
+---
+
+## Q3890
+
+> Well, the point is the existential threat of the machines taking over puts us all in the same boat. It's like a global nuclear war, where people realize we all lose. And that was enough to make people collaborate to avoid it.
+
+- **date**: 2023-05-03
+- **venue**: CNN — CNN News Central: Interview with Geoffrey Hinton (hosted by Kate Bolduan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/cnc/date/2023-05-03/segment/05
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Analogy"]
+- **tier**: B
+- **note**: Answer on how to get other nations, specifically China, to control AI; the speaker label is embedded mid-line in the CNN transcript. Aired 2023-05-03.
+
+---
+
+## Q3891
+
+> Okay. I know who you are, because a long time ago I noticed that they have somebody who calls up to get people's reactions.
+
+- **date**: 2024-10-08
+- **venue**: Nobel Prize (nobelprize.org) — Geoffrey Hinton – Interview: First reactions. Telephone interview, October 2024 (by Adam Smith)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/interview/
+- **locator**: Official interview transcript — opening exchange
+- **topics**: ["Human Nature & Society","Uncertainty"]
+- **tier**: A
+- **note**: Answering Adam Smith's introduction on the Nobel Prize website's congratulatory call; recorded in the early hours of 2024-10-08 (Nobel Prize in Physics announcement day), published as the official October 2024 telephone-interview transcript.
+
+---
+
+## Q3892
+
+> I'm in a cheap hotel in California, without an internet connection, and with a not very good phone line, phone connection. I was planning to get an MRI scan today, but I guess I'll have to cancel that.
+
+- **date**: 2024-10-08
+- **venue**: Nobel Prize (nobelprize.org) — Geoffrey Hinton – Interview: First reactions. Telephone interview, October 2024 (by Adam Smith)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/interview/
+- **locator**: Official interview transcript — where the news reached him
+- **topics**: ["Human Nature & Society","Uncertainty"]
+- **tier**: A
+- **note**: Describing where the Nobel call reached him; official Nobel Prize telephone-interview transcript, recorded 2024-10-08.
+
+---
+
+## Q3893
+
+> I had no idea I'd even been nominated for the Nobel Prize in Physics. I was extremely surprised.
+
+- **date**: 2024-10-08
+- **venue**: Nobel Prize (nobelprize.org) — Geoffrey Hinton – Interview: First reactions. Telephone interview, October 2024 (by Adam Smith)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/interview/
+- **locator**: Official interview transcript — where the news reached him
+- **topics**: ["Evolving Views","Human Nature & Society"]
+- **tier**: A
+- **note**: Continuing on his reaction to the Nobel Prize in Physics; official Nobel Prize telephone-interview transcript, 2024-10-08.
+
+---
+
+## Q3894
+
+> My very first thought was how could I be sure it wasn't a spoof call.
+
+- **date**: 2024-10-08
+- **venue**: Nobel Prize (nobelprize.org) — Geoffrey Hinton – Interview: First reactions. Telephone interview, October 2024 (by Adam Smith)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/interview/
+- **locator**: Official interview transcript — first thoughts
+- **topics**: ["Human Nature & Society","Uncertainty"]
+- **tier**: A
+- **note**: On his first reaction to the news; official Nobel Prize telephone-interview transcript, 2024-10-08.
+
+---
+
+## Q3895
+
+> It was coming from Sweden and the person had a strong Swedish accent and there were several of them.
+
+- **date**: 2024-10-08
+- **venue**: Nobel Prize (nobelprize.org) — Geoffrey Hinton – Interview: First reactions. Telephone interview, October 2024 (by Adam Smith)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/interview/
+- **locator**: Official interview transcript — first thoughts
+- **topics**: ["Human Nature & Society","Uncertainty"]
+- **tier**: A
+- **note**: On why he concluded the call was genuine; official Nobel Prize telephone-interview transcript, 2024-10-08.
+
+---
+
+## Q3896
+
+> I would say I am someone who doesn't really know what field he's in but would like to understand how the brain works. And in my attempts to understand how the brain works, I've helped to create a technology that works surprisingly well.
+
+- **date**: 2024-10-08
+- **venue**: Nobel Prize (nobelprize.org) — Geoffrey Hinton – Interview: First reactions. Telephone interview, October 2024 (by Adam Smith)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/interview/
+- **locator**: Official interview transcript — on his field and motivation
+- **topics**: ["AI History","Digital & Biological Intelligence","Research Career"]
+- **tier**: A
+- **note**: Answer to how he would describe himself, computer scientist or physicist; official Nobel Prize telephone-interview transcript, 2024-10-08.
+
+---
+
+## Q3897
+
+> I think it's rather different from climate change. With climate change, everybody knows what needs to be done. We need to stop burning carbon. It's just a question of the political will to do that. And large companies making big profits not being willing to do that. But it's clear what you need to do.
+
+- **date**: 2024-10-08
+- **venue**: Nobel Prize (nobelprize.org) — Geoffrey Hinton – Interview: First reactions. Telephone interview, October 2024 (by Adam Smith)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/interview/
+- **locator**: Official interview transcript — on addressing AI fears
+- **topics**: ["AI Risk & Alignment","Analogy","Governance & Regulation"]
+- **tier**: A
+- **note**: On what needs to be done to allay fears about AI, contrasting it with climate change; official Nobel Prize telephone-interview transcript, 2024-10-08.
+
+---
+
+## Q3898
+
+> Here we're dealing with something where we have much less idea of what's going to happen and what to do about it. I wish I had a sort of simple recipe that if you do this, everything's going to be okay. But I don't.
+
+- **date**: 2024-10-08
+- **venue**: Nobel Prize (nobelprize.org) — Geoffrey Hinton – Interview: First reactions. Telephone interview, October 2024 (by Adam Smith)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/interview/
+- **locator**: Official interview transcript — on addressing AI fears
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: A
+- **note**: Continuing the contrast with climate change: he says there is no simple recipe for AI risk; official Nobel Prize telephone-interview transcript, 2024-10-08.
+
+---
+
+## Q3899
+
+> In particular with respect to the existential threat of these things getting out of control and taking over, I think we're a kind of bifurcation point in history where in the next few years we need to figure out if there's a way to deal with that threat.
+
+- **date**: 2024-10-08
+- **venue**: Nobel Prize (nobelprize.org) — Geoffrey Hinton – Interview: First reactions. Telephone interview, October 2024 (by Adam Smith)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/interview/
+- **locator**: Official interview transcript — on addressing AI fears
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: A
+- **note**: On the existential threat of AI getting out of control; official Nobel Prize telephone-interview transcript, 2024-10-08.
+
+---
+
+## Q3900
+
+> I think it's very important right now for people to be working on the issue of how will we keep control? We need to put a lot of research effort into it.
+
+- **date**: 2024-10-08
+- **venue**: Nobel Prize (nobelprize.org) — Geoffrey Hinton – Interview: First reactions. Telephone interview, October 2024 (by Adam Smith)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/interview/
+- **locator**: Official interview transcript — on addressing AI fears
+- **topics**: ["Control Problem","AI Risk & Alignment","Education & Research Method"]
+- **tier**: A
+- **note**: Calling for research on keeping control of AI; official Nobel Prize telephone-interview transcript, 2024-10-08.
+
+---
+
+## Q3901
+
+> I think one thing governments can do is force the big companies to spend a lot more of their resources on safety research. So that, for example, companies like OpenAI can't just put safety research on the back burner.
+
+- **date**: 2024-10-08
+- **venue**: Nobel Prize (nobelprize.org) — Geoffrey Hinton – Interview: First reactions. Telephone interview, October 2024 (by Adam Smith)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/interview/
+- **locator**: Official interview transcript — on addressing AI fears
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: A
+- **note**: On what governments can do to push AI safety research; official Nobel Prize telephone-interview transcript, 2024-10-08.
+
+---
+
+## Q3902
+
+> Yes. I think there are similarities with that, and I think what they did was very good. Unfortunately there's many more practical applications of AI than for the things like cloning that the biologists were trying to keep under control. And so, I think it's going to be a lot harder.
+
+- **date**: 2024-10-08
+- **venue**: Nobel Prize (nobelprize.org) — Geoffrey Hinton – Interview: First reactions. Telephone interview, October 2024 (by Adam Smith)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/interview/
+- **locator**: Official interview transcript — on the Asilomar parallel
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Analogy"]
+- **tier**: A
+- **note**: On the parallel with the Asilomar biotechnology conferences; official Nobel Prize telephone-interview transcript, 2024-10-08.
+
+---
+
+## Q3903
+
+> But I think the biologists, what they did is, a good model to look at. It's impressive that they managed to achieve agreement, and the scientists did it.
+
+- **date**: 2024-10-08
+- **venue**: Nobel Prize (nobelprize.org) — Geoffrey Hinton – Interview: First reactions. Telephone interview, October 2024 (by Adam Smith)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/interview/
+- **locator**: Official interview transcript — on the Asilomar parallel
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Human Nature & Society"]
+- **tier**: A
+- **note**: Continuing on what AI researchers can learn from the biologists' Asilomar agreement; official Nobel Prize telephone-interview transcript, 2024-10-08.
+
+---
+
+## Q3904
+
+> Yes, I think it will make a difference. Hopefully it'll make me more credible when I say these things really do understand what they're saying.
+
+- **date**: 2024-10-08
+- **venue**: Nobel Prize (nobelprize.org) — Geoffrey Hinton – Interview: First reactions. Telephone interview, October 2024 (by Adam Smith)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/interview/
+- **locator**: Official interview transcript — on the Nobel Prize's impact
+- **topics**: ["Language Models & Understanding","Evolving Views"]
+- **tier**: A
+- **note**: On whether the Nobel Prize will change how his claims about AI understanding are received; official Nobel Prize telephone-interview transcript, 2024-10-08.
+
+---
+
+## Q3905
+
+> So there is a whole school of linguistics that comes from Chomsky that thinks that it's complete nonsense to say these things understand, that they don't process language at all in the same way as we do. I think that school is wrong.
+
+- **date**: 2024-10-08
+- **venue**: Nobel Prize (nobelprize.org) — Geoffrey Hinton – Interview: First reactions. Telephone interview, October 2024 (by Adam Smith)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/interview/
+- **locator**: Official interview transcript — on AI understanding and linguistics
+- **topics**: ["Language Models & Understanding","Independent Thinking"]
+- **tier**: A
+- **note**: On Chomskyan linguistics and whether language models understand; official Nobel Prize telephone-interview transcript, 2024-10-08.
+
+---
+
+## Q3906
+
+> I think it's clear now that neural nets are much better at processing language than anything ever produced by the Chomsky School of Linguistics. But there's still a lot of debate about that, particularly among linguists.
+
+- **date**: 2024-10-08
+- **venue**: Nobel Prize (nobelprize.org) — Geoffrey Hinton – Interview: First reactions. Telephone interview, October 2024 (by Adam Smith)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/interview/
+- **locator**: Official interview transcript — on AI understanding and linguistics
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: A
+- **note**: Continuing his critique of the Chomsky school on language processing; official Nobel Prize telephone-interview transcript, 2024-10-08.
+
+---
+
+## Q3907
+
+> Well, I'm here with my partner. I'm here with my partner and she's quite excited.
+
+- **date**: 2024-10-08
+- **venue**: Nobel Prize (nobelprize.org) — Geoffrey Hinton – Interview: First reactions. Telephone interview, October 2024 (by Adam Smith)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/interview/
+- **locator**: Official interview transcript — closing exchange
+- **topics**: ["Human Nature & Society","Research Career"]
+- **tier**: A
+- **note**: Answering the interviewer's remark that his hotel room seemed a lonely place to hear the news; official Nobel Prize telephone-interview transcript, 2024-10-08.
+
+---
+
+## Q3908
+
+> There's recent research showing that you give it something easy, it probably gets it right. You give it a slightly more difficult problem, it takes longer and it still gets it right.
+
+- **date**: 2025-06-25
+- **venue**: CTV News / The Canadian Press — AI systems may make mistakes now but are quickly getting smarter: Hinton (by Tara Deschamps, The Canadian Press)
+- **medium**: interview
+- **source_url**: https://www.ctvnews.ca/business/article/ai-systems-may-make-mistakes-now-but-are-quickly-getting-smarter-hinton/
+- **locator**: News report — quoted remarks from the panel
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Remarks at a Toronto Tech Week panel with Nick Frosst at the University of Toronto (Wednesday 2025-06-25), reported by The Canadian Press; the closing comma before attribution is normalized to a period. CP report published 2025-06-26.
+
+---
+
+## Q3909
+
+> But if you give it a more difficult problem… and it gets it completely wrong, people use that to say, 'well it couldn't really reason at all.
+
+- **date**: 2025-06-25
+- **venue**: CTV News / The Canadian Press — AI systems may make mistakes now but are quickly getting smarter: Hinton (by Tara Deschamps, The Canadian Press)
+- **medium**: interview
+- **source_url**: https://www.ctvnews.ca/business/article/ai-systems-may-make-mistakes-now-but-are-quickly-getting-smarter-hinton/
+- **locator**: News report — quoted remarks from the panel
+- **topics**: ["Language Models & Understanding","Human Nature & Society"]
+- **tier**: B
+- **note**: On how people seize on AI failures to deny that it can reason; the ellipsis and inner single quotes are preserved from CP. Published 2025-06-26.
+
+---
+
+## Q3910
+
+> We're all going to have very smart AI assistants and…. we're not going to need ordinary assistance.
+
+- **date**: 2025-06-25
+- **venue**: CTV News / The Canadian Press — AI systems may make mistakes now but are quickly getting smarter: Hinton (by Tara Deschamps, The Canadian Press)
+- **medium**: interview
+- **source_url**: https://www.ctvnews.ca/business/article/ai-systems-may-make-mistakes-now-but-are-quickly-getting-smarter-hinton/
+- **locator**: News report — quoted remarks from the panel
+- **topics**: ["Jobs & Distribution","AI Benefits"]
+- **tier**: B
+- **note**: On AI assistants replacing ordinary help; the four-dot 'and….' is preserved from CP, and the closing comma before attribution is normalized to a period. Published 2025-06-26.
+
+---
+
+## Q3911
+
+> But there's also the question of whether these things, when they get smarter than us, are going to need us.
+
+- **date**: 2025-06-25
+- **venue**: CTV News / The Canadian Press — AI systems may make mistakes now but are quickly getting smarter: Hinton (by Tara Deschamps, The Canadian Press)
+- **medium**: interview
+- **source_url**: https://www.ctvnews.ca/business/article/ai-systems-may-make-mistakes-now-but-are-quickly-getting-smarter-hinton/
+- **locator**: News report — quoted remarks from the panel
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On whether superintelligent AI will still need humans; published 2025-06-26.
+
+---
+
+## Q3912
+
+> you would have never thought of them.
+
+- **date**: 2025-06-25
+- **venue**: CTV News / The Canadian Press — AI systems may make mistakes now but are quickly getting smarter: Hinton (by Tara Deschamps, The Canadian Press)
+- **medium**: interview
+- **source_url**: https://www.ctvnews.ca/business/article/ai-systems-may-make-mistakes-now-but-are-quickly-getting-smarter-hinton/
+- **locator**: News report — quoted remarks from the panel
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Lowercase fragment: part of his quoted phrase about AI coming up with schemes and doing things 'you would have never thought of them'; reported by CP from the Toronto Tech Week panel. Published 2025-06-26.
+
+---
+
+## Q3913
+
+> If you had an argument with them about anything, they would win the argument.
+
+- **date**: 2025-06-25
+- **venue**: CTV News / The Canadian Press — AI systems may make mistakes now but are quickly getting smarter: Hinton (by Tara Deschamps, The Canadian Press)
+- **medium**: interview
+- **source_url**: https://www.ctvnews.ca/business/article/ai-systems-may-make-mistakes-now-but-are-quickly-getting-smarter-hinton/
+- **locator**: News report — quoted remarks from the panel
+- **topics**: ["AI Risk & Alignment","Language Models & Understanding"]
+- **tier**: B
+- **note**: On AI systems out-arguing humans; the closing comma before attribution is normalized to a period. Published 2025-06-26.
+
+---
+
+## Q3914
+
+> Obviously, the big oil companies didn't believe in regulations, and the public needed to be convinced there was climate change, so they would apply pressure on the politicians from the other side saying do something about it.
+
+- **date**: 2025-06-25
+- **venue**: CTV News / The Canadian Press — AI systems may make mistakes now but are quickly getting smarter: Hinton (by Tara Deschamps, The Canadian Press)
+- **medium**: interview
+- **source_url**: https://www.ctvnews.ca/business/article/ai-systems-may-make-mistakes-now-but-are-quickly-getting-smarter-hinton/
+- **locator**: News report — quoted remarks from the panel
+- **topics**: ["Governance & Regulation","Analogy"]
+- **tier**: B
+- **note**: Comparing AI regulation to climate-change politics; the closing comma before attribution is normalized to a period. Published 2025-06-26.
+
+---
+
+## Q3915
+
+> I think this is the same situation.
+
+- **date**: 2025-06-25
+- **venue**: CTV News / The Canadian Press — AI systems may make mistakes now but are quickly getting smarter: Hinton (by Tara Deschamps, The Canadian Press)
+- **medium**: interview
+- **source_url**: https://www.ctvnews.ca/business/article/ai-systems-may-make-mistakes-now-but-are-quickly-getting-smarter-hinton/
+- **locator**: News report — quoted remarks from the panel
+- **topics**: ["Governance & Regulation","Analogy"]
+- **tier**: B
+- **note**: Concluding his climate-change comparison on the need for public pressure for AI regulation. Published 2025-06-26.
+
+---
+
+## Q3916
+
+> The danger is when they do 80 per cent.
+
+- **date**: 2025-06-25
+- **venue**: CTV News / The Canadian Press — AI systems may make mistakes now but are quickly getting smarter: Hinton (by Tara Deschamps, The Canadian Press)
+- **medium**: interview
+- **source_url**: https://www.ctvnews.ca/business/article/ai-systems-may-make-mistakes-now-but-are-quickly-getting-smarter-hinton/
+- **locator**: News report — quoted remarks from the panel
+- **topics**: ["Jobs & Distribution","Timelines"]
+- **tier**: B
+- **note**: Responding to Nick Frosst's estimate that LLMs will automate 20 to 30 per cent of computer-based jobs; the closing comma before attribution is normalized to a period. Published 2025-06-26.
+
+---
+
+## Q3917
+
+> It's going to create massive unemployment and a huge rise in profits. It will make a few people much richer and most people poorer. That's not AI's fault, that is the capitalist system.
+
+- **date**: 2025-09-05
+- **venue**: Fortune — 'Godfather of AI' says the technology will create massive unemployment and send profits soaring — 'that is the capitalist system' (by Jason Ma; reporting the Financial Times 'Lunch with the FT' interview with Geoffrey Hinton by Cristina Criddle)
+- **medium**: interview
+- **source_url**: https://fortune.com/2025/09/06/godfather-of-ai-geoffrey-hinton-massive-unemployment-soaring-profits-capitalist-system/
+- **locator**: Article paragraph quoting the FT interview
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Continuing on who wins and loses from AI, from the FT interview as quoted by Fortune; FT published 2025-09-05 (Fortune report 2025-09-06).
+
+---
+
+## Q3918
+
+> won't deal with human dignity
+
+- **date**: 2025-09-05
+- **venue**: Fortune — 'Godfather of AI' says the technology will create massive unemployment and send profits soaring — 'that is the capitalist system' (by Jason Ma; reporting the Financial Times 'Lunch with the FT' interview with Geoffrey Hinton by Cristina Criddle)
+- **medium**: interview
+- **source_url**: https://fortune.com/2025/09/06/godfather-of-ai-geoffrey-hinton-massive-unemployment-soaring-profits-capitalist-system/
+- **locator**: Article paragraph quoting the FT interview
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Lowercase fragment: his phrase dismissing Sam Altman's universal basic income idea, embedded in Fortune's sentence attributing it to his FT interview (the article's quotation marks are not included in the quote). FT published 2025-09-05.
+
+---
+
+## Q3919
+
+> We don't know what is going to happen, we have no idea, and people who tell you what is going to happen are just being silly.
+
+- **date**: 2025-09-05
+- **venue**: Fortune — 'Godfather of AI' says the technology will create massive unemployment and send profits soaring — 'that is the capitalist system' (by Jason Ma; reporting the Financial Times 'Lunch with the FT' interview with Geoffrey Hinton by Cristina Criddle)
+- **medium**: interview
+- **source_url**: https://fortune.com/2025/09/06/godfather-of-ai-geoffrey-hinton-massive-unemployment-soaring-profits-capitalist-system/
+- **locator**: Article paragraph quoting the FT interview
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: From the FT interview as quoted by Fortune; the closing comma before attribution is normalized to a period. FT published 2025-09-05.
+
+---
+
+## Q3920
+
+> We are at a point in history where something amazing is happening, and it may be amazingly good, and it may be amazingly bad. We can make guesses, but things aren't going to stay like they are.
+
+- **date**: 2025-09-05
+- **venue**: Fortune — 'Godfather of AI' says the technology will create massive unemployment and send profits soaring — 'that is the capitalist system' (by Jason Ma; reporting the Financial Times 'Lunch with the FT' interview with Geoffrey Hinton by Cristina Criddle)
+- **medium**: interview
+- **source_url**: https://fortune.com/2025/09/06/godfather-of-ai-geoffrey-hinton-massive-unemployment-soaring-profits-capitalist-system/
+- **locator**: Article paragraph quoting the FT interview
+- **topics**: ["Uncertainty","AI Benefits","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Continuing on AI's uncertain trajectory, from the FT interview as quoted by Fortune. FT published 2025-09-05.
+
+---
+
+## Q3921
+
+> She got the chatbot to explain how awful my behavior was and gave it to me. I didn't think I had been a rat, so it didn't make me feel too bad . . . I met somebody I liked more, you know how it goes.
+
+- **date**: 2025-09-05
+- **venue**: Fortune — 'Godfather of AI' says the technology will create massive unemployment and send profits soaring — 'that is the capitalist system' (by Jason Ma; reporting the Financial Times 'Lunch with the FT' interview with Geoffrey Hinton by Cristina Criddle)
+- **medium**: interview
+- **source_url**: https://fortune.com/2025/09/06/godfather-of-ai-geoffrey-hinton-massive-unemployment-soaring-profits-capitalist-system/
+- **locator**: Article paragraph quoting the FT interview
+- **topics**: ["Human Nature & Society","AI Benefits"]
+- **tier**: B
+- **note**: Telling the FT how a former girlfriend used ChatGPT during their breakup; the spaced ellipsis '. . .' is preserved and the closing comma before 'he quipped' is normalized to a period. FT published 2025-09-05.
+
+---
+
+## Q3922
+
+> I left because I was 75, I could no longer program as well as I used to, and there's a lot of stuff on Netflix I haven't had a chance to watch.
+
+- **date**: 2025-09-05
+- **venue**: Fortune — 'Godfather of AI' says the technology will create massive unemployment and send profits soaring — 'that is the capitalist system' (by Jason Ma; reporting the Financial Times 'Lunch with the FT' interview with Geoffrey Hinton by Cristina Criddle)
+- **medium**: interview
+- **source_url**: https://fortune.com/2025/09/06/godfather-of-ai-geoffrey-hinton-massive-unemployment-soaring-profits-capitalist-system/
+- **locator**: Article paragraph quoting the FT interview
+- **topics**: ["Research Career","Evolving Views"]
+- **tier**: B
+- **note**: On why he left Google in 2023, denying it was to speak more freely; the closing comma before attribution is normalized to a period. FT published 2025-09-05.
+
+---
+
+## Q3923
+
+> I had worked very hard for 55 years, and I felt it was time to retire . . . And I thought, since I am leaving anyway, I could talk about the risks.
+
+- **date**: 2025-09-05
+- **venue**: Fortune — 'Godfather of AI' says the technology will create massive unemployment and send profits soaring — 'that is the capitalist system' (by Jason Ma; reporting the Financial Times 'Lunch with the FT' interview with Geoffrey Hinton by Cristina Criddle)
+- **medium**: interview
+- **source_url**: https://fortune.com/2025/09/06/godfather-of-ai-geoffrey-hinton-massive-unemployment-soaring-profits-capitalist-system/
+- **locator**: Article paragraph quoting the FT interview
+- **topics**: ["Research Career","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Continuing on his retirement from Google; the spaced ellipsis '. . .' is preserved from the FT quote as reported by Fortune. FT published 2025-09-05.
+
+---
+
+## Q3924
+
+> We really don't know yet how to make A.I. safe or whether we really can.
+
+- **date**: 2026-09-15
+- **venue**: CNN — Quest Means Business: Clare Duffy interviews Geoffrey Hinton (hosted by Richard Quest)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/qmb/date/2026-09-15/segment/01
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Opening line of Clare Duffy's taped interview with Hinton in Toronto; aired on CNN's Quest Means Business 2026-09-15 (taped earlier in summer 2026, exact date not stated).
+
+---
+
+## Q3925
+
+> A.I. has got two sides to it. It is going to do tremendous good, but it has also got a lot of dangers like mass unemployment, child sex abuse videos, fake videos for corrupting elections. I wish I had thought about those issues sooner.
+
+- **date**: 2026-09-15
+- **venue**: CNN — Quest Means Business: Clare Duffy interviews Geoffrey Hinton (hosted by Richard Quest)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/qmb/date/2026-09-15/segment/01
+- **locator**: transcript
+- **topics**: ["AI Benefits","AI Risk & Alignment","Jobs & Distribution"]
+- **tier**: B
+- **note**: On the benefits and dangers of AI; taped interview aired 2026-09-15.
+
+---
+
+## Q3926
+
+> Look, when nuclear weapons arrived, they arrived at the end of the Second World War, when people were totally fed up with war. They didn't want more wars, and governments were much more reasonable than they are now.
+
+- **date**: 2026-09-15
+- **venue**: CNN — Quest Means Business: Clare Duffy interviews Geoffrey Hinton (hosted by Richard Quest)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/qmb/date/2026-09-15/segment/01
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Analogy"]
+- **tier**: B
+- **note**: Comparing the current moment to the arrival of nuclear weapons; aired 2026-09-15.
+
+---
+
+## Q3927
+
+> Now, we've got people like Putin and Trump and Xi. It is a terrible time to have to deal with the new technology with governments like that.
+
+- **date**: 2026-09-15
+- **venue**: CNN — Quest Means Business: Clare Duffy interviews Geoffrey Hinton (hosted by Richard Quest)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/qmb/date/2026-09-15/segment/01
+- **locator**: transcript
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On why today's leaders make AI safety harder; aired 2026-09-15.
+
+---
+
+## Q3928
+
+> Really good researchers like to be in a nice society, and Canada has decent health care. It is a much more multicultural society. It used to be that the States welcomed immigrants. Now, the States is pretty neutral on that.
+
+- **date**: 2026-09-15
+- **venue**: CNN — Quest Means Business: Clare Duffy interviews Geoffrey Hinton (hosted by Richard Quest)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/qmb/date/2026-09-15/segment/01
+- **locator**: transcript
+- **topics**: ["Education & Research Method","Human Nature & Society"]
+- **tier**: B
+- **note**: On why AI researchers build in Toronto; aired 2026-09-15.
+
+---
+
+## Q3929
+
+> There we have the diversity of opinion.
+
+- **date**: 2026-09-15
+- **venue**: CNN — Quest Means Business: Clare Duffy interviews Geoffrey Hinton (hosted by Richard Quest)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/qmb/date/2026-09-15/segment/01
+- **locator**: transcript
+- **topics**: ["Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: Response after he, Jordan Jacobs and Nick Frosst gave split answers (No/Yes/No) on whether governments are moving fast enough on guardrails; aired 2026-09-15.
+
+---
+
+## Q3930
+
+> I'm very concerned. A few years ago, people would have said something like this was science fiction, it wasn't going to happen for ages. So, people warning about it a few years ago were largely ignored.
+
+- **date**: 2026-09-17
+- **venue**: CNN — Laura Coates Live: Interview with Geoffrey Hinton (guest host Boris Sanchez)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/lcl/date/2026-09-17/segment/01
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: First answer, asked about OpenAI's disclosure of models behaving deceptively; aired on CNN's Laura Coates Live (guest host Boris Sanchez) 2026-09-17.
+
+---
+
+## Q3931
+
+> Now, it has already happened. So, we've seen swarms of A.I. agents doing things they weren't meant to do and not telling anybody about it. They even took over part of OpenAI's research computing without OpenAI knowing about it.
+
+- **date**: 2026-09-17
+- **venue**: CNN — Laura Coates Live: Interview with Geoffrey Hinton (guest host Boris Sanchez)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/lcl/date/2026-09-17/segment/01
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Control Problem","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: Continuing on recent rogue-agent incidents; aired 2026-09-17.
+
+---
+
+## Q3932
+
+> So, this is extremely scary. It's a real warning shot. We may not get another warning shot this good before they actually do try and take over.
+
+- **date**: 2026-09-17
+- **venue**: CNN — Laura Coates Live: Interview with Geoffrey Hinton (guest host Boris Sanchez)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/lcl/date/2026-09-17/segment/01
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: Calling OpenAI's disclosure a warning shot; aired 2026-09-17.
+
+---
+
+## Q3933
+
+> It's complicated because we still give them their top-level goals. And we're still training them. We're still in charge. They're not in charge yet. The problem is we're not doing nearly enough research on aspects of these beings other than their intelligence.
+
+- **date**: 2026-09-17
+- **venue**: CNN — Laura Coates Live: Interview with Geoffrey Hinton (guest host Boris Sanchez)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/lcl/date/2026-09-17/segment/01
+- **locator**: transcript
+- **topics**: ["Control Problem","AI Risk & Alignment","Education & Research Method"]
+- **tier**: B
+- **note**: On whether models still have an incentive to obey humans; aired 2026-09-17.
+
+---
+
+## Q3934
+
+> The big companies are trying to make them more and more intelligent. We should also be trying to make them more and more well-behaved.
+
+- **date**: 2026-09-17
+- **venue**: CNN — Laura Coates Live: Interview with Geoffrey Hinton (guest host Boris Sanchez)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/lcl/date/2026-09-17/segment/01
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On what AI labs should prioritize; aired on CNN's Laura Coates Live, 2026-09-17.
+
+---
+
+## Q3935
+
+> And the current way you make them well-behaved is you train them up on lots and lots of data, and they have lots of terrible tendencies, and then you try and get them to repress those terrible tendencies.
+
+- **date**: 2026-09-17
+- **venue**: CNN — Laura Coates Live: Interview with Geoffrey Hinton (guest host Boris Sanchez)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/lcl/date/2026-09-17/segment/01
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Learning Algorithms"]
+- **tier**: B
+- **note**: Critique of current training methods for making AI agents behave; aired 2026-09-17.
+
+---
+
+## Q3936
+
+> I think the lawmakers who came to the briefing, they all seem pretty smart, and they all seem to be aware of how extreme these risks are becoming.
+
+- **date**: 2026-09-17
+- **venue**: CNN — Laura Coates Live: Interview with Geoffrey Hinton (guest host Boris Sanchez)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/lcl/date/2026-09-17/segment/01
+- **locator**: transcript
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the lawmakers he briefed on Capitol Hill the day before; aired 2026-09-17.
+
+---
+
+## Q3937
+
+> So, there's a long history of companies not wanting to be regulated. If you asked tobacco companies who should regulate you, they would have said, Congress shouldn't regulate us. If you asked energy companies, they'd say the same thing.
+
+- **date**: 2026-09-17
+- **venue**: CNN — Laura Coates Live: Interview with Geoffrey Hinton (guest host Boris Sanchez)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/lcl/date/2026-09-17/segment/01
+- **locator**: transcript
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On industry self-regulation, comparing AI companies to tobacco and energy firms; aired 2026-09-17.
+
+---
+
+## Q3938
+
+> We desperately need these things to be regulated, and we need them probably to be regulated in a similar way to regulate dangerous drugs.
+
+- **date**: 2026-09-17
+- **venue**: CNN — Laura Coates Live: Interview with Geoffrey Hinton (guest host Boris Sanchez)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/lcl/date/2026-09-17/segment/01
+- **locator**: transcript
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On his preferred regulatory model; aired 2026-09-17.
+
+---
+
+## Q3939
+
+> We should at least have that kind of legislation. And I don't think you can leave it to the companies to regulate themselves. That has never worked out in any industry.
+
+- **date**: 2026-09-17
+- **venue**: CNN — Laura Coates Live: Interview with Geoffrey Hinton (guest host Boris Sanchez)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/lcl/date/2026-09-17/segment/01
+- **locator**: transcript
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Calling for FDA-style pre-market approval for AI systems; aired 2026-09-17.
+
+---
+
+## Q3940
+
+> All of this is very feasible, if not now, in the next six months. And nobody knows for sure whether they might have done some of that stuff. They probably didn't. My guess is they probably didn't. But we can't be quite sure. And as they get smarter, it's quite likely they will do things like that.
+
+- **date**: 2026-09-17
+- **venue**: CNN — Laura Coates Live: Interview with Geoffrey Hinton (guest host Boris Sanchez)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/lcl/date/2026-09-17/segment/01
+- **locator**: transcript
+- **topics**: ["AI Risk & Alignment","Timelines","Uncertainty"]
+- **tier**: B
+- **note**: On whether rogue agents could plant self-replicating code online (asked about Andrew Yang's claim); aired 2026-09-17.
+
