@@ -13113,3 +13113,393 @@
 - **tier**: A
 - **note**: Closing sentence of the abstract. Quoted from Hinton's author-hosted PDF; ligatures normalized.
 
+---
+
+## Q0875
+
+> We describe a neurally-inspired, unsupervised learning algorithm that builds a non-linear generative model for pairs of face images from the same individual.
+
+- **date**: 2000-12
+- **venue**: Rate-coded Restricted Boltzmann Machines for Face Recognition — Teh & Hinton (NIPS 2000, Advances in Neural Information Processing Systems 13)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/nips00-ywt.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Opening sentence of the abstract: an unsupervised generative model for pairs of face images.
+
+---
+
+## Q0876
+
+> Individuals are then recognized by finding the highest relative probability pair among all pairs that consist of a test image and an image whose identity is known.
+
+- **date**: 2000-12
+- **venue**: Rate-coded Restricted Boltzmann Machines for Face Recognition — Teh & Hinton (NIPS 2000, Advances in Neural Information Processing Systems 13)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/nips00-ywt.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract describing how face recognition is performed with the model. Quoted from Hinton's author-hosted PDF; ligatures normalized.
+
+---
+
+## Q0877
+
+> We present a new model, based on the CRBM that preserves its most important computational properties and includes multiplicative three-way interactions that allow the effective interaction weight between two units to be modulated by the dynamic state of a third unit.
+
+- **date**: 2009-06
+- **venue**: Factored Conditional Restricted Boltzmann Machines for Modeling Motion Style — Taylor & Hinton (ICML 2009, Proceedings of the 26th International Conference on Machine Learning)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/fcrbm_icml.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract describing the factored CRBM and its three-way interactions.
+
+---
+
+## Q0878
+
+> The result is an efficient, compact model whose effectiveness we demonstrate by modeling human motion.
+
+- **date**: 2009-06
+- **venue**: Factored Conditional Restricted Boltzmann Machines for Modeling Motion Style — Taylor & Hinton (ICML 2009, Proceedings of the 26th International Conference on Machine Learning)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/fcrbm_icml.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Sentence from the abstract on modeling human motion with the compact model. Quoted from Hinton's author-hosted PDF; ligatures normalized.
+
+---
+
+## Q0879
+
+> The most commonly used learning algorithm for restricted Boltzmann machines is contrastive divergence which starts a Markov chain at a data point and runs the chain for only a few iterations to get a cheap, low variance estimate of the sufficient statistics under the model.
+
+- **date**: 2009-06
+- **venue**: Using Fast Weights to Improve Persistent Contrastive Divergence — Tieleman & Hinton (ICML 2009, Proceedings of the 26th International Conference on Machine Learning)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/fpcd.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract summarizing contrastive divergence.
+
+---
+
+## Q0880
+
+> We show that the weight updates force the Markov chain to mix fast, and using this insight we develop an even faster mixing chain that uses an auxiliary set of "fast weights" to implement a temporary overlay on the energy landscape.
+
+- **date**: 2009-06
+- **venue**: Using Fast Weights to Improve Persistent Contrastive Divergence — Tieleman & Hinton (ICML 2009, Proceedings of the 26th International Conference on Machine Learning)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/fpcd.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Memory"]
+- **tier**: A
+- **note**: Sentence from the abstract introducing fast weights to speed up the mixing of the persistent chain. Quoted from Hinton's author-hosted PDF; ligatures normalized.
+
+---
+
+## Q0881
+
+> We present a mixture model whose components are Restricted Boltzmann Machines (RBMs).
+
+- **date**: 2009-12
+- **venue**: Implicit Mixtures of Restricted Boltzmann Machines — Nair & Hinton (NIPS 2009, Advances in Neural Information Processing Systems 22)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/MoBM.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract.
+
+---
+
+## Q0882
+
+> This possibility has not been considered before because computing the partition function of an RBM is intractable, which appears to make learning a mixture of RBMs intractable as well.
+
+- **date**: 2009-12
+- **venue**: Implicit Mixtures of Restricted Boltzmann Machines — Nair & Hinton (NIPS 2009, Advances in Neural Information Processing Systems 22)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/MoBM.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract explaining why mixtures of RBMs had not been considered.
+
+---
+
+## Q0883
+
+> Surprisingly, when formulated as a third-order Boltzmann machine, such a mixture model can be learned tractably using contrastive divergence.
+
+- **date**: 2009-12
+- **venue**: Implicit Mixtures of Restricted Boltzmann Machines — Nair & Hinton (NIPS 2009, Advances in Neural Information Processing Systems 22)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/MoBM.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract stating the main tractability result. Quoted from Hinton's author-hosted PDF; ligatures normalized.
+
+---
+
+## Q0884
+
+> For decades, Hidden Markov Models (HMMs) have been the state-of-the-art technique for acoustic modeling despite their unrealistic independence assumptions and the very limited representational capacity of their hidden states.
+
+- **date**: 2010-03
+- **venue**: Phone Recognition using Restricted Boltzmann Machines — Mohamed & Hinton (ICASSP 2010)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/icassp10.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract on HMMs as the state of the art in acoustic modeling.
+
+---
+
+## Q0885
+
+> On the standard TIMIT corpus, one type of CRBM outperforms HMMs and is comparable with the best other methods, achieving a phone error rate (PER) of 26.7% on the TIMIT core test set.
+
+- **date**: 2010-03
+- **venue**: Phone Recognition using Restricted Boltzmann Machines — Mohamed & Hinton (ICASSP 2010)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/icassp10.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Results sentence from the abstract on the TIMIT phone recognition benchmark. Quoted from Hinton's author-hosted PDF; ligatures normalized.
+
+---
+
+## Q0886
+
+> Deep belief nets have been successful in modeling handwritten characters, but it has proved more difficult to apply them to real images.
+
+- **date**: 2010-05
+- **venue**: Factored 3-Way Restricted Boltzmann Machines for Modeling Natural Images — Ranzato, Krizhevsky & Hinton (AISTATS 2010, PMLR 9)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ranzato_aistats2010.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract.
+
+---
+
+## Q0887
+
+> The problem lies in the restricted Boltzmann machine (RBM) which is used as a module for learning deep belief nets one layer at a time.
+
+- **date**: 2010-05
+- **venue**: Factored 3-Way Restricted Boltzmann Machines for Modeling Natural Images — Ranzato, Krizhevsky & Hinton (AISTATS 2010, PMLR 9)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ranzato_aistats2010.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract diagnosing the limitation of Gaussian-Binary RBMs.
+
+---
+
+## Q0888
+
+> We propose a factored 3-way RBM that uses the states of its hidden units to represent abnormalities in the local covariance structure of an image.
+
+- **date**: 2010-05
+- **venue**: Factored 3-Way Restricted Boltzmann Machines for Modeling Natural Images — Ranzato, Krizhevsky & Hinton (AISTATS 2010, PMLR 9)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ranzato_aistats2010.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract introducing the factored 3-way RBM. Quoted from Hinton's author-hosted PDF; ligatures normalized.
+
+---
+
+## Q0889
+
+> Learning a generative model of natural images is a useful way of extracting features that capture interesting regularities.
+
+- **date**: 2010-06
+- **venue**: Modeling Pixel Means and Covariances Using Factorized Third-Order Boltzmann Machines — Ranzato & Hinton (CVPR 2010)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ranzato_cvpr2010.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Opening sentence of the abstract.
+
+---
+
+## Q0890
+
+> In this work, we propose a probabilistic model that combines these two approaches into a single framework.
+
+- **date**: 2010-06
+- **venue**: Modeling Pixel Means and Covariances Using Factorized Third-Order Boltzmann Machines — Ranzato & Hinton (CVPR 2010)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ranzato_cvpr2010.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract describing the combined model.
+
+---
+
+## Q0891
+
+> We show that this approach provides a probabilistic framework for the widely used simple-cell complex-cell architecture, it produces very realistic samples of natural images and it extracts features that yield state-of-the-art recognition accuracy on the challenging CIFAR 10 dataset.
+
+- **date**: 2010-06
+- **venue**: Modeling Pixel Means and Covariances Using Factorized Third-Order Boltzmann Machines — Ranzato & Hinton (CVPR 2010)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ranzato_cvpr2010.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Closing results sentence of the abstract. Quoted from Hinton's author-hosted PDF; ligatures normalized.
+
+---
+
+## Q0892
+
+> This creates cubically many parameters, which form a three-dimensional interaction tensor.
+
+- **date**: 2010-06
+- **venue**: Learning to Represent Spatial Transformations with Factored Higher-Order Boltzmann Machines — Memisevic & Hinton (Neural Computation 22(6), 1473–1492)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/rolandNC.pdf
+- **locator**: Opening summary
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the opening paragraph explaining the parameter cost of three-way multiplicative interactions.
+
+---
+
+## Q0893
+
+> Since each factor can be viewed as an image filter, the model as a whole learns optimal filter pairs for efficiently representing transformations.
+
+- **date**: 2010-06
+- **venue**: Learning to Represent Spatial Transformations with Factored Higher-Order Boltzmann Machines — Memisevic & Hinton (Neural Computation 22(6), 1473–1492)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/rolandNC.pdf
+- **locator**: Opening summary
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the opening paragraph on the learned filter pairs. Quoted from Hinton's author-hosted PDF; ligatures normalized.
+
+---
+
+## Q0894
+
+> While these have been successfully applied in speech recognition systems, such low dimensional encodings may lose some relevant information and express other information in a way that makes it difficult to use for discrimination.
+
+- **date**: 2011-05
+- **venue**: Learning a Better Representation of Speech Sound Waves Using Restricted Boltzmann Machines — Jaitly & Hinton (ICASSP 2011)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/jaitly_ICASSP2011.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract on the limits of low-dimensional speech features such as Mel cepstra.
+
+---
+
+## Q0895
+
+> Higher dimensional encodings could both improve performance in recognition tasks, and also be applied to speech synthesis by better modeling the statistical structure of the sound waves.
+
+- **date**: 2011-05
+- **venue**: Learning a Better Representation of Speech Sound Waves Using Restricted Boltzmann Machines — Jaitly & Hinton (ICASSP 2011)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/jaitly_ICASSP2011.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Sentence from the abstract motivating higher-dimensional encodings of speech waveforms. Quoted from Hinton's author-hosted PDF; ligatures normalized.
+
+---
+
+## Q0896
+
+> In this paper, we introduce a novel model, the Robust Boltzmann Machine (RoBM), which allows Boltzmann Machines to be robust to corruptions.
+
+- **date**: 2012-06
+- **venue**: Robust Boltzmann Machines for Recognition and Denoising — Tang, Salakhutdinov & Hinton (CVPR 2012)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/robm.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract introducing the Robust Boltzmann Machine.
+
+---
+
+## Q0897
+
+> In the domain of visual recognition, the RoBM is able to accurately deal with occlusions and noise by using multiplicative gating to induce a scale mixture of Gaussians over pixels.
+
+- **date**: 2012-06
+- **venue**: Robust Boltzmann Machines for Recognition and Denoising — Tang, Salakhutdinov & Hinton (CVPR 2012)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/robm.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract explaining how the RoBM handles occlusions and noise. Quoted from Hinton's author-hosted PDF; ligatures normalized.
+
+---
+
+## Q0898
+
+> We describe how the pretraining algorithm for Deep Boltzmann Machines (DBMs) is related to the pretraining algorithm for Deep Belief Networks and we show that under certain conditions, the pretraining procedure improves the variational lower bound of a two-hidden-layer DBM.
+
+- **date**: 2012-12
+- **venue**: A Better Way to Pretrain Deep Boltzmann Machines — Salakhutdinov & Hinton (NIPS 2012, Advances in Neural Information Processing Systems 25)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/DBM_pretrain.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract relating DBM pretraining to DBN pretraining.
+
+---
+
+## Q0899
+
+> Based on this analysis, we develop a different method of pretraining DBMs that distributes the modelling work more evenly over the hidden layers.
+
+- **date**: 2012-12
+- **venue**: A Better Way to Pretrain Deep Boltzmann Machines — Salakhutdinov & Hinton (NIPS 2012, Advances in Neural Information Processing Systems 25)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/DBM_pretrain.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract introducing the alternative pretraining method.
+
+---
+
+## Q0900
+
+> Our results on the MNIST and NORB datasets demonstrate that the new pretraining algorithm allows us to learn better generative models.
+
+- **date**: 2012-12
+- **venue**: A Better Way to Pretrain Deep Boltzmann Machines — Salakhutdinov & Hinton (NIPS 2012, Advances in Neural Information Processing Systems 25)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/DBM_pretrain.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Closing sentence of the abstract. Quoted from Hinton's author-hosted PDF; ligatures normalized.
+
