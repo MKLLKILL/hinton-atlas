@@ -8,7 +8,7 @@
 
 这是一个以**英文原文**为核心的辛顿语录整理项目：每条语录都能回溯到一手文字稿、演讲/论文原文，或权威媒体的逐字实录，并带有日期、场合、定位、分级和主题标签。仓库同时提供 [`SKILL.md`](SKILL.md)，让 AI Agent 在回答“辛顿说过什么”之前先检索语料，命中就引原文与出处，没命中就明说没有。
 
-**当前版本：v1.53 语料（4385 条，A 级 678、B 级 3707，已逐条与来源正文核对）**，来自 418 个已核验来源，覆盖 13 个主题簇 + 9 个交叉标签（共 22 个标签），时间跨度 1986-10-09 → 2026-12-27；字段规范、校验脚本、主题/时间线视图和 Skill 调用规则均已跑通。
+**当前版本：v1.54 语料（4461 条，A 级 686、B 级 3775，已逐条与来源正文核对）**，来自 428 个已核验来源，覆盖 13 个主题簇 + 9 个交叉标签（共 22 个标签），时间跨度 1986-10-09 → 2026-12-27；字段规范、校验脚本、主题/时间线视图和 Skill 调用规则均已跑通。
 
 ## 语言约定
 
@@ -87,7 +87,7 @@ python3 scripts/validate.py     # 校验 quotes.md：结构、字段、枚举、
 python3 scripts/build_views.py  # 由 quotes.md 重新生成主题/时间线视图
 ```
 
-当前统计：4385 条（A 级 678、B 级 3707），418 个已核验来源，22 个主题标签（13 个主题簇 + 9 个交叉标签），1986-10-09 至 2026-12-27。各主题分布见 [`references/quotes-by-topic.md`](references/quotes-by-topic.md) 与 [`references/timeline.md`](references/timeline.md)，来源清单见 [`references/sources.md`](references/sources.md)。
+当前统计：4461 条（A 级 686、B 级 3775），428 个已核验来源，22 个主题标签（13 个主题簇 + 9 个交叉标签），1986-10-09 至 2026-12-27。各主题分布见 [`references/quotes-by-topic.md`](references/quotes-by-topic.md) 与 [`references/timeline.md`](references/timeline.md)，来源清单见 [`references/sources.md`](references/sources.md)。
 
 ## 作为 Agent Skill 使用
 
@@ -156,7 +156,8 @@ python3 scripts/build_views.py  # 由 quotes.md 重新生成主题/时间线视�
 - [x] v1.51 扩充：4133 条、397 个来源；新增 14 个区域、校园与专业媒体文字来源（2024–2026），含 Armenpress、UM Today、悉尼先驱晨报、LBC、Legal Cheek、Forbes Australia、National Post、Defense One、UN News 与 TechPolicy.Press
 - [x] v1.52 扩充：4349 条、407 个来源；新增 10 个带英文字幕的 YouTube 来源（2025–2026），含 Hinton Lectures 2025 第三夜、诺贝尔马德里对谈、Persuasion、GZERO World、多伦多科技周、AI4 2026 小组及 2026 年美国众议院中共问题特设委员会听证（testimony）
 - [x] v1.53 扩充：4385 条、418 个来源；新增 11 个 @geoffreyhinton 的 X/Twitter 归档来源（2019–2026 帖文，经 Wayback 个人时间线快照、sotwe/TwStalker 镜像与单帖归档）
-- [ ] 继续向 4385 条以上扩充：YouTube 访谈、X 原帖、国会证词实录、更多讲座与更早年代
+- [x] v1.54 扩充：4461 条、428 个来源；新增 10 个文字来源（2023–2026），含 CNN Fareed Zakaria GPS 文字稿、三篇 Collision 2023 报道、CBC/加通社、Global News、CTV 诺贝尔周报道、Science Canada、CNBC 与诺贝尔官方对谈文字稿
+- [ ] 继续向 4461 条以上扩充：YouTube 访谈、X 原帖、国会证词实录、更多讲座与更早年代
 - [ ] 每月巡检 X 与新访谈，新语录用新 `id` 追加并版本化
 - [ ] 如需中文译文，另立独立字段或文件，不混入英文原文条目
 

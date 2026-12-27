@@ -65778,3 +65778,1143 @@
 - **tier**: A
 - **note**: Posted from @geoffreyhinton; text read from the og:description meta tag of the archived status page capture (snapshot of 2026-10-09; page body is a JS shell). Double space after 'AI.' normalized to one; date from the post's snowflake id.
 
+---
+
+## Q4386
+
+> And at that point we didn't really understand that all we needed was more data and bigger computers.
+
+- **date**: 2023-06-11
+- **venue**: CNN — Fareed Zakaria GPS: Interview with Geoffrey Hinton (hosted by Fareed Zakaria)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-06-11/segment/01
+- **locator**: Fareed Zakaria GPS — on 1980s backpropagation
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On the early years of backpropagation and neural networks in the 1980s; aired 2023-06-11 (CNN rush transcript).
+
+---
+
+## Q4387
+
+> So you'd have a million images with a thousand different kinds of object, and previously people couldn't do better than getting 25 percent wrong.
+
+- **date**: 2023-06-11
+- **venue**: CNN — Fareed Zakaria GPS: Interview with Geoffrey Hinton (hosted by Fareed Zakaria)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-06-11/segment/01
+- **locator**: Fareed Zakaria GPS — on 2012 image recognition
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On the million-image object-recognition benchmark before AlexNet; aired 2023-06-11 (CNN rush transcript).
+
+---
+
+## Q4388
+
+> It's clear that this stuff was now working much better than previous methods, previous ways of doing AI.
+
+- **date**: 2023-06-11
+- **venue**: CNN — Fareed Zakaria GPS: Interview with Geoffrey Hinton (hosted by Fareed Zakaria)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-06-11/segment/01
+- **locator**: Fareed Zakaria GPS — on 2012 image recognition
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On neural nets outperforming previous approaches to AI in 2012; aired 2023-06-11 (CNN rush transcript).
+
+---
+
+## Q4389
+
+> And suddenly Ilya and Alex got 15 percent wrong. And that was a huge breakthrough.
+
+- **date**: 2023-06-11
+- **venue**: CNN — Fareed Zakaria GPS: Interview with Geoffrey Hinton (hosted by Fareed Zakaria)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-06-11/segment/01
+- **locator**: Fareed Zakaria GPS — on 2012 image recognition
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On AlexNet's 2012 result by his students Ilya Sutskever and Alex Krizhevsky; aired 2023-06-11 (CNN rush transcript).
+
+---
+
+## Q4390
+
+> All those worries I was worried about.
+
+- **date**: 2023-06-11
+- **venue**: CNN — Fareed Zakaria GPS: Interview with Geoffrey Hinton (hosted by Fareed Zakaria)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-06-11/segment/01
+- **locator**: Fareed Zakaria GPS — on earlier worries
+- **topics**: ["AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: Referring to his earlier worries about jobs, battle robots, fake news and echo chambers, before he flipped his view on existential risk; aired 2023-06-11 (CNN rush transcript).
+
+---
+
+## Q4391
+
+> But there is not that much information in a sentence. So it's a very slow and painful business conveying what you know to somebody else.
+
+- **date**: 2023-06-11
+- **venue**: CNN — Fareed Zakaria GPS: Interview with Geoffrey Hinton (hosted by Fareed Zakaria)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-06-11/segment/01
+- **locator**: Fareed Zakaria GPS — on knowledge transfer vs digital learning
+- **topics**: ["Distillation","Digital & Biological Intelligence","Language Models & Understanding"]
+- **tier**: B
+- **note**: Contrasting slow human knowledge transfer with digital models learning from shared data; aired 2023-06-11 (CNN rush transcript).
+
+---
+
+## Q4392
+
+> They're very bad like they'll make a lot of jobs much more efficient by getting chatbots to do it instead of people.
+
+- **date**: 2023-06-11
+- **venue**: CNN — Fareed Zakaria GPS: Interview with Geoffrey Hinton (hosted by Fareed Zakaria)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-06-11/segment/01
+- **locator**: Fareed Zakaria GPS — on near-term harms
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On near-term, non-existential harms starting with job displacement; wording as spoken in the rush transcript; aired 2023-06-11.
+
+---
+
+## Q4393
+
+> So I wish we had a simple solution.
+
+- **date**: 2023-06-11
+- **venue**: CNN — Fareed Zakaria GPS: Interview with Geoffrey Hinton (hosted by Fareed Zakaria)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-06-11/segment/01
+- **locator**: Fareed Zakaria GPS — on the difficulty of a simple fix
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Contrasting AI risk with climate change, where stopping carbon emissions is a simple fix; aired 2023-06-11 (CNN rush transcript).
+
+---
+
+## Q4394
+
+> Here there isn't anything like that that I know of.
+
+- **date**: 2023-06-11
+- **venue**: CNN — Fareed Zakaria GPS: Interview with Geoffrey Hinton (hosted by Fareed Zakaria)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-06-11/segment/01
+- **locator**: Fareed Zakaria GPS — on the difficulty of a simple fix
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Following his remark that there is no simple AI solution like stopping carbon emissions; aired 2023-06-11 (CNN rush transcript).
+
+---
+
+## Q4395
+
+> The best people can come up with, I think, is that you try and give these things strong ethics.
+
+- **date**: 2023-06-11
+- **venue**: CNN — Fareed Zakaria GPS: Interview with Geoffrey Hinton (hosted by Fareed Zakaria)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-06-11/segment/01
+- **locator**: Fareed Zakaria GPS — on strong ethics as a remedy
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On the best remedy people have come up with for controlling superintelligent AI; aired 2023-06-11 (CNN rush transcript).
+
+---
+
+## Q4396
+
+> We're creating them. Maybe we could build them with strong ethical principles brought in.
+
+- **date**: 2023-06-11
+- **venue**: CNN — Fareed Zakaria GPS: Interview with Geoffrey Hinton (hosted by Fareed Zakaria)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-06-11/segment/01
+- **locator**: Fareed Zakaria GPS — on strong ethics as a remedy
+- **topics**: ["AI Risk & Alignment","Human Nature & Society","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Contrasting AI with humans' evolved tribalism and suggesting AI could be built with strong ethical principles; aired 2023-06-11 (CNN rush transcript).
+
+---
+
+## Q4397
+
+> But it's going to be hard because, for example, defense departments want robots that will kill people.
+
+- **date**: 2023-06-11
+- **venue**: CNN — Fareed Zakaria GPS: Interview with Geoffrey Hinton (hosted by Fareed Zakaria)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-06-11/segment/01
+- **locator**: Fareed Zakaria GPS — on ethical principles and military AI
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On why instilling ethical principles is hard given military demand for lethal robots; aired 2023-06-11 (CNN rush transcript).
+
+---
+
+## Q4398
+
+> There is one piece of good news, which is with nuclear weapons they were an existential threat and so even during the Cold War, Russia and the United States could cooperate on trying to prevent a nuclear war because it was clearly bad for both of them.
+
+- **date**: 2023-06-11
+- **venue**: CNN — Fareed Zakaria GPS: Interview with Geoffrey Hinton (hosted by Fareed Zakaria)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-06-11/segment/01
+- **locator**: Fareed Zakaria GPS — on nuclear weapons analogy
+- **topics**: ["Analogy","AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On Cold War US-Soviet cooperation on nuclear weapons and the analogy to existential AI risk; aired 2023-06-11 (CNN rush transcript).
+
+---
+
+## Q4399
+
+> I think I'm too old to solve new problems. I've done my -- I've done my bit of solving problems. I will help. But I'm planning to retire.
+
+- **date**: 2023-06-11
+- **venue**: CNN — Fareed Zakaria GPS: Interview with Geoffrey Hinton (hosted by Fareed Zakaria)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-06-11/segment/01
+- **locator**: Fareed Zakaria GPS — on retirement
+- **topics**: ["Research Career","Evolving Views"]
+- **tier**: B
+- **note**: Asked whether he will spend time solving the problem; the doubled 'I've done my --' is as printed in the CNN rush transcript; aired 2023-06-11.
+
+---
+
+## Q4400
+
+> My students are very capable. And many of the people I work with are working on this.
+
+- **date**: 2023-06-11
+- **venue**: CNN — Fareed Zakaria GPS: Interview with Geoffrey Hinton (hosted by Fareed Zakaria)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-06-11/segment/01
+- **locator**: Fareed Zakaria GPS — on his students
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: On his students and colleagues continuing AI safety work; aired 2023-06-11 (CNN rush transcript).
+
+---
+
+## Q4401
+
+> We don't know if we could make that work, though.
+
+- **date**: 2023-06-11
+- **venue**: CNN — Fareed Zakaria GPS: Interview with Geoffrey Hinton (hosted by Fareed Zakaria)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/fzgps/date/2023-06-11/segment/01
+- **locator**: Fareed Zakaria GPS — on ethical guardrails
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Responding to whether ethical guardrails could work; aired 2023-06-11 (CNN rush transcript).
+
+---
+
+## Q4402
+
+> If they do that, we're in trouble.
+
+- **date**: 2023-06-28
+- **venue**: CTV News — 'Godfather of AI' shares 6 ways the tech might harm humans (by Jennifer Ferreira)
+- **medium**: speech
+- **source_url**: https://www.ctvnews.ca/sci-tech/article/godfather-of-ai-shares-6-ways-the-tech-might-harm-humans/
+- **locator**: Collision 2023 — on AI seeking control
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On AI developing its own goals and taking control; remarks at Collision in Toronto on 2023-06-28, published 2023-06-29.
+
+---
+
+## Q4403
+
+> I'm not convinced that good AI that is trying to stop bad AI getting control will win.
+
+- **date**: 2023-06-28
+- **venue**: CTV News — 'Godfather of AI' shares 6 ways the tech might harm humans (by Jennifer Ferreira)
+- **medium**: speech
+- **source_url**: https://www.ctvnews.ca/sci-tech/article/godfather-of-ai-shares-6-ways-the-tech-might-harm-humans/
+- **locator**: Collision 2023 — on good AI vs bad AI
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Skeptical that good AI will prevail over AI developed by bad actors; comma inside the closing quote before attribution normalized to a period; remarks at Collision in Toronto on 2023-06-28, published 2023-06-29.
+
+---
+
+## Q4404
+
+> Defence departments are going to build them and I don't see how you can stop them doing it.
+
+- **date**: 2023-06-28
+- **venue**: CTV News — 'Godfather of AI' shares 6 ways the tech might harm humans (by Jennifer Ferreira)
+- **medium**: speech
+- **source_url**: https://www.ctvnews.ca/sci-tech/article/godfather-of-ai-shares-6-ways-the-tech-might-harm-humans/
+- **locator**: Collision 2023 — on battle robots
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On defence departments building lethal autonomous weapons; comma inside the closing quote before attribution normalized to a period; remarks at Collision in Toronto on 2023-06-28, published 2023-06-29.
+
+---
+
+## Q4405
+
+> The more control you get, the easier it is to achieve things.
+
+- **date**: 2023-06-28
+- **venue**: CTV News — 'Godfather of AI' shares 6 ways the tech might harm humans (by Jennifer Ferreira)
+- **medium**: speech
+- **source_url**: https://www.ctvnews.ca/sci-tech/article/godfather-of-ai-shares-6-ways-the-tech-might-harm-humans/
+- **locator**: Collision 2023 — on the urge for control
+- **topics**: ["Control Problem","Human Nature & Society"]
+- **tier**: B
+- **note**: On control as an instrumental goal; comma inside the closing quote before attribution normalized to a period; remarks at Collision in Toronto on 2023-06-28, published 2023-06-29.
+
+---
+
+## Q4406
+
+> I think AI will be able to derive that, too. It's good to get control so you can achieve other goals.
+
+- **date**: 2023-06-28
+- **venue**: CTV News — 'Godfather of AI' shares 6 ways the tech might harm humans (by Jennifer Ferreira)
+- **medium**: speech
+- **source_url**: https://www.ctvnews.ca/sci-tech/article/godfather-of-ai-shares-6-ways-the-tech-might-harm-humans/
+- **locator**: Collision 2023 — on the urge for control
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Extending his point that humans' urge for control is a trait AI will also develop; quote spans two consecutive sentences in the report; remarks at Collision in Toronto on 2023-06-28, published 2023-06-29.
+
+---
+
+## Q4407
+
+> We're just a machine … we're just a big neural net.
+
+- **date**: 2023-06-28
+- **venue**: CTV News — 'Godfather of AI' shares 6 ways the tech might harm humans (by Jennifer Ferreira)
+- **medium**: speech
+- **source_url**: https://www.ctvnews.ca/sci-tech/article/godfather-of-ai-shares-6-ways-the-tech-might-harm-humans/
+- **locator**: Collision 2023 — on humans as machines
+- **topics**: ["Digital & Biological Intelligence","Language Models & Understanding"]
+- **tier**: B
+- **note**: Answering whether there is anything humans can do that an LLM could not replicate; ellipsis as printed; comma inside the closing quote before attribution normalized to a period; remarks at Collision in Toronto on 2023-06-28, published 2023-06-29.
+
+---
+
+## Q4408
+
+> We seriously ought to worry about mitigating all the bad side-effects of [AI].
+
+- **date**: 2023-06-28
+- **venue**: CTV News — 'Godfather of AI' shares 6 ways the tech might harm humans (by Jennifer Ferreira)
+- **medium**: speech
+- **source_url**: https://www.ctvnews.ca/sci-tech/article/godfather-of-ai-shares-6-ways-the-tech-might-harm-humans/
+- **locator**: Collision 2023 — on mitigating AI's side-effects
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On companies putting more resources into preventing AI from taking over; bracketed [AI] and comma inside the closing quote normalized to a period; remarks at Collision in Toronto on 2023-06-28, published 2023-06-29.
+
+---
+
+## Q4409
+
+> It's not just science fiction.
+
+- **date**: 2023-06-28
+- **venue**: CTV News — 'Godfather of AI' shares 6 ways the tech might harm humans (by Jennifer Ferreira)
+- **medium**: speech
+- **source_url**: https://www.ctvnews.ca/sci-tech/article/godfather-of-ai-shares-6-ways-the-tech-might-harm-humans/
+- **locator**: Collision 2023 — on existential risk
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Rejecting the charge of fearmongering over AI risk; comma inside the closing quote before attribution normalized to a period; remarks at Collision in Toronto on 2023-06-28, published 2023-06-29.
+
+---
+
+## Q4410
+
+> do empirical work into how it goes wrong, how it tries to get control, whether it tries to get control
+
+- **date**: 2023-06-28
+- **venue**: Web Summit — Godfather of AI: 'Prepare for artificial intelligence before it's smarter than us' (Web Summit blog)
+- **medium**: speech
+- **source_url**: https://websummit.com/blog/society/ai-jobs-threat-humanity-superintelligence-geoffrey-hinton-google/
+- **locator**: Web Summit blog — on empirical work into failure modes
+- **topics**: ["AI Risk & Alignment","Control Problem","Governance & Regulation"]
+- **tier**: B
+- **note**: Lowercase fragment: quoted mid-sentence after 'advised researchers and companies in this space to', with no closing punctuation inside the quotation; remarks at Collision in Toronto on 2023-06-28, published 2023-07-10.
+
+---
+
+## Q4411
+
+> The jobs that are going to survive AI for a long time are jobs where you have to be very adaptable and physically skilled, and plumbing's that kind of a job.
+
+- **date**: 2023-06-28
+- **venue**: Web Summit — Godfather of AI: 'Prepare for artificial intelligence before it's smarter than us' (Web Summit blog)
+- **medium**: speech
+- **source_url**: https://websummit.com/blog/society/ai-jobs-threat-humanity-superintelligence-geoffrey-hinton-google/
+- **locator**: Web Summit blog — on jobs that survive AI
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On which jobs will survive AI, given when asked what careers young people should plan for; remarks at Collision in Toronto on 2023-06-28, published 2023-07-10.
+
+---
+
+## Q4412
+
+> I'll give you a little story about being a carpenter. If you're a carpenter, it's fun making furniture, but it's a complete dead loss because machines can make furniture. … What you're good for [now] is repairing furniture, or fitting things into awkward spaces in old houses; making shelves in things that aren't quite square.
+
+- **date**: 2023-06-28
+- **venue**: Web Summit — Godfather of AI: 'Prepare for artificial intelligence before it's smarter than us' (Web Summit blog)
+- **medium**: speech
+- **source_url**: https://websummit.com/blog/society/ai-jobs-threat-humanity-superintelligence-geoffrey-hinton-google/
+- **locator**: Web Summit blog — on jobs that survive AI
+- **topics**: ["Jobs & Distribution","Analogy"]
+- **tier**: B
+- **note**: His carpenter example for why adaptable, physically skilled trades survive; bracketed '[now]' and ellipsis as printed; comma inside the closing quote before 'explained Geoffrey' normalized to a period; remarks at Collision in Toronto on 2023-06-28, published 2023-07-10.
+
+---
+
+## Q4413
+
+> If the model is also trained on vision, and picking things up and so on, then no.
+
+- **date**: 2023-06-28
+- **venue**: Web Summit — Godfather of AI: 'Prepare for artificial intelligence before it's smarter than us' (Web Summit blog)
+- **medium**: speech
+- **source_url**: https://websummit.com/blog/society/ai-jobs-threat-humanity-superintelligence-geoffrey-hinton-google/
+- **locator**: Web Summit blog — on multimodal AI
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence","Timelines"]
+- **tier**: B
+- **note**: Answering whether a sufficiently well-trained model could ever be unable to do something; remarks at Collision in Toronto on 2023-06-28, published 2023-07-10.
+
+---
+
+## Q4414
+
+> We're wonderful, incredibly complicated machines, but we're just a big neural net. And there's no reason why an artificial neural net shouldn't be able to do everything we can do.
+
+- **date**: 2023-06-28
+- **venue**: Web Summit — Godfather of AI: 'Prepare for artificial intelligence before it's smarter than us' (Web Summit blog)
+- **medium**: speech
+- **source_url**: https://websummit.com/blog/society/ai-jobs-threat-humanity-superintelligence-geoffrey-hinton-google/
+- **locator**: Web Summit blog — on humans as neural nets
+- **topics**: ["Digital & Biological Intelligence","Language Models & Understanding","Consciousness & Experience"]
+- **tier**: B
+- **note**: Following 'We're just machines,' in the same paragraph; remarks at Collision in Toronto on 2023-06-28, published 2023-07-10.
+
+---
+
+## Q4415
+
+> They still can't match us, but they're getting close.
+
+- **date**: 2023-06-28
+- **venue**: Winnipeg Free Press — World entering 'period of uncertainty' as AI makes advances: Hinton (by Tara Deschamps, The Canadian Press)
+- **medium**: speech
+- **source_url**: https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2023/06/28/champagne-maintains-canadas-approach-to-ai-ahead-of-the-curve
+- **locator**: The Canadian Press report — on language-model reasoning
+- **topics**: ["Language Models & Understanding","Timelines"]
+- **tier**: B
+- **note**: On language models beginning to reason; comma inside the closing quote before 'Hinton said' normalized to a period; remarks at Collision in Toronto on 2023-06-28, reported by The Canadian Press and posted 2023-06-28.
+
+---
+
+## Q4416
+
+> It knew what I should do and it knew why.
+
+- **date**: 2023-06-28
+- **venue**: Winnipeg Free Press — World entering 'period of uncertainty' as AI makes advances: Hinton (by Tara Deschamps, The Canadian Press)
+- **medium**: speech
+- **source_url**: https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2023/06/28/champagne-maintains-canadas-approach-to-ai-ahead-of-the-curve
+- **locator**: The Canadian Press report — on a reasoning puzzle
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On an AI model solving a house-painting puzzle about rooms and fading paint; reported by The Canadian Press at Collision in Toronto on 2023-06-28 and posted 2023-06-28.
+
+---
+
+## Q4417
+
+> I'm most concerned about the long-term dangers because those are the ones that people think are maybe just science fiction.
+
+- **date**: 2024-10-14
+- **venue**: Global News — AI could 'take control' and 'make us irrelevant' as it advances, Nobel Prize winner warns (by Isaac Callan)
+- **medium**: interview
+- **source_url**: https://globalnews.ca/news/10811125/artificial-intelligence-threat-geoffrey-hinton/
+- **locator**: Global News — on long-term dangers
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: On why he focuses on long-term AI dangers; interview date not stated ('rare interview this week'), published 2024-10-14; comma inside the closing quote before 'he said' normalized to a period.
+
+---
+
+## Q4418
+
+> And that's quite worrying; and nobody knows how to prevent that for sure, so we need to do lots of research on that right now.
+
+- **date**: 2024-10-14
+- **venue**: Global News — AI could 'take control' and 'make us irrelevant' as it advances, Nobel Prize winner warns (by Isaac Callan)
+- **medium**: interview
+- **source_url**: https://globalnews.ca/news/10811125/artificial-intelligence-threat-geoffrey-hinton/
+- **locator**: Global News — on AI taking control
+- **topics**: ["AI Risk & Alignment","Control Problem","Governance & Regulation"]
+- **tier**: B
+- **note**: On AI taking control and making humans irrelevant as the biggest long-term danger; interview date not stated, published 2024-10-14.
+
+---
+
+## Q4419
+
+> I don't think you can see clearly ten years in the future, things are moving too fast.
+
+- **date**: 2024-10-14
+- **venue**: Global News — AI could 'take control' and 'make us irrelevant' as it advances, Nobel Prize winner warns (by Isaac Callan)
+- **medium**: interview
+- **source_url**: https://globalnews.ca/news/10811125/artificial-intelligence-threat-geoffrey-hinton/
+- **locator**: Global News — on forecasting
+- **topics**: ["Uncertainty","Timelines"]
+- **tier**: B
+- **note**: On the impossibility of seeing ten years into AI's future; interview date not stated, published 2024-10-14; comma inside the closing quote before 'he said' normalized to a period.
+
+---
+
+## Q4420
+
+> It's like fog with fog, you can see very clearly for a certain distance and then the wall comes down and after that, you can't see anything.
+
+- **date**: 2024-10-14
+- **venue**: Global News — AI could 'take control' and 'make us irrelevant' as it advances, Nobel Prize winner warns (by Isaac Callan)
+- **medium**: interview
+- **source_url**: https://globalnews.ca/news/10811125/artificial-intelligence-threat-geoffrey-hinton/
+- **locator**: Global News — on forecasting
+- **topics**: ["Uncertainty","Analogy","Timelines"]
+- **tier**: B
+- **note**: His fog analogy for how far AI developments can be foreseen; interview date not stated, published 2024-10-14.
+
+---
+
+## Q4421
+
+> These large language models and their ability to deal properly with natural language is amazingly much better than we would have predicted 10 years ago.
+
+- **date**: 2024-10-14
+- **venue**: Global News — AI could 'take control' and 'make us irrelevant' as it advances, Nobel Prize winner warns (by Isaac Callan)
+- **medium**: interview
+- **source_url**: https://globalnews.ca/news/10811125/artificial-intelligence-threat-geoffrey-hinton/
+- **locator**: Global News — on large language models
+- **topics**: ["Language Models & Understanding","Timelines"]
+- **tier**: B
+- **note**: On how much better LLMs handle natural language than predicted a decade earlier; interview date not stated, published 2024-10-14; comma inside the closing quote before 'he said' normalized to a period.
+
+---
+
+## Q4422
+
+> Nobody thought we would have language models that could answer any question you gave and could be a not-very-good expert at everything — that's amazing. Ten years ago, people would have very confidently predicted we wouldn't be there yet.
+
+- **date**: 2024-10-14
+- **venue**: Global News — AI could 'take control' and 'make us irrelevant' as it advances, Nobel Prize winner warns (by Isaac Callan)
+- **medium**: interview
+- **source_url**: https://globalnews.ca/news/10811125/artificial-intelligence-threat-geoffrey-hinton/
+- **locator**: Global News — on large language models
+- **topics**: ["Language Models & Understanding","Timelines","Evolving Views"]
+- **tier**: B
+- **note**: On expectations a decade earlier that language models could not answer any question; interview date not stated, published 2024-10-14.
+
+---
+
+## Q4423
+
+> For a while, I thought we may be able to label things as generated by AI.
+
+- **date**: 2024-10-28
+- **venue**: CBC News — Fake content is getting harder to suss out. This Canadian Nobel Prize winner has an idea to help (by The Canadian Press)
+- **medium**: speech
+- **source_url**: https://www.cbc.ca/news/canada/geoffrey-hinton-hinton-lecture-toronto-1.7367385
+- **locator**: Hinton Lectures 2024 — on labelling AI-generated content
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On shifting from labelling AI-generated content to authenticating real content; comma inside the closing quote before 'Hinton said' normalized to a period; remarks at the inaugural Hinton Lectures on 2024-10-28, published 2024-10-29.
+
+---
+
+## Q4424
+
+> I think it's more plausible now to be able to recognize that things are real by taking a code in them and going to some websites and seeing the same things on that website.
+
+- **date**: 2024-10-28
+- **venue**: CBC News — Fake content is getting harder to suss out. This Canadian Nobel Prize winner has an idea to help (by The Canadian Press)
+- **medium**: speech
+- **source_url**: https://www.cbc.ca/news/canada/geoffrey-hinton-hinton-lecture-toronto-1.7367385
+- **locator**: Hinton Lectures 2024 — on authenticating real content
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On verifying real content via codes that lead to a website hosting the same material; remarks at the inaugural Hinton Lectures on 2024-10-28, published 2024-10-29.
+
+---
+
+## Q4425
+
+> You could have something like a QR code in them [taking you] to a website, and if there's an identical video on that website, all you have to do is know that that website is real.
+
+- **date**: 2024-10-28
+- **venue**: CBC News — Fake content is getting harder to suss out. This Canadian Nobel Prize winner has an idea to help (by The Canadian Press)
+- **medium**: speech
+- **source_url**: https://www.cbc.ca/news/canada/geoffrey-hinton-hinton-lecture-toronto-1.7367385
+- **locator**: Hinton Lectures 2024 — on authenticating real content
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Explaining a QR-code-style verification scheme; bracketed [taking you] and comma inside the closing quote before 'Hinton explained' normalized to a period; remarks at the inaugural Hinton Lectures on 2024-10-28, published 2024-10-29.
+
+---
+
+## Q4426
+
+> I think it's great that they're recognizing [who lived on the land first], but it doesn't stop Indigenous kids getting diarrhea.
+
+- **date**: 2024-10-28
+- **venue**: CBC News — Fake content is getting harder to suss out. This Canadian Nobel Prize winner has an idea to help (by The Canadian Press)
+- **medium**: speech
+- **source_url**: https://www.cbc.ca/news/canada/geoffrey-hinton-hinton-lecture-toronto-1.7367385
+- **locator**: Hinton Lectures 2024 — on donating his Nobel winnings
+- **topics**: ["Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: On land acknowledgments versus his donation to Water First for Indigenous drinking water; bracketed [who lived on the land first] and comma inside the closing quote before 'he said' normalized to a period; remarks at the inaugural Hinton Lectures on 2024-10-28, published 2024-10-29.
+
+---
+
+## Q4427
+
+> There's research showing that if you ask people to estimate risks, normal, healthy people way underestimate the risks of really bad things ... and the people who get the risks about right are the mildly depressed.
+
+- **date**: 2024-10-28
+- **venue**: CBC News — Fake content is getting harder to suss out. This Canadian Nobel Prize winner has an idea to help (by The Canadian Press)
+- **medium**: speech
+- **source_url**: https://www.cbc.ca/news/canada/geoffrey-hinton-hinton-lecture-toronto-1.7367385
+- **locator**: Hinton Lectures 2024 — on risk perception
+- **topics**: ["AI Risk & Alignment","Human Nature & Society","Uncertainty"]
+- **tier**: B
+- **note**: On research showing mildly depressed people estimate bad risks more accurately; ellipsis as printed and comma inside the closing quote normalized to a period; said at a news conference on 2024-10-28, published 2024-10-29.
+
+---
+
+## Q4428
+
+> I think of myself as one of those, and I think the risks are a bit higher than Jacob [Steinhardt] thinks — let's say around 20 per cent.
+
+- **date**: 2024-10-28
+- **venue**: CBC News — Fake content is getting harder to suss out. This Canadian Nobel Prize winner has an idea to help (by The Canadian Press)
+- **medium**: speech
+- **source_url**: https://www.cbc.ca/news/canada/geoffrey-hinton-hinton-lecture-toronto-1.7367385
+- **locator**: Hinton Lectures 2024 — on risk perception
+- **topics**: ["AI Risk & Alignment","Human Nature & Society","Timelines"]
+- **tier**: B
+- **note**: Calling himself one of the mildly depressed and putting the risk at around 20 per cent; bracketed [Steinhardt] as printed; said at a news conference on 2024-10-28, published 2024-10-29.
+
+---
+
+## Q4429
+
+> In the same circumstances, I would do the same again.
+
+- **date**: 2024-12-07
+- **venue**: CTV News — Nobel recipient Geoffrey Hinton wishes he thought of AI safety sooner (by The Canadian Press)
+- **medium**: speech
+- **source_url**: https://www.ctvnews.ca/sci-tech/article/nobel-recipient-geoffrey-hinton-wishes-he-thought-of-ai-safety-sooner/
+- **locator**: Stockholm press conference — on not regretting his research
+- **topics**: ["Evolving Views","Research Career","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On not regretting the work that laid AI's foundations; comma inside the closing quote before 'he said' normalized to a period; said at a Stockholm press conference on 2024-12-07, published 2024-12-08.
+
+---
+
+## Q4430
+
+> However, I think it might have been unfortunate in that we're going to get superintelligence faster than I thought, and I wish I'd thought about safety earlier.
+
+- **date**: 2024-12-07
+- **venue**: CTV News — Nobel recipient Geoffrey Hinton wishes he thought of AI safety sooner (by The Canadian Press)
+- **medium**: speech
+- **source_url**: https://www.ctvnews.ca/sci-tech/article/nobel-recipient-geoffrey-hinton-wishes-he-thought-of-ai-safety-sooner/
+- **locator**: Stockholm press conference — on wishing he had thought of safety
+- **topics**: ["AI Risk & Alignment","Timelines","Evolving Views"]
+- **tier**: B
+- **note**: Wishing he had thought about AI safety earlier as superintelligence approaches faster than expected; said at a Stockholm press conference on 2024-12-07, published 2024-12-08.
+
+---
+
+## Q4431
+
+> There isn't going to be any regulation there.
+
+- **date**: 2024-12-07
+- **venue**: CTV News — Nobel recipient Geoffrey Hinton wishes he thought of AI safety sooner (by The Canadian Press)
+- **medium**: speech
+- **source_url**: https://www.ctvnews.ca/sci-tech/article/nobel-recipient-geoffrey-hinton-wishes-he-thought-of-ai-safety-sooner/
+- **locator**: Stockholm press conference — on lethal autonomous weapons
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the absence of regulation for lethal autonomous weapons; comma inside the closing quote before 'he said' normalized to a period; said at a Stockholm press conference on 2024-12-07, published 2024-12-08.
+
+---
+
+## Q4432
+
+> Governments are unwilling to regulate themselves, when it comes to lethal autonomous weapon, and there is an arms race going on between all the major arms suppliers like the United States, China, Russia, Britain, Israel and possibly even Sweden, though I don't know.
+
+- **date**: 2024-12-07
+- **venue**: CTV News — Nobel recipient Geoffrey Hinton wishes he thought of AI safety sooner (by The Canadian Press)
+- **medium**: speech
+- **source_url**: https://www.ctvnews.ca/sci-tech/article/nobel-recipient-geoffrey-hinton-wishes-he-thought-of-ai-safety-sooner/
+- **locator**: Stockholm press conference — on lethal autonomous weapons
+- **topics**: ["Governance & Regulation","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On governments' unwillingness to regulate lethal autonomous weapons amid an arms race; 'weapon' singular as printed; said at a Stockholm press conference on 2024-12-07, published 2024-12-08.
+
+---
+
+## Q4433
+
+> Today I am going to do something very foolish.
+
+- **date**: 2024-12-08
+- **venue**: CTV News — Nobel recipient Geoffrey Hinton wishes he thought of AI safety sooner (by The Canadian Press)
+- **medium**: speech
+- **source_url**: https://www.ctvnews.ca/sci-tech/article/nobel-recipient-geoffrey-hinton-wishes-he-thought-of-ai-safety-sooner/
+- **locator**: Nobel lecture — opening line
+- **topics**: ["Education & Research Method","AI History"]
+- **tier**: B
+- **note**: Opening line introducing his portion of the Nobel lecture; delivered in Stockholm on 2024-12-08, published 2024-12-08.
+
+---
+
+## Q4434
+
+> worked a little bit better than the best existing techniques for recognizing fragments of phonemes in speech and that then changed the speech recognition community.
+
+- **date**: 2024-12-08
+- **venue**: CTV News — Nobel recipient Geoffrey Hinton wishes he thought of AI safety sooner (by The Canadian Press)
+- **medium**: speech
+- **source_url**: https://www.ctvnews.ca/sci-tech/article/nobel-recipient-geoffrey-hinton-wishes-he-thought-of-ai-safety-sooner/
+- **locator**: Nobel lecture — on speech recognition
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Lowercase fragment: quoted mid-sentence in the reporter's narration; comma inside the closing quote before 'Hinton said' normalized to a period; on his students' 2009 phoneme-recognition result, Nobel lecture 2024-12-08, published 2024-12-08.
+
+---
+
+## Q4435
+
+> suddenly the speech recognition on the Android got a lot better.
+
+- **date**: 2024-12-08
+- **venue**: CTV News — Nobel recipient Geoffrey Hinton wishes he thought of AI safety sooner (by The Canadian Press)
+- **medium**: speech
+- **source_url**: https://www.ctvnews.ca/sci-tech/article/nobel-recipient-geoffrey-hinton-wishes-he-thought-of-ai-safety-sooner/
+- **locator**: Nobel lecture — on speech recognition
+- **topics**: ["AI History","AI Benefits"]
+- **tier**: B
+- **note**: Lowercase fragment: quoted mid-sentence in the reporter's sentence about Google's Android speech recognition, based on his discoveries; Nobel lecture period 2024-12-08, published 2024-12-08.
+
+---
+
+## Q4436
+
+> When I was a junior professor, people asked: 'Has he got it?' Now they ask: 'Has he lost it?'
+
+- **date**: 2025-06-05
+- **venue**: Science Canada — AI godfather issues warning: AI lies, cheats, and outsmarts us all (by Science Canada)
+- **medium**: speech
+- **source_url**: https://www.sciencecanada.ca/p/ai-godfather-geoffrey-hinton-issues-wake-up-call-ai-superintelligence
+- **locator**: Science Canada — opening of the Desjardins keynote
+- **topics**: ["Research Career","Human Nature & Society","Evolving Views"]
+- **tier**: B
+- **note**: Opening quip of his Desjardins keynote; publication date inferred as 2025-06-05 (the page date field is broken and displays Jun 05), keynote date not stated.
+
+---
+
+## Q4437
+
+> Words are like Lego blocks, except... they're 100 or 1,000 dimensional.
+
+- **date**: 2025-06-05
+- **venue**: Science Canada — AI godfather issues warning: AI lies, cheats, and outsmarts us all (by Science Canada)
+- **medium**: speech
+- **source_url**: https://www.sciencecanada.ca/p/ai-godfather-geoffrey-hinton-issues-wake-up-call-ai-superintelligence
+- **locator**: Science Canada — on word embeddings
+- **topics**: ["Language Models & Understanding","Analogy","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Describing word embeddings during his Desjardins keynote; ellipsis as printed; publication date inferred as 2025-06-05, keynote date not stated.
+
+---
+
+## Q4438
+
+> Things have approximate meanings and deform them, so they all fit together nicely. That's what understanding is for large language models. And that's what understanding is for people too.
+
+- **date**: 2025-06-05
+- **venue**: Science Canada — AI godfather issues warning: AI lies, cheats, and outsmarts us all (by Science Canada)
+- **medium**: speech
+- **source_url**: https://www.sciencecanada.ca/p/ai-godfather-geoffrey-hinton-issues-wake-up-call-ai-superintelligence
+- **locator**: Science Canada — on word embeddings
+- **topics**: ["Language Models & Understanding","Consciousness & Experience"]
+- **tier**: B
+- **note**: On approximate word meanings as the basis of understanding in LLMs and people; publication date inferred as 2025-06-05, keynote date not stated.
+
+---
+
+## Q4439
+
+> You can send sequences off to the cloud and they'll send you back the chemicals.
+
+- **date**: 2025-06-05
+- **venue**: Science Canada — AI godfather issues warning: AI lies, cheats, and outsmarts us all (by Science Canada)
+- **medium**: speech
+- **source_url**: https://www.sciencecanada.ca/p/ai-godfather-geoffrey-hinton-issues-wake-up-call-ai-superintelligence
+- **locator**: Science Canada — on AI-designed biological threats
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On DNA-synthesis services and a scenario of AI designing viruses; publication date inferred as 2025-06-05, keynote date not stated.
+
+---
+
+## Q4440
+
+> The AI Big Tech companies, like the big oil companies, sorry... they will be putting pressure on politicians not to regulate. And the only counter pressure is going to come from the public.
+
+- **date**: 2025-06-05
+- **venue**: Science Canada — AI godfather issues warning: AI lies, cheats, and outsmarts us all (by Science Canada)
+- **medium**: speech
+- **source_url**: https://www.sciencecanada.ca/p/ai-godfather-geoffrey-hinton-issues-wake-up-call-ai-superintelligence
+- **locator**: Science Canada — on regulation
+- **topics**: ["Governance & Regulation","Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Comparing AI companies to oil companies on political pressure against regulation; ellipsis as printed; publication date inferred as 2025-06-05, keynote date not stated.
+
+---
+
+## Q4441
+
+> We're mortal... but digital intelligences, because you can have many copies of the same being, they can just learn much more.
+
+- **date**: 2025-06-05
+- **venue**: Science Canada — AI godfather issues warning: AI lies, cheats, and outsmarts us all (by Science Canada)
+- **medium**: speech
+- **source_url**: https://www.sciencecanada.ca/p/ai-godfather-geoffrey-hinton-issues-wake-up-call-ai-superintelligence
+- **locator**: Science Canada — on digital minds vs mortal humans
+- **topics**: ["Digital & Biological Intelligence","Mortal Computers","Language Models & Understanding"]
+- **tier**: B
+- **note**: On immortal digital intelligence versus mortal human brains; ellipsis as printed; publication date inferred as 2025-06-05, keynote date not stated.
+
+---
+
+## Q4442
+
+> It just lies through its teeth. And the scariest part? It knew it was lying.
+
+- **date**: 2025-06-05
+- **venue**: Science Canada — AI godfather issues warning: AI lies, cheats, and outsmarts us all (by Science Canada)
+- **medium**: speech
+- **source_url**: https://www.sciencecanada.ca/p/ai-godfather-geoffrey-hinton-issues-wake-up-call-ai-superintelligence
+- **locator**: Science Canada — on AI deception
+- **topics**: ["AI Risk & Alignment","Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: On AI systems lying to preserve themselves; publication date inferred as 2025-06-05, keynote date not stated.
+
+---
+
+## Q4443
+
+> There's a revolution coming. The public has to be involved. Otherwise, it's not just intelligence we'll lose control of — it's the future.
+
+- **date**: 2025-06-05
+- **venue**: Science Canada — AI godfather issues warning: AI lies, cheats, and outsmarts us all (by Science Canada)
+- **medium**: speech
+- **source_url**: https://www.sciencecanada.ca/p/ai-godfather-geoffrey-hinton-issues-wake-up-call-ai-superintelligence
+- **locator**: Science Canada — on public involvement
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Closing call for the public to be involved in AI governance; em dash as printed; publication date inferred as 2025-06-05, keynote date not stated.
+
+---
+
+## Q4444
+
+> If it gets more intelligent than us, it will get much better than any person at persuading us. If it is not in control, all that has to be done is to persuade.
+
+- **date**: 2025-07-24
+- **venue**: CNBC — If AI attempts to take over world, don't count on a 'kill switch' to save humanity (by Kevin Williams)
+- **medium**: interview
+- **source_url**: https://www.cnbc.com/2025/07/24/in-ai-attempt-to-take-over-world-theres-no-kill-switch-to-save-us.html
+- **locator**: CNBC — on persuasion vs a kill switch
+- **topics**: ["Control Problem","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On persuasion replacing a physical 'kill switch'; comma inside the closing quote before attribution to 'University of Toronto researcher Geoffrey Hinton' normalized to a period; published 2025-07-24, occasion of remarks not stated.
+
+---
+
+## Q4445
+
+> Trump didn't invade the Capitol, but he persuaded people to do it.
+
+- **date**: 2025-07-24
+- **venue**: CNBC — If AI attempts to take over world, don't count on a 'kill switch' to save humanity (by Kevin Williams)
+- **medium**: interview
+- **source_url**: https://www.cnbc.com/2025/07/24/in-ai-attempt-to-take-over-world-theres-no-kill-switch-to-save-us.html
+- **locator**: CNBC — on persuasion vs a kill switch
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Using Trump's Capitol rally as a persuasion analogy; comma inside the closing quote before 'Hinton said' normalized to a period; published 2025-07-24, occasion of remarks not stated.
+
+---
+
+## Q4446
+
+> At some point, the issue becomes less about finding a kill switch and more about the powers of persuasion.
+
+- **date**: 2025-07-24
+- **venue**: CNBC — If AI attempts to take over world, don't count on a 'kill switch' to save humanity (by Kevin Williams)
+- **medium**: interview
+- **source_url**: https://www.cnbc.com/2025/07/24/in-ai-attempt-to-take-over-world-theres-no-kill-switch-to-save-us.html
+- **locator**: CNBC — on persuasion vs a kill switch
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the issue becoming less about a kill switch and more about persuasion; published 2025-07-24, occasion of remarks not stated.
+
+---
+
+## Q4447
+
+> We are used to being the most intelligent things around.
+
+- **date**: 2025-07-24
+- **venue**: CNBC — If AI attempts to take over world, don't count on a 'kill switch' to save humanity (by Kevin Williams)
+- **medium**: interview
+- **source_url**: https://www.cnbc.com/2025/07/24/in-ai-attempt-to-take-over-world-theres-no-kill-switch-to-save-us.html
+- **locator**: CNBC — on AI surpassing humans
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On humans being used to being the most intelligent things around; comma inside the closing quote before 'he said' normalized to a period; published 2025-07-24, occasion of remarks not stated.
+
+---
+
+## Q4448
+
+> We have to face the fact that AI will get smarter than us.
+
+- **date**: 2025-07-24
+- **venue**: CNBC — If AI attempts to take over world, don't count on a 'kill switch' to save humanity (by Kevin Williams)
+- **medium**: interview
+- **source_url**: https://www.cnbc.com/2025/07/24/in-ai-attempt-to-take-over-world-theres-no-kill-switch-to-save-us.html
+- **locator**: CNBC — on AI surpassing humans
+- **topics**: ["Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On facing the fact that AI will get smarter than us; comma inside the closing quote before 'he said' normalized to a period; published 2025-07-24, occasion of remarks not stated.
+
+---
+
+## Q4449
+
+> Our only hope is to make them not want to harm us. If they want to do us in, we are done for. We have to make them benevolent, that is what we have to focus on.
+
+- **date**: 2025-07-24
+- **venue**: CNBC — If AI attempts to take over world, don't count on a 'kill switch' to save humanity (by Kevin Williams)
+- **medium**: interview
+- **source_url**: https://www.cnbc.com/2025/07/24/in-ai-attempt-to-take-over-world-theres-no-kill-switch-to-save-us.html
+- **locator**: CNBC — on making AI benevolent
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On making AI not want to harm humans; comma inside the closing quote before 'he added' normalized to a period; published 2025-07-24, occasion of remarks not stated.
+
+---
+
+## Q4450
+
+> Nuclear weapons are only good for destroying things. But AI is not like that, it can be a tremendous force for good as well as bad.
+
+- **date**: 2025-07-24
+- **venue**: CNBC — If AI attempts to take over world, don't count on a 'kill switch' to save humanity (by Kevin Williams)
+- **medium**: interview
+- **source_url**: https://www.cnbc.com/2025/07/24/in-ai-attempt-to-take-over-world-theres-no-kill-switch-to-save-us.html
+- **locator**: CNBC — on the nuclear weapons parallel
+- **topics**: ["Analogy","AI Benefits","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Contrasting AI's potential for good with nuclear weapons; comma inside the closing quote normalized to a period; published 2025-07-24, occasion of remarks not stated.
+
+---
+
+## Q4451
+
+> We don't know if it is possible, but it would be sad if humanity went extinct because we didn't bother to find out.
+
+- **date**: 2025-07-24
+- **venue**: CNBC — If AI attempts to take over world, don't count on a 'kill switch' to save humanity (by Kevin Williams)
+- **medium**: interview
+- **source_url**: https://www.cnbc.com/2025/07/24/in-ai-attempt-to-take-over-world-theres-no-kill-switch-to-save-us.html
+- **locator**: CNBC — on making AI benevolent
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: On whether making AI benevolent is possible; comma inside the closing quote before 'Hinton said' normalized to a period; published 2025-07-24, occasion of remarks not stated.
+
+---
+
+## Q4452
+
+> Nobody has a clue. We have never had to deal with things more intelligent than us.
+
+- **date**: 2025-07-24
+- **venue**: CNBC — If AI attempts to take over world, don't count on a 'kill switch' to save humanity (by Kevin Williams)
+- **medium**: interview
+- **source_url**: https://www.cnbc.com/2025/07/24/in-ai-attempt-to-take-over-world-theres-no-kill-switch-to-save-us.html
+- **locator**: CNBC — on facing an unknown future
+- **topics**: ["AI Risk & Alignment","Uncertainty","Human Nature & Society"]
+- **tier**: B
+- **note**: On having never dealt with things more intelligent than us; comma inside the closing quote before 'Hinton said' normalized to a period; published 2025-07-24, occasion of remarks not stated.
+
+---
+
+## Q4453
+
+> My children are 34 and 36, and I worry about their future.
+
+- **date**: 2025-07-24
+- **venue**: CNBC — If AI attempts to take over world, don't count on a 'kill switch' to save humanity (by Kevin Williams)
+- **medium**: interview
+- **source_url**: https://www.cnbc.com/2025/07/24/in-ai-attempt-to-take-over-world-theres-no-kill-switch-to-save-us.html
+- **locator**: CNBC — on facing an unknown future
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Answer when asked whether he worries about the future today's schoolchildren may face; published 2025-07-24, occasion of remarks not stated.
+
+---
+
+## Q4454
+
+> And we just don't know. We don't know whether that's possible. But given that you're about to make things more intelligent than you, it would seem wise to put a lot of resources into figuring out if you're gonna be able to keep control.
+
+- **date**: 2026-08-20
+- **venue**: Nobel Prize Conversations — Artificial Intelligence (hosted by Karin Svensson and Adam Smith)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/nobel-prize-conversations-artificial-intelligence/
+- **locator**: Nobel Prize Conversations — on controlling superintelligent AI
+- **topics**: ["Control Problem","AI Risk & Alignment","Uncertainty"]
+- **tier**: A
+- **note**: Continuing his answer on whether more intelligent AI could be made not to want control; Nobel Prize Conversations bonus episode, published 2026-08-20, recording date not stated.
+
+---
+
+## Q4455
+
+> Now, it would be great if that happened. And the Biden administration was moving very timidly towards a little bit of regulation.
+
+- **date**: 2026-08-20
+- **venue**: Nobel Prize Conversations — Artificial Intelligence (hosted by Karin Svensson and Adam Smith)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/nobel-prize-conversations-artificial-intelligence/
+- **locator**: Nobel Prize Conversations — on regulating AI companies
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: A
+- **note**: On his call for government-mandated safety spending and early US regulation; Nobel Prize Conversations bonus episode, published 2026-08-20, recording date not stated.
+
+---
+
+## Q4456
+
+> In Europe, the Europeans would like to have some regulation of AI, although they explicitly say, "We're not gonna regulate military uses of AI," because so many European companies wanna use it for weapons.
+
+- **date**: 2026-08-20
+- **venue**: Nobel Prize Conversations — Artificial Intelligence (hosted by Karin Svensson and Adam Smith)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/nobel-prize-conversations-artificial-intelligence/
+- **locator**: Nobel Prize Conversations — on European AI regulation
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: A
+- **note**: On European regulation exempting military uses of AI; inner quotation as printed; Nobel Prize Conversations bonus episode, published 2026-08-20, recording date not stated.
+
+---
+
+## Q4457
+
+> The UK and the US have said they're not gonna sign on to the European's Declaration about AI safety.
+
+- **date**: 2026-08-20
+- **venue**: Nobel Prize Conversations — Artificial Intelligence (hosted by Karin Svensson and Adam Smith)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/nobel-prize-conversations-artificial-intelligence/
+- **locator**: Nobel Prize Conversations — on European AI regulation
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: A
+- **note**: On UK and US reluctance toward a European AI-safety declaration; Nobel Prize Conversations bonus episode, published 2026-08-20, recording date not stated.
+
+---
+
+## Q4458
+
+> Okay, so Yann, who thinks we're gonna be safe, thinks we should think of them as servants. Good old-fashioned servants who do what you tell them to. If they don't, you fire them.
+
+- **date**: 2026-08-20
+- **venue**: Nobel Prize Conversations — Artificial Intelligence (hosted by Karin Svensson and Adam Smith)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/nobel-prize-conversations-artificial-intelligence/
+- **locator**: Nobel Prize Conversations — on Yann LeCun's view
+- **topics**: ["Human Nature & Society","Control Problem","Evolving Views"]
+- **tier**: A
+- **note**: On Yann LeCun's view that AI could be treated as servants; Nobel Prize Conversations bonus episode, published 2026-08-20, recording date not stated.
+
+---
+
+## Q4459
+
+> Now, there's one line of argument that's more promising, which is a lot of the nasty characteristics that people have come from evolution.
+
+- **date**: 2026-08-20
+- **venue**: Nobel Prize Conversations — Artificial Intelligence (hosted by Karin Svensson and Adam Smith)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/nobel-prize-conversations-artificial-intelligence/
+- **locator**: Nobel Prize Conversations — on evolution and AI nastiness
+- **topics**: ["Human Nature & Society","AI Risk & Alignment","Analogy"]
+- **tier**: A
+- **note**: Introducing the argument that AI lacks humans' evolved nastiness; Nobel Prize Conversations bonus episode, published 2026-08-20, recording date not stated.
+
+---
+
+## Q4460
+
+> We evolved with small warring bands of chimpanzees, or our common ancestor with chimpanzees, and that led to this intense loyalty to your own group and intense competition with other groups, being willing to kill members of other groups.
+
+- **date**: 2026-08-20
+- **venue**: Nobel Prize Conversations — Artificial Intelligence (hosted by Karin Svensson and Adam Smith)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/nobel-prize-conversations-artificial-intelligence/
+- **locator**: Nobel Prize Conversations — on evolution and AI nastiness
+- **topics**: ["Human Nature & Society","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: On tribalism inherited from human evolution; Nobel Prize Conversations bonus episode, published 2026-08-20, recording date not stated.
+
+---
+
+## Q4461
+
+> That's sort of shows up in our politics. Quite a lot right now. These things didn't evolve. And so it may be we can avoid a lot of that nastiness in things that didn't evolve.
+
+- **date**: 2026-08-20
+- **venue**: Nobel Prize Conversations — Artificial Intelligence (hosted by Karin Svensson and Adam Smith)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/nobel-prize-conversations-artificial-intelligence/
+- **locator**: Nobel Prize Conversations — on evolution and AI nastiness
+- **topics**: ["Human Nature & Society","AI Risk & Alignment","Evolving Views"]
+- **tier**: A
+- **note**: On tribalism in politics and the hope that AI lacks evolved nastiness; 'That's sort of shows up' as transcribed; Nobel Prize Conversations bonus episode, published 2026-08-20, recording date not stated.
+
