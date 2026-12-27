@@ -53118,3 +53118,3003 @@
 - **tier**: B
 - **note**: Hinton says AI surpassing humans will not end human creativity. Auto-generated YouTube captions from the ALDE Party panel 'The AI choice for Europe' at the ALDE Party Council in Dublin; Hinton's turns are identified by the '>>' speaker-change markers and Q&A context, and ASR errors (e.g. 'Soviet Soviet Union', 'AI's') are preserved.
 
+---
+
+## Q3542
+
+> So what I'm going to talk about today is I'm going to spend about the first 10 or 15 minutes talking about a basic model for how you learn layers of features.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:00:38–00:00:53
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Hinton opens his Johns Hopkins CLSP seminar by outlining a basic model for learning layers of features. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3543
+
+> As you all know, patent recognition consists of getting some features and then putting weights on the features to make a decision.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:00:48–00:01:00
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He describes pattern recognition as features plus weights; the caption's "patent recognition" is an ASR error kept verbatim. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3544
+
+> There's a model introduced by Paul Smeki in um 1986 that he called the harmonium. I didn't like the term harmonium. So I called it a restricted volt machine.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:02:18–00:02:33
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: He recalls Paul Smolensky's 1986 "harmonium", which he renamed the restricted Boltzmann machine; ASR spellings "Smeki" and "volt" are kept verbatim. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3545
+
+> So it turns out the nice thing about these networks which Terry and I figured out a long time ago in 1983 is that the learning algorithm is very simple.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:05:58–00:06:11
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: He notes he and Terry Sejnowski worked out the simple learning algorithm for these networks in 1983. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3546
+
+> It's not like back propagation where you explicitly take them into account. They just show up in the statistic.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:07:40–00:07:49
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He contrasts Boltzmann-machine learning with backpropagation: other weights' effects appear implicitly in local statistics. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3547
+
+> Um but it took me 17 years to think of this and in that time computers went 10,000 times faster.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:08:48–00:09:00
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: On his much faster approximately-equilibrium learning trick, he notes it took 17 years to think of while computers got 10,000 times faster. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3548
+
+> So the longer it takes you to think of an idea the better it is.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:08:54–00:09:05
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: He jokes that the longer an idea takes to think of, the better it is. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3549
+
+> And if you keep learning, if you were to do the maximum likelihood learning where you run the chain for a long time, if you keep learning, every time you add a layer, that variational bound will improve.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:09:45–00:10:00
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He says each added greedy layer provably improves a variational bound under maximum-likelihood learning. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3550
+
+> After you've learned a lot of layers of what you've done now is from data with no labels, just looking at the data like images or spectrograms or something like that, um you've learned lots of layers of nonlinear features and you did this with no label information.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:10:12–00:10:33
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He describes greedy layer-wise learning of nonlinear features from unlabeled images or spectrograms. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3551
+
+> If images were generated by taking stuff in the world and creating an image and then taking the image and creating a label, then the right way to associate labels with images would be to try and learn this mapping. And that's what machine most machine learning has tried to do.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:12:13–00:12:32
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He calls this the talk's main take-home message: most machine learning learns the wrong mapping from images directly to labels. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3552
+
+> But notice there's 4 million here and 4 million there and 4 million there. I mean we're rather proflegate with the parameters.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:18:43–00:18:52
+- **topics**: ["Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: Looking at his student's 2000-unit-per-layer net, he admits being profligate with parameters; "proflegate" is an ASR error kept verbatim. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3553
+
+> Um so he trained it all up and then back propagated through everything and he got 23% phone error rate speaker independent. And at that point the record was 24.4% speaker independent and the 24.4% was done by averaging lots of models together.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:18:50–00:19:12
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: He reports his master's student's 23% speaker-independent TIMIT phone error rate against the 24.4% record. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3554
+
+> And that's more interesting than the fact you get 23% of the best architecture. Any old thing gives you better than this.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:19:35–00:19:46
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He stresses that almost any plausible depth or width beats the previous record, not just the best architecture. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3555
+
+> So the new idea is that that kind of network which just has pair wise connections is flawed because it can't deal with multiplies. And to get really good generative models of stuff, you need multiplies.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:19:52–00:20:10
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He explains why pairwise Boltzmann machines are insufficient for images: they cannot represent multiplicative interactions. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3556
+
+> So that's why I want a more complex module where the hidden variables don't just determine the probabilities of the visibles turning on. They determine interactions between the visibles.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:22:10–00:22:26
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He introduces higher-order modules where hidden units set interactions between visible units. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3557
+
+> That's exactly what people see and that proves that this is exactly how the brain works.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:33:39–00:33:48
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: On transparent motion, he says the model's two-mode percept with about 30-degree separation matches human vision. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3558
+
+> And when your heel hits the ground, things change very differently from how they did a moment before when your heel was in the air. A shock wave goes up your leg. And autogressive models don't like that kind of thing.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:35:44–00:35:58
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He explains why plain autoregressive models struggle with the discontinuities of walking; "autogressive" is an ASR error kept verbatim. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3559
+
+> And that's like trying to make a dead horse walk by jiggling it.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:44:14–00:44:22
+- **topics**: ["Analogy","Learning Algorithms"]
+- **tier**: B
+- **note**: He compares keeping a near-unit-eigenvalue autoregressive model alive with noise to jiggling a dead horse to make it walk. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3560
+
+> Um so we derived this model. We I didn't expect to come up with this standard model. I just started with a three-way energy function and tried to make it work by factorizing it and it gives rise to the same model.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:47:57–00:48:15
+- **topics**: ["Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: He recounts deriving the standard oriented-energy model unexpectedly by factorizing a three-way energy function. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3561
+
+> And most people say, okay, so there's a whole lot of kinds of edge, but they all have one thing in common, which is a vertical edge is an instruction not to do horizontal interpolation.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:48:51–00:49:06
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He explains a unifying view of edges as instructions not to interpolate across them. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3562
+
+> That's the best result so far on this database, but it's a fairly young database, but it really works twice as well as just looking at the pixels.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 00:59:41–00:59:50
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: He reports nearly 70% accuracy on a web-image object database versus 36% from multinomial logistic regression on pixels. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3563
+
+> What was impressive was the very first time he tried it he broke the record for speaker independent phone recognition.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 01:01:42–01:01:53
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: He notes the covariance-model features broke the speaker-independent TIMIT phone-recognition record on the first try. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3564
+
+> And what's more, they know much more about speech than we do. This is one master student who doesn't know much. So they're smart and we're stupid. So we should have another 3 or 4% for that.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 01:02:59–01:03:13
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: He jokes that IBM's speech experts should still be ahead because they know much more about speech than his one master's student. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3565
+
+> And so for a binary decision task, even if both categories are equally likely, you get one bit per training case. So you better have a lot less parameters than training cases.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 01:05:08–01:05:21
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: Explaining why overfitting intuitions from discriminative learning do not apply to generative modeling, he counts bits per training case. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3566
+
+> So there's just absolutely no doubt in the end this stuff's going to wipe out support vector machines. Um it's just support vector machines do annoyingly well at almost everything so far.
+
+- **date**: 2010-04-27
+- **venue**: Center for Language & Speech Processing(CLSP), JHU — Geoffrey E. Hinton: Deep learning with multiplicative interactions (UaTZZwzHr8o)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UaTZZwzHr8o
+- **locator**: YouTube auto-captions 01:19:37–01:19:52
+- **topics**: ["Learning Algorithms","Evolving Views"]
+- **tier**: B
+- **note**: In the Q&A he predicts deep feature learning will eventually displace support vector machines. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "patent recognition" are preserved verbatim. Johns Hopkins University CLSP seminar of 2010-04-27; uploaded 2025-12-13; the host introduction is excluded.
+
+---
+
+## Q3567
+
+> So speech recognition has been around for a long time. People been trying to do it for 50 years and it was one of the first success areas for machine learning algorithms.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:00:08–00:00:19
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton opens his IPAM summer-school lecture on applications of deep learning with a history of speech recognition; the caption's "People been" is kept verbatim. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3568
+
+> So the EM algorithm for hidden markoff models had a huge effect on speech recognition. It became the method of choice in the 1970s and it's been the method of choice ever since.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:00:14–00:00:28
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: He recalls how the EM algorithm for hidden Markov models dominated speech recognition for decades. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3569
+
+> And what's happened in the last few years is that deep neural nets have been shown to do a better job at saying whether a state of hidden markoff model fits the data.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:00:51–00:01:03
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He describes how deep neural nets came to replace Gaussian mixture models in speech recognition. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3570
+
+> So speech recognition people saw this that corresponds to like 10 years progress in speech recognition and it happens sort of overnight with GPUs and neural nets.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:05:15–00:05:30
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: He says the speech-recognition gain represented roughly a decade of progress achieved suddenly with GPUs and neural nets. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3571
+
+> Um, so the deep neural net gets 18.5% error instead of 27.4% error. That's a big improvement.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:07:16–00:07:29
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: B
+- **note**: He reports the accuracy jump from the Gaussian-mixture baseline to a pre-trained deep neural net. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3572
+
+> Um we have a critic called Jendra Malik um who thinks that the deep neural networks haven't really proved themselves for computer vision yet because they haven't been tried on severe enough tests.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:10:01–00:10:22
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: He cites computer-vision critic Jitendra Malik's challenge that deep nets had not been tested on hard enough benchmarks. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3573
+
+> And to evaluate these nets you have to say not just how well do they do it getting at their first choice but do they get the right answer in their top five choices because that's a more reasonable way to deal with the fact that there's severe label noise here.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:11:47–00:12:04
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: Discussing ImageNet, he explains why top-five error is a fairer metric given label noise. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3574
+
+> And that takes a net that's getting mid-40s error and gets it down to 39% error. um and 19% instead of 25% for the top five choices.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:14:51–00:15:04
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He reports the improvement on ImageNet from Alex Krizhevsky's net plus dropout. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3575
+
+> So in effect you can search a big database without really doing any search at all.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:21:37–00:21:49
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: B
+- **note**: He explains semantic hashing for fast document retrieval. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3576
+
+> And with 32 dimensions, you can do amazing things in capturing similarity structure that you can't do in the two dimensions of a supermarket.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:22:47–00:22:57
+- **topics**: ["Analogy","Learning Algorithms"]
+- **tier**: B
+- **note**: He uses his supermarket-search analogy to explain how a 32-bit code can capture similarity structure. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3577
+
+> But most hashing functions don't hash similar things to nearby addresses. But a neural net can do that.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:23:09–00:23:19
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: B
+- **note**: He explains that a learned neural-net hash can map similar items to nearby memory addresses. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3578
+
+> So the idea is spend a long time doing machine learning to get this really cool hashing function that allows you to match similar things and then you can do searches really fast.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:23:14–00:23:31
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: B
+- **note**: He summarizes semantic hashing: spend time learning a hash function, then retrieve very fast. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3579
+
+> A word in a document is quite good at retrieving similar documents because it has a lot of meaning associated with it. Whereas a pixel and an image has very little meaning associated with it.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:25:07–00:25:19
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: He contrasts words as retrieval units with raw pixels when applying semantic hashing to images. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3580
+
+> It's nothing like these other things, but Uklidian distance gets it here and the 256- bit codes get it there, which show that this thing has a very limited understanding of what's going on in images. It's fairly superficial similarity it's using.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:29:11–00:29:28
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: He notes the retrieval is based on superficial similarity; the caption's "Uklidian" is kept verbatim. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3581
+
+> And it's a win because it makes the labels of the images be more semantic because you're getting information from the words.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:31:11–00:31:25
+- **topics**: ["Learning Algorithms","Language Models & Understanding"]
+- **tier**: B
+- **note**: He says training an autoencoder on images plus bag-of-words captions yields more semantic codes. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3582
+
+> The last thing I want to talk about in this lecture is another of the failures of back propagation in the 1980s um when computers were too slow. It wasn't back propagation that failed. It was those computer hardware guys just hadn't made decent machines yet.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:34:30–00:34:53
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: He begins his recurrent-net section by noting that 1980s backprop-through-time failed because computers were too slow, not because the algorithm failed. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3583
+
+> Now the problem with those nets, as people may have mentioned, is that the gradients tend to blow up.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:36:17–00:36:28
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He explains why recurrent nets were hard to train: gradients blow up or vanish. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3584
+
+> Now, of course, you could try and keep the number be about one. It's worse than that. It's the fact that when you take the matrix and you multiply it by itself, you only get the largest value, nothing else.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:36:51–00:37:05
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He explains why repeated matrix multiplication is dominated by the largest eigenvalue. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3585
+
+> And one thing that's happened in the last few years is that people developing things called echostate networks said let's take networks like this let's initialize the weights very carefully so that they neither blow up nor die as you run them.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:37:21–00:37:42
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: He describes how echo-state networks carefully initialize recurrent weights so dynamics persist. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3586
+
+> And the problem with training neural nets and everything else is that you have some directions with big gradients but also big curvatures. And so you can make initial very fast progress, but you quickly go uphill again.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:39:18–00:39:37
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He explains Hessian-free optimization's motivation in terms of high-curvature directions. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3587
+
+> Now I have a theory of language. Um, my theory of language is actually a tautology. It's definitely true. And it's like this. You have a mental state, a word comes in, and you have a new mental state. How could that not be true?
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:40:07–00:40:29
+- **topics**: ["Language Models & Understanding","Memory"]
+- **tier**: B
+- **note**: He introduces his language model with a deliberately tautological claim about mental states and words. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3588
+
+> And now we get the slippery little trick, which is, and what's more, your mental state is a vector, and the word's a matrix, and you operate on it linearly.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:40:29–00:40:40
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: He adds his linear-operator hypothesis: words are matrices acting on a vector mental state. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3589
+
+> So for example in English most speakers of English don't realize that words starting that sn is a is almost a morphine. Um all words all words starting with sn well not all of them but quite a few of them um have a particular aspect to their meaning.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:42:44–00:43:08
+- **topics**: ["Language Models & Understanding","Human Nature & Society"]
+- **tier**: B
+- **note**: He argues for character-level modeling by pointing to unnoticed subregularities like "sn" words; "morphine" is an ASR error for morpheme kept verbatim. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3590
+
+> Um and philosophically I believe that if you get a long enough string of text there's enough information in that string of text to understand the world.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:58:42–00:59:01
+- **topics**: ["Language Models & Understanding","Human Nature & Society"]
+- **tier**: B
+- **note**: He states his philosophical belief that sufficiently long text contains enough information to understand the world. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3591
+
+> And so wouldn't it be nice if you can take this neural net, you can train it up on a billion characters in Wikipedia, then you can ask it the meaning of life and it can get the right answer.
+
+- **date**: 2012-07-11
+- **venue**: Institute for Pure & Applied Mathematics (IPAM) — Geoffrey Hinton: "Some Applications of Deep Learning" (vYmclORWw5U)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vYmclORWw5U
+- **locator**: YouTube auto-captions 00:59:24–00:59:37
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: B
+- **note**: He asks whether training the character-level net on a billion Wikipedia characters could let it answer the meaning of life. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. IPAM Graduate Summer School 2012 lecture at UCLA, 2012-07-11; uploaded 2015-08-24.
+
+---
+
+## Q3592
+
+> And the main idea of this talk is that you can do it with one neuron if you commit yourself to a certain way of representing error
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:03:59–00:04:07
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Speaking in Cambridge at the symposium in memory of David MacKay, Hinton states his talk's main idea for how one neuron can carry both signal and error; the quote ends where the caption runs into the next sentence. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3593
+
+> Okay. Um so there are many sources possible sources of supervision. I spent a long time in sort of '80s and '90s thinking about this.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:04:35–00:04:47
+- **topics**: ["Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: He introduces possible sources of supervision and notes he thought about them for a long time. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3594
+
+> Um the obvious one is something like an autoencoder where you reconstruct all or part of the current frame. You can also have an autoencoder that predicts the future, that is you try and reconstruct the next frame.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:04:45–00:04:57
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He lists autoencoders that reconstruct the current or next frame as supervision sources. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3595
+
+> Um something that I think Cortex is probably using is to make locally extracted features agree with features predicted from the local context or from another modality.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:04:59–00:05:14
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He suggests cortex uses agreement between extracted features and context-based predictions as supervision. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3596
+
+> So if I show you the sentence, she scrummed him with the frying pan, the context of the word scrummed gives you a sense of what it might mean. And so in one trial, you can get a pretty good idea of what scrummed means.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:05:11–00:05:27
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: He uses the invented word "scrummed" to show how local context supplies supervision. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3597
+
+> So I think that all those sources of supervision are readily available, and so I think we can stop worrying about that problem.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:05:35–00:05:50
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He concludes supervision signals are readily available in the brain. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3598
+
+> Um the next problem is that neurons don't send analog signals.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:05:44–00:05:52
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: He turns to the second objection to backprop in the brain: neurons send spikes, not analog values. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3599
+
+> If you talk to a statistician, they'll tell you you shouldn't have more parameters than training examples. Um luckily, the brain didn't talk to a statistician. And there's hugely more.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:06:23–00:06:37
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He jokes that the brain ignores statisticians' advice about parameters versus training examples. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3600
+
+> Now, we all know a way of using many more parameters than there are training examples, and that's to build an ensemble of models.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:06:32–00:06:46
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He notes that ensembles let models use many more parameters than training examples. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3601
+
+> And a few years ago, I noticed that you could get the same effect as an ensemble, um but be much more efficient by having a technique called dropout where you randomly leave out neurons in your network.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:07:03–00:07:19
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He recalls how he introduced dropout as an efficient alternative to ensembles. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3602
+
+> Dropout you can think of as a way of adding Bernoulli noise to the activities of units.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:07:45–00:07:53
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: He describes dropout as adding Bernoulli noise to unit activities. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3603
+
+> It's a way of, in effect, getting the same properties you get from an ensemble, um which is that you can have hugely more parameters than data and still not overfit.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:08:26–00:08:43
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: He explains that ensemble-like noise allows many more parameters than data without overfitting. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3604
+
+> We also know that stochastic gradient descent is very robust to added noise as long as the noise is unbiased.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:09:14–00:09:24
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: He notes SGD's robustness to unbiased added noise. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3605
+
+> But there's a much simpler way to send error derivatives, which is to make a fundamental representational decision that we're going to make the rate of change of the output of a neuron represent the error derivative.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:10:12–00:10:32
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He proposes representing error derivatives as the rate of change of a neuron's output. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3606
+
+> And that is spike time dependent plasticity but with the wrong sign.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:12:19–00:12:26
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: He connects the temporal-derivative learning rule to spike-time-dependent plasticity with the opposite sign. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3607
+
+> What's interesting about this was I think in 1987 when we um we actually published this model in NIPS.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:12:23–00:12:33
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: He notes the model was published at NIPS in 1987. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3608
+
+> And the weight change depends on the derivative of the postsynaptic spike train. It's a very different interpretation
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:16:04–00:16:19
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: He offers an alternative interpretation of STDP as a derivative filter on the postsynaptic spike train; the quote stops before the caption's next clause. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3609
+
+> But it needs symmetric weights, or it appears to need symmetric weights, so that the backward pass is using the transpose of the weights used in the forward pass.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:17:28–00:17:40
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He states the remaining obstacle: backprop appears to require symmetric forward and backward weights. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3610
+
+> Some ideas want to work and some ideas want not to work. And this is an idea that wants to work.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:20:36–00:20:47
+- **topics**: ["Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: He remarks that random-feedback learning is an idea that "wants to work." Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3611
+
+> And so in feedback alignment which is what Tim Lillicrap calls using random feedback weights what happens is the same thing. The forwards weights adapt to make these backwards weights work.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:22:16–00:22:30
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He explains that forward weights adapt to make fixed random backward weights work. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3612
+
+> Okay. So it works, but we don't really fully understand why feedback alignment works so well.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:22:59–00:23:07
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: He admits the mechanism behind feedback alignment's success is not fully understood. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3613
+
+> If we represent error derivatives as temporal derivatives, then we can get a neuron to send in the same axon the error derivative backwards and the signal forwards.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:23:43–00:23:56
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He summarizes how temporal-derivative coding lets one axon carry signal and error. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3614
+
+> So I've got one last comment on the final which is that this funny representational idea of using error derivatives to represent temporal derivatives has a huge consequence.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:24:19–00:24:39
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He notes a striking consequence of the representational proposal. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3615
+
+> And if you look at the right kind of brain damage, you find people who can see the positions of things, and they can see that the positions changed, but they don't see them moving. They have no sense of velocity.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:25:01–00:25:15
+- **topics**: ["Digital & Biological Intelligence","Consciousness & Experience"]
+- **tier**: B
+- **note**: He cites brain-damage patients who see positions but not motion as evidence. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3616
+
+> Now, it's early days yet to make this really stick in in neuroscience terms, but what I want to do is cast doubt on what neuroscientists say, which is that you couldn't possibly do backprop in a brain.
+
+- **date**: 2016-03
+- **venue**: bhadeshia123 — Can sensory cortex do backpropagation? - Geoffery Hinton (cBLk5baHbZ8)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=cBLk5baHbZ8
+- **locator**: YouTube auto-captions 00:25:31–00:25:44
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: He says his aim is to cast doubt on neuroscientists' claim that backprop is impossible in the brain. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Symposium talk at Cambridge in memory of Sir David MacKay, March 2016 (exact event date not in the video metadata; uploaded 2016-04-16); a short host introduction and audience Q&A are excluded except for clearly attributed Hinton answers.
+
+---
+
+## Q3617
+
+> When I was at high school, I had a friend who was a brilliant mathematician who came into school one day and said, you know, in the brain, memories are distributed all over the brain.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:00:25–00:00:41
+- **topics**: ["Memory","Research Career"]
+- **tier**: B
+- **note**: Asked what got him interested in deep learning, Hinton recalls a brilliant school friend saying memories are distributed all over the brain. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3618
+
+> And so each memory is in lots of different brain cells and that was a fascinating idea and I just kept thinking about how the brain might work from then on.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:00:35–00:00:50
+- **topics**: ["Memory","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He says the idea of memories spread across many brain cells kept him thinking about how the brain works ever since. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3619
+
+> Um but then came the neural net winter in the 1990s.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:01:05–00:01:13
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: He describes how the first neural-network boom gave way to the neural net winter of the 1990s. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3620
+
+> They hadn't lived up to their promise and most people stopped working on them.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:01:11–00:01:18
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: He explains why most researchers abandoned neural networks in the 1990s. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3621
+
+> It seemed to me there was no other possibility. The brain has to work somehow. And neural networks are a simplified model of how the brain works.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:01:16–00:01:28
+- **topics**: ["Research Career","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Asked why he did not stop during the neural net winter, he says the brain has to work somehow. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3622
+
+> Many times when I was doing my PhD, my adviser would tell me that every week.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:01:29–00:01:38
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: He recalls his PhD adviser repeatedly telling him he was wasting his time. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3623
+
+> Um, so that came out of the basic curiositydriven research that didn't come out of money targeted to specific applications.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:05:58–00:06:12
+- **topics**: ["Education & Research Method","AI History"]
+- **tier**: B
+- **note**: He notes the deep-learning industry came out of basic curiosity-driven research rather than application-targeted funding; the ASR form "curiositydriven" is kept verbatim. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3624
+
+> Um I went to the States first because I couldn't get a job in England.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:02:06–00:02:15
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: He explains that he left for the United States because he could not get a job in England. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3625
+
+> And after I've been in the states a bit, I discovered that to get to do AI in the States, you had to take military funding.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:02:17–00:02:27
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: He says doing AI research in the United States then required taking military funding. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3626
+
+> Um, but I had a choice between my graduate students starving or taking money from the military. So I came to Canada.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:02:25–00:02:35
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: He explains that rather than take military money he came to Canada. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3627
+
+> There was an organization in Canada called the Canadian Institute for Advanced Research that gave people a very sweet deal where you could come, you could focus on your research, you could do a bit less teaching than professors normally do.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:02:32–00:02:49
+- **topics**: ["AI History","Education & Research Method"]
+- **tier**: B
+- **note**: He describes the CIFAR program that brought him to Canada. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3628
+
+> And the combination of not wanting to take military money and liking this deal from Sefar um made me come to Canada in 1987.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:02:47–00:03:01
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: He says his move to Canada in 1987 came from avoiding military funding and liking the CIFAR deal; the ASR spelling "Sefar" for CIFAR is kept verbatim. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3629
+
+> I for the last 10 years I ran a program um doing deep learning and that was actually very influential in getting these neural nets going again.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:02:58–00:03:12
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: He notes his CIFAR program for deep learning helped revive neural networks. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3630
+
+> So the idea that um neural networks will learn everything that you won't have to program stuff in except for the learning algorithm and but all the content they'll learn was regarded as completely crazy by most people in AI.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:03:22–00:03:40
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: He describes how the idea that neural networks learn everything was seen as crazy by most of AI. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3631
+
+> It's still regarded as crazy by many people but it's now being accepted because it works.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:03:36–00:03:44
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: He notes the idea is still seen as crazy by some, but is accepted because it works. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3632
+
+> Um, and I think my main role is to talk to other people doing research there and try and inspire them and also to keep coming up with new ideas.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:03:59–00:04:11
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: Asked what being a Google distinguished researcher means, he says he talks to researchers there, tries to inspire them, and keeps generating new ideas. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3633
+
+> And scientific administrators are always thinking that if they say what the money should be for, they're doing something useful.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:04:52–00:05:00
+- **topics**: ["Education & Research Method","Human Nature & Society"]
+- **tier**: B
+- **note**: He criticizes administrators who think directing research money at specific targets is useful. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3634
+
+> Actually, if they say exactly what the money should be for, they're making the money less valuable.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:04:57–00:05:03
+- **topics**: ["Education & Research Method","Human Nature & Society"]
+- **tier**: B
+- **note**: He argues that targeting research money makes it less valuable, comparing it to Canadian Tire money. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3635
+
+> If you've got good scientists, you should give them money to get on and do their basic curiositydriven research.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:05:01–00:05:08
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: He says good scientists should simply be given money for basic curiosity-driven research; the ASR form "curiositydriven" is kept verbatim. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3636
+
+> Well, the curiositydriven research funded by NSIRC and Sefar, um, has produced this new industry, this deep learning industry that people are putting billions of dollars into.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:05:31–00:05:46
+- **topics**: ["AI History","AI Benefits"]
+- **tier**: B
+- **note**: He says curiosity-driven research funded by NSERC and CIFAR produced the deep learning industry; the ASR spellings "NSIRC" and "Sefar" are kept verbatim. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3637
+
+> In fact, a graduate student of mine who finished a few years ago just got given a billion dollars to start a research institute in San Francisco.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:05:51–00:06:03
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: He notes a former graduate student was given a billion dollars to start a research institute in San Francisco. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3638
+
+> If you look at the whole molecular biology revolution, that came out of basic work on discovering the structure of DNA and things like that.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:06:29–00:06:41
+- **topics**: ["Education & Research Method","Analogy"]
+- **tier**: B
+- **note**: He draws a historical analogy to the molecular biology revolution that grew out of basic DNA work. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3639
+
+> And there's a whole bunch of people like me now who really want to know how the brain works.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:06:44–00:06:53
+- **topics**: ["Digital & Biological Intelligence","Research Career"]
+- **tier**: B
+- **note**: He compares basic AI research to basic biology as a curiosity-driven quest to understand the brain. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3640
+
+> But you need to fund the basic scientists to do the basic research.
+
+- **date**: 2016-03-15
+- **venue**: TVO Today — Geoffrey Hinton: The Godfather of Deep Learning (uAu3jQWaN6E)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=uAu3jQWaN6E
+- **locator**: YouTube auto-captions 00:06:55–00:07:03
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: He concludes that basic scientists still need funding to do basic research. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "Sefar" for CIFAR are preserved verbatim. TVO The Agenda interview; upload date 2016-03-15 is used as date because no separate recording date is given; host and narrator turns are excluded.
+
+---
+
+## Q3641
+
+> Um I'd like to start by thanking CIFAR. CIFAR was the reason I came to Canada in 1987.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:15:09–00:15:20
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Hinton opens his CIFAR annual-dinner talk by thanking CIFAR and recalling that it brought him to Canada in 1987. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3642
+
+> Real neurons are complicated just like real molecules are complicated. But, if you want to understand a gas, you can pretend the molecules are billiard balls and you can understand a lot about gases.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:16:16–00:16:27
+- **topics**: ["Analogy","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He justifies idealizing neurons by analogy with treating gas molecules as billiard balls. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3643
+
+> We call the layers in the middle hidden layers because just by knowing what the inputs and outputs are, you don't know what they're doing.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:18:09–00:18:19
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He explains why intermediate layers of a neural network are called hidden layers. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3644
+
+> Well, there's two kinds of algorithm, the supervised training. In supervised training, we show it an input and we show it the right output.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:18:24–00:18:33
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He introduces supervised training with input-output examples. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3645
+
+> In unsupervised training, we don't even tell it the answer, we just show it inputs, and it tries to use its hidden neurons in such a way that from the activities of the hidden neurons, it can reconstruct the inputs.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:18:45–00:19:00
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He contrasts unsupervised training, where the network learns to reconstruct its inputs. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3646
+
+> Um it's called the back propagation algorithm, and it simply does pretty much what I was describing with the mutation method, but it does it for all the weights in parallel.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:20:05–00:20:15
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He introduces backpropagation as a parallel version of the mutation-based training idea. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3647
+
+> So, people used this back propagation algorithm. Many different people invented it, but they used it in the '80s when workstations were fast enough, and you would put in an image at the bottom, you would get out the answers, and you would back propagate error signals.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:20:36–00:20:54
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: He recalls the 1980s wave of backpropagation work and its multiple inventors. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3648
+
+> And it couldn't make use of those hidden layers. It couldn't learn lots of layers of features in the way we thought it ought to.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:21:43–00:21:52
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: He explains why backpropagation underperformed in the 1980s: it could not train many feature layers. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3649
+
+> This is just a bet. My personal belief we're going to get close enough to how the brain really does do these things that suddenly it all begins to click and we kind of fall into a minimum where it's just obvious how the brain is actually doing this stuff.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:51:49–00:52:05
+- **topics**: ["Digital & Biological Intelligence","Timelines"]
+- **tier**: B
+- **note**: He bets that understanding how the brain really works will soon click into place, affecting education and our sense of who we are. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3650
+
+> But since standard speech recognizers had sort of 30 years of careful engineering in them, and this was two students in my lab, it was obvious it was going to win.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:23:08–00:23:17
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On the first speech-recognition result, he says two students beating 30 years of engineering made the outcome obvious. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3651
+
+> And by 2012 this came out in the Android. And it was responsible for a big jump in the quality of the speech recognition. And now all speech recognizers use some form of neural net trained with back propagation. All the good ones anyway.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:23:22–00:23:38
+- **topics**: ["AI History","AI Benefits"]
+- **tier**: B
+- **note**: He describes the 2012 deployment of neural-net speech recognition in Android. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3652
+
+> So the computer vision community asymptoted at about 25% error. And we were getting 16% error.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:24:17–00:24:27
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He contrasts the computer-vision community's 25% error plateau with 16% from his group's net. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3653
+
+> Now that's not how scientists behave. If you want to get scientists to give up on their theory, you wait for them to die and get new scientists.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:24:35–00:24:44
+- **topics**: ["AI History","Human Nature & Society"]
+- **tier**: B
+- **note**: He remarks on how surprisingly the computer-vision community abandoned its prior approach. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3654
+
+> It's got an encoder recurrent neural net, and that takes one English word at a time until it gets to the end of the English sentence, and it converts that English word into what we call a word vector, which just is just a big bunch of features of the word.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:28:04–00:28:21
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: He describes the encoder recurrent net in Ilya Sutskever's sequence-to-sequence translation model. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3655
+
+> I mean this literally. I mean this really is a thought. You never saw a thought before. That's what one looks like.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:28:42–00:28:51
+- **topics**: ["Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: He calls the final encoder state vector a thought and means it literally. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3656
+
+> If we can take a sentence and turn it into a thought, then a document's just a sequence of thoughts and we can actually now apply neural networks to modeling that sequence of thoughts. We can make each thought be an input and say predict the next thought.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:34:05–00:34:20
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: He explains how sentence "thought" vectors could let neural networks model documents. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3657
+
+> That's natural reasoning. That's what AI could never do. AI always tried to do it in a different way and it just couldn't do that.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:34:17–00:34:27
+- **topics**: ["AI History","Language Models & Understanding"]
+- **tier**: B
+- **note**: He contrasts predicting the next thought with how AI had always tried to reason. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3658
+
+> So, there's a stage in physics when people didn't think it was a hypothesis that light waves went through an ether.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:36:42–00:36:49
+- **topics**: ["Analogy","AI History"]
+- **tier**: B
+- **note**: He compares treat-the-symbols-as-fundamental assumptions in AI with the historical assumption of an ether in physics. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3659
+
+> And in fact, if you look at my argument here, my argument for trashing classical AI is not a piece of logical reasoning, it's an analogy with some physics.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:37:16–00:37:26
+- **topics**: ["Analogy","AI History"]
+- **tier**: B
+- **note**: He notes his own case against classical AI is analogical rather than logical reasoning. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3660
+
+> The other paradigm for cognitive science comes from biology. And it says, look, we're biological organisms. We've got these brains that have evolved to do things like vision and motor control.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:37:26–00:37:40
+- **topics**: ["Digital & Biological Intelligence","AI History"]
+- **tier**: B
+- **note**: He describes the biology-inspired paradigm for cognitive science. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3661
+
+> The only place you find symbols with us is at the input and at the output. Inside it's just all big vectors of activity.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:38:23–00:38:36
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He argues symbol processing happens on top of distributed activity vectors, not with symbols inside the head. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3662
+
+> Okay, so I think um we would all appreciate having a personal assistant who was really intelligent but accepted very low wages. and really knew all about us but was never critical except when really necessary.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:40:17–00:40:39
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: Asked about practical implications of natural-language processing, he imagines an intelligent, low-wage personal assistant. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3663
+
+> Okay. So the slides I just put up suggest that's just all a silly mistake that comes from not understanding how natural language works. This is an exactly Wittgensteinian solution to the problem.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:45:55–00:46:11
+- **topics**: ["Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: Asked about the hard problem of consciousness, he calls it a mistake arising from misunderstanding natural language. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3664
+
+> Yeah, it's very hard to see into the far future. It's like looking a long way through fog. It doesn't work.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:49:48–00:49:57
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: Asked about far-future AI risk, he introduces the fog analogy for long-range prediction that he reuses in his 2019 Toronto Global Forum panel. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3665
+
+> And I think that's just a misunderstanding of how natural language works. You could have a state of activity inside this big neural net in the computer such that if the computer wasn't exercising self self-control, it would get out there and punch you.
+
+- **date**: undated
+- **venue**: The Artificial Intelligence Channel — Prof. Geoffrey Hinton - Artificial Intelligence: Turning our understanding of the mind right side up (fDR1I2Shw_E)
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=fDR1I2Shw_E
+- **locator**: YouTube auto-captions 00:55:40–00:55:56
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: Asked whether machines could have emotions, he argues against the objection that a computer could not be angry. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. CIFAR annual dinner talk followed by an on-stage interview with Nora Young; the video description says "Recorded: 2016" (exact date not stated), upload date 2017-09-12; CIFAR introduction and moderator/audience turns are excluded.
+
+---
+
+## Q3666
+
+> So the best learning machines we know are the human brain.
+
+- **date**: 2017-01-18
+- **venue**: BBVA Foundation — Geoffrey Hinton: "Self-driving vehicles will be much safer than current vehicles" (lHvnhl0R0x8)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=lHvnhl0R0x8
+- **locator**: YouTube auto-captions 00:00:21–00:00:25
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton opens the BBVA Foundation interview by saying the human brain is the best learning machine known. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "a impact" are preserved verbatim. BBVA Foundation interview clip published 2017-01-18 for the 2016 Frontiers of Knowledge Award; it is a separate interview recording from the already-covered acceptance speech video.
+
+---
+
+## Q3667
+
+> And my research has mainly been about trying to discover what the rules are for changing connection strengths so that that works well.
+
+- **date**: 2017-01-18
+- **venue**: BBVA Foundation — Geoffrey Hinton: "Self-driving vehicles will be much safer than current vehicles" (lHvnhl0R0x8)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=lHvnhl0R0x8
+- **locator**: YouTube auto-captions 00:00:56–00:01:05
+- **topics**: ["Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: He sums up his research program as discovering the learning rules that adjust connection strengths well. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "a impact" are preserved verbatim. BBVA Foundation interview clip published 2017-01-18 for the 2016 Frontiers of Knowledge Award; it is a separate interview recording from the already-covered acceptance speech video.
+
+---
+
+## Q3668
+
+> And that leads to a new kind of artificial intelligence where you don't program in knowledge, you get the computer to learn it all for itself from experience.
+
+- **date**: 2017-01-18
+- **venue**: BBVA Foundation — Geoffrey Hinton: "Self-driving vehicles will be much safer than current vehicles" (lHvnhl0R0x8)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=lHvnhl0R0x8
+- **locator**: YouTube auto-captions 00:01:01–00:01:26
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: B
+- **note**: He contrasts programming knowledge by hand with learning it from experience. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "a impact" are preserved verbatim. BBVA Foundation interview clip published 2017-01-18 for the 2016 Frontiers of Knowledge Award; it is a separate interview recording from the already-covered acceptance speech video.
+
+---
+
+## Q3669
+
+> So right now, there's major progress going on in machine translation.
+
+- **date**: 2017-01-18
+- **venue**: BBVA Foundation — Geoffrey Hinton: "Self-driving vehicles will be much safer than current vehicles" (lHvnhl0R0x8)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=lHvnhl0R0x8
+- **locator**: YouTube auto-captions 00:01:11–00:01:30
+- **topics**: ["AI Benefits","AI History"]
+- **tier**: B
+- **note**: He lists machine translation as an area of major current progress. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "a impact" are preserved verbatim. BBVA Foundation interview clip published 2017-01-18 for the 2016 Frontiers of Knowledge Award; it is a separate interview recording from the already-covered acceptance speech video.
+
+---
+
+## Q3670
+
+> Computers are going to be better than radiologists at reading cat scans and MRI scans and X-rays.
+
+- **date**: 2017-01-18
+- **venue**: BBVA Foundation — Geoffrey Hinton: "Self-driving vehicles will be much safer than current vehicles" (lHvnhl0R0x8)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=lHvnhl0R0x8
+- **locator**: YouTube auto-captions 00:01:37–00:01:46
+- **topics**: ["AI Benefits","Timelines"]
+- **tier**: B
+- **note**: He predicts computers will outperform radiologists at reading scans. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "a impact" are preserved verbatim. BBVA Foundation interview clip published 2017-01-18 for the 2016 Frontiers of Knowledge Award; it is a separate interview recording from the already-covered acceptance speech video.
+
+---
+
+## Q3671
+
+> They're also going to be better at finding patterns in medical data.
+
+- **date**: 2017-01-18
+- **venue**: BBVA Foundation — Geoffrey Hinton: "Self-driving vehicles will be much safer than current vehicles" (lHvnhl0R0x8)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=lHvnhl0R0x8
+- **locator**: YouTube auto-captions 00:01:46–00:01:54
+- **topics**: ["AI Benefits","Timelines"]
+- **tier**: B
+- **note**: He predicts computers will also excel at finding patterns in medical data. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "a impact" are preserved verbatim. BBVA Foundation interview clip published 2017-01-18 for the 2016 Frontiers of Knowledge Award; it is a separate interview recording from the already-covered acceptance speech video.
+
+---
+
+## Q3672
+
+> Computers can also be used to design better drugs, and that too will have a impact.
+
+- **date**: 2017-01-18
+- **venue**: BBVA Foundation — Geoffrey Hinton: "Self-driving vehicles will be much safer than current vehicles" (lHvnhl0R0x8)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=lHvnhl0R0x8
+- **locator**: YouTube auto-captions 00:01:50–00:02:01
+- **topics**: ["AI Benefits","Timelines"]
+- **tier**: B
+- **note**: He says computers can help design better drugs; the ASR error "a impact" is kept verbatim. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "a impact" are preserved verbatim. BBVA Foundation interview clip published 2017-01-18 for the 2016 Frontiers of Knowledge Award; it is a separate interview recording from the already-covered acceptance speech video.
+
+---
+
+## Q3673
+
+> So, it's always been the case that developments in technology um eliminate some jobs and create other jobs.
+
+- **date**: 2017-01-18
+- **venue**: BBVA Foundation — Geoffrey Hinton: "Self-driving vehicles will be much safer than current vehicles" (lHvnhl0R0x8)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=lHvnhl0R0x8
+- **locator**: YouTube auto-captions 00:02:08–00:02:40
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: On job displacement, he argues technology has always eliminated some jobs while creating others. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "a impact" are preserved verbatim. BBVA Foundation interview clip published 2017-01-18 for the 2016 Frontiers of Knowledge Award; it is a separate interview recording from the already-covered acceptance speech video.
+
+---
+
+## Q3674
+
+> I don't think we'd say we shouldn't have mechanical diggers or we shouldn't have automatic bank machines just because um that eliminated jobs of digging holes or jobs of being a bank teller.
+
+- **date**: 2017-01-18
+- **venue**: BBVA Foundation — Geoffrey Hinton: "Self-driving vehicles will be much safer than current vehicles" (lHvnhl0R0x8)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=lHvnhl0R0x8
+- **locator**: YouTube auto-captions 00:02:35–00:02:51
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: He compares job losses from AI to past automation such as mechanical diggers and ATMs. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "a impact" are preserved verbatim. BBVA Foundation interview clip published 2017-01-18 for the 2016 Frontiers of Knowledge Award; it is a separate interview recording from the already-covered acceptance speech video.
+
+---
+
+## Q3675
+
+> The problem is a society in which the increase in wealth that comes from better technology isn't shared evenly.
+
+- **date**: 2017-01-18
+- **venue**: BBVA Foundation — Geoffrey Hinton: "Self-driving vehicles will be much safer than current vehicles" (lHvnhl0R0x8)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=lHvnhl0R0x8
+- **locator**: YouTube auto-captions 00:02:48–00:02:59
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: He frames the real issue as unequal distribution of technology-driven wealth. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "a impact" are preserved verbatim. BBVA Foundation interview clip published 2017-01-18 for the 2016 Frontiers of Knowledge Award; it is a separate interview recording from the already-covered acceptance speech video.
+
+---
+
+## Q3676
+
+> Um so it's really not a technological problem, it's a societal problem of how you organize the distribution of wealth.
+
+- **date**: 2017-01-18
+- **venue**: BBVA Foundation — Geoffrey Hinton: "Self-driving vehicles will be much safer than current vehicles" (lHvnhl0R0x8)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=lHvnhl0R0x8
+- **locator**: YouTube auto-captions 00:02:56–00:03:06
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: He concludes the distribution of wealth is a societal, not technological, problem. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "a impact" are preserved verbatim. BBVA Foundation interview clip published 2017-01-18 for the 2016 Frontiers of Knowledge Award; it is a separate interview recording from the already-covered acceptance speech video.
+
+---
+
+## Q3677
+
+> In terms of what we need to worry about, I think it's going to be a long time before we need to worry about machines more intelligent than us taking over.
+
+- **date**: 2017-01-18
+- **venue**: BBVA Foundation — Geoffrey Hinton: "Self-driving vehicles will be much safer than current vehicles" (lHvnhl0R0x8)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=lHvnhl0R0x8
+- **locator**: YouTube auto-captions 00:03:03–00:03:14
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: He downplays near-term fear of machines more intelligent than humans taking over. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "a impact" are preserved verbatim. BBVA Foundation interview clip published 2017-01-18 for the 2016 Frontiers of Knowledge Award; it is a separate interview recording from the already-covered acceptance speech video.
+
+---
+
+## Q3678
+
+> And I think there's much more important things to worry about in the short term.
+
+- **date**: 2017-01-18
+- **venue**: BBVA Foundation — Geoffrey Hinton: "Self-driving vehicles will be much safer than current vehicles" (lHvnhl0R0x8)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=lHvnhl0R0x8
+- **locator**: YouTube auto-captions 00:03:12–00:03:18
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: He points to more important short-term concerns. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "a impact" are preserved verbatim. BBVA Foundation interview clip published 2017-01-18 for the 2016 Frontiers of Knowledge Award; it is a separate interview recording from the already-covered acceptance speech video.
+
+---
+
+## Q3679
+
+> Um it would be awful to have somebody like Hitler in charge of um big fleets of small autonomous drones.
+
+- **date**: 2017-01-18
+- **venue**: BBVA Foundation — Geoffrey Hinton: "Self-driving vehicles will be much safer than current vehicles" (lHvnhl0R0x8)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=lHvnhl0R0x8
+- **locator**: YouTube auto-captions 00:03:25–00:03:34
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: He gives a stark example of why autonomous weapons worry him now. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "a impact" are preserved verbatim. BBVA Foundation interview clip published 2017-01-18 for the 2016 Frontiers of Knowledge Award; it is a separate interview recording from the already-covered acceptance speech video.
+
+---
+
+## Q3680
+
+> And we need new things like the Geneva Conventions to limit the use of autonomous weapons.
+
+- **date**: 2017-01-18
+- **venue**: BBVA Foundation — Geoffrey Hinton: "Self-driving vehicles will be much safer than current vehicles" (lHvnhl0R0x8)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=lHvnhl0R0x8
+- **locator**: YouTube auto-captions 00:03:28–00:03:39
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: He calls for new international agreements like the Geneva Conventions to limit autonomous weapons. Auto-generated YouTube captions (punctuated ASR); ASR errors such as "a impact" are preserved verbatim. BBVA Foundation interview clip published 2017-01-18 for the 2016 Frontiers of Knowledge Award; it is a separate interview recording from the already-covered acceptance speech video.
+
+---
+
+## Q3681
+
+> That's right, I've never taken a computer science course.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:00:00–00:00:02
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: The University of Toronto News interviewer has just asked Hinton whether it is true he never took a computer science course. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3682
+
+> So, here's a very good trick that everybody needs to know: If you know nothing about a topic, get yourself made a professor of it, and nobody will ever ask you again if you actually know anything about it.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:00:02–00:00:14
+- **topics**: ["Education & Research Method","Human Nature & Society"]
+- **tier**: B
+- **note**: He jokes about how a lack of formal training in a field went unnoticed once he became a professor. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3683
+
+> I got interested in how the brain might work, and I had a very smart friend who learned about holograms when they first came out.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:00:25–00:00:31
+- **topics**: ["Digital & Biological Intelligence","Research Career"]
+- **tier**: B
+- **note**: He recalls how a school friend's interest in holograms sparked his curiosity about the brain. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3684
+
+> With a hologram, you can take a hologram and you can chop a corner off, and you don't lose a corner of the image.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:00:31–00:00:37
+- **topics**: ["Memory","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He explains how a hologram stores information in a distributed way. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3685
+
+> The representation of any one part of the image is spread over the whole hologram.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:00:39–00:00:43
+- **topics**: ["Memory","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He explains that each part of a hologram's image is distributed across the whole. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3686
+
+> I got interested in this idea that the brain might have representations distributed over lots of neurons.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:00:43–00:00:49
+- **topics**: ["Memory","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He connects holographic storage to the idea of distributed representations in the brain. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3687
+
+> Then I went to university and I studied physiology, then I switched to philosophy, then I switched to psychology, then I went into AI.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:00:49–00:00:57
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: He lists the sequence of subjects he studied before entering AI. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3688
+
+> Because I decided at that point that you're never going to understand psychology unless you understand the brain.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:00:57–00:01:01
+- **topics**: ["Digital & Biological Intelligence","Research Career"]
+- **tier**: B
+- **note**: He explains why he moved from psychology toward AI. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3689
+
+> In 2009, two graduate students at U of T applied some work I'd been doing on a new learning algorithm to the problem of recognizing speech.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:01:06–00:01:16
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: He describes the 2009 speech-recognition result by two of his graduate students. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3690
+
+> And it was clear then to people who knew a lot about speech recognition that, if two graduate students over a summer could produce something better than the existing technology, then with a significant amount of development work, it would become much better than the existing technology.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:01:16–00:01:33
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: He explains why speech experts recognized the significance of the students' result. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3691
+
+> That was a big success for a new kind of neural net that was developed in Toronto.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:01:40–00:01:46
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: He calls the speech result a big success for a new kind of neural net developed in Toronto. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3692
+
+> In the old days, there was what's now called good old fashioned artificial intelligence, which most people doing AI still believe in.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:01:46–00:01:54
+- **topics**: ["AI History","Human Nature & Society"]
+- **tier**: B
+- **note**: He contrasts the old symbolic approach to AI with his alternative. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3693
+
+> And the basic idea was that human reasoning is the core of intelligence, and to understand human reasoning, we'd better somehow get something like logic into the computer.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:01:54–00:02:07
+- **topics**: ["AI History","Human Nature & Society"]
+- **tier**: B
+- **note**: He summarizes the core assumption of classical AI. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3694
+
+> It's quite tricky to reason like people, mainly because people don't do most of their thinking by reasoning.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:02:12–00:02:18
+- **topics**: ["Human Nature & Society","AI History"]
+- **tier**: B
+- **note**: He argues that human thought is not mostly reasoning. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3695
+
+> So the alternative view was that we should look at biology and we should try and make systems that work roughly like the brain, and the brain doesn't do most of its thinking by reasoning; it uses things like analogies.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:02:18–00:02:34
+- **topics**: ["Analogy","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He describes the brain-inspired alternative view of intelligence. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3696
+
+> It's a great big neural network that has huge amounts of knowledge in the connections.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:02:34–00:02:38
+- **topics**: ["Learning Algorithms","Memory"]
+- **tier**: B
+- **note**: He describes the brain as a large neural network carrying knowledge in its connections. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3697
+
+> It's got so much knowledge in it that you couldn't possibly program it all in by hand.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:02:38–00:02:43
+- **topics**: ["Learning Algorithms","Memory"]
+- **tier**: B
+- **note**: He argues the brain's knowledge cannot be hand-programmed. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3698
+
+> So the key question became, how could you take a great big neural network and get it to learn stuff from data?
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:02:43–00:02:51
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He states the central question of training large neural networks from data. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3699
+
+> It's very important to fund basic, curiosity-driven science.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:02:51–00:02:56
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: He argues for funding basic curiosity-driven research. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3700
+
+> The huge breakthroughs don't come from money designed for applications.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:02:59–00:03:04
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: He says major breakthroughs come from basic science, not application-targeted money. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3701
+
+> Obviously though, if basic curiosity-driven science has led to something that is really working, then you should exploit it.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:03:04–00:03:13
+- **topics**: ["Education & Research Method","AI Benefits"]
+- **tier**: B
+- **note**: He adds that once basic research yields something that works, it should be exploited. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3702
+
+> So the Vector Institute is mainly about exploiting this technology for deep learning that is really working well at present, and can presumably be improved a lot by more basic research.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:03:13–00:03:26
+- **topics**: ["Education & Research Method","AI History"]
+- **tier**: B
+- **note**: He explains the purpose of the Vector Institute. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3703
+
+> Scientists do their best work when they're working on something that really interests them.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:03:26–00:03:32
+- **topics**: ["Education & Research Method","Research Career"]
+- **tier**: B
+- **note**: He says scientists do their best work on problems that interest them. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3704
+
+> You've got to give scientists the freedom to work on what they believe in.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:03:32–00:03:36
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: He stresses giving scientists freedom to pursue what they believe in. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3705
+
+> That's when you're going to get the real good stuff.
+
+- **date**: 2017-09-11
+- **venue**: University of Toronto — Meet Geoffrey Hinton, U of T's Godfather of Deep Learning (FTrQNmI3G0s)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=FTrQNmI3G0s
+- **locator**: YouTube manual captions 00:03:36–00:03:38
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: He concludes that freedom is what produces the best work. Manual English captions (human-created, punctuated). University of Toronto News interview, uploaded 2017-09-11; interviewer questions are excluded.
+
+---
+
+## Q3706
+
+> He's the only person I published with where all of our joint papers have over 4000 citations.
+
+- **date**: 2019-05-16
+- **venue**: RE•WORK — Yoshua Bengio, Yann LeCun & Geoffrey Hinton AI Keynote (Part 1) (1KVU7M6MfBA)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=1KVU7M6MfBA
+- **locator**: YouTube manual captions 00:09:47–00:09:59
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: Introducing Yoshua Bengio on the panel, Hinton notes their long collaboration and citation record. Manual English captions (punctuated, with transcription errors such as "shop" for "PhD" preserved verbatim). Multi-speaker panel (Bengio, LeCun, Hinton; moderator Joelle Pineau): only Hinton’s clearly identified turns (his introduction of Bengio and his own paper discussion) are quoted; uploaded 2019-05-16 for the RE•WORK Deep Learning Summit in Montreal.
+
+---
+
+## Q3707
+
+> So I think of Joshua as basically a sort of beacon for the research policy of NSA, which is to find good people and support them and not to not to expect them to do what they said they do, but to just get on and do interesting research.
+
+- **date**: 2019-05-16
+- **venue**: RE•WORK — Yoshua Bengio, Yann LeCun & Geoffrey Hinton AI Keynote (Part 1) (1KVU7M6MfBA)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=1KVU7M6MfBA
+- **locator**: YouTube manual captions 00:10:17–00:10:46
+- **topics**: ["Education & Research Method","Research Career"]
+- **tier**: B
+- **note**: He praises his co-laureate's research policy; the caption's "NSA" is a transcription error for NSERC and is kept verbatim. Manual English captions (punctuated, with transcription errors such as "shop" for "PhD" preserved verbatim). Multi-speaker panel (Bengio, LeCun, Hinton; moderator Joelle Pineau): only Hinton’s clearly identified turns (his introduction of Bengio and his own paper discussion) are quoted; uploaded 2019-05-16 for the RE•WORK Deep Learning Summit in Montreal.
+
+---
+
+## Q3708
+
+> Yusra is now at the stage of his career that I wish I was at now, so things are happening very fast now.
+
+- **date**: 2019-05-16
+- **venue**: RE•WORK — Yoshua Bengio, Yann LeCun & Geoffrey Hinton AI Keynote (Part 1) (1KVU7M6MfBA)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=1KVU7M6MfBA
+- **locator**: YouTube manual captions 00:10:46–00:11:03
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: He remarks on how fast Bengio's career stage is moving; the caption's "Yusra" for Yoshua is kept verbatim. Manual English captions (punctuated, with transcription errors such as "shop" for "PhD" preserved verbatim). Multi-speaker panel (Bengio, LeCun, Hinton; moderator Joelle Pineau): only Hinton’s clearly identified turns (his introduction of Bengio and his own paper discussion) are quoted; uploaded 2019-05-16 for the RE•WORK Deep Learning Summit in Montreal.
+
+---
+
+## Q3709
+
+> There's lots of new ideas, many of them coming out of Usher's lab. I just can't keep up with them anymore.
+
+- **date**: 2019-05-16
+- **venue**: RE•WORK — Yoshua Bengio, Yann LeCun & Geoffrey Hinton AI Keynote (Part 1) (1KVU7M6MfBA)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=1KVU7M6MfBA
+- **locator**: YouTube manual captions 00:11:03–00:11:19
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: He says many new ideas now come from Bengio's lab, faster than he can keep up with; the caption's "Usher's" is a transcription error for Yoshua's. Manual English captions (punctuated, with transcription errors such as "shop" for "PhD" preserved verbatim). Multi-speaker panel (Bengio, LeCun, Hinton; moderator Joelle Pineau): only Hinton’s clearly identified turns (his introduction of Bengio and his own paper discussion) are quoted; uploaded 2019-05-16 for the RE•WORK Deep Learning Summit in Montreal.
+
+---
+
+## Q3710
+
+> I've been particularly impressed by the work on attention
+
+- **date**: 2019-05-16
+- **venue**: RE•WORK — Yoshua Bengio, Yann LeCun & Geoffrey Hinton AI Keynote (Part 1) (1KVU7M6MfBA)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=1KVU7M6MfBA
+- **locator**: YouTube manual captions 00:11:37–00:11:46
+- **topics**: ["Learning Algorithms","Language Models & Understanding"]
+- **tier**: B
+- **note**: He names the work on attention as particularly impressive; the quote stops before the caption's trailing filler "so, um". Manual English captions (punctuated, with transcription errors such as "shop" for "PhD" preserved verbatim). Multi-speaker panel (Bengio, LeCun, Hinton; moderator Joelle Pineau): only Hinton’s clearly identified turns (his introduction of Bengio and his own paper discussion) are quoted; uploaded 2019-05-16 for the RE•WORK Deep Learning Summit in Montreal.
+
+---
+
+## Q3711
+
+> And had a lot of work around the year 2000 with a bit of background on what I call linear relational embedding, which was basically the early work on learning.
+
+- **date**: 2019-05-16
+- **venue**: RE•WORK — Yoshua Bengio, Yann LeCun & Geoffrey Hinton AI Keynote (Part 1) (1KVU7M6MfBA)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=1KVU7M6MfBA
+- **locator**: YouTube manual captions 00:20:21–00:20:39
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He recalls his earlier work on what he calls linear relational embedding around 2000. Manual English captions (punctuated, with transcription errors such as "shop" for "PhD" preserved verbatim). Multi-speaker panel (Bengio, LeCun, Hinton; moderator Joelle Pineau): only Hinton’s clearly identified turns (his introduction of Bengio and his own paper discussion) are quoted; uploaded 2019-05-16 for the RE•WORK Deep Learning Summit in Montreal.
+
+---
+
+## Q3712
+
+> Actually, I have a wonderful review of that work which says Hinton has been working on this work for the last seven years.
+
+- **date**: 2019-05-16
+- **venue**: RE•WORK — Yoshua Bengio, Yann LeCun & Geoffrey Hinton AI Keynote (Part 1) (1KVU7M6MfBA)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=1KVU7M6MfBA
+- **locator**: YouTube manual captions 00:20:47–00:21:00
+- **topics**: ["Research Career","Evolving Views"]
+- **tier**: B
+- **note**: He quotes a hostile reviewer comment about how long he had pursued the work. Manual English captions (punctuated, with transcription errors such as "shop" for "PhD" preserved verbatim). Multi-speaker panel (Bengio, LeCun, Hinton; moderator Joelle Pineau): only Hinton’s clearly identified turns (his introduction of Bengio and his own paper discussion) are quoted; uploaded 2019-05-16 for the RE•WORK Deep Learning Summit in Montreal.
+
+---
+
+## Q3713
+
+> So anyway, the idea was instead of using vectors for concepts and matrices for relations, which has the problem, that if you've got 100 component vector, you need a 10000 component matrix, you use matrices for both.
+
+- **date**: 2019-05-16
+- **venue**: RE•WORK — Yoshua Bengio, Yann LeCun & Geoffrey Hinton AI Keynote (Part 1) (1KVU7M6MfBA)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=1KVU7M6MfBA
+- **locator**: YouTube manual captions 00:21:05–00:21:08
+- **topics**: ["Learning Algorithms","Analogy"]
+- **tier**: B
+- **note**: He explains his idea of using matrices for both concepts and relations instead of vectors plus matrices. Manual English captions (punctuated, with transcription errors such as "shop" for "PhD" preserved verbatim). Multi-speaker panel (Bengio, LeCun, Hinton; moderator Joelle Pineau): only Hinton’s clearly identified turns (his introduction of Bengio and his own paper discussion) are quoted; uploaded 2019-05-16 for the RE•WORK Deep Learning Summit in Montreal.
+
+---
+
+## Q3714
+
+> And that has a big advantage now that relations are the same kinds of things as objects.
+
+- **date**: 2019-05-16
+- **venue**: RE•WORK — Yoshua Bengio, Yann LeCun & Geoffrey Hinton AI Keynote (Part 1) (1KVU7M6MfBA)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=1KVU7M6MfBA
+- **locator**: YouTube manual captions 00:21:08–00:21:09
+- **topics**: ["Learning Algorithms","Analogy"]
+- **tier**: B
+- **note**: He notes that representing both relations and objects as matrices makes them the same kind of thing. Manual English captions (punctuated, with transcription errors such as "shop" for "PhD" preserved verbatim). Multi-speaker panel (Bengio, LeCun, Hinton; moderator Joelle Pineau): only Hinton’s clearly identified turns (his introduction of Bengio and his own paper discussion) are quoted; uploaded 2019-05-16 for the RE•WORK Deep Learning Summit in Montreal.
+
+---
+
+## Q3715
+
+> So if you gave it seven on this new matrix, four plus two, it would give you nine.
+
+- **date**: 2019-05-16
+- **venue**: RE•WORK — Yoshua Bengio, Yann LeCun & Geoffrey Hinton AI Keynote (Part 1) (1KVU7M6MfBA)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=1KVU7M6MfBA
+- **locator**: YouTube manual captions 00:21:24–00:21:25
+- **topics**: ["Learning Algorithms","Analogy"]
+- **tier**: B
+- **note**: He gives a worked example of the model composing relations from training triples. Manual English captions (punctuated, with transcription errors such as "shop" for "PhD" preserved verbatim). Multi-speaker panel (Bengio, LeCun, Hinton; moderator Joelle Pineau): only Hinton’s clearly identified turns (his introduction of Bengio and his own paper discussion) are quoted; uploaded 2019-05-16 for the RE•WORK Deep Learning Summit in Montreal.
+
+---
+
+## Q3716
+
+> I mean, they didn't like it, except that the editor of Cognitive Science, John Anderson, said, if I understood the paper right, it's amazing, but I don't think our readers will be interested.
+
+- **date**: 2019-05-16
+- **venue**: RE•WORK — Yoshua Bengio, Yann LeCun & Geoffrey Hinton AI Keynote (Part 1) (1KVU7M6MfBA)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=1KVU7M6MfBA
+- **locator**: YouTube manual captions 00:21:29–00:21:32
+- **topics**: ["Research Career","Evolving Views"]
+- **tier**: B
+- **note**: He recounts that the Cognitive Science editor found the paper amazing but not of interest to readers. Manual English captions (punctuated, with transcription errors such as "shop" for "PhD" preserved verbatim). Multi-speaker panel (Bengio, LeCun, Hinton; moderator Joelle Pineau): only Hinton’s clearly identified turns (his introduction of Bengio and his own paper discussion) are quoted; uploaded 2019-05-16 for the RE•WORK Deep Learning Summit in Montreal.
+
+---
+
+## Q3717
+
+> And I still think there's a very interesting idea of using matrices for objects instead of vectors so you can operate on the matrices. And that's exactly what's happening in Capsule's.
+
+- **date**: 2019-05-16
+- **venue**: RE•WORK — Yoshua Bengio, Yann LeCun & Geoffrey Hinton AI Keynote (Part 1) (1KVU7M6MfBA)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=1KVU7M6MfBA
+- **locator**: YouTube manual captions 00:21:32–00:21:40
+- **topics**: ["Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: He says the matrix-for-objects idea remains interesting and connects it to capsule networks; the caption's "Capsule's" is kept verbatim. Manual English captions (punctuated, with transcription errors such as "shop" for "PhD" preserved verbatim). Multi-speaker panel (Bengio, LeCun, Hinton; moderator Joelle Pineau): only Hinton’s clearly identified turns (his introduction of Bengio and his own paper discussion) are quoted; uploaded 2019-05-16 for the RE•WORK Deep Learning Summit in Montreal.
+
+---
+
+## Q3718
+
+> It's a paper that's very low in the citations and in fact, I didn't even try to submit it to one of the good places because I knew it would be rejected.
+
+- **date**: 2019-05-16
+- **venue**: RE•WORK — Yoshua Bengio, Yann LeCun & Geoffrey Hinton AI Keynote (Part 1) (1KVU7M6MfBA)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=1KVU7M6MfBA
+- **locator**: YouTube manual captions 00:21:49–00:21:51
+- **topics**: ["Research Career","Evolving Views"]
+- **tier**: B
+- **note**: He notes the paper has few citations and that he did not even submit it to top venues because he expected rejection. Manual English captions (punctuated, with transcription errors such as "shop" for "PhD" preserved verbatim). Multi-speaker panel (Bengio, LeCun, Hinton; moderator Joelle Pineau): only Hinton’s clearly identified turns (his introduction of Bengio and his own paper discussion) are quoted; uploaded 2019-05-16 for the RE•WORK Deep Learning Summit in Montreal.
+
+---
+
+## Q3719
+
+> Okay. So, 60 years ago or longer, at the beginning of AI, there were two ideas about how you make intelligent systems.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:00:45–00:00:55
+- **topics**: ["AI History","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Answering the moderator's request to explain deep learning, Hinton describes the two founding ideas of AI. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3720
+
+> It was a logic-inspired idea that you process strings of symbols using rules of inference, and there was the biologically inspired idea that you try and mimic a big network of brain cells and learn the strengths of the connections.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:00:53–00:01:09
+- **topics**: ["AI History","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He contrasts the logic-inspired and biologically inspired traditions in AI. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3721
+
+> And for a long, long time, the neural net paradigm, based on trying to mimic the brain, didn't work very well.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:01:07–00:01:18
+- **topics**: ["AI History","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He notes the brain-mimicking neural net paradigm long underperformed. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3722
+
+> And starting the beginning of this century, we got more and more computer power, more and more data, and suddenly systems that learned how to do things, as opposed to systems where you program became effective.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:01:25–00:01:41
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: He explains that more compute and data made learned systems effective early this century. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3723
+
+> And all of this is done by taking a big network of simulated brain cells that have connections between them and modifying the connection strengths so the network behaves more in the way you'd like it to behave.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:01:48–00:02:01
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He describes how a simulated neural network is trained by modifying connection strengths. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3724
+
+> And so, to get it to do something, you don't write a program that tells it how to do that particular thing. You write a program that tells the big network how to learn.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:01:59–00:02:12
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He distinguishes programming a task from programming a network to learn. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3725
+
+> And then, for any particular task, you just give it some input data, you show it what the correct output data is, and it just figures out how to change all the connection strengths
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:02:10–00:02:20
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He describes training on input-output examples; the quote stops before the caption's run-on clause. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3726
+
+> And it tends to generalize as well to new examples. So, if you've got any big data set that you want to predict anything, this is the way to go.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:02:21–00:02:30
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: B
+- **note**: He notes that learned networks generalize to new examples. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3727
+
+> At a very abstract level, we're mimicking how the brains work. All the All the details are different, but the general idea that you learn from examples by adapting connection strengths is how the brain works.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:02:35–00:02:47
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: He says deep learning mimics the brain at an abstract level; the repeated "All the All the" is a caption ASR artifact kept verbatim. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3728
+
+> We don't have conscious access to that knowledge. Like, you and I know how to recognize this is a glass of water, but we can't tell a computer how to do that job.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:03:07–00:03:21
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: He explains that much everyday knowledge is not consciously accessible and so cannot be programmed directly. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3729
+
+> It's hidden in our brain. And so, the solution for computers to have that kind of knowledge is to learn from data, just like children do.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:03:34–00:03:46
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He concludes that computers must learn such hidden knowledge from data as children do. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3730
+
+> So, as Joshua said, what people in conventional AI were doing was putting facts into the computer.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:05:44–00:05:54
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton (speaking after Bengio, "Joshua") summarizes conventional AI as putting facts into the computer. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3731
+
+> And the alternative was that the computer would derive all this knowledge just from data where the knowledge wasn't at all explicit.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:06:01–00:06:10
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: He describes the alternative: knowledge derived implicitly from data. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3732
+
+> And in particular, the idea that you could get a computer with a lot of random connections in it and it would learn to do complicated things like machine translation seemed utterly implausible to almost everybody.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:06:12–00:06:24
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: He recalls how implausible learned neural networks seemed to almost everyone. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3733
+
+> I think it's very hard to predict the future. You can predict the future quite well for a few years, and then it's like fog. You can see quite clearly, and suddenly you hit this wall, where you just don't know what's happening beyond the wall.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:10:03–00:10:16
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: He uses his fog analogy for long-range forecasting in the driverless-car discussion; attribution to Hinton follows his use of the same analogy in his 2016 CIFAR talk. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3734
+
+> I think for driverless cars, I'm pretty confident in the next 10 years we'll have a lot of them around.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:10:15–00:10:21
+- **topics**: ["Timelines","AI Benefits"]
+- **tier**: B
+- **note**: He gives a personal forecast for driverless cars, immediately after the fog analogy. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3735
+
+> Let me give you an example. So, machine translation is now pretty good. Um but there's some things we're still quite a long way off being able to do, and we don't know when we'll be able to do them.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:11:15–00:11:26
+- **topics**: ["Language Models & Understanding","Uncertainty"]
+- **tier**: B
+- **note**: Invited to go ahead by the moderator, he says machine translation is good but some abilities remain far off. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3736
+
+> But if I say the trophy will not fit in the suitcase because it was too big, you think the it refers to the trophy cuz it's too big.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:11:34–00:11:44
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He gives a pronoun-resolution example that requires understanding what "it" refers to. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3737
+
+> And in French, they're different genders, so you have to know which it is to translate the it.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:11:42–00:11:49
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He explains why the pronoun example matters for translation into French. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3738
+
+> And Google Translate can't do it. You try it on Google Translate, it won't get it right. I mean, it'll get it right half the time.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:11:47–00:11:53
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: He says Google Translate fails on this coreference example about half the time. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3739
+
+> Um that's acceptable for machine translation. You can make the occasional mistake. It's not acceptable For self-driving for self-driving cars.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:11:53–00:12:03
+- **topics**: ["Language Models & Understanding","AI Risk & Alignment"]
+- **tier**: B
+- **note**: He contrasts tolerable errors in translation with safety-critical errors for self-driving cars. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3740
+
+> And cases like that where you need a deep understanding of what's going on in order to make the right decision. There's many different cases like that, all of which are rare, but you have to get them all right.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:12:00–00:12:12
+- **topics**: ["Language Models & Understanding","AI Risk & Alignment"]
+- **tier**: B
+- **note**: He says many rare cases need deep understanding and must all be handled correctly for self-driving cars. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
+---
+
+## Q3741
+
+> I think the singularity is definitely well beyond the point where the fog stops you seeing anything.
+
+- **date**: 2019-09-05
+- **venue**: IEFA TV — The AI Revolution | Toronto Global Forum 2019 | Thursday, September 5 (e8FBi4icNgs)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=e8FBi4icNgs
+- **locator**: YouTube auto-captions 00:25:42–00:25:51
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: Asked how close we are to the singularity, he reuses the fog analogy to say it lies beyond foreseeable time. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
+
