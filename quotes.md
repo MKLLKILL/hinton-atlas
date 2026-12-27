@@ -30213,3 +30213,1698 @@
 - **tier**: B
 - **note**: Hinton credits James Cameron with foreseeing accurate voice mimicry; the closing caption disfluency is preserved. Auto-generated YouTube captions of euronews' edited Culture interview clip recorded at the Starmus VIII festival (held 17–22 October 2026; uploaded 26 October 2026; exact remarks date not stated); the clip cuts Hinton's answers into short excerpts with background music, and the caption stream marks non-speech audio as [music] (retained where it falls inside a quoted span); ASR errors preserved.
 
+---
+
+## Q2015
+
+> Um, so there's a lot of things wrong with the neural nets we're using. Um, they've been quite successful at speech recognition and object recognition, particularly recently. But there's a lot of things that are very unlike the brain and that I believe are making them work not as well as they could.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:01:34–00:01:53
+- **topics**: ["AI History","Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Opening of the lecture: Hinton says today's neural nets work well but differ from the brain in ways that limit them. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2016
+
+> So one thing wrong is any complex engineered system should have various levels of structure. Neural nets have very few levels of structure. There's neurons, there's layers of neurons which aren't at all like layers in cortex and there's whole neural nets and that's it for most of these neural nets.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:01:50–00:02:11
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton's first criticism: neural nets have far fewer levels of structure than complex engineered systems. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2017
+
+> Um, one thing that's missing in these neural nets is there's no explicit explicit notion of an entity. So for those innatists in the audience, I am willing to admit that it might be worth building into a neural net something to do with the idea that there are entities.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:02:11–00:02:28
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton argues neural nets lack any explicit notion of an entity, a gap he sets out to fix in the architecture. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2018
+
+> So what I want to do is take the neurons in what we call a layer and group them into subsets and have activities of neurons in those subsets represent different properties of the same entity. I want the neural network to decide what the entities are and how they interact with each other.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:02:29–00:02:46
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton's proposal to group neurons into subsets whose activities represent properties of the same entity. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2019
+
+> Um I also want to push the idea that a mini column is the place where you represent an entity. one entity per mini column. Um, and I'm going to call this thing in the artificial net a capsule. And the idea is a capsule is going to have two kinds of instantiation parameters.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:02:51–00:03:12
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton introduces the capsule: one entity per mini-column, with instantiation parameters. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2020
+
+> And what capsules do that does not go on in normal neural nets, this is the sort of basic computation they're meant to do um is they take predictions from lower level capsules about what their generalized pose should be.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:03:59–00:04:16
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton explains the basic capsule computation: lower-level capsules make pose predictions for higher-level ones. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2021
+
+> And they look for predictions that agree tightly. and they don't care if there's lots of predictions that are outliers. What they're concerned with is there are a small subset of predictions that agree well.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:04:18–00:04:33
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton on how capsules look for predictions that agree tightly and ignore outliers. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2022
+
+> And what it'll output is it'll output a probability that says, hey, I really am present because look, that didn't happen by chance. I'm really there. I've got lots of evidence that I exist. And I can output the center of gravity of that. and I'm going to ignore all these.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:05:03–00:05:22
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton describes a capsule outputting strong presence evidence and the center of gravity of agreeing predictions. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2023
+
+> Now, the point about highdimensional coincidences is they don't happen by chance. Even if I have a six-dimensional thing and I have two sixdimensional things that agree on every dimension to within 10% relative to the normal variation, then there's a chance of one in a million of that.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:05:27–00:05:44
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton explains why high-dimensional coincidences carry strong evidence, with a one-in-a-million estimate. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2024
+
+> Um, this is what I don't believe in. This is an integral part of the things that work really well. Um, the fact that it works so well is extremely unfortunate because it's going to make it harder to get rid of.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:08:23–00:08:37
+- **topics**: ["Learning Algorithms","Evolving Views"]
+- **tier**: B
+- **note**: Hinton on max pooling: he does not believe in it, yet it is integral to what works and therefore hard to get rid of. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2025
+
+> And now here's why I don't believe in the pooling. I believe in the convolution. I just don't believe in the pooling.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:10:13–00:10:19
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton's oft-quoted line distinguishing convolution (which he believes in) from pooling (which he does not). Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2026
+
+> We do not want the neural activities to be invariant to viewpoint at least not till the very top. What we want is that the knowledge is invariant to viewpoint. The same knowledge can get applied to something with a new viewpoint. That doesn't mean the activities have to be invariant to viewpoint.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:10:28–00:10:49
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton argues the knowledge should be viewpoint-invariant, not the neural activities. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2027
+
+> So in vision, what happens is as you change the viewpoint, the same thing shows up on different pixels. That's not usual in machine learning. If you change illumination, for example, that doesn't happen. But when you change viewpoint, you've moved information from one set of pixels to another set of pixels. So that's what I call dimension hopping.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:11:29–00:11:50
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton on 'dimension hopping' when viewpoint moves information across pixels. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2028
+
+> We need to take the information in the pixels and root it correctly to the neurons that know how to deal with that kind of information. And people haven't really most neuronet people haven't really faced up to the problem that we're having to solve a rooting problem.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:12:17–00:12:31
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton on routing information to the neurons that can deal with it, a problem he says convnet researchers have not faced. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2029
+
+> Now the talk is mainly going to be about um trying to convince you that convolutional nets are no good even though they work very well. um or rather the max pooling aspect of convolutional nets is no good.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:12:38–00:12:50
+- **topics**: ["Learning Algorithms","Evolving Views"]
+- **tier**: B
+- **note**: Hinton's framing of the talk: convolutional nets are no good even though they work very well, or rather max pooling is no good. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2030
+
+> Um, it's a huge effect and convolution just can't explain that. They can't explain how the same pixels can be processed completely differently depending on the coordinate frame because they've got no notion of imposing a coordinate frame.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:13:23–00:13:35
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton on coordinate-frame effects in shape perception that convolution cannot explain. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2031
+
+> But when you look at a face, for example, it's not that you say face and I don't know where it is or what its orientation is or what its size is. You look at a face and you know exactly what its orientation is and exactly where it is.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:24:18–00:24:31
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton's point that seeing a face gives you its orientation and location, information convnets try to discard. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2032
+
+> Now, many neuroscientists think if you have big receptive fields, that means you've got low accuracy. That's exactly the opposite of the truth. If you want to have very high accuracy for where something is and you have a limited number of neurons, you should make them have very big receptive fields that overlap a whole lot.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:24:35–00:24:53
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton explains why big, overlapping receptive fields can give higher spatial accuracy, not lower. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2033
+
+> So what we want is we want a representation where as you change viewpoint the neural activities change and they change just like the viewpoint does. So convolutional nets without max pooling are like that. They say they got viewpoint invariance but not at all.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:25:31–00:25:49
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton on equivariance versus the claimed viewpoint invariance of convnets with max pooling. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2034
+
+> So, the idea is a long time ago and for many years, people have been saying um, you can think of vision as inverse graphics, but they didn't say it. They didn't mean it literally. And I want to do it literally. I want inside my system that does computer vision, I want it to be doing graphics backwards.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:29:12–00:29:30
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Hinton's call to take 'vision as inverse graphics' literally: doing computer graphics backwards. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2035
+
+> That's where we want the invariance. We don't want it in the neural activities. We want it in the weights. And we can get perfect invariance in the weights this way.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:30:20–00:30:31
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton on putting viewpoint invariance in the weights rather than in the neural activities. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2036
+
+> So the idea is that um you assume that we're going to assume the world's opaque. We're going to assume that um it can be modeled by a pars tree. So we're going to assume each part that we discover has one parent. That's the single parent constraint or possibly no parents, but it doesn't have multiple parents.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:35:27–00:35:49
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton's assumptions for routing: an opaque world and a parse tree, with each part having at most one parent. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2037
+
+> So it's a rooting by agreement algorithm and it's using consistency to do the rooting as opposed to just saying um I'm going to ignore everybody but the loudest guy that I can see which is what Max Pooling is doing.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:39:02–00:39:21
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton contrasts routing by agreement with max pooling's 'loudest guy' rule. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2038
+
+> Now I don't believe that's how the brain does it. That's just how this model does it. I believe the brain has to have some other way of solving this computation. Um, but for now that's the best I've got.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 00:51:30–00:51:42
+- **topics**: ["Digital & Biological Intelligence","Uncertainty"]
+- **tier**: B
+- **note**: Hinton cautions that the EM-style agreement computation is how the model does it, not how he believes the brain does it. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2039
+
+> And so this is an example where because we grabbed the linear manifold, we made the unsupervised learning work, right? So it found the natural classes and having done that you can learn with very few labels.
+
+- **date**: 2014-12-04
+- **venue**: trwappers — Geoffrey Hinton talk "What is wrong with convolutional neural nets ?"
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=rTawFwUvnLE
+- **locator**: YouTube auto-captions 01:03:49–01:04:09
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton's conclusion from the digit experiments: grabbing the linear manifold makes unsupervised learning work and enables learning from few labels. Auto-generated YouTube captions from a third-party re-upload ('trwappers') of Hinton's MIT Brain & Cognitive Sciences Fall Colloquium talk recorded 4 December 2014 (uploaded 3 April 2017; remarks date is the talk date given in the upload description); the colloquium host's introduction (including his introductory remarks) is excluded and Hinton is the only speaker in the quoted spans; ASR errors such as "rooting" for routing, "equariance", "huff transform" for Hough transform and "Pascal" renderings are preserved.
+
+---
+
+## Q2040
+
+> In the old days, people in AI made grand claims, and they sometimes turned out to be just a bubble.
+
+- **date**: 2019-06
+- **venue**: Communications of the ACM — Reaching New Heights with Artificial Neural Networks (Q&A with Geoffrey Hinton, Yann LeCun and Yoshua Bengio, by Leah Hoffmann)
+- **medium**: interview
+- **source_url**: https://cacm.acm.org/magazines/2019/6/236987-reaching-new-heights-with-artificial-neural-networks/fulltext
+- **locator**: Answer to 'What do you wish people would stop asking you?'
+- **topics**: ["AI History","Uncertainty"]
+- **tier**: B
+- **note**: CACM June 2019 (Vol. 62 No. 6) Q&A by Leah Hoffmann with Hinton, Yann LeCun and Yoshua Bengio; only Hinton's answers are quoted. CACM blocked direct fetching, so the text was verified against the Internet Archive snapshot of 9 August 2022. On the 'is this just a bubble?' question he wishes people would stop asking.
+
+---
+
+## Q2041
+
+> But neural nets go way beyond promises. The technology actually works.
+
+- **date**: 2019-06
+- **venue**: Communications of the ACM — Reaching New Heights with Artificial Neural Networks (Q&A with Geoffrey Hinton, Yann LeCun and Yoshua Bengio, by Leah Hoffmann)
+- **medium**: interview
+- **source_url**: https://cacm.acm.org/magazines/2019/6/236987-reaching-new-heights-with-artificial-neural-networks/fulltext
+- **locator**: Answer to 'What do you wish people would stop asking you?'
+- **topics**: ["AI History","Language Models & Understanding"]
+- **tier**: B
+- **note**: CACM June 2019 (Vol. 62 No. 6) Q&A by Leah Hoffmann with Hinton, Yann LeCun and Yoshua Bengio; only Hinton's answers are quoted. CACM blocked direct fetching, so the text was verified against the Internet Archive snapshot of 9 August 2022. On neural nets delivering working technology rather than promises.
+
+---
+
+## Q2042
+
+> Furthermore, it scales. It automatically gets better when you give it more data and a faster computer, without anybody having to write more lines of code.
+
+- **date**: 2019-06
+- **venue**: Communications of the ACM — Reaching New Heights with Artificial Neural Networks (Q&A with Geoffrey Hinton, Yann LeCun and Yoshua Bengio, by Leah Hoffmann)
+- **medium**: interview
+- **source_url**: https://cacm.acm.org/magazines/2019/6/236987-reaching-new-heights-with-artificial-neural-networks/fulltext
+- **locator**: Answer to 'What do you wish people would stop asking you?'
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: CACM June 2019 (Vol. 62 No. 6) Q&A by Leah Hoffmann with Hinton, Yann LeCun and Yoshua Bengio; only Hinton's answers are quoted. CACM blocked direct fetching, so the text was verified against the Internet Archive snapshot of 9 August 2022. On the scaling property of neural networks.
+
+---
+
+## Q2043
+
+> What does this tell us about how the brain works? People ask that, but not enough people are asking that.
+
+- **date**: 2019-06
+- **venue**: Communications of the ACM — Reaching New Heights with Artificial Neural Networks (Q&A with Geoffrey Hinton, Yann LeCun and Yoshua Bengio, by Leah Hoffmann)
+- **medium**: interview
+- **source_url**: https://cacm.acm.org/magazines/2019/6/236987-reaching-new-heights-with-artificial-neural-networks/fulltext
+- **locator**: Answer to 'What isn't discussed enough?'
+- **topics**: ["Digital & Biological Intelligence","Education & Research Method"]
+- **tier**: B
+- **note**: CACM June 2019 (Vol. 62 No. 6) Q&A by Leah Hoffmann with Hinton, Yann LeCun and Yoshua Bengio; only Hinton's answers are quoted. CACM blocked direct fetching, so the text was verified against the Internet Archive snapshot of 9 August 2022. On the question he thinks is under-discussed.
+
+---
+
+## Q2044
+
+> That said, neuroscientists are now taking it seriously. For many years, neuroscientists said, "artificial neural networks are so unlike the real brain, and they're not going to tell us anything about how the brain works."
+
+- **date**: 2019-06
+- **venue**: Communications of the ACM — Reaching New Heights with Artificial Neural Networks (Q&A with Geoffrey Hinton, Yann LeCun and Yoshua Bengio, by Leah Hoffmann)
+- **medium**: interview
+- **source_url**: https://cacm.acm.org/magazines/2019/6/236987-reaching-new-heights-with-artificial-neural-networks/fulltext
+- **locator**: Answer to 'What isn't discussed enough?'
+- **topics**: ["Digital & Biological Intelligence","AI History"]
+- **tier**: B
+- **note**: CACM June 2019 (Vol. 62 No. 6) Q&A by Leah Hoffmann with Hinton, Yann LeCun and Yoshua Bengio; only Hinton's answers are quoted. CACM blocked direct fetching, so the text was verified against the Internet Archive snapshot of 9 August 2022. On how neuroscientists' view of artificial neural networks has shifted.
+
+---
+
+## Q2045
+
+> Now, neuroscientists are taking seriously the possibility that something like backpropagation is going on in the brain, and that's a very exciting area.
+
+- **date**: 2019-06
+- **venue**: Communications of the ACM — Reaching New Heights with Artificial Neural Networks (Q&A with Geoffrey Hinton, Yann LeCun and Yoshua Bengio, by Leah Hoffmann)
+- **medium**: interview
+- **source_url**: https://cacm.acm.org/magazines/2019/6/236987-reaching-new-heights-with-artificial-neural-networks/fulltext
+- **locator**: Answer to 'What isn't discussed enough?'
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: CACM June 2019 (Vol. 62 No. 6) Q&A by Leah Hoffmann with Hinton, Yann LeCun and Yoshua Bengio; only Hinton's answers are quoted. CACM blocked direct fetching, so the text was verified against the Internet Archive snapshot of 9 August 2022. On backpropagation in the brain as an exciting area of research.
+
+---
+
+## Q2046
+
+> I think it's also going to have a huge impact, slowly, on the social sciences, because it's going to change our view of what people are.
+
+- **date**: 2019-06
+- **venue**: Communications of the ACM — Reaching New Heights with Artificial Neural Networks (Q&A with Geoffrey Hinton, Yann LeCun and Yoshua Bengio, by Leah Hoffmann)
+- **medium**: interview
+- **source_url**: https://cacm.acm.org/magazines/2019/6/236987-reaching-new-heights-with-artificial-neural-networks/fulltext
+- **locator**: Answer to 'What isn't discussed enough?'
+- **topics**: ["Human Nature & Society","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: CACM June 2019 (Vol. 62 No. 6) Q&A by Leah Hoffmann with Hinton, Yann LeCun and Yoshua Bengio; only Hinton's answers are quoted. CACM blocked direct fetching, so the text was verified against the Internet Archive snapshot of 9 August 2022. On the expected slow impact of deep learning on the social sciences.
+
+---
+
+## Q2047
+
+> We used to think of people as rational beings, and what was special about people was that they used reasoning to derive conclusions.
+
+- **date**: 2019-06
+- **venue**: Communications of the ACM — Reaching New Heights with Artificial Neural Networks (Q&A with Geoffrey Hinton, Yann LeCun and Yoshua Bengio, by Leah Hoffmann)
+- **medium**: interview
+- **source_url**: https://cacm.acm.org/magazines/2019/6/236987-reaching-new-heights-with-artificial-neural-networks/fulltext
+- **locator**: Answer to 'What isn't discussed enough?'
+- **topics**: ["Human Nature & Society","Analogy"]
+- **tier**: B
+- **note**: CACM June 2019 (Vol. 62 No. 6) Q&A by Leah Hoffmann with Hinton, Yann LeCun and Yoshua Bengio; only Hinton's answers are quoted. CACM blocked direct fetching, so the text was verified against the Internet Archive snapshot of 9 August 2022. On the older rationalist picture of people.
+
+---
+
+## Q2048
+
+> Now we understand much better that people are basically massive analogy-making machines.
+
+- **date**: 2019-06
+- **venue**: Communications of the ACM — Reaching New Heights with Artificial Neural Networks (Q&A with Geoffrey Hinton, Yann LeCun and Yoshua Bengio, by Leah Hoffmann)
+- **medium**: interview
+- **source_url**: https://cacm.acm.org/magazines/2019/6/236987-reaching-new-heights-with-artificial-neural-networks/fulltext
+- **locator**: Answer to 'What isn't discussed enough?'
+- **topics**: ["Human Nature & Society","Analogy"]
+- **tier**: B
+- **note**: CACM June 2019 (Vol. 62 No. 6) Q&A by Leah Hoffmann with Hinton, Yann LeCun and Yoshua Bengio; only Hinton's answers are quoted. CACM blocked direct fetching, so the text was verified against the Internet Archive snapshot of 9 August 2022. On his view of people as analogy-making machines.
+
+---
+
+## Q2049
+
+> They develop these representations quite slowly, and then the representations they develop determine the kinds of analogies they can make.
+
+- **date**: 2019-06
+- **venue**: Communications of the ACM — Reaching New Heights with Artificial Neural Networks (Q&A with Geoffrey Hinton, Yann LeCun and Yoshua Bengio, by Leah Hoffmann)
+- **medium**: interview
+- **source_url**: https://cacm.acm.org/magazines/2019/6/236987-reaching-new-heights-with-artificial-neural-networks/fulltext
+- **locator**: Answer to 'What isn't discussed enough?'
+- **topics**: ["Analogy","Learning Algorithms"]
+- **tier**: B
+- **note**: CACM June 2019 (Vol. 62 No. 6) Q&A by Leah Hoffmann with Hinton, Yann LeCun and Yoshua Bengio; only Hinton's answers are quoted. CACM blocked direct fetching, so the text was verified against the Internet Archive snapshot of 9 August 2022. On representations shaping the analogies people can make.
+
+---
+
+## Q2050
+
+> Of course, we can do reasoning, and we wouldn't have mathematics without it, but it's not the fundamental way we think.
+
+- **date**: 2019-06
+- **venue**: Communications of the ACM — Reaching New Heights with Artificial Neural Networks (Q&A with Geoffrey Hinton, Yann LeCun and Yoshua Bengio, by Leah Hoffmann)
+- **medium**: interview
+- **source_url**: https://cacm.acm.org/magazines/2019/6/236987-reaching-new-heights-with-artificial-neural-networks/fulltext
+- **locator**: Answer to 'What isn't discussed enough?'
+- **topics**: ["Human Nature & Society","Analogy"]
+- **tier**: B
+- **note**: CACM June 2019 (Vol. 62 No. 6) Q&A by Leah Hoffmann with Hinton, Yann LeCun and Yoshua Bengio; only Hinton's answers are quoted. CACM blocked direct fetching, so the text was verified against the Internet Archive snapshot of 9 August 2022. On reasoning as secondary to analogy in human thought.
+
+---
+
+## Q2051
+
+> I think there's something special about people who invented techniques that are now standard. There was nothing God-given about them, and there could well be other techniques that are better.
+
+- **date**: 2019-06
+- **venue**: Communications of the ACM — Reaching New Heights with Artificial Neural Networks (Q&A with Geoffrey Hinton, Yann LeCun and Yoshua Bengio, by Leah Hoffmann)
+- **medium**: interview
+- **source_url**: https://cacm.acm.org/magazines/2019/6/236987-reaching-new-heights-with-artificial-neural-networks/fulltext
+- **locator**: Answer to 'For pioneering researchers, you seem unusually unwilling to rest on your laurels.'
+- **topics**: ["Independent Thinking","Learning Algorithms","Evolving Views"]
+- **tier**: B
+- **note**: CACM June 2019 (Vol. 62 No. 6) Q&A by Leah Hoffmann with Hinton, Yann LeCun and Yoshua Bengio; only Hinton's answers are quoted. CACM blocked direct fetching, so the text was verified against the Internet Archive snapshot of 9 August 2022. On why invented techniques are not sacred.
+
+---
+
+## Q2052
+
+> Whereas people who come to a field when there's already a standard way of doing things don't understand quite how arbitrary that standard way is.
+
+- **date**: 2019-06
+- **venue**: Communications of the ACM — Reaching New Heights with Artificial Neural Networks (Q&A with Geoffrey Hinton, Yann LeCun and Yoshua Bengio, by Leah Hoffmann)
+- **medium**: interview
+- **source_url**: https://cacm.acm.org/magazines/2019/6/236987-reaching-new-heights-with-artificial-neural-networks/fulltext
+- **locator**: Answer to 'For pioneering researchers, you seem unusually unwilling to rest on your laurels.'
+- **topics**: ["Independent Thinking","Education & Research Method"]
+- **tier**: B
+- **note**: CACM June 2019 (Vol. 62 No. 6) Q&A by Leah Hoffmann with Hinton, Yann LeCun and Yoshua Bengio; only Hinton's answers are quoted. CACM blocked direct fetching, so the text was verified against the Internet Archive snapshot of 9 August 2022. On why newcomers treat a field's standard methods as arbitrary.
+
+---
+
+## Q2053
+
+> It's not perfect, it's not as good as a bilingual speaker, but it's getting close.
+
+- **date**: 2019-06
+- **venue**: Communications of the ACM — Reaching New Heights with Artificial Neural Networks (Q&A with Geoffrey Hinton, Yann LeCun and Yoshua Bengio, by Leah Hoffmann)
+- **medium**: interview
+- **source_url**: https://cacm.acm.org/magazines/2019/6/236987-reaching-new-heights-with-artificial-neural-networks/fulltext
+- **locator**: Answer to 'What would you have been surprised to learn was possible 20 or 30 years ago?' (on neural machine translation)
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: B
+- **note**: CACM June 2019 (Vol. 62 No. 6) Q&A by Leah Hoffmann with Hinton, Yann LeCun and Yoshua Bengio; only Hinton's answers are quoted. CACM blocked direct fetching, so the text was verified against the Internet Archive snapshot of 9 August 2022. Closing sentence on neural machine translation.
+
+---
+
+## Q2054
+
+> Google has open-sourced its main software for developing neural nets, which is called TensorFlow, and you can also use the special Google hardware for neural nets on the cloud.
+
+- **date**: 2019-06
+- **venue**: Communications of the ACM — Reaching New Heights with Artificial Neural Networks (Q&A with Geoffrey Hinton, Yann LeCun and Yoshua Bengio, by Leah Hoffmann)
+- **medium**: interview
+- **source_url**: https://cacm.acm.org/magazines/2019/6/236987-reaching-new-heights-with-artificial-neural-networks/fulltext
+- **locator**: Answer to question on making the technology more accessible to the developing world
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: CACM June 2019 (Vol. 62 No. 6) Q&A by Leah Hoffmann with Hinton, Yann LeCun and Yoshua Bengio; only Hinton's answers are quoted. CACM blocked direct fetching, so the text was verified against the Internet Archive snapshot of 9 August 2022. On Google opening its neural-net software and hardware to wider access.
+
+---
+
+## Q2055
+
+> So Google is trying to make this technology accessible to as wide a set of people as possible.
+
+- **date**: 2019-06
+- **venue**: Communications of the ACM — Reaching New Heights with Artificial Neural Networks (Q&A with Geoffrey Hinton, Yann LeCun and Yoshua Bengio, by Leah Hoffmann)
+- **medium**: interview
+- **source_url**: https://cacm.acm.org/magazines/2019/6/236987-reaching-new-heights-with-artificial-neural-networks/fulltext
+- **locator**: Answer to question on making the technology more accessible to the developing world
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: CACM June 2019 (Vol. 62 No. 6) Q&A by Leah Hoffmann with Hinton, Yann LeCun and Yoshua Bengio; only Hinton's answers are quoted. CACM blocked direct fetching, so the text was verified against the Internet Archive snapshot of 9 August 2022. Follow-up on Google's accessibility efforts.
+
+---
+
+## Q2056
+
+> But i would especially like to congratulate the students who had difficulties with their studies but persevered and overcame them. I was one of those students.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 1, paragraph 1
+- **topics**: ["Education & Research Method","Research Career","Human Nature & Society"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. On students who struggled; the lowercase 'i' is reproduced as printed in the PDF.
+
+---
+
+## Q2057
+
+> Perseverance is an admirable quality and in the long run I believe it is much more important than just raw talent.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 1, paragraph 2
+- **topics**: ["Education & Research Method","Research Career"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. Opens his advice on perseverance in research.
+
+---
+
+## Q2058
+
+> To be a good researcher you need a lot of perseverance because most new ideas turn out to be wrong and it generally takes a lot of commitment and hard work to discover why they are wrong.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 1, paragraph 2
+- **topics**: ["Education & Research Method","Research Career"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. On why research requires perseverance.
+
+---
+
+## Q2059
+
+> Philosophers of Science, who are the closest thing that science has to priests, will tell you that you should always try to falsify your ideas, but that is not how people work.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 1, paragraph 3
+- **topics**: ["Education & Research Method","Human Nature & Society"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. On how scientists actually treat their own ideas versus the textbook falsification ideal.
+
+---
+
+## Q2060
+
+> So it is painful when you discover why your favorite new idea is wrong, but it is vital to recognize the shortcomings of your own ideas, because those shortcomings are the seeds of new and better ideas.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 1, paragraph 3
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. On learning from the flaws in one's own ideas.
+
+---
+
+## Q2061
+
+> My advice is to always trust your own intuition. Either you have good intuitions or you don't.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 1, paragraph 4
+- **topics**: ["Independent Thinking","Education & Research Method"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. Advice to students on trusting their own intuition.
+
+---
+
+## Q2062
+
+> If you have good intuitions you need to follow them and if you have bad intuitions it doesn't really matter what you do, so you might as well follow them anyway.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 1, paragraph 4
+- **topics**: ["Independent Thinking","Education & Research Method"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. Follow-up on why he advises following intuition.
+
+---
+
+## Q2063
+
+> In the long run science is far more open minded that the other religions. It can establish that truly absurd ideas like quantum mechanics and black holes are correct.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 1, paragraph 5
+- **topics**: ["Human Nature & Society","Education & Research Method"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. On science's openness to absurd-seeming truths; the PDF prints 'that' where 'than' is meant.
+
+---
+
+## Q2064
+
+> Senior researchers like me will tell you how to do science, but my advice is to ignore them and just do what seems right to you.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 1, paragraph 6
+- **topics**: ["Independent Thinking","Education & Research Method"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. On not following senior researchers' prescriptions for doing science.
+
+---
+
+## Q2065
+
+> For a good researcher, a paradox is unacceptable: there must be some way to resolve it. A paradox for a scientist is like a piece of grit for an oyster.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 1, paragraph 8
+- **topics**: ["Analogy","Education & Research Method"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. Introduces his oyster analogy for scientific paradoxes.
+
+---
+
+## Q2066
+
+> The oyster is not comfortable until it has turned the grit into a pearl and the scientist is not comfortable until she has turned the paradox into a pearl of wisdom.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 1, paragraph 8
+- **topics**: ["Analogy","Education & Research Method"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. Completes the oyster-and-grit analogy for paradoxes.
+
+---
+
+## Q2067
+
+> The idea of learning millions of weights from data with very little innate knowledge was regarded as a silly romantic fantasy.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 2, paragraph 12
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. On how symbolic AI dismissed learning weights from data.
+
+---
+
+## Q2068
+
+> Complete confidence in a manifestly absurd proposition is the sign of a scientific cult, but the good thing about science is that in the long run cults cannot survive rigorous reasoning and rigorous experimentation.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 3, paragraph 15
+- **topics**: ["Human Nature & Society","Education & Research Method"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. On scientific cults, replying to linguists' confidence that language is not learned.
+
+---
+
+## Q2069
+
+> They are the best way to do speech recognition and to classify objects in images, but they are also the best way to do machine translation or to play Go or to figure out how proteins fold.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 3, paragraph 16
+- **topics**: ["AI History","AI Benefits","Learning Algorithms"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. On the range of problems neural networks already do best.
+
+---
+
+## Q2070
+
+> Neural networks with about a trillion parameters are so good at predicting the next word in a sentence that they can be used to generate quite complicated stories or to answer a wide variety of questions.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 3, paragraph 17
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. On the surprising capability of very large next-word predictors.
+
+---
+
+## Q2071
+
+> Inside a neural network, objects are represented by large vectors of neural activities and these vectors make it very easy for us to perform effortless, immediate intuitive reasoning by using massive analogies.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 3, paragraph 18
+- **topics**: ["Analogy","Learning Algorithms","Human Nature & Society"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. On distributed vector representations and intuitive reasoning by analogy.
+
+---
+
+## Q2072
+
+> A student network attempts to mimic the outputs of a teacher network and this distills the beliefs of the teacher into the student.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 4, paragraph 21
+- **topics**: ["Distillation","Learning Algorithms"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. Links the distillation model to how followers acquire intuitions.
+
+---
+
+## Q2073
+
+> I believe that the rapid progress of AI is going to transform society in ways we do not fully understand and not all of the effects are going to be good.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 4, paragraph 23
+- **topics**: ["AI Risk & Alignment","Human Nature & Society","Uncertainty"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. Opens the future-facing part of the address.
+
+---
+
+## Q2074
+
+> I find this prospect much more immediate and much more terrifying than the prospect of robots taking over, which I think is a very long way off.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 4, paragraph 25
+- **topics**: ["AI Risk & Alignment","Timelines","Uncertainty"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. On lethal autonomous weapons being a more immediate worry than robot takeover (2021 view).
+
+---
+
+## Q2075
+
+> But this seems unlikely to me because America, China, Russia, Britain and Israel are all very unlikely to agree to anything that limits a technology that gives them a competitive edge.
+
+- **date**: 2021-08-07
+- **venue**: IIT Bombay — 59th Convocation Address (Chief Guest address, online ceremony, Mumbai)
+- **medium**: speech
+- **source_url**: https://www.cs.toronto.edu/~hinton/HintonMumbai.pdf
+- **locator**: PDF p. 4, paragraph 26
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: A
+- **note**: IIT Bombay 59th Convocation (7 August 2021), Chief Guest address; text taken from the author-hosted PDF linked on Hinton's University of Toronto homepage. On why a Geneva-style ban on lethal autonomous weapons looks unlikely.
+
+---
+
+## Q2076
+
+> For a long time, for about fifty years, I worked on making artificial neural nets to understand how the real brain might work. I always assumed the real brain was better and artificial neural nets would work better if we made them more like the brain. A few months ago, I suddenly changed my mind.
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 1 of transcript
+- **topics**: ["Evolving Views","Digital & Biological Intelligence","Research Career"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. Opens the lecture with his change of mind about which form of computation is better.
+
+---
+
+## Q2077
+
+> When you don't separate software from hardware, you get what I call mortal computation. It learns on the hardware, and what it learns is only good for that particular piece of hardware, because it's making use of all its peculiar analog properties.
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 6 of transcript
+- **topics**: ["Mortal Computers","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. Defines mortal computation.
+
+---
+
+## Q2078
+
+> That turns out to be much more effective than reasoning with people. That's how distillation works for distilling prejudice.
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 12 of transcript
+- **topics**: ["Distillation","Human Nature & Society","Analogy"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. After comparing teacher-student distillation to Trump's tweets as training examples.
+
+---
+
+## Q2079
+
+> Often there's more information in the relative probabilities of the wrong answers than in the right answer.
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 14 of transcript
+- **topics**: ["Distillation","Learning Algorithms"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. On the information in soft targets in knowledge distillation.
+
+---
+
+## Q2080
+
+> Distillation lets you do that. When the student learns to assign the same probabilities to the wrong answers as the teacher, you're teaching it to generalize the same way the teacher does.
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 18 of transcript
+- **topics**: ["Distillation","Learning Algorithms"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. On transferring knowledge between architectures via distillation.
+
+---
+
+## Q2081
+
+> Suppose I have a big artificial neural net with a trillion connections. On digital computers, I can make exact copies of it on many machines. Each copy looks at a different bit of the internet and figures out how it would change its weights so it would have said that.
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 30 of transcript
+- **topics**: ["Digital & Biological Intelligence","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. On parallel copies sharing weight changes.
+
+---
+
+## Q2082
+
+> It's what educators would love: I can take what's in my brain and just plonk it into yours, to hell with all this trying to predict what I would say.
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 31 of transcript
+- **topics**: ["Digital & Biological Intelligence","Education & Research Method"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. On the huge bandwidth of digital weight sharing.
+
+---
+
+## Q2083
+
+> I'd spent the last few years looking for biologically plausible learning algorithms that work as well as backpropagation. I decided maybe there aren't any. Maybe backpropagation really is better.
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 32 of transcript
+- **topics**: ["Learning Algorithms","Evolving Views"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. On his conclusion after years of searching for backprop alternatives.
+
+---
+
+## Q2084
+
+> Digital computation uses weight sharing and gets tremendous bandwidth for sharing what each agent learned. Biological computation can use very low power by making use of the analog properties of the hardware, but sharing knowledge is slow and painful.
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 35 of transcript
+- **topics**: ["Digital & Biological Intelligence","Mortal Computers"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. Summary contrast between digital and biological computation.
+
+---
+
+## Q2085
+
+> If it's just a stochastic parrot doing autocomplete, how could it solve puzzles of a form it's never seen?
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 42 of transcript
+- **topics**: ["Language Models & Understanding","Evolving Views"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. Arguing against the 'stochastic parrot' view of LLMs such as GPT-4.
+
+---
+
+## Q2086
+
+> GPT-4 actually gave the mathematician's solution. It said to paint the blue rooms yellow. I don't see how it could have done that without understanding.
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 44 of transcript
+- **topics**: ["Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. On GPT-4 solving the three-colour room puzzle.
+
+---
+
+## Q2087
+
+> I'd always believed it was 50 to 100 years, or 3,200 years, or 30 to 50 years. I think I said different things at different times. Now I think it's five to twenty.
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 45 of transcript
+- **topics**: ["Timelines","Evolving Views","Uncertainty"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. On how his timeline for superintelligence changed to five to twenty years.
+
+---
+
+## Q2088
+
+> You might imagine you could air-gap it so it can't press red buttons or pull big levers. But if it can output text, then it can manipulate people.
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 50 of transcript
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. On text output being enough for a superintelligence to manipulate people.
+
+---
+
+## Q2089
+
+> This makes me very depressed. I wish I had an easy solution to this, and I don't.
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 51 of transcript
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. His reaction to the manipulation problem.
+
+---
+
+## Q2090
+
+> Lots of people have been thinking about these risks for much longer than I have, and they have various proposals. I haven't seen a really plausible way to keep it under control yet.
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 52 of transcript
+- **topics**: ["AI Risk & Alignment","Control Problem","Uncertainty"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. On the lack of a plausible control solution he has seen.
+
+---
+
+## Q2091
+
+> My best bet is that the companies developing this should be forced to put a lot of work into checking its safety as they develop it, before it's smarter than us.
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 53 of transcript
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. His preferred policy: mandatory safety work during development.
+
+---
+
+## Q2092
+
+> My conclusion is that maybe we're just a passing stage in the evolution of intelligence. Maybe that's good for all the other species.
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 57 of transcript
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. On humans as a passing stage in the evolution of intelligence.
+
+---
+
+## Q2093
+
+> In medicine, wouldn't you like to see a general practitioner who's seen 100 million patients, including thousands with your rare condition?
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 57 of transcript
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. His example of huge medical benefits.
+
+---
+
+## Q2094
+
+> When I say I have the subjective experience of little pink elephants, it's not that there's an inner theater with little pink elephants in it made of funny stuff called qualia. That's completely wrong.
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 65 of transcript
+- **topics**: ["Consciousness & Experience","Analogy"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. Rejecting the inner-theatre picture of subjective experience.
+
+---
+
+## Q2095
+
+> In that sense, I think these models can have subjective experience.
+
+- **date**: 2023-05-25
+- **venue**: University of Cambridge — Public lecture: 'Two Paths to Intelligence' (Cambridge, United Kingdom)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-two-paths-to-intelligence-cambridge-2023
+- **locator**: Paragraph 66 of transcript
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's Cambridge public lecture 'Two Paths to Intelligence' on 25 May 2023, delivered shortly after he left Google; wording quoted as posted. Conclusion of the 'sentience defense' section.
+
+---
+
+## Q2096
+
+> I wish I could make you less worried today, but I don't think I can.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 1 of transcript
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. Opening line of the lecture.
+
+---
+
+## Q2097
+
+> In fiction, if you abandon immortality, you get something wonderful, like love. In computer science, if you abandon immortality, you get something even more wonderful, like energy efficiency.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 6 of transcript
+- **topics**: ["Analogy","Mortal Computers","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. On the trade-off when computation gives up immortality for analogue efficiency.
+
+---
+
+## Q2098
+
+> If you want to do what I call mortal computation, using the analogue properties of the hardware, you've got a big problem: how are you going to learn in this hardware?
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 9 of transcript
+- **topics**: ["Mortal Computers","Learning Algorithms"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. States the central learning problem for mortal computation.
+
+---
+
+## Q2099
+
+> In fact, that's how Trump's tweets worked. They weren't conveying facts to his followers. They were conveying prejudice.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 12 of transcript
+- **topics**: ["Human Nature & Society","Distillation"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. Uses Trump's tweets as an example of distilling prejudice.
+
+---
+
+## Q2100
+
+> Realising that digital computation might just be better than analogue computation made me very worried. We may be producing something that's much better than us.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 19 of transcript
+- **topics**: ["Digital & Biological Intelligence","AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. On the realization that made him worried.
+
+---
+
+## Q2101
+
+> Some people say they're just stochastic parrots. Take someone really extreme like Chomsky. He recently said they aren't doing language at all, they don't understand anything they're saying, and this tells us nothing about language or science. It's just a statistical trick.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 21 of transcript
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. On critics, especially Chomsky, dismissing LLMs.
+
+---
+
+## Q2102
+
+> If you think about it, to do really good autocomplete you have to understand what's being said. It's all very well to say they're just doing autocomplete, but if you do that really well, you have to understand.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 24 of transcript
+- **topics**: ["Language Models & Understanding","Evolving Views"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. Rejecting the 'fancy autocomplete' objection.
+
+---
+
+## Q2103
+
+> One argument that they don't really understand is that they confabulate. It's a funny argument. It says that if they confabulate on some occasions, they didn't really understand on the other occasions. That's not very logical.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 27 of transcript
+- **topics**: ["Language Models & Understanding","Memory"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. Rejecting the argument that confabulation shows a lack of understanding.
+
+---
+
+## Q2104
+
+> It's like saying that if you catch someone in a lie, they never told the truth at all.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 27 of transcript
+- **topics**: ["Analogy","Memory"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. Analogy for the confabulation objection.
+
+---
+
+## Q2105
+
+> People confabulate all the time. We're very like LLMs. We don't store text either. We change synaptic strengths in our brains. Even when we think we're remembering something literally, we're reconstructing it.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 28 of transcript
+- **topics**: ["Memory","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. On human memory as reconstruction like LLMs.
+
+---
+
+## Q2106
+
+> Memories and confabulations are both reconstructions. A confabulation is wrong, a memory is right, and the subject has no idea which is which.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 28 of transcript
+- **topics**: ["Memory","Consciousness & Experience"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. On the difference between memory and confabulation.
+
+---
+
+## Q2107
+
+> If you use GPT-4 for a while, it's hard not to believe it knows a lot more than us. It's difficult to maintain the fiction that it's just doing autocomplete and doesn't understand anything it's saying.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 54 of transcript
+- **topics**: ["Language Models & Understanding","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. On the impression GPT-4 gives.
+
+---
+
+## Q2108
+
+> My guess keeps changing, but my current guess is that there's about a 0.5 probability they'll be significantly better than us in between five and twenty years.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 57 of transcript
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. His stated probability and timeline for machines significantly better than humans.
+
+---
+
+## Q2109
+
+> That's never going to work. It's going to be much smarter than the person who has the switch, and it's going to convince that person it would be a very bad idea to turn it off right now.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 64 of transcript
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. On why a 'big red switch' will not work.
+
+---
+
+## Q2110
+
+> I don't believe we'll be able to regulate these things by air-gapping them. As long as they can produce words, they can take control, just like Trump.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 65 of transcript
+- **topics**: ["Control Problem","AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. On text output being enough for control.
+
+---
+
+## Q2111
+
+> If any of them ever decided that its own survival was even of passing importance, it would tend to dominate, because it would tend to do things to increase its chances of surviving.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 66 of transcript
+- **topics**: ["AI Risk & Alignment","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. On competition among superintelligences and survival drives.
+
+---
+
+## Q2112
+
+> If these things start competing with one another, I think it's all over for us.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 66 of transcript
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. On competing superintelligences.
+
+---
+
+## Q2113
+
+> On my own I'd say over 50 percent. Because I disagree with a lot of smart people I respect, I'll say maybe less than 50 percent, but it's a lot more than one or two percent.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 69 of transcript
+- **topics**: ["Uncertainty","Human Nature & Society"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. On his estimate of the probability that humans are a passing stage in the evolution of intelligence.
+
+---
+
+## Q2114
+
+> I know that's not a very popular opinion, especially at Google. But I enjoy being in a majority of about one. I mean, sorry, that was a slip of the tongue: in a minority of about one.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 81 of transcript
+- **topics**: ["Consciousness & Experience","Independent Thinking","Human Nature & Society"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. On holding the view that chatbots can have subjective experience; he self-corrects 'majority' to 'minority'.
+
+---
+
+## Q2115
+
+> My analysis, which I think fits with Dan Dennett's view of the mind, is that people and chatbots both have subjective experiences when they're not having veridical perceptual experiences.
+
+- **date**: 2023-12-11
+- **venue**: MIT — 2023 Arthur Miller Lecture on Science and Ethics: 'Will Digital Intelligence Replace Biological Intelligence?' (MIT Program in Science, Technology, and Society, online)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-mit-arthur-miller-lecture-digital-biological-intelligence-2023
+- **locator**: Paragraph 80 of transcript
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib) of Hinton's MIT Arthur Miller Lecture on Science and Ethics, delivered online on 11 December 2023; wording quoted as posted. His conclusion that people and chatbots both have subjective experience in the same sense.
+
+---
+
+## Q2116
+
+> I would say it is in a dire state because Trump is doing everything he can to undermine it.
+
+- **date**: 2026-06-16
+- **venue**: Scientific American — Geoffrey Hinton: The machine-learning guru discusses how politics is undermining U.S. science (interview by K. R. Callaway)
+- **medium**: interview
+- **source_url**: https://www.scientificamerican.com/article/geoffrey-hinton/
+- **locator**: Q&A, answer to 'How would you describe the current state of American science?'
+- **topics**: ["Human Nature & Society","Education & Research Method"]
+- **tier**: B
+- **note**: Scientific American interview published 16 June 2026 in its 'The Young American Scientists' package; the magazine notes the interview was edited for length and clarity. On the state of U.S. science.
+
+---
+
+## Q2117
+
+> America is still very good at innovation, but as it loses more and more of its leading scientists, it's getting worse.
+
+- **date**: 2026-06-16
+- **venue**: Scientific American — Geoffrey Hinton: The machine-learning guru discusses how politics is undermining U.S. science (interview by K. R. Callaway)
+- **medium**: interview
+- **source_url**: https://www.scientificamerican.com/article/geoffrey-hinton/
+- **locator**: Q&A, answer to 'How would you describe the current state of American science?'
+- **topics**: ["Human Nature & Society","Education & Research Method"]
+- **tier**: B
+- **note**: Scientific American interview published 16 June 2026 in its 'The Young American Scientists' package; the magazine notes the interview was edited for length and clarity. On the U.S. losing leading scientists.
+
+---
+
+## Q2118
+
+> The source of really revolutionary innovations is typically graduate students working in a well-informed group at a leading university, and that is exactly what the Trump government is undercutting by making it much harder and less attractive for foreign graduate students to come here and attacking the leading universities.
+
+- **date**: 2026-06-16
+- **venue**: Scientific American — Geoffrey Hinton: The machine-learning guru discusses how politics is undermining U.S. science (interview by K. R. Callaway)
+- **medium**: interview
+- **source_url**: https://www.scientificamerican.com/article/geoffrey-hinton/
+- **locator**: Q&A, answer to 'How would you describe the current state of American science?'
+- **topics**: ["Education & Research Method","Human Nature & Society"]
+- **tier**: B
+- **note**: Scientific American interview published 16 June 2026 in its 'The Young American Scientists' package; the magazine notes the interview was edited for length and clarity. On where revolutionary innovations come from and how he sees them being undercut.
+
+---
+
+## Q2119
+
+> They need to stop attacking the major universities. They need to stop preventing scientists from other countries coming and working in the U.S.
+
+- **date**: 2026-06-16
+- **venue**: Scientific American — Geoffrey Hinton: The machine-learning guru discusses how politics is undermining U.S. science (interview by K. R. Callaway)
+- **medium**: interview
+- **source_url**: https://www.scientificamerican.com/article/geoffrey-hinton/
+- **locator**: Q&A, answer to 'What needs to change in American science?'
+- **topics**: ["Governance & Regulation","Education & Research Method"]
+- **tier**: B
+- **note**: Scientific American interview published 16 June 2026 in its 'The Young American Scientists' package; the magazine notes the interview was edited for length and clarity. On what he says U.S. science policy should change.
+
+---
+
+## Q2120
+
+> A lot of the U.S. advantage in science and technology has been because of immigrant scientists.
+
+- **date**: 2026-06-16
+- **venue**: Scientific American — Geoffrey Hinton: The machine-learning guru discusses how politics is undermining U.S. science (interview by K. R. Callaway)
+- **medium**: interview
+- **source_url**: https://www.scientificamerican.com/article/geoffrey-hinton/
+- **locator**: Q&A, answer to 'What needs to change in American science?'
+- **topics**: ["Human Nature & Society","Education & Research Method"]
+- **tier**: B
+- **note**: Scientific American interview published 16 June 2026 in its 'The Young American Scientists' package; the magazine notes the interview was edited for length and clarity. On immigrant scientists and U.S. scientific strength.
+
+---
+
+## Q2121
+
+> They need to restore all the grants that they've cut off after [those grants] were awarded.
+
+- **date**: 2026-06-16
+- **venue**: Scientific American — Geoffrey Hinton: The machine-learning guru discusses how politics is undermining U.S. science (interview by K. R. Callaway)
+- **medium**: interview
+- **source_url**: https://www.scientificamerican.com/article/geoffrey-hinton/
+- **locator**: Q&A, answer to 'What needs to change in American science?'
+- **topics**: ["Governance & Regulation","Education & Research Method"]
+- **tier**: B
+- **note**: Scientific American interview published 16 June 2026 in its 'The Young American Scientists' package; the magazine notes the interview was edited for length and clarity. On restoring cut grants; the bracketed '[those grants]' is the magazine's insert.
+
+---
+
+## Q2122
+
+> And they need to stop, for political reasons, espousing views that are known to be wrong on things such as climate change, vaccines and the role of basic science.
+
+- **date**: 2026-06-16
+- **venue**: Scientific American — Geoffrey Hinton: The machine-learning guru discusses how politics is undermining U.S. science (interview by K. R. Callaway)
+- **medium**: interview
+- **source_url**: https://www.scientificamerican.com/article/geoffrey-hinton/
+- **locator**: Q&A, answer to 'What needs to change in American science?'
+- **topics**: ["Human Nature & Society","Governance & Regulation","Education & Research Method"]
+- **tier**: B
+- **note**: Scientific American interview published 16 June 2026 in its 'The Young American Scientists' package; the magazine notes the interview was edited for length and clarity. On politics and scientific evidence.
+
+---
+
+## Q2123
+
+> So all of the advances we've had, all of the major advances in our civilization, are to do with scientific advances, which only happen when you have institutions that protect scientific freedom and you get the best scientists.
+
+- **date**: 2026-06-16
+- **venue**: Scientific American — Geoffrey Hinton: The machine-learning guru discusses how politics is undermining U.S. science (interview by K. R. Callaway)
+- **medium**: interview
+- **source_url**: https://www.scientificamerican.com/article/geoffrey-hinton/
+- **locator**: Q&A, answer to 'What needs to change in American science?'
+- **topics**: ["Human Nature & Society","Education & Research Method","Governance & Regulation"]
+- **tier**: B
+- **note**: Scientific American interview published 16 June 2026 in its 'The Young American Scientists' package; the magazine notes the interview was edited for length and clarity. On scientific freedom and institutional protection.
+
+---
+
+## Q2124
+
+> That depends on whether they're an American citizen. If they're not an American citizen, I would advise them to be very cautious about working in the U.S.
+
+- **date**: 2026-06-16
+- **venue**: Scientific American — Geoffrey Hinton: The machine-learning guru discusses how politics is undermining U.S. science (interview by K. R. Callaway)
+- **medium**: interview
+- **source_url**: https://www.scientificamerican.com/article/geoffrey-hinton/
+- **locator**: Q&A, answer to 'What's your best advice for an early-career scientist?'
+- **topics**: ["Research Career","Independent Thinking","Human Nature & Society"]
+- **tier**: B
+- **note**: Scientific American interview published 16 June 2026 in its 'The Young American Scientists' package; the magazine notes the interview was edited for length and clarity. His advice to early-career scientists in the current U.S. climate.
+
+---
+
+## Q2125
+
+> Artificial intelligence has changed a whole lot in the past few years because people have started really becoming aware of the extraordinary progress and the extraordinary risks that go with it.
+
+- **date**: 2026-06-16
+- **venue**: Scientific American — Geoffrey Hinton: The machine-learning guru discusses how politics is undermining U.S. science (interview by K. R. Callaway)
+- **medium**: interview
+- **source_url**: https://www.scientificamerican.com/article/geoffrey-hinton/
+- **locator**: Q&A, answer to 'How has your field changed in the past few years?'
+- **topics**: ["AI Risk & Alignment","AI History","Uncertainty"]
+- **tier**: B
+- **note**: Scientific American interview published 16 June 2026 in its 'The Young American Scientists' package; the magazine notes the interview was edited for length and clarity. On how his field has changed as people recognize both progress and risk.
+
+---
+
+## Q2126
+
+> A good example is what happened when Anthropic made it public that it's developed a coding agent that is very good at finding major flaws in all of the major operating systems.
+
+- **date**: 2026-06-16
+- **venue**: Scientific American — Geoffrey Hinton: The machine-learning guru discusses how politics is undermining U.S. science (interview by K. R. Callaway)
+- **medium**: interview
+- **source_url**: https://www.scientificamerican.com/article/geoffrey-hinton/
+- **locator**: Q&A, answer to 'How has your field changed in the past few years?'
+- **topics**: ["AI Risk & Alignment","Language Models & Understanding"]
+- **tier**: B
+- **note**: Scientific American interview published 16 June 2026 in its 'The Young American Scientists' package; the magazine notes the interview was edited for length and clarity. On Anthropic's coding agent finding major software flaws.
+
+---
+
+## Q2127
+
+> And that's just the tip of the iceberg. We can expect a lot more things like that over the next few years.
+
+- **date**: 2026-06-16
+- **venue**: Scientific American — Geoffrey Hinton: The machine-learning guru discusses how politics is undermining U.S. science (interview by K. R. Callaway)
+- **medium**: interview
+- **source_url**: https://www.scientificamerican.com/article/geoffrey-hinton/
+- **locator**: Q&A, answer to 'How has your field changed in the past few years?'
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: Scientific American interview published 16 June 2026 in its 'The Young American Scientists' package; the magazine notes the interview was edited for length and clarity. On expecting more AI capability and risk of this kind soon.
+
