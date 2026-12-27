@@ -36813,3 +36813,903 @@
 - **tier**: B
 - **note**: Closing remarks on open work. SpeechLib third-party transcript of the lecture recording.
 
+---
+
+## Q2455
+
+> This story would be simpler if support vector machines had been invented before backpropagation, because that's the natural order of things. Unfortunately, we invented backpropagation too soon.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 5 of transcript
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Framing the history of feature learning after discussing support vector machines. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2456
+
+> Actually, in the seventies Paul Werbos came up with the backpropagation algorithm but didn't manage to convince anybody. In the mid-eighties several people developed it, including Yann LeCun, and David Rumelhart, me, and Ron Williams.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 6 of transcript
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Historical note on the origins of backpropagation. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2457
+
+> What was wrong was that we didn't collect enough labelled data, though the speech people did. We didn't have fast enough computers, and we didn't have a sensible way to initialise the weights. Fix those three things and it works really well.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 13 of transcript
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Diagnosing why backpropagation disappointed in the 1980s and 1990s. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2458
+
+> The referee said that if you looked through the previous year's ICML, there'd been no papers with "neural" in the title, so they shouldn't accept papers on neural networks. That was just a few years ago.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 18 of transcript
+- **topics**: ["AI History","Education & Research Method"]
+- **tier**: B
+- **note**: On a referee's rejection of a neural-network paper at ICML; curly quotes normalized to ASCII. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2459
+
+> Then we explored all the scales and found this horrible thing: if you get the scales right, you can actually train deep nets quite well.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 34 of transcript
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On discovering that proper weight-scale initialization alone lets deep nets train; he notes pretraining still helps a little. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2460
+
+> Instead of saying, "I don't care if it works better, it's wrong," they said, "Let's all switch to that." I think that was a big mistake.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 42 of transcript
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: On the computer-vision community abandoning geometry for bags of visual words. Curly quotes normalized to ASCII. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2461
+
+> On the last one, the stupid net has Dalmatian when obviously the answer is cherry.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 47 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On a judiciously chosen ImageNet classification error; the talk says the other guesses include Staffordshire bull terrier, grape, elderberry and currant. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2462
+
+> The first was to get Yann LeCun to work for twenty years to figure out how to make it work. That was a very good trick.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 50 of transcript
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: After saying a number of tricks were needed to make the ImageNet-winning net work. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2463
+
+> Another standard trick was to take a large patch covering most of an image and move it around. We handled translations by translating the data. That's a dumb thing to do. It has to be wrong, almost as stupid as bags of visual words.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 51 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Criticizing data augmentation for translation instead of understanding viewpoint. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2464
+
+> Most people just learn that that's what neural networks use. I remember when we made that up, so I know there was no good reason for it.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 52 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On the standard logistic nonlinearity. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2465
+
+> I won't describe pooling, because I don't think it's the right thing to do, but it works.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 55 of transcript
+- **topics**: ["Learning Algorithms","Evolving Views"]
+- **tier**: B
+- **note**: Aside while introducing convolutional nets. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2466
+
+> We used logistic units for many years. Something simple works significantly better, and variants of it work even better. That strongly suggests we've been far too conservative in designing these nets.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 62 of transcript
+- **topics**: ["Learning Algorithms","Evolving Views"]
+- **tier**: B
+- **note**: After discussing rectified linear units and pooled linear units. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2467
+
+> Henry Markram, for example, says, "Give me a billion dollars and I'll make something like the brain." But he doesn't know how to make it work; he knows how to make it more and more like the brain without actually working.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 65 of transcript
+- **topics**: ["Education & Research Method","Evolving Views"]
+- **tier**: B
+- **note**: Critique of brain-simulation approaches to AI; curly quotes normalized to ASCII. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2468
+
+> Dropout works very well and reduces error by a lot on most neural nets if they're overfitting. If they aren't, use a bigger net. I keep telling Google that however much data you have, you can always find a big enough neural net to overfit it. That's what you should use, and then regularise it.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 80 of transcript
+- **topics**: ["Learning Algorithms","Education & Research Method"]
+- **tier**: B
+- **note**: On dropout and the "bigger net, then regularise" recipe. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2469
+
+> We have vastly more parameters than training examples, because synapses are vastly cheaper than experiences. A second of experience costs a lot of energy. A synapse over a lifetime costs almost nothing by comparison. We're in a totally different regime from the statisticians.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 83 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the brain's parameter-to-data regime. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2470
+
+> Another way to think about dropout is that it's like sex. Here's the puzzle in sexual reproduction. You get all these nicely co-adapted genes, mate, and produce offspring. Half your co-adapted genes have disappeared. That looks bad.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 84 of transcript
+- **topics**: ["Learning Algorithms","Analogy"]
+- **tier**: B
+- **note**: Introducing a sexual-reproduction analogy for dropout; he continues with the idea that many small sets of co-adapted genes survive environmental change better. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2471
+
+> Use a deep net. Pretrain if you don't have much labelled training data. If you have lots, don't bother. Initialise weights sensibly so the derivatives don't die out or explode during backpropagation. Use rectified linear units and dropout, so you can have far more parameters than examples. If the data have spatial structure, use convolution at the front end.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 86 of transcript
+- **topics**: ["Learning Algorithms","Education & Research Method"]
+- **tier**: B
+- **note**: His practical recipe, introduced as "We have a recipe". SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2472
+
+> Now we've had some success, our imperialist inclinations are showing. We'd like one big recurrent neural net for the whole speech system.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 93 of transcript
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On moving from speech recognizers made of separate components to one end-to-end recurrent net. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2473
+
+> On about the third attempt it said, "The meaning of life is literary recognition." I thought, "Boy, we've got it."
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 107 of transcript
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: On text generated by Ilya Sutskever's character-level recurrent net prompted with "The meaning of life is"; curly quotes normalized to ASCII. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2474
+
+> That's what I really believe in, by the way. All this discriminative training stuff, it's just embarrassing that it works.
+
+- **date**: 2013-05-30
+- **venue**: University of British Columbia — UBC Distinguished Lecture Series: 'Recent Developments in Deep Learning' (Vancouver, Canada)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/recent-developments-in-deep-learning-ubc-distinguished-lecture
+- **locator**: Paragraph 116 of transcript
+- **topics**: ["Learning Algorithms","Evolving Views"]
+- **tier**: B
+- **note**: Answer in the Q&A when asked about the potential of unsupervised generative models. SpeechLib third-party transcript of the lecture recording.
+
+---
+
+## Q2475
+
+> Neuroscientists have some good reasons why they think it's impossible. I'll go over four of them. I don't know whether the brain can do backprop, but I do know the arguments against it aren't very good.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 6 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Opening of his survey of four neuroscientific objections to backpropagation. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2476
+
+> Someone has to inject the right answer to compare with what you got and send an error backward. Your mother doesn't have an electrode in the middle of your brain, much as she might like one.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 6 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: First objection, that there is no obvious source of supervision, answered with a joke. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2477
+
+> Francis Crick liked this argument. He said backpropagation was crazy because neurons don't communicate real numbers.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 7 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Second objection, that cortical neurons do not send real numbers. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2478
+
+> Evidence from the brain shows that when two cortical areas have forward connections, they also have backward connections, and these return to the region of origin. But they're not point to point between the same neurons. The backward connections go to different neurons, which seems like a major problem.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 9 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Fourth objection, that the brain lacks the transpose of the forward weight matrix. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2479
+
+> The main aim of this talk is to show that none of these objections is an insuperable obstacle. Once you also know how well the algorithm works, it suddenly becomes plausible that the brain might be doing backpropagation or something very close to it.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 10 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Stating the goal of the lecture. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2480
+
+> In 1995, we were excited to have an algorithm that could learn multiple layers of representation without any backpropagation. It worked moderately well and learned sensible layerwise feature detectors, though it wasn't as good as real backprop.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 18 of transcript
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On the wake-sleep algorithm; he notes the two weight sets are trained by the same process. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2481
+
+> It means that during the day you haven't learned to recognize things any better. You have to go to sleep first, which doesn't seem plausible. Half asleep, yes. Maybe you could alternate.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 19 of transcript
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: Critique of wake-sleep's separation of recognition and generative learning phases. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2482
+
+> How could that be better than sending a precise real number? It depends on statistics, and we've been grossly misled by the people called statisticians.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 27 of transcript
+- **topics**: ["Learning Algorithms","Human Nature & Society"]
+- **tier**: B
+- **note**: On modelling neurons as Poisson processes sending spikes; he argues statisticians have studied the wrong regime. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2483
+
+> I want vastly more parameters than training cases, without having to integrate over the posterior. That's what the brain does, so there must be a regime in which it works. That regime is unlike what nearly all statisticians have studied.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 28 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Contrasting Bayesian and frequentist statistics with the brain's parameter-to-data ratio. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2484
+
+> Synapses are cheap, and the brain computes with about 10^14 of them on roughly 30 watts. Evolution required it to throw a great many parameters at a relatively small amount of data. Presumably it figured out how.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 30 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the brain's parameter count, power budget and data budget. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2485
+
+> We all know big data is good, mainly because it raised our salaries a little, though not to what our recent graduates make.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 31 of transcript
+- **topics**: ["Learning Algorithms","Human Nature & Society"]
+- **tier**: B
+- **note**: Joke while arguing that "big data versus big models" is the real setting. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2486
+
+> The noisy spikes aren't a problem. They're better than sending accurate real numbers. That's the end of that objection.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 43 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Concluding his response to the objection that neurons do not communicate real numbers. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2487
+
+> The central claim of this talk is that there's a way to represent errors in the brain that makes backpropagation very easy. With this representation and a few other ingredients, backpropagation just emerges.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 47 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Introducing the claim that the rate of change of a neuron's output can represent an error derivative. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2488
+
+> What I'll show you is actually a spike-timing-dependent plasticity rule. We predicted it, just with the wrong sign.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 50 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On his 1987-1988 work with Jay McClelland using temporal derivatives of outputs to encode error derivatives. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2489
+
+> I gave a talk about this at NIPS in 2007 and met with universal incomprehension.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 54 of transcript
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: On presenting reverse spike-timing-dependent plasticity for stacked autoencoders at NIPS 2007. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2490
+
+> That brings us to the last problem. It's what made me give up on the idea in 2007. I thought I'd got this far, but it was hopeless, because the top-down weights had to match the bottom-up weights.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 69 of transcript
+- **topics**: ["Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: On the transpose-weights objection that stalled the idea until Lillicrap's result. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2491
+
+> In 2014 Tim Lillicrap and colleagues at Oxford and Toronto made a surprising discovery. They were using something as an experimental control that shouldn't have worked. It worked.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 70 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On what became known as feedback alignment, using random backward connections. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2492
+
+> I didn't believe it until I implemented it. It doesn't work as well when you're trying to get things through a narrow bottleneck, say in a bottleneck autoencoder, but with a wide layer it works just fine.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 72 of transcript
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: His reaction to random backward connections working. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2493
+
+> My feeling is that the brain is probably using something like backpropagation because it works. More generally, early feature detectors in a sensory pathway must somehow get information about their effects farther along, so they can adapt to be more useful downstream. It seems crazy not to.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 101 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Answer in the Q&A on whether the brain actually does backpropagation. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2494
+
+> At Google they tell me all the time we don't have to worry about regularization, because we've got so much data. That's just not true for some problems. They've only got a trillion examples. If you have 10^15 parameters, that's no good. You'd better regularize.
+
+- **date**: 2016-04-27
+- **venue**: Stanford University — Lecture: 'Can the Brain Do Back-Propagation?' (NEC Auditorium, Stanford University, Stanford, California)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-can-the-brain-do-back-propagation-stanford-2016
+- **locator**: Paragraph 130 of transcript
+- **topics**: ["Learning Algorithms","Education & Research Method"]
+- **tier**: B
+- **note**: Q&A remark on regularization in the huge-model regime. SpeechLib third-party transcript of the lecture recording; the talk reports joint work with Timothy Lillicrap.
+
+---
+
+## Q2495
+
+> I'm going to talk about the future of neural networks, but to do that I'm going to talk quite a lot about their past. In particular, I'm going to talk about unsupervised learning.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 1 of transcript
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Opening remarks to the SIGIR 2020 keynote. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2496
+
+> In unsupervised learning, the aim is to discover good internal representations of the input. It's much harder to define mathematically what you mean by a good representation.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 2 of transcript
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: Defining unsupervised learning and its objective. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2497
+
+> We have about 10 to the 14 synapses and live about 10 to the 9 seconds. Explicit labels or payoffs can't possibly train all those synapses: that's about 10 to the 5 per second. You could say they're innate, but then you're appealing to evolution, which is much less efficient than backpropagation.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 3 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Arguing for unsupervised learning from the brain's synapse count and lifespan. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2498
+
+> We operate in a regime of huge models trained on little data. That's very unlike conventional statistics. For us, experience is expensive and synapses are cheap.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 4 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Contrasting brain-like learning with conventional statistics. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2499
+
+> In 2006, Ruslan Salakhutdinov and I introduced a simple way to train deep autoencoders: stack shallow ones. Train the first one to reconstruct the input with a hidden layer of feature detectors. Then treat the activities of those detectors as data and learn another layer that encodes them further.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 8 of transcript
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On unsupervised pretraining, which he says revived deep learning in 2006. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2500
+
+> As with much fancy math, it's completely irrelevant in practice, but very good for selling the idea.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 9 of transcript
+- **topics**: ["AI History","Education & Research Method"]
+- **tier**: B
+- **note**: On the variational-bound justification for stacking restricted Boltzmann machines. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2501
+
+> It's like information retrieval, except the queries, keys and values are all learned by backpropagating the error in filling in missing words.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 15 of transcript
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: Explaining transformer attention in BERT for an IR audience. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2502
+
+> This is cherry-picked, one of the best examples from this great big GPT-3. But most people can't tell whether it's real news or made up. It kind of passes the Turing test. It has plenty of common sense, uses real words even though it can make up non-words, and knows how to use quotation marks.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 21 of transcript
+- **topics**: ["Language Models & Understanding","Human Nature & Society"]
+- **tier**: B
+- **note**: After showing GPT-3's generated article from a "United Methodists Agree to Historic Split" prompt. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2503
+
+> Does the fix really require backpropagating through multiple layers? I've been looking for a way to avoid that, because I don't really believe the brain does it, despite the complicated schemes I've worked on with others to explain how it might.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 23 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence","Evolving Views"]
+- **tier**: B
+- **note**: Transition to his alternative to backpropagation for deep autoencoders. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2504
+
+> Here's an example of using contextual agreement as a teacher: "She scrummed him with the frying pan." Suppose you've never heard "scrum." You suspect it's a verb from its position and ending.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 25 of transcript
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: Illustration of learning word meaning from context; curly quotes normalized to ASCII. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2505
+
+> Agreement alone is a poor objective. The bottom-up extraction undershoots the top-down prediction, which helps minimize squared error or cross-entropy when it's uncertain.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 27 of transcript
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: On why simple agreement between bottom-up and top-down representations collapses; he calls it a death spiral toward zero. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2506
+
+> There's one amusing thing it did that I took as evidence God favored SNE: on the boundary between the twos and threes it put two and a half.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 41 of transcript
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On stochastic neighbor embedding's MNIST map. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2507
+
+> It was reinvented in 2018. We can't really take credit, unless we were Schmidhuber, which we aren't.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 44 of transcript
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: On the contrastive loss he and Paccanaro used for SNE, later rediscovered. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2508
+
+> If you're willing to go through the cycles of refining what your policy really is, you can do it. You don't know what your policy is until you see how it behaves. You think you can write it down, and then you see counterexamples and have to refine it. That's where a lot of the work is.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 54 of transcript
+- **topics**: ["AI Risk & Alignment","Education & Research Method"]
+- **tier**: B
+- **note**: Answer to Joseph Konstan's question about encoding policies (such as student-paper preferences) in recommender systems. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2509
+
+> I've changed my mind about this over the years. At first I didn't think it did, because it's hard to get information back through many layers in real time. Perception needs a pipeline. When video is coming in, you can't stop and go backward to get derivatives.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 56 of transcript
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence","Evolving Views"]
+- **tier**: B
+- **note**: Opening of his answer to the written question of why he believes the brain doesn't learn by backpropagation. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2510
+
+> Then I thought the brain must do backpropagation, because it's the right way to train early feature detectors. When Google and OpenAI started producing really powerful language models, like GPT-3, I got suspicious. These models use very few parameters. OpenAI's has only 175 billion.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 57 of transcript
+- **topics**: ["Learning Algorithms","Language Models & Understanding"]
+- **tier**: B
+- **note**: Continuing the same answer, on GPT-3 prompting doubts about brain backpropagation. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2511
+
+> GPT-3 would show up as just a few voxels on a brain scan. I don't believe a few voxels contain all that information. I think backpropagation running for a thousand petaflop-days is more effective than whatever the brain has.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 58 of transcript
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Continuing the backpropagation answer. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2512
+
+> You can clearly learn images and text together, which ought to be better for learning what's going on. It's amazing you can learn anything from text alone.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 62 of transcript
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Answer to a question about training NLP models with vision, after discussing Jamie Kiros and William Chan's Picturebook. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2513
+
+> If you do good work in one area, like getting neural networks to learn, and especially if you win a prize, people think you're an expert on everything.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 64 of transcript
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: Answer to a question about deep learning's progress in information retrieval. SpeechLib third-party transcript of the keynote recording.
+
+---
+
+## Q2514
+
+> I've debated Judea Pearl about this for a long time. His work is very important, and so is causality. I see it as a higher-level thing.
+
+- **date**: 2020-07-27
+- **venue**: ACM SIGIR 2020 — Keynote: 'The Next Generation of Neural Networks' (virtual conference)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/the-next-generation-of-neural-networks-geoffrey-hinton-s-sigir-2020-keynote
+- **locator**: Paragraph 67 of transcript
+- **topics**: ["Learning Algorithms","Human Nature & Society"]
+- **tier**: B
+- **note**: Final Q&A answer, on incorporating causality into deep learning. SpeechLib third-party transcript of the keynote recording.
+
