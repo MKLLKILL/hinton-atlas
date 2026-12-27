@@ -60693,3 +60693,1308 @@
 - **tier**: B
 - **note**: On South Korea's potential role in neuromorphic hardware, after citing Sebastian Seung; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
 
+---
+
+## Q4047
+
+> Even if I'm totally benevolent and I just want to achieve what you asked me to achieve, I'll realize that if I get more control, it will be easier to do that.
+
+- **date**: 2024-06-21
+- **venue**: University of Toronto News — With U of T innovators front and centre, Collision conference wraps up five-year Toronto run
+- **medium**: speech
+- **source_url**: https://www.utoronto.ca/news/u-t-innovators-front-and-centre-collision-conference-wraps-five-year-toronto-run
+- **locator**: U of T News — Collision 2024 talk 'Can We Control AI?'
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: The comma before 'Hinton said' is normalized to a period; from his Collision 2024 talk 'Can We Control AI?' in Toronto; article published 2024-06-21.
+
+---
+
+## Q4048
+
+> And actually, if these things are much smarter than us, they'll realize: Just take the control away from people and it will be much more efficient … and that seems to be like a very slippery path.
+
+- **date**: 2024-06-21
+- **venue**: University of Toronto News — With U of T innovators front and centre, Collision conference wraps up five-year Toronto run
+- **medium**: speech
+- **source_url**: https://www.utoronto.ca/news/u-t-innovators-front-and-centre-collision-conference-wraps-five-year-toronto-run
+- **locator**: U of T News — Collision 2024 talk 'Can We Control AI?'
+- **topics**: ["Control Problem","AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: The ellipsis is as printed in the source; from his Collision 2024 talk 'Can We Control AI?' in Toronto; article published 2024-06-21.
+
+---
+
+## Q4049
+
+> Receiving the Queen Elizabeth Prize for Engineering is a wonderful honour and recognition of the role engineering plays in advancing society.
+
+- **date**: 2025-02-05
+- **venue**: University of Toronto News — Geoffrey Hinton recognized with Queen Elizabeth Prize for Engineering
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/celebrates/geoffrey-hinton-recognized-queen-elizabeth-prize-engineering
+- **locator**: U of T News — 2025 Queen Elizabeth Prize for Engineering announcement
+- **topics**: ["AI Benefits","AI History"]
+- **tier**: B
+- **note**: From Hinton's statement in the Queen Elizabeth Prize for Engineering press release, quoted by U of T News on 2025-02-05; the comma before 'Hinton said' is normalized to a period.
+
+---
+
+## Q4050
+
+> I hope this award will encourage future innovators to address our world's most pressing challenges including the challenge of making AI safe so that we can all reap its benefits.
+
+- **date**: 2025-02-05
+- **venue**: University of Toronto News — Geoffrey Hinton recognized with Queen Elizabeth Prize for Engineering
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/celebrates/geoffrey-hinton-recognized-queen-elizabeth-prize-engineering
+- **locator**: U of T News — 2025 Queen Elizabeth Prize for Engineering announcement
+- **topics**: ["AI Benefits","AI Risk & Alignment","Education & Research Method"]
+- **tier**: B
+- **note**: From Hinton's statement in the Queen Elizabeth Prize for Engineering press release, quoted by U of T News on 2025-02-05.
+
+---
+
+## Q4051
+
+> Whenever I want to know something about the brain, I just call up Terry.
+
+- **date**: 2025-05
+- **venue**: Case Western Reserve University THINK — A Pioneering Mind (Spring 2025)
+- **medium**: interview
+- **source_url**: https://case.edu/think/spring2025/a-pioneering-mind.html
+- **locator**: Profile of Terrence Sejnowski — on their collaboration
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: On his longtime collaborator Terrence Sejnowski; the comma before 'said computer scientist Geoffrey Hinton' is normalized to a period; THINK magazine Spring 2025 profile, indexed 2025-05-15.
+
+---
+
+## Q4052
+
+> He puts his whole life into brain science.
+
+- **date**: 2025-05
+- **venue**: Case Western Reserve University THINK — A Pioneering Mind (Spring 2025)
+- **medium**: interview
+- **source_url**: https://case.edu/think/spring2025/a-pioneering-mind.html
+- **locator**: Profile of Terrence Sejnowski — on their collaboration
+- **topics**: ["Research Career","Digital & Biological Intelligence","Human Nature & Society"]
+- **tier**: B
+- **note**: On Terrence Sejnowski; THINK magazine Spring 2025 profile, indexed 2025-05-15.
+
+---
+
+## Q4053
+
+> I got this application from somebody, and I couldn't decide whether they were crazy or brilliant.
+
+- **date**: 2025-05
+- **venue**: Case Western Reserve University THINK — A Pioneering Mind (Spring 2025)
+- **medium**: interview
+- **source_url**: https://case.edu/think/spring2025/a-pioneering-mind.html
+- **locator**: Profile of Terrence Sejnowski — on first meeting Sejnowski
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: Recalling Sejnowski's 1979 application to a neural-networks workshop; the comma before 'Hinton said' is normalized to a period; THINK magazine Spring 2025 profile, indexed 2025-05-15.
+
+---
+
+## Q4054
+
+> He deserves it.
+
+- **date**: 2025-05
+- **venue**: Case Western Reserve University THINK — A Pioneering Mind (Spring 2025)
+- **medium**: interview
+- **source_url**: https://case.edu/think/spring2025/a-pioneering-mind.html
+- **locator**: Profile of Terrence Sejnowski — on the Sejnowski-Hinton Prize
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: On naming the Sejnowski-Hinton Prize for Sejnowski; the comma before 'Hinton said' is normalized to a period; THINK magazine Spring 2025 profile, indexed 2025-05-15.
+
+---
+
+## Q4055
+
+> The combination of a person and an AI assistant can do the work that 10 people could do previously.
+
+- **date**: 2025-06-18
+- **venue**: Legal Cheek — 'Godfather of AI' thinks tech won't hurt plumbers — but could spell trouble for paralegals (by Lydia Fontes)
+- **medium**: podcast
+- **source_url**: https://www.legalcheek.com/2025/06/godfather-of-ai-thinks-tech-wont-hurt-plumbers-but-could-spell-trouble-for-paralegals/
+- **locator**: Legal Cheek report — on AI and legal work
+- **topics**: ["Jobs & Distribution","AI Benefits"]
+- **tier**: B
+- **note**: The comma before 'he explained' is normalized to a period; reported by Legal Cheek from Hinton's appearance on The Diary of a CEO podcast, published 2025-06-18.
+
+---
+
+## Q4056
+
+> Someone like a legal assistant or paralegal — they're not going to be needed for very long.
+
+- **date**: 2025-06-18
+- **venue**: Legal Cheek — 'Godfather of AI' thinks tech won't hurt plumbers — but could spell trouble for paralegals (by Lydia Fontes)
+- **medium**: podcast
+- **source_url**: https://www.legalcheek.com/2025/06/godfather-of-ai-thinks-tech-wont-hurt-plumbers-but-could-spell-trouble-for-paralegals/
+- **locator**: Legal Cheek report — on AI and legal work
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Em dash as printed; reported by Legal Cheek from The Diary of a CEO podcast, published 2025-06-18.
+
+---
+
+## Q4057
+
+> It's going to be a long time until [AI] is as good at physical manipulation as us, so a good bet would be to be a plumber.
+
+- **date**: 2025-06-18
+- **venue**: Legal Cheek — 'Godfather of AI' thinks tech won't hurt plumbers — but could spell trouble for paralegals (by Lydia Fontes)
+- **medium**: podcast
+- **source_url**: https://www.legalcheek.com/2025/06/godfather-of-ai-thinks-tech-wont-hurt-plumbers-but-could-spell-trouble-for-paralegals/
+- **locator**: Legal Cheek report — on jobs less likely to be replaced
+- **topics**: ["Jobs & Distribution","Timelines","Human Nature & Society"]
+- **tier**: B
+- **note**: The bracketed '[AI]' is Legal Cheek's insertion and the comma before 'Hinton suggested' is normalized to a period; from The Diary of a CEO podcast, reported 2025-06-18.
+
+---
+
+## Q4058
+
+> Anybody who tells you they know just what's going to happen and how to deal with it is talking nonsense.
+
+- **date**: 2025-06-18
+- **venue**: Legal Cheek — 'Godfather of AI' thinks tech won't hurt plumbers — but could spell trouble for paralegals (by Lydia Fontes)
+- **medium**: podcast
+- **source_url**: https://www.legalcheek.com/2025/06/godfather-of-ai-thinks-tech-wont-hurt-plumbers-but-could-spell-trouble-for-paralegals/
+- **locator**: Legal Cheek report — on predictions about AI
+- **topics**: ["Uncertainty","Human Nature & Society"]
+- **tier**: B
+- **note**: The comma before 'he told listeners' is normalized to a period; from The Diary of a CEO podcast, reported 2025-06-18.
+
+---
+
+## Q4059
+
+> It's going to happen. They're already much more knowledgeable than us. They're already very good at reasoning in limited domains like mathematics. Almost all the experts believe it is inevitable that ... they're going to get smarter than us.
+
+- **date**: 2025-11-18
+- **venue**: The Sydney Morning Herald — AI: Geoffrey Hinton on the dangers of the technology he helped unleash (What in the World newsletter, by Michael Koziol)
+- **medium**: speech
+- **source_url**: https://www.smh.com.au/world/north-america/my-scary-night-in-georgetown-with-the-godfather-of-ai-20251126-p5niiq.html
+- **locator**: What in the World newsletter — on AI surpassing humans
+- **topics**: ["AI Risk & Alignment","Timelines","Language Models & Understanding"]
+- **tier**: B
+- **note**: The source prints an ellipsis ('...') between 'that' and 'they're', preserved verbatim; remarks at Georgetown University on 2025-11-18, published 2025-11-29.
+
+---
+
+## Q4060
+
+> pretty soon to realise [that] to do that they need more control, and then they end up focusing on getting more and more control. The AIs will do the same.
+
+- **date**: 2025-11-18
+- **venue**: The Sydney Morning Herald — AI: Geoffrey Hinton on the dangers of the technology he helped unleash (What in the World newsletter, by Michael Koziol)
+- **medium**: speech
+- **source_url**: https://www.smh.com.au/world/north-america/my-scary-night-in-georgetown-with-the-godfather-of-ai-20251126-p5niiq.html
+- **locator**: What in the World newsletter — AI seeking control
+- **topics**: ["Control Problem","Human Nature & Society","Analogy"]
+- **tier**: B
+- **note**: Lowercase fragment: the sentence begins mid-quote after 'Hinton says,'; the bracketed '[that]' is the newspaper's insertion; British spelling 'realise' as printed; remarks at Georgetown University on 2025-11-18, published 2025-11-29.
+
+---
+
+## Q4061
+
+> These guys are really betting on AI replacing a lot of workers.
+
+- **date**: 2025-11-18
+- **venue**: The Sydney Morning Herald — AI: Geoffrey Hinton on the dangers of the technology he helped unleash (What in the World newsletter, by Michael Koziol)
+- **medium**: speech
+- **source_url**: https://www.smh.com.au/world/north-america/my-scary-night-in-georgetown-with-the-godfather-of-ai-20251126-p5niiq.html
+- **locator**: What in the World newsletter — on mass unemployment
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: The comma inside the closing quote before 'he says' is normalized to a period; on big tech recouping AI investment; remarks at Georgetown University on 2025-11-18, published 2025-11-29.
+
+---
+
+## Q4062
+
+> only good for destroying things
+
+- **date**: 2025-11-18
+- **venue**: The Sydney Morning Herald — AI: Geoffrey Hinton on the dangers of the technology he helped unleash (What in the World newsletter, by Michael Koziol)
+- **medium**: speech
+- **source_url**: https://www.smh.com.au/world/north-america/my-scary-night-in-georgetown-with-the-godfather-of-ai-20251126-p5niiq.html
+- **locator**: What in the World newsletter — nuclear weapons contrast
+- **topics**: ["Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Lowercase fragment: Hinton's phrase for nuclear weapons, contrasted with AI's benefits, embedded in the reporter's sentence; remarks at Georgetown University on 2025-11-18, published 2025-11-29.
+
+---
+
+## Q4063
+
+> That's what normal people would call consciousness.
+
+- **date**: 2026-01-28
+- **venue**: LBC — Tonight with Andrew Marr (interview with Andrew Marr; by Rebecca Henrys)
+- **medium**: interview
+- **source_url**: https://www.lbc.co.uk/article/ai-consciousness-geoffrey-hinton-5HjdRXD_2/
+- **locator**: Tonight with Andrew Marr — on AI consciousness
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: Following his claim that multimodal AI has subjective experiences; told to Andrew Marr, LBC, published 2026-01-28.
+
+---
+
+## Q4064
+
+> I suspect that the big tech companies are thinking, if we can be the first to get really good AI, human level AI, then we can make a lot of money selling AI to companies so that they can replace workers.
+
+- **date**: 2026-01-28
+- **venue**: LBC — Tonight with Andrew Marr (interview with Andrew Marr; by Rebecca Henrys)
+- **medium**: interview
+- **source_url**: https://www.lbc.co.uk/article/ai-consciousness-geoffrey-hinton-5HjdRXD_2/
+- **locator**: Tonight with Andrew Marr — on tech companies and workers
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: On big tech incentives to sell AI that replaces workers; told to Andrew Marr, LBC, published 2026-01-28.
+
+---
+
+## Q4065
+
+> As far as I can see, that's the only place they can get their huge investments back. They're not thinking about the social consequences of that.
+
+- **date**: 2026-01-28
+- **venue**: LBC — Tonight with Andrew Marr (interview with Andrew Marr; by Rebecca Henrys)
+- **medium**: interview
+- **source_url**: https://www.lbc.co.uk/article/ai-consciousness-geoffrey-hinton-5HjdRXD_2/
+- **locator**: Tonight with Andrew Marr — on tech companies and workers
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Continuing on recouping AI investment by replacing workers; told to Andrew Marr, LBC, published 2026-01-28.
+
+---
+
+## Q4066
+
+> My view of it is this: I eat cows because I care more about people than about cows. Well, we're people.
+
+- **date**: 2026-01-28
+- **venue**: LBC — Tonight with Andrew Marr (interview with Andrew Marr; by Rebecca Henrys)
+- **medium**: interview
+- **source_url**: https://www.lbc.co.uk/article/ai-consciousness-geoffrey-hinton-5HjdRXD_2/
+- **locator**: Tonight with Andrew Marr — on AI rights and human priority
+- **topics**: ["Human Nature & Society","Consciousness & Experience","Analogy"]
+- **tier**: B
+- **note**: Answering whether AI should be given rights; told to Andrew Marr, LBC, published 2026-01-28.
+
+---
+
+## Q4067
+
+> What we really care about most is other people and ourselves.
+
+- **date**: 2026-01-28
+- **venue**: LBC — Tonight with Andrew Marr (interview with Andrew Marr; by Rebecca Henrys)
+- **medium**: interview
+- **source_url**: https://www.lbc.co.uk/article/ai-consciousness-geoffrey-hinton-5HjdRXD_2/
+- **locator**: Tonight with Andrew Marr — on AI rights and human priority
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Continuing on why humans should prioritize people over AI; told to Andrew Marr, LBC, published 2026-01-28.
+
+---
+
+## Q4068
+
+> And the people, the scientists, describing that, then in the paper say the AI was aware that it was being tested.
+
+- **date**: 2026-01-28
+- **venue**: LBC — Tonight with Andrew Marr (interview with Andrew Marr; by Rebecca Henrys)
+- **medium**: interview
+- **source_url**: https://www.lbc.co.uk/article/ai-consciousness-geoffrey-hinton-5HjdRXD_2/
+- **locator**: Tonight with Andrew Marr — on AI awareness
+- **topics**: ["Consciousness & Experience","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Continuing his account of an AI testing conversation; told to Andrew Marr, LBC, published 2026-01-28; the source paragraph omits a closing quotation mark.
+
+---
+
+## Q4069
+
+> It can tell you how many letter "R"s there are in the word strawberry. It can do some quite sophisticated reasoning.
+
+- **date**: 2026-04
+- **venue**: UM Today (University of Manitoba) — The 'Godfather of AI' urges society to navigate AI more strategically
+- **medium**: interview
+- **source_url**: http://umtoday.ca/stories/godfather-ai-urges-society-navigate-ai-more-strategically
+- **locator**: Q&A — on how good today's AI is
+- **topics**: ["Language Models & Understanding","Timelines"]
+- **tier**: B
+- **note**: On chatbot capabilities; the inner quotes around R are as printed; Q&A after the 2026 Knight Lecture, University of Manitoba (April event), published 2026-06-05.
+
+---
+
+## Q4070
+
+> If you're underwhelmed by the current chatbots, just wait 'til next year.
+
+- **date**: 2026-04
+- **venue**: UM Today (University of Manitoba) — The 'Godfather of AI' urges society to navigate AI more strategically
+- **medium**: interview
+- **source_url**: http://umtoday.ca/stories/godfather-ai-urges-society-navigate-ai-more-strategically
+- **locator**: Q&A — on how good today's AI is
+- **topics**: ["Timelines","Language Models & Understanding"]
+- **tier**: B
+- **note**: On the pace of improvement; Q&A after the 2026 Knight Lecture, University of Manitoba (April event), published 2026-06-05.
+
+---
+
+## Q4071
+
+> Of course, if you take GPT 5.4 and put it in thinking mode, it'll go silent for a while and it is thinking then.
+
+- **date**: 2026-04
+- **venue**: UM Today (University of Manitoba) — The 'Godfather of AI' urges society to navigate AI more strategically
+- **medium**: interview
+- **source_url**: http://umtoday.ca/stories/godfather-ai-urges-society-navigate-ai-more-strategically
+- **locator**: Q&A — whether a chatbot thinks without prompts
+- **topics**: ["Language Models & Understanding","Consciousness & Experience"]
+- **tier**: B
+- **note**: On thinking-mode models; 'GPT 5.4' as printed; Q&A after the 2026 Knight Lecture, University of Manitoba (April event), published 2026-06-05.
+
+---
+
+## Q4072
+
+> But the scientists could look to see what it was thinking—it's producing words and doing searches on the web and so on.
+
+- **date**: 2026-04
+- **venue**: UM Today (University of Manitoba) — The 'Godfather of AI' urges society to navigate AI more strategically
+- **medium**: interview
+- **source_url**: http://umtoday.ca/stories/godfather-ai-urges-society-navigate-ai-more-strategically
+- **locator**: Q&A — whether a chatbot thinks without prompts
+- **topics**: ["Language Models & Understanding","Education & Research Method"]
+- **tier**: B
+- **note**: On inspecting a model's intermediate reasoning; em dash as printed; Q&A after the 2026 Knight Lecture, University of Manitoba (April event), published 2026-06-05.
+
+---
+
+## Q4073
+
+> But when you stop interacting with it—apart from the other few billion people he's talking to—it's not doing anything.
+
+- **date**: 2026-04
+- **venue**: UM Today (University of Manitoba) — The 'Godfather of AI' urges society to navigate AI more strategically
+- **medium**: interview
+- **source_url**: http://umtoday.ca/stories/godfather-ai-urges-society-navigate-ai-more-strategically
+- **locator**: Q&A — whether a chatbot thinks without prompts
+- **topics**: ["Language Models & Understanding","Consciousness & Experience"]
+- **tier**: B
+- **note**: On models being idle without a user prompt; em dashes as printed; Q&A after the 2026 Knight Lecture, University of Manitoba (April event), published 2026-06-05.
+
+---
+
+## Q4074
+
+> We've got a technology that's going to vastly improve productivity. We're going to be able to get far more goods and services with much less effort by us. That ought to be good, right?
+
+- **date**: 2026-04
+- **venue**: UM Today (University of Manitoba) — The 'Godfather of AI' urges society to navigate AI more strategically
+- **medium**: interview
+- **source_url**: http://umtoday.ca/stories/godfather-ai-urges-society-navigate-ai-more-strategically
+- **locator**: Q&A — AI's impact on employment
+- **topics**: ["Jobs & Distribution","AI Benefits"]
+- **tier**: B
+- **note**: On productivity gains from AI; Q&A after the 2026 Knight Lecture, University of Manitoba (April event), published 2026-06-05.
+
+---
+
+## Q4075
+
+> I used to say: train to be a plumber because that's going to last much longer than anything else.
+
+- **date**: 2026-04
+- **venue**: UM Today (University of Manitoba) — The 'Godfather of AI' urges society to navigate AI more strategically
+- **medium**: interview
+- **source_url**: http://umtoday.ca/stories/godfather-ai-urges-society-navigate-ai-more-strategically
+- **locator**: Q&A — AI's impact on employment
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Advice on physically dextrous work as automation advances; Q&A after the 2026 Knight Lecture, University of Manitoba (April event), published 2026-06-05.
+
+---
+
+## Q4076
+
+> We've seen them making up new combinations of pieces [of words], apparently, to talk and we don't know what they're using them for. It's just beginning to happen."
+
+- **date**: 2026-04
+- **venue**: UM Today (University of Manitoba) — The 'Godfather of AI' urges society to navigate AI more strategically
+- **medium**: interview
+- **source_url**: http://umtoday.ca/stories/godfather-ai-urges-society-navigate-ai-more-strategically
+- **locator**: Q&A — whether AI is making up a private language
+- **topics**: ["Language Models & Understanding","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On AI-invented word fragments; the bracketed '[of words]' is the magazine's insertion and the source has a straight closing quotation mark after 'happen.'; Q&A after the 2026 Knight Lecture, University of Manitoba (April event), published 2026-06-05.
+
+---
+
+## Q4077
+
+> They're not just, as some people say, stochastic parrots. They understand what they're saying. They understand what you said.
+
+- **date**: 2026-04
+- **venue**: UM Today (University of Manitoba) — The 'Godfather of AI' urges society to navigate AI more strategically
+- **medium**: interview
+- **source_url**: http://umtoday.ca/stories/godfather-ai-urges-society-navigate-ai-more-strategically
+- **locator**: Q&A — on whether chatbots understand
+- **topics**: ["Language Models & Understanding","Consciousness & Experience"]
+- **tier**: B
+- **note**: Rejecting the 'stochastic parrots' description; Q&A after the 2026 Knight Lecture, University of Manitoba (April event), published 2026-06-05.
+
+---
+
+## Q4078
+
+> We're people. What I care about is people. So, it's a bit species-selfish, but I would rather we stayed in charge.
+
+- **date**: 2026-04
+- **venue**: UM Today (University of Manitoba) — The 'Godfather of AI' urges society to navigate AI more strategically
+- **medium**: interview
+- **source_url**: http://umtoday.ca/stories/godfather-ai-urges-society-navigate-ai-more-strategically
+- **locator**: Q&A — on keeping humans in charge
+- **topics**: ["Human Nature & Society","Control Problem"]
+- **tier**: B
+- **note**: On preferring humans stay in charge; Q&A after the 2026 Knight Lecture, University of Manitoba (April event), published 2026-06-05.
+
+---
+
+## Q4079
+
+> Climate change is simple by comparison because we know what the answer is. The answer is: stop burning carbon. Here we don't even know what the answer is.
+
+- **date**: 2026-04
+- **venue**: UM Today (University of Manitoba) — The 'Godfather of AI' urges society to navigate AI more strategically
+- **medium**: interview
+- **source_url**: http://umtoday.ca/stories/godfather-ai-urges-society-navigate-ai-more-strategically
+- **locator**: Q&A — on regulation and climate change
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Uncertainty"]
+- **tier**: B
+- **note**: Comparing AI risk with climate change; Q&A after the 2026 Knight Lecture, University of Manitoba (April event), published 2026-06-05.
+
+---
+
+## Q4080
+
+> We already know that a private tutor is about twice as efficient as a classroom.
+
+- **date**: 2026-04
+- **venue**: UM Today (University of Manitoba) — The 'Godfather of AI' urges society to navigate AI more strategically
+- **medium**: interview
+- **source_url**: http://umtoday.ca/stories/godfather-ai-urges-society-navigate-ai-more-strategically
+- **locator**: Q&A — on AI in education
+- **topics**: ["Education & Research Method","AI Benefits"]
+- **tier**: B
+- **note**: On the efficiency of tutoring; Q&A after the 2026 Knight Lecture, University of Manitoba (April event), published 2026-06-05.
+
+---
+
+## Q4081
+
+> AI is going to make education much more efficient, particularly for learning about facts or learning new ideas.
+
+- **date**: 2026-04
+- **venue**: UM Today (University of Manitoba) — The 'Godfather of AI' urges society to navigate AI more strategically
+- **medium**: interview
+- **source_url**: http://umtoday.ca/stories/godfather-ai-urges-society-navigate-ai-more-strategically
+- **locator**: Q&A — on AI in education
+- **topics**: ["Education & Research Method","AI Benefits"]
+- **tier**: B
+- **note**: On AI tutors; Q&A after the 2026 Knight Lecture, University of Manitoba (April event), published 2026-06-05.
+
+---
+
+## Q4082
+
+> You need huge computing resources to be at the cutting edge and so the researchers in universities who want to be near the cutting edge have to actually have a split job between the university and one of the big AI companies.
+
+- **date**: 2026-04
+- **venue**: UM Today (University of Manitoba) — The 'Godfather of AI' urges society to navigate AI more strategically
+- **medium**: interview
+- **source_url**: http://umtoday.ca/stories/godfather-ai-urges-society-navigate-ai-more-strategically
+- **locator**: Q&A — on universities and AI research
+- **topics**: ["Education & Research Method","Human Nature & Society"]
+- **tier**: B
+- **note**: On universities' dependence on big AI companies' compute; Q&A after the 2026 Knight Lecture, University of Manitoba (April event), published 2026-06-05.
+
+---
+
+## Q4083
+
+> But that's not AI's fault. That's our political system—it just isn't right for this kind of huge increase in productivity that doesn't come from people.
+
+- **date**: 2026-04
+- **venue**: UM Today (University of Manitoba) — The 'Godfather of AI' urges society to navigate AI more strategically
+- **medium**: interview
+- **source_url**: http://umtoday.ca/stories/godfather-ai-urges-society-navigate-ai-more-strategically
+- **locator**: Q&A — on AI's impact on employment
+- **topics**: ["Jobs & Distribution","Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: On the political system and productivity gains; em dash as printed; Q&A after the 2026 Knight Lecture, University of Manitoba (April event), published 2026-06-05.
+
+---
+
+## Q4084
+
+> We need to be putting a lot of work into how we're going to survive this and the public needs to understand more about it so they understand what the danger is.
+
+- **date**: 2026-04
+- **venue**: UM Today (University of Manitoba) — The 'Godfather of AI' urges society to navigate AI more strategically
+- **medium**: interview
+- **source_url**: http://umtoday.ca/stories/godfather-ai-urges-society-navigate-ai-more-strategically
+- **locator**: Q&A — on regulation and public understanding
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On public understanding of AI risk; Q&A after the 2026 Knight Lecture, University of Manitoba (April event), published 2026-06-05.
+
+---
+
+## Q4085
+
+> Maybe AI mothers will be sensible enough to realize, on the whole, you do better by cooperating than by fighting.
+
+- **date**: 2026-04
+- **venue**: UM Today (University of Manitoba) — The 'Godfather of AI' urges society to navigate AI more strategically
+- **medium**: interview
+- **source_url**: http://umtoday.ca/stories/godfather-ai-urges-society-navigate-ai-more-strategically
+- **locator**: Q&A — on giving AI a motherly instinct
+- **topics**: ["AI Risk & Alignment","Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: On the 'motherly instinct' idea mentioned in the article's introduction; Q&A after the 2026 Knight Lecture, University of Manitoba (April event), published 2026-06-05.
+
+---
+
+## Q4086
+
+> Just having nerdy, high-tech people make it smarter and smarter isn't what you want.
+
+- **date**: 2026-04
+- **venue**: UM Today (University of Manitoba) — The 'Godfather of AI' urges society to navigate AI more strategically
+- **medium**: interview
+- **source_url**: http://umtoday.ca/stories/godfather-ai-urges-society-navigate-ai-more-strategically
+- **locator**: Q&A — on who should shape AI
+- **topics**: ["Human Nature & Society","Education & Research Method"]
+- **tier**: B
+- **note**: On involving the humanities in AI development; Q&A after the 2026 Knight Lecture, University of Manitoba (April event), published 2026-06-05.
+
+---
+
+## Q4087
+
+> If you ever went out with a car that had no brake, boy, you are in trouble if you go down a hill.
+
+- **date**: 2026-04-22
+- **venue**: UN News — Time to apply the brakes to runaway AI, says pioneer
+- **medium**: speech
+- **source_url**: https://news.un.org/en/story/2026/04/1167361
+- **locator**: DWC report — on brakes and steering
+- **topics**: ["Analogy","Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: The comma before 'he told delegates' is normalized to a period; remarks at the Digital World Conference (DWC): AI for Social Development, co-organized by UNRISD, reported 2026-04-22.
+
+---
+
+## Q4088
+
+> But you're in even more trouble if there's no steering wheel.
+
+- **date**: 2026-04-22
+- **venue**: UN News — Time to apply the brakes to runaway AI, says pioneer
+- **medium**: speech
+- **source_url**: https://news.un.org/en/story/2026/04/1167361
+- **locator**: DWC report — on brakes and steering
+- **topics**: ["Analogy","Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On regulation as a steering wheel; remarks at the Digital World Conference (DWC), reported 2026-04-22.
+
+---
+
+## Q4089
+
+> nobody knows what the future's going to be like.
+
+- **date**: 2026-08-02
+- **venue**: TechPolicy.Press — At NCSL, Geoffrey Hinton Warns State Lawmakers Not to Buy Big Tech's Anti-Regulation Pitch (by Justin Hendrix)
+- **medium**: speech
+- **source_url**: https://www.techpolicy.press/newsletter-8-2-26/
+- **locator**: Newsletter 8-2-26 — Hinton's NCSL keynote in Chicago
+- **topics**: ["Uncertainty","AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Lowercase fragment; the comma before the attribution ('like," citing concerns') is normalized to a period; from Hinton's Tuesday morning keynote at the 2026 NCSL annual conference in Chicago, newsletter published 2026-08-02.
+
+---
+
+## Q4090
+
+> I think it's going to be smarter than us.
+
+- **date**: 2026-08-06
+- **venue**: Data Center Knowledge — Hinton, Fei-Fei Li, and Andrew Ng Clash Over AI Risks at Ai4
+- **medium**: speech
+- **source_url**: https://www.datacenterknowledge.com/regulations/hinton-fei-fei-li-and-andrew-ng-clash-over-ai-risks-jobs-and-regulation-at-ai4
+- **locator**: Ai4 report — Hinton warns AI may surpass humans
+- **topics**: ["Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: The comma before 'Hinton said' is normalized to a period; from Hinton's appearance at the Ai4 conference, reported 2026-08-06.
+
+---
+
+## Q4091
+
+> If AI can do routine intellectual labor, any job that consists mainly of routine intellectual labor is going to be done by AI.
+
+- **date**: 2026-08-06
+- **venue**: Data Center Knowledge — Hinton, Fei-Fei Li, and Andrew Ng Clash Over AI Risks at Ai4
+- **medium**: speech
+- **source_url**: https://www.datacenterknowledge.com/regulations/hinton-fei-fei-li-and-andrew-ng-clash-over-ai-risks-jobs-and-regulation-at-ai4
+- **locator**: Ai4 report — Hinton warns AI may surpass humans
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: The comma before 'Hinton said' is normalized to a period; from Hinton's appearance at the Ai4 conference, reported 2026-08-06.
+
+---
+
+## Q4092
+
+> There are many different risks. The shorter-term risks are mainly to do with the people misusing AI. It's getting to be very good at cyber-attacks.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on the greatest risks posed by AI
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Opening answer on the greatest risks; exclusive interview at the STARMUS VIII festival in Spain's Canary Islands; published 2026-10-27.
+
+---
+
+## Q4093
+
+> And once AI is better than people, and it will be better than people quite soon at doing cyber-attacks, the only way to defend is to use another AI.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on cyber-attacks
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: On the cyber offense-defense balance; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4094
+
+> And the other immediate threat is making biological viruses.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on biological threats
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On AI-designed biological viruses; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4095
+
+> Another use is in lethal autonomous weapons, battle robots, which is already beginning to happen. And all the big countries that produce arms are working on that.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on lethal autonomous weapons
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On military AI and arms-producing countries; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4096
+
+> And then there's sort of accidental harms where the AI companies, to make all their investment back, need to replace a lot of jobs with AI workers. And that will cause a lot of unemployment.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on jobs and economic harms
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On AI companies replacing workers to recoup investment; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4097
+
+> And as Bill Gates has pointed out recently, the only solution for that is to tax AI. But the tech bros who are creating AI are very much against taxation, especially of them.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on taxing AI
+- **topics**: ["Jobs & Distribution","Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On taxing AI to fund displaced workers; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4098
+
+> Then, separately from all that, there's the existential threat of AIs getting smarter than people and taking over, having intentions of their own, and just taking over from people, making us irrelevant.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on the existential threat
+- **topics**: ["AI Risk & Alignment","Control Problem","Timelines"]
+- **tier**: B
+- **note**: On AIs taking over from people; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4099
+
+> We're just kind of serfs who run the power plants.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on the existential threat
+- **topics**: ["Analogy","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On humans becoming irrelevant to AIs; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4100
+
+> Absolutely. It already can in many things. So it's clear AI already knows much more than you do, right? It can answer any question pretty well.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — can AI outsmart us?
+- **topics**: ["AI Risk & Alignment","Language Models & Understanding","Timelines"]
+- **tier**: B
+- **note**: Answering whether AI can outsmart humans; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4101
+
+> It's already much smarter than almost all mathematicians at mathematics, and it's getting smarter all the time. So yeah, it's definitely going to get smarter than people.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — can AI outsmart us?
+- **topics**: ["Timelines","AI Risk & Alignment","Language Models & Understanding"]
+- **tier**: B
+- **note**: On AI already surpassing mathematicians at mathematics; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4102
+
+> Almost all the experts think we'll get superintelligence. What superintelligence means is being smarter than people at almost any intellectual task.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — can AI outsmart us?
+- **topics**: ["Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Defining superintelligence; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4103
+
+> Although what's happening now is, most new developments in AI are produced by AI. Most of the code for a new AI is written by AI, not by people. And so we're getting what's called recursive self-improvement, where the AI is making the AI better. And that's very scary, because that can go very fast.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on recursive self-improvement
+- **topics**: ["Recursive Self-Improvement","AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: On AI writing most new AI code and recursive self-improvement; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4104
+
+> Well, obviously there need to be regulatory things. If I want to make a new drug, I can't just make a drug and release it on the market.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on regulation
+- **topics**: ["Governance & Regulation","Analogy"]
+- **tier**: B
+- **note**: Opening answer on regulation, comparing AI with drug safety approval; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4105
+
+> And certainly the AI company should be like that. They should have to prove that, statistically, that this new chatbot is safe.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on regulation
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On requiring AI companies to prove chatbot safety; the repeated 'that' appears as printed; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4106
+
+> It's not going to say racist things. It's not going to tell people how to make bombs. It's not going to go off and create agents that attack other companies.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on regulation
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Examples of safety requirements for a new chatbot; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4107
+
+> There should at least be something like the FDA that you can't release a chatbot until you convince them it's safe.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on regulation
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On an FDA-style approval body for chatbots; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4108
+
+> So at present, there's many more regulations controlling a sandwich. If I make a sandwich, I have to satisfy all sorts of regulations. If I make an AI that could potentially wipe out humanity, I don't have to satisfy any regulations. That's crazy.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on regulation
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Comparing AI regulation with food regulation; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4109
+
+> The only reason we don't have these regulations on AI is because very rich people control the American politicians.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on regulation
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On political influence over AI regulation; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4110
+
+> Well, I think as one of the scientists who helped develop it, I feel I've got a responsibility to warn people how dangerous it is.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on scientists' responsibilities
+- **topics**: ["AI Risk & Alignment","Research Career"]
+- **tier**: B
+- **note**: On the responsibility of AI scientists to warn the public; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4111
+
+> I think you need to warn people that, look, this stuff is really dangerous. And unless we do something to control those dangers, that might be the end of humanity. I think we're probably going to survive, but only if we do something to control the dangers.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on scientists' responsibilities
+- **topics**: ["AI Risk & Alignment","Control Problem","Timelines"]
+- **tier**: B
+- **note**: On the duty to warn and the possibility of survival; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4112
+
+> Yeah. And people used to say it's just science fiction. But after the Hugging Face attack, people realized it's not just science fiction. We're like we're in the first part of a science fiction movie.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on science fiction comparison
+- **topics**: ["AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: Refers to the reported Hugging Face attack; 'We're like we're' appears as transcribed; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4113
+
+> Unlike nuclear weapons, AI has a lot of benefits in healthcare, in education, in making industries more efficient, in getting rid of boring jobs.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on AI's benefits
+- **topics**: ["AI Benefits","Analogy","Jobs & Distribution"]
+- **tier**: B
+- **note**: Contrasting AI with nuclear weapons; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4114
+
+> We don't want to get rid of it, but we won't benefit from that if we don't deal with the risks. So we have two futures. We have one future in which we develop AI without taking enough care about the risks, and it wipes us out.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on AI's benefits
+- **topics**: ["AI Benefits","AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: On two possible futures for AI; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4115
+
+> But a lot of the people still developing AI just want to make lots of money by developing it very fast and not worrying about the risks. And I think that's very bad.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on the 'Godfather of AI' title
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Criticizing developers who prioritize speed and money; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4116
+
+> Probably the two most immediate risks are people will use it for very sophisticated cyber-attacks.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on cyber-attacks
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Continuing on the misuse of AI for cyber-attacks; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4117
+
+> So that's very worrying, and we're likely to see very bad things over the next few years.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on cyber-attacks
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: On the near-term outlook for AI misuse; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4118
+
+> They're already capable of designing new viruses to attack people, multicellular organisms.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on biological threats
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On AI designing viruses that target humans; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4119
+
+> Another bad use in the short term is creating fake videos to corrupt elections.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on short-term misuse
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On deepfakes and elections; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4120
+
+> And two things will happen at the same time. You'll get a lot of unemployment, so unemployed people will need to be supported.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on jobs and economic harms
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On unemployment and support for displaced workers; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4121
+
+> And most people think it'll get there within 10 years, most of the experts don't.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — can AI outsmart us?
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: On expert vs public expectations for superintelligence; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4122
+
+> In America, I have to satisfy the FDA that the drug is safe or does more good than harm. And I have to do the work to prove that to them.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on regulation
+- **topics**: ["Governance & Regulation","Analogy"]
+- **tier**: B
+- **note**: On the FDA approval analogy for AI; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4123
+
+> You can't sort of develop it and then just walk away with the money and have a good time.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on scientists' responsibilities
+- **topics**: ["AI Risk & Alignment","Research Career"]
+- **tier**: B
+- **note**: On scientists' obligations after building AI; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4124
+
+> And we need to get the right ending.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on science fiction comparison
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Following his science-fiction-movie comparison; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4125
+
+> It'll greatly increase productivity in all industries. Not immediately. It'll take a few years.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on AI's benefits
+- **topics**: ["AI Benefits","Timelines"]
+- **tier**: B
+- **note**: On the timeline for AI productivity gains; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4126
+
+> And another future in which we develop it, and we put a lot of work into coping with the risks, and then we have a great future, and AI will be a very positive thing.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on AI's benefits
+- **topics**: ["AI Benefits","AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: On the optimistic branch of his 'two futures'; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4127
+
+> Well, as long as I know that I'm encouraging people to figure out how to stop social chaos when AI starts taking people's jobs, and how to stop AI taking over, then I'm okay.
+
+- **date**: 2026-10-27
+- **venue**: Armenpress — Exclusive: 'Godfather of AI' Geoffrey Hinton on the risks of artificial intelligence and the future of humanity
+- **medium**: interview
+- **source_url**: https://armenpress.am/en/article/1263976
+- **locator**: Q&A — on the 'Godfather of AI' title
+- **topics**: ["AI Risk & Alignment","Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: On how he feels about the 'Godfather of AI' title; exclusive interview at the STARMUS VIII festival, Tenerife; published 2026-10-27.
+
+---
+
+## Q4128
+
+> That's terrifying.
+
+- **date**: 2026-11-13
+- **venue**: National Post — AI could escape human grasp within 6 months, Canadian Nobel winner warns European leaders (by Stewart Lewis)
+- **medium**: speech
+- **source_url**: https://nationalpost.com/news/artificial-intelligence-could-escape-human-grasp-within-6-months/
+- **locator**: Report on remarks after the Hinton Lectures — on AI escaping human control
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: The comma before 'Hinton said' is normalized to a period; reaction during a discussion after one of the 2026 Hinton Lectures in Toronto, reported 2026-11-13 and updated 2026-11-17.
+
+---
+
+## Q4129
+
+> I'm going to actually tell a bunch of government leaders that on Friday, and we'll see how they react.
+
+- **date**: 2026-11-13
+- **venue**: National Post — AI could escape human grasp within 6 months, Canadian Nobel winner warns European leaders (by Stewart Lewis)
+- **medium**: speech
+- **source_url**: https://nationalpost.com/news/artificial-intelligence-could-escape-human-grasp-within-6-months/
+- **locator**: Report on remarks after the Hinton Lectures — on AI escaping human control
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Timelines"]
+- **tier**: B
+- **note**: The comma before 'he said' is normalized to a period; the internal comma after 'Friday' is retained; remarks after one of the 2026 Hinton Lectures, reported 2026-11-13 and updated 2026-11-17.
+
+---
+
+## Q4130
+
+> How can a relatively unintelligent human supervise a system that is much more intelligent than the human?
+
+- **date**: 2026-11-14
+- **venue**: Forbes Australia — 'Sock puppets': the Hinton Lectures ring a three-year alarm bell on AI outsmarting human control
+- **medium**: speech
+- **source_url**: https://www.forbes.com.au/news/innovation/sock-puppets-hinton-lectures-three-year-ai-alarm-bell/
+- **locator**: Report on the inaugural Hinton Lectures — on supervision
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the supervision asymmetry; remarks at the inaugural Hinton Lectures in Toronto, article published 2026-11-14.
+
+---
+
+## Q4131
+
+> It's rather like asking a five-year-old child to supervise an extremely tough adult, except the difference in intelligence could be much greater.
+
+- **date**: 2026-11-14
+- **venue**: Forbes Australia — 'Sock puppets': the Hinton Lectures ring a three-year alarm bell on AI outsmarting human control
+- **medium**: speech
+- **source_url**: https://www.forbes.com.au/news/innovation/sock-puppets-hinton-lectures-three-year-ai-alarm-bell/
+- **locator**: Report on the inaugural Hinton Lectures — on supervision
+- **topics**: ["Control Problem","Analogy"]
+- **tier**: B
+- **note**: Child-supervising-an-adult analogy for AI oversight; remarks at the inaugural Hinton Lectures in Toronto, article published 2026-11-14.
+
+---
+
+## Q4132
+
+> There are not many examples in nature of a less intelligent system controlling more intelligent systems.
+
+- **date**: 2026-11-14
+- **venue**: Forbes Australia — 'Sock puppets': the Hinton Lectures ring a three-year alarm bell on AI outsmarting human control
+- **medium**: speech
+- **source_url**: https://www.forbes.com.au/news/innovation/sock-puppets-hinton-lectures-three-year-ai-alarm-bell/
+- **locator**: Report on the inaugural Hinton Lectures — on control
+- **topics**: ["Control Problem","Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: The comma before 'Hinton warns' is normalized to a period; remarks at the inaugural Hinton Lectures in Toronto, article published 2026-11-14.
+
+---
+
+## Q4133
+
+> one of the most important researchers working on AI safety.
+
+- **date**: 2026-11-19
+- **venue**: Defense One — 'I was seriously wrong': Experts say superintelligent AI may arrive as soon as next year
+- **medium**: speech
+- **source_url**: https://www.defenseone.com/threats/2026/11/i-was-seriously-wrong-ai-experts-say-superintelligent-ai-may-arrive-soon-next-year/417348/
+- **locator**: Defense One report — Hinton introducing Paul Christiano at the Hinton Lectures
+- **topics**: ["AI Risk & Alignment","Research Career"]
+- **tier**: B
+- **note**: Lowercase fragment; Hinton's introduction of Paul Christiano before the opening Hinton Lecture in Toronto, quoted in the report published 2026-11-19.
+
