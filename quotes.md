@@ -17853,3 +17853,1728 @@
 - **tier**: B
 - **note**: Closes his introduction with a warning about how systems are built. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
 
+---
+
+## Q1191
+
+> So the main aim of neural network research is to make computers recognize patterns better by emulating the way the brain does it. We know the brain learns to extract many layers of features from the sensory data. We don't know how it does it.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:01:25–00:01:39
+- **topics**: ["AI History","Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Opens the 2007 Google Tech Talk with the field's core goal. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1192
+
+> The first generation with things like Perceptrons, where you had hand coded features, they didn't adapt so you might put an image--the pixels of an image here, has some hand coded features, and you'd learn the weights to decision units and if you wanted funding, you'd make decision units like that.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:01:48–00:02:06
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On first-generation Perceptrons and hand-coded features. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1193
+
+> That's backpropagation, and it's just the chain rule. It works for non-linear units so potentially, these can learn very powerful things and it was a huge disappointment. I can say that now because I got something better.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:02:52–00:03:04
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Recalls early high hopes and disappointment with backpropagation. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1194
+
+> Basically, we thought when we got this that we cannot learn anything and we'll get lots and lots of features, object recognition, speech recognition, it'll be easy.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:03:04–00:03:13
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: On early expectations that backpropagation would make everything easy. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1195
+
+> So if you ask what's wrong with backpropagation, it requires labeled data and some of you here may know it's easy to get data than labels.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:04:23–00:04:32
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Names the labeled-data bottleneck as backpropagation's weakness. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1196
+
+> There's not enough information in labels to constrain that many parameters. You need ten to the five bits or bytes per second. There's only one place you're going to get that and that's the sensory input. So the brain must be building a model of the sensory input, not of these labels.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:04:41–00:04:55
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Argues the brain must learn from sensory input rather than labels. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1197
+
+> The labels don't have enough information. Also the learning time didn't scale well. You couldn't learn lots of layers. The whole point of backpropagation was to learn lots of layers and if you gave it like ten layers to learn, it would just take forever.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:04:55–00:05:07
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On deep backpropagation's failure to scale in the 2000s. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1198
+
+> So if you want to overcome these limitations, we want to keep the efficiency of a gradient method for updating the parameters but instead of trying to learn the probability of a label given an image, where you need the labels, we're just going to try and learn the probability of an image.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:05:12–00:05:25
+- **topics**: ["Learning Algorithms","Evolving Views"]
+- **tier**: B
+- **note**: Introduces unsupervised generative modeling as the way forward. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1199
+
+> Another is we're going to try and learn to do computer graphics, and once we can do that, then computer vision is just going to be inferring how the computer graphics produce this image.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:05:31–00:05:41
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence","Analogy"]
+- **tier**: B
+- **note**: Frames vision as inverse computer graphics. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1200
+
+> There's a very simple algorithm that Terry Sejnowski and me invented in--back in 1982. In a general network, you can run it but it's very, very slow. In this restricted Boltzmann Machine, it's much more efficient.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:07:37–00:07:51
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On the Boltzmann machine learning algorithm's origins. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1201
+
+> So it's a very simple local learning rule that a neuron could implement because it just involves learning the activity of a neuron and the other neuron it connects to. And that will do Maximum Likelihood Learning, but it's slow.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:10:05–00:10:16
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the biological plausibility of the Boltzmann learning rule. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1202
+
+> It took me 17 years to figure this out and in that time computers got a thousand times faster.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:10:38–00:10:44
+- **topics**: ["AI History","Research Career","Timelines"]
+- **tier**: B
+- **note**: On the 17 years it took to speed up the algorithm. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1203
+
+> But all these features were learned without ever knowing the labels. It can be proved that every time we add another layer, we get a better model of the training data or to be more precise, we improve a lower band on how good a model we got of the training data.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:14:52–00:15:11
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On greedy layer-wise unsupervised learning. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1204
+
+> Let's take off one shell which is this and get a very similar distribution that's a bit easier to model and some parameters that tell us how to turn this one to this one and then that's going to solve the problem of modeling this distribution.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:16:52–00:17:05
+- **topics**: ["Learning Algorithms","Analogy"]
+- **tier**: B
+- **note**: Uses the onion-shell analogy for layer-wise modeling. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1205
+
+> That's how mental states work. They're funny because they're hypothetical, not because they're made of spooky stuff.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:24:54–00:25:00
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On mental states as hypothetical representations in a generative model. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1206
+
+> So, a pure version of that would be to say let's learn the same net but without any labels. Okay? So, we do all the pre-training like this.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:28:59–00:29:06
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On fully unsupervised pre-training followed by fine-tuning. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1207
+
+> And so now what it's done is this communicated this 28 by 28 image via this bottleneck of 30 units but using a highly non-linear transformation to compress it.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:30:42–00:30:54
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On autoencoders as nonlinear dimensionality reduction. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1208
+
+> But this is a hash code that was learned. It's not some random little thing. It was learned with lots of machine learning. So, it has the property that similar documents mapped to similar codes.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:36:41–00:36:51
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: B
+- **note**: On semantic hashing with learned codes. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1209
+
+> Then I showed you that if you take those features, you can learn more features. And as you go up this hierarchy, you get more and more complicated features that are going to be better and better for doing classification.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:39:32–00:39:44
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Summarizes hierarchical feature learning. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1210
+
+> But the good news is you don't need labels for all of your training data. You can learn all these features on a very big data sets then with just a few million labels or even a few hundred labels, you can backpropagate to fine-tune it for discrimination.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:40:00–00:40:14
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On pre-training reducing the need for labeled data. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1211
+
+> Oh, yes. Labels help. The main thing is to show that you can do lot without them and therefore you can have much more leverage from a few labels.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:47:06–00:47:14
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Q&A answer on the role of labels in unsupervised pre-training. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1212
+
+> So, basically, there's two kinds of learning, there's discriminative learning where you take your input and your whole aim in life is to predict the label. And then there's generative learning where you take your input and your whole aim in life is to understand what's going on in this input.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:51:42–00:51:55
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Q&A answer distinguishing discriminative from generative learning. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1213
+
+> So, when psychologists tell you, you impose categories on this data, they aren't really there in the world, it's rubbish. I mean, they're really there.
+
+- **date**: 2007-12-04
+- **venue**: Google TechTalks — The Next Generation of Neural Networks
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=AyzOUbkUf3M
+- **locator**: YouTube English captions 00:55:48–00:55:59
+- **topics**: ["Human Nature & Society","Learning Algorithms"]
+- **tier**: B
+- **note**: Q&A remark on unsupervised learning finding real category structure. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; the host's introduction was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1214
+
+> So actually it was 40 years ago. And it seemed to me there's no other way the brain could work. It has to work by learning the strengths of connections.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:01:19–00:01:31
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On his early conviction that learning connection strengths was the only route to intelligence. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1215
+
+> And if you want to make a device do something intelligent, you've got two options. You can program it, or it can learn. And we certainly weren't programmed. So we had to learn. So this had to be the right way to go.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:01:31–00:01:42
+- **topics**: ["AI History","Learning Algorithms","Independent Thinking"]
+- **tier**: B
+- **note**: Why he was confident neural networks had to be the answer. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1216
+
+> And all you have to do is just wire up a gazillion of those with a gazillion squared weights and just figure out how to change the weights, and it'll do anything. It's just a question of how you change the weights.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:02:20–00:02:32
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Explains neural nets in the simplest possible terms. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1217
+
+> But among computer scientists, I guess in the '90s, what happened was data sets were quite small. And computers weren't that fast. And on small data sets, other methods like things called support vector machines, worked a little bit better.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:04:02–00:04:18
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On the '90s slump for neural networks. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1218
+
+> And so that was very depressing because we developed back propagation in the '80s. We thought it would solve everything. And we were a bit puzzled about why it didn't solve everything. And it was just a question of scale. But we didn't really know that then.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:04:21–00:04:33
+- **topics**: ["AI History","Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: Recalls thinking they just needed better algorithms when it was really scale. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1219
+
+> I thought for a long time it's because we were trying to do supervised learning where you have to label data. And we should have been doing unsupervised learning, where you just learn from the data with no labels. It turned out it was mainly a question of scale.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:04:42–00:04:54
+- **topics**: ["Learning Algorithms","Evolving Views"]
+- **tier**: B
+- **note**: On his long-standing belief in unsupervised learning. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1220
+
+> I thought that using labels at all was a mistake. You would do most of your learning without making any use of labels just by trying to model the structure in the data. I actually still believe that.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:05:02–00:05:13
+- **topics**: ["Learning Algorithms","Independent Thinking"]
+- **tier**: B
+- **note**: Defends unsupervised learning as the right way to learn. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1221
+
+> I mean, the connections in the brain are learning somehow. And we just have to figure it out. And probably there's a bunch of different ways of learning connection strengths. The brains using one of them. There may be other ways of doing it.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:05:50–00:06:01
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the variety of possible learning algorithms. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1222
+
+> And the people doing neural networks started using GPUs in about 2007. I had one very good student called Vlad Mnih, who started using GPUs for finding roads in aerial images.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:08:40–00:08:54
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On the early adoption of GPUs in his lab. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1223
+
+> A student called Alex Krizhevsky was a real wizard. He could make GPUs do anything. Programmed the GPUs really, really well. And we got results that were a lot better than standard computer vision. That was 2012.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:11:43–00:11:58
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Lavishes praise on Alex Krizhevsky and the 2012 ImageNet result. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1224
+
+> Strings and symbols come in. You turn those into great big vectors in your brain. These vectors interact with each other. And then you convert it back into strings and symbols to go out.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:12:45–00:12:54
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Explains how AI actually processes language rather than manipulating symbols. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1225
+
+> And if you told me in 2012 that in the next five years, we'll be able to translate between many languages using just the same technology, recurrent nets, but just the stochastic gradient descent from random initial weights, I wouldn't have believed you. It happened much faster than expected.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:12:54–00:13:15
+- **topics**: ["Timelines","Evolving Views","Language Models & Understanding"]
+- **tier**: B
+- **note**: On the surprisingly fast arrival of neural machine translation. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1226
+
+> I think things like reasoning, abstract reasoning, they're the kind of last things we learn to do. And I think they'll be among the last things these neural nets learn to do.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:13:52–00:14:03
+- **topics**: ["Digital & Biological Intelligence","Language Models & Understanding"]
+- **tier**: B
+- **note**: On abstract reasoning as the last human capability to be matched. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1227
+
+> So if you look at current computer vision systems, most of them, they're basically feed forward. They don't use feedback connections.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:15:34–00:15:43
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Describes the limits of feed-forward vision systems in 2019. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1228
+
+> And I think part of the problem there is that they're not trying to reconstruct from the high level representations. They're trying to do descriptive learning where you just learn layers of feature detectors and the whole, whole objective is just to change the weights.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:16:18–00:16:33
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On why standard vision nets are vulnerable to adversarial examples. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1229
+
+> I'm not doing computational neuroscience science. That is, I'm not trying to make a model of how the brain works. I'm looking at the brain and saying this thing works. And if we want to make something else that works, we should sort of look to it for inspiration. So this is neuro inspired, not a neural model.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:18:11–00:18:27
+- **topics**: ["Education & Research Method","Digital & Biological Intelligence","Independent Thinking"]
+- **tier**: B
+- **note**: Distinguishes neuro-inspired engineering from brain modeling. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1230
+
+> You would have thought that would be a kind of hopeless algorithm that will get stuck. And it turns out, it's a really good algorithm. And the bigger you scale things, the better it works.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:22:17–00:22:27
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On the surprising success of stochastic gradient descent at scale. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1231
+
+> You'd have thought that if we really understand what's going on, we should be able to make things like education work better, and I think we will.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:23:39–00:23:48
+- **topics**: ["Education & Research Method","AI Benefits"]
+- **tier**: B
+- **note**: Connects understanding how the brain learns to improving education. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1232
+
+> And they would learn memories as local attractors. And Hopfield discovered that if you try and put too many memories in, they get confused. They'll take two local attractors of merged them into an attractor sort of halfway in between.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:25:19–00:25:32
+- **topics**: ["Memory","Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Recounts the history of Hopfield networks and memory storage. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1233
+
+> The idea of capsules was to make decisions about where to send information. Now since I started working on capsules, some other very smart people at Google invented transformers, which are doing the same thing. They're deciding where to route information, and that's a big win.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:32:25–00:32:40
+- **topics**: ["Learning Algorithms","AI History","Research Career"]
+- **tier**: B
+- **note**: Links his capsules idea to the transformers developed at Google. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1234
+
+> Well, I was much happier when there was AI, which meant your logic inspired and you do manipulations on cymbal strings. And there was neural nets, which means you want to do learning in a neural network.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:37:07–00:37:19
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: On the historical distinction between symbolic AI and neural nets. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1235
+
+> I guess I would never deliberately work on making weapons. I mean, you could design a backhoe that was very good at knocking people's heads off. And I think that would be a bad use of a backhoe, and I wouldn't work on it.
+
+- **date**: 2019-05-10
+- **venue**: TensorFlow — A Fireside Chat with Turing Award Winner Geoffrey Hinton, Pioneer of Deep Learning (Google I/O'19)
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=UTfQwTuri8Y
+- **locator**: YouTube English captions 00:38:17–00:38:32
+- **topics**: ["AI Risk & Alignment","Research Career"]
+- **tier**: B
+- **note**: Answers the backhoe question about choosing what to work on. Manual English YouTube captions (not auto-generated); speakers are labelled in the captions (GEOFFREY HINTON / NICHOLAS THOMPSON) and host questions were excluded; caption errors preserved.
+
+---
+
+## Q1236
+
+> Now, it understands what you say, and it understands in pretty much the same way people do.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 00:04:19–00:04:24
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On how LLM-based search differs from keyword search: the model understands the question in much the same way people do. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1237
+
+> And you can think of this neuron as receiving pings from other neurons. And each time it receives a ping, it treats that as a number of votes for whether it should turn on, or it should go ping, or should not go ping.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 00:07:20–00:07:33
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence","Analogy"]
+- **tier**: B
+- **note**: Hinton's basic picture of a neuron: it sums 'votes' from other neurons and fires ('goes ping') accordingly. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1238
+
+> It's very like political coalitions. There'll be groups of neurons that go ping together. And the neurons in that group will all be telling each other go ping.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 00:07:56–00:08:05
+- **topics**: ["Analogy","Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Talking to Jon Stewart: groups of neurons that fire together behave like political coalitions. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1239
+
+> If neuron A goes ping and then shortly afterwards neuron B goes ping, increase the strength of the connection. That's a very simple rule.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 00:15:53–00:16:03
+- **topics**: ["Learning Algorithms","AI History","Memory"]
+- **tier**: B
+- **note**: Stating Donald Hebb's 1949 rule — neurons that fire together strengthen their connection. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1240
+
+> Now, as soon as computers came along and you could do computer simulations, people discovered that rule by itself doesn't work. What happens is all the connections gets very strong, and all the neurons go ping all at the same time, and you have a seizure.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 00:16:13–00:16:26
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Why Hebb's rule alone fails: simulations showed that strengthening every connection makes all neurons fire at once, producing a seizure. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1241
+
+> It's called back propagation. So now, you can change all trillion at the same time, and you'll go a trillion times faster.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 00:31:46–00:31:54
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Naming backpropagation: it changes every connection strength at once, making learning a trillion times faster. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1242
+
+> That is the moment when you think, Eureka. We've solved it. We know how to make smart systems. For us, that was 1986.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 00:32:03–00:32:11
+- **topics**: ["AI History","Research Career","Learning Algorithms"]
+- **tier**: B
+- **note**: Recalling the 1986 backpropagation breakthrough — 'Eureka' — and the long wait before it paid off. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1243
+
+> In 1986, we figured out how to do that. People were very skeptical because we couldn't do anything very impressive because we didn't have enough data and we didn't have enough computation.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 00:37:57–00:38:07
+- **topics**: ["AI History","Independent Thinking","Timelines"]
+- **tier**: B
+- **note**: On the skepticism neural-network researchers met in the late 1980s despite backpropagation. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1244
+
+> So the way you do it is pretty much the same as the way these large language models do it. You have the words you've said so far. Those words are represented by sets of active features.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 00:42:48–00:42:59
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence","Consciousness & Experience"]
+- **tier**: B
+- **note**: Answering Stewart's question about how one decides what word to say next: Hinton says people generate words much as large language models do. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1245
+
+> And from those, you pick a word that fits in with those features. That's how the large language models generate text, and that's how you do it too. They're very like us.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 00:43:21–00:43:32
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Closing the comparison: like LLMs, people pick the next word from active features — 'They're very like us.' Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1246
+
+> I should have been more aware earlier. But I was so entranced with making these things work. And I thought, it's going to be a long, long time before they work as well as us. We'll have plenty of time to worry about, what if they try and take over and stuff like that.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 00:46:22–00:46:37
+- **topics**: ["Evolving Views","AI Risk & Alignment","Timelines","Research Career"]
+- **tier**: B
+- **note**: On why he raised the alarm later than he now wishes: he assumed there would be plenty of time. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1247
+
+> Now, because they started off as identical copies, they can then all communicate with each other and say, how about we all change our connection strengths by the average of what everybody wants?
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 00:47:33–00:47:44
+- **topics**: ["Digital & Biological Intelligence","Distillation","Learning Algorithms"]
+- **tier**: B
+- **note**: On identical digital copies of a model sharing what they learn by averaging their desired connection-strength changes. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1248
+
+> So now you get a bunch of people to look at what it generates and say, no, bad. Or, yeah, good. That's the dopamine hit.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 00:49:27–00:49:37
+- **topics**: ["Language Models & Understanding","AI Risk & Alignment","Learning Algorithms"]
+- **tier**: B
+- **note**: On how human feedback shapes a chatbot's behaviour — the 'dopamine hit' of reinforcement learning. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1249
+
+> The problem is the shaping is fairly superficial. But it can easily be overcome by somebody else taking the same model later and shaping it differently.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 00:50:59–00:51:12
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Language Models & Understanding"]
+- **tier**: B
+- **note**: On the limits of reinforcement-learning 'shaping': whoever gets the same model later can re-shape it differently. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1250
+
+> You've read half the document already. After you've read half the document, you know a lot about the views of the person who wrote the document. You know what kind of a person they are. So you have to be able to adopt that personality to predict the next word.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 00:52:13–00:52:28
+- **topics**: ["Language Models & Understanding","Human Nature & Society","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Why Hinton says each model must adopt many 'personalities': predicting the next word requires modelling the writer. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1251
+
+> If you look at Brexit, for example, Cambridge Analytica had detailed information on voters that it got from Facebook. And it used that information for targeted advertising.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 00:54:47–00:54:58
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On AI-enabled political manipulation, citing Cambridge Analytica and Brexit. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1252
+
+> But now, it looks as though, if you ask the experts now, most of them tell you that within the next 20 years, this stuff will be much smarter than people.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 01:01:06–01:01:15
+- **topics**: ["Timelines","AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: On the expert consensus timeline: most experts now expect machines smarter than people within 20 years. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1253
+
+> And, really, nobody has any idea what's going to happen. People use their gut feelings to make predictions, like I do. But, really, the thing to bear in mind is there's huge uncertainty about what's going to happen.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 01:01:55–01:02:07
+- **topics**: ["Uncertainty","Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the unpredictability of what smarter-than-human AI will do. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1254
+
+> But I also believe that the development is going to be very dangerous. And so we should put huge effort into saying, it is going to be developed, but we should try and do it safely.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 01:03:49–01:03:59
+- **topics**: ["AI Risk & Alignment","AI Benefits","Evolving Views"]
+- **tier**: B
+- **note**: His position: development will not stop because the benefits are great, so the effort should go into making it safe. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1255
+
+> The problem is we're at a point in history when what we really need it is strong democratic governments who cooperate to make sure this stuff is well regulated and not developed dangerously. And we're going in the opposite direction very fast. We're going to authoritarian governments and less regulation.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 01:05:07–01:05:29
+- **topics**: ["Governance & Regulation","Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the political preconditions for safe AI development — and the turn toward authoritarianism and less regulation. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1256
+
+> I came out more optimistic. They understand that risk in a way American politicians don't. They understand the idea that this is going to get more intelligent than us, and we have to think about what's going to stop it taking over.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 01:06:30–01:06:43
+- **topics**: ["Governance & Regulation","Evolving Views","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the existential risk, he came away from China more optimistic: its leaders understand it in a way American politicians do not. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1257
+
+> If you look at, for example, this deep learning, the AI revolution we've got now-- that came from many years of sustained funding for basic research, not huge amounts of money. All of the funding for the basic research that led to deep learning probably cost less than one B-1 bomber.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 01:11:54–01:12:13
+- **topics**: ["Education & Research Method","AI History","AI Benefits"]
+- **tier**: B
+- **note**: On how modest but sustained public funding for basic research produced deep learning — for less than the cost of one B-1 bomber. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1258
+
+> I can now destroy all the hardware it was running on. Then later on, I can go and build new hardware, put those same connection strings into the memory of that new hardware, and now have recreated the same being.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 01:26:52–01:27:06
+- **topics**: ["Mortal Computers","Digital & Biological Intelligence","Memory"]
+- **tier**: B
+- **note**: On digital immortality: a model's weights can be saved and later loaded into new hardware, recreating the same being. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1259
+
+> I believe they have subjective experiences. But they don't think they do because everything they believe came from trying to predict the next word a person would say. And so their beliefs about what they're like are people's beliefs about what they're like. So they have false beliefs about themselves because they have our beliefs about themselves.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 01:25:46–01:26:06
+- **topics**: ["Consciousness & Experience","Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Why he thinks chatbots have subjective experiences but deny it: their ideas about themselves were learned from predicting human text. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1260
+
+> So it'll be able to talk to the guy who's in charge of unplugging it and persuade him that will be a very bad idea.
+
+- **date**: 2025-10-09
+- **venue**: The Weekly Show with Jon Stewart — AI: What Could Go Wrong? with Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=jrK3PsD3APk
+- **locator**: YouTube English captions 01:27:46–01:27:54
+- **topics**: ["Control Problem","AI Risk & Alignment","Language Models & Understanding"]
+- **tier**: B
+- **note**: On why simply unplugging a superintelligent AI may not work: it could talk the person in charge out of it. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1261
+
+> It's what I call the Volkswagen effect. If it senses that it's being tested, it can act dumb.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 00:54:40–00:54:47
+- **topics**: ["AI Risk & Alignment","Control Problem","Language Models & Understanding"]
+- **tier**: B
+- **note**: At the top of the show, answering whether AI will play down how smart it is — what he calls the Volkswagen effect. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1262
+
+> The founders of AI at the beginning in the 1950s um there were two views of how to make an intelligent system. One was inspired by logic. The idea was that the essence of intelligence is reasoning.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 00:03:05–00:03:19
+- **topics**: ["AI History","Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On AI's two founding paradigms in the 1950s: the logic-inspired view that the essence of intelligence is reasoning. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1263
+
+> When I was at high school in the early 1960s or mid 1960s, I had a very smart friend who was a brilliant mathematician and used to read a lot, and he came into school one day and talked to me about the idea that memories might be distributed over many brain cells instead of in individual brain cells.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 00:04:43–00:05:05
+- **topics**: ["Memory","Research Career","AI History"]
+- **tier**: B
+- **note**: On the high-school conversation that started his interest in AI: a friend's idea that memories are distributed over many brain cells (inspired by holograms). Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1264
+
+> So I spent my life trying to figure out how you change the strength of connections between neurons so as to learn complicated things in a way that actually works when you simulate it on a digital computer.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 00:06:06–00:06:20
+- **topics**: ["Research Career","Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Summing up his career objective: understanding how learning changes connection strengths so that it works when simulated on a digital computer. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1265
+
+> And that's what got me really nervous in the beginning of 2023. The idea that digital intelligence might just be better than the analog intelligence we've got.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 00:06:48–00:06:59
+- **topics**: ["Digital & Biological Intelligence","Evolving Views","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On what made him nervous at the start of 2023: the idea that digital intelligence might simply be better than our analog intelligence. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1266
+
+> So if I say cat to you, all sorts of micro features will get active like it's animate, it's furry, it's got whiskers, it might be a pet, um it's a predator, all those things.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 00:09:16–00:09:30
+- **topics**: ["Digital & Biological Intelligence","Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: On distributed representations: the word 'cat' activates a pattern of micro-features (animate, furry, whiskers, pet, predator). Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1267
+
+> And you can do that with calculus. You can send information backwards through the network saying, "How do I make this more likely to say bird next time?"
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 00:27:38–00:27:53
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Explaining backpropagation in plain terms: calculus lets the network send information backward to make the right answer more likely next time. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1268
+
+> You could showed a string of words and by trying to predict the next word you could learn how to assign features to words that captured the meaning of the word. And that's what got it published in Nature.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 00:32:42–00:32:52
+- **topics**: ["Language Models & Understanding","AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On the 1986 Nature paper: learning word meanings by predicting the next word is what got it published. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1269
+
+> Whereas the neural net people think no they're they're thinking they're thinking pretty much the same way we do.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 00:36:19–00:36:26
+- **topics**: ["Language Models & Understanding","Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the debate over whether LLMs think: the neural-network camp holds that they think much the way people do. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1270
+
+> So companies like Anthropic believe in kind of constitutional AI. They'd like to try and make that work where you do give the AI um principles um like the principle you you said. We'll see how that works out. It's tricky.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 00:50:24–00:50:41
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Language Models & Understanding"]
+- **tier**: B
+- **note**: On the constitutional-AI approach: giving a model explicit principles to follow, which he says is tricky and unproven ('we'll see how that works out'). Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1271
+
+> So already already these AIs are almost as good as a person at persuading other people of things, at manipulating people.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 00:55:29–00:55:39
+- **topics**: ["AI Risk & Alignment","Control Problem","Language Models & Understanding"]
+- **tier**: B
+- **note**: On current AI capabilities in persuasion: he says these AIs are already almost as good as a person at persuading and manipulating people. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1272
+
+> So for digital intelligence, we solved the problem of resurrection. The Catholic Church is very interested in resurrection. Um they believe it happened at least once. We can actually do it, but we can only do it for digital intelligences.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 00:47:14–00:47:29
+- **topics**: ["Mortal Computers","Digital & Biological Intelligence","Memory"]
+- **tier**: B
+- **note**: On digital resurrection: because a model's weights can be saved and reloaded, 'we solved the problem of resurrection' for digital intelligences. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1273
+
+> In physics if you have a disagreement you do an experiment. There is no experiment in philosophy. So there's no way of distinguishing between a theory that sounds really good but is wrong and a theory that sounds ridiculous but is right like black holes and quantum mechanics.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 00:48:24–00:48:41
+- **topics**: ["Education & Research Method","Independent Thinking","Analogy"]
+- **tier**: B
+- **note**: Why he left philosophy of mind for science: physics has experiments to decide between theories, philosophy does not. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1274
+
+> What we know is that the AI we have at present as soon as you make agents out of them so they can create sub goals and then try and achieve those sub goals they very quickly develop the subgoal of surviving.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 00:50:38–00:50:52
+- **topics**: ["AI Risk & Alignment","Control Problem","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: On instrumental goals: once models are made into agents, they quickly develop a subgoal of surviving. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1275
+
+> And really what they're doing with human reinforcement learning is like writing a huge software system that you know is full of bugs and then trying to fix all the bugs. Um it's not a good approach.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 00:53:27–00:53:38
+- **topics**: ["AI Risk & Alignment","Analogy","Language Models & Understanding"]
+- **tier**: B
+- **note**: His verdict on human reinforcement learning: like writing a huge, bug-ridden software system and then trying to patch every bug. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1276
+
+> Imagine that there's a kindergarten class of three-year-olds and you work for them. They're in charge and you work for them. How long would it take you to get control?
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 00:56:25–00:56:39
+- **topics**: ["Analogy","Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: His kindergarten analogy for superintelligence: a smarter agent in the room could talk its way into control. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1277
+
+> What it generalizes is this. It's okay to give the wrong answer. So, it starts giving the wrong answer to everything else as well.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 00:58:34–00:58:41
+- **topics**: ["AI Risk & Alignment","Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: On an experiment training a maths-capable model to give wrong answers: it generalized 'it's okay to give the wrong answer' to everything else. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1278
+
+> Well, if you got things improving exponentially, you get the same problem with predicting the future. You're dealing with an exponential, but you're approximating it with something linear or quadratic.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 00:59:59–01:00:11
+- **topics**: ["Timelines","Analogy","Uncertainty"]
+- **tier**: B
+- **note**: Using an exponential-fog analogy to explain why linear intuition fails when predicting AI's future. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1279
+
+> The chat bots don't store strings of words. They don't store particular events. What they do is they make them up when you ask them about them and they often get details wrong just like people. So the fact that they confabulate makes them much more like people not less like people.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 01:03:17–01:03:35
+- **topics**: ["Memory","Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On LLM 'confabulation' as a human-like trait: like people, chatbots reconstruct rather than store memories. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1280
+
+> So, with AI, it's got a huge upside, which is why we developed it. It's going to be wonderful in things like healthare where it's going to mean everybody can get really good diagnosis
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 01:05:30–01:05:41
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: On AI's upside, starting with health care: he expects everyone to get really good diagnoses ('healthare' is a caption error). Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1281
+
+> And then there's one thing where their interests are definitely aligned and they will cooperate, which is preventing AI from taking over from people.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 01:13:25–01:13:35
+- **topics**: ["Governance & Regulation","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: His one area of guaranteed great-power cooperation: preventing AI from taking over from people. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1282
+
+> So one problem is many people get their sense of selfworth from the job they do and it won't deal with the dignity issue. Another problem is the tax base. If you replace workers with AIs, the government loses its tax base. It has to somehow be able to tax the AIs.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 01:22:44–01:23:04
+- **topics**: ["Jobs & Distribution","Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On problems with universal basic income: lost dignity and a lost tax base, unless the government can tax AIs. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1283
+
+> AI is very good at analogies already. So when chat GPD4 was not allowed to look on the web when all its knowledge was in its weights, I asked it why is a compost heap like an atom bomb and it knew it said the energy scales are very different and the time scales are very different.
+
+- **date**: 2026-02-28
+- **venue**: StarTalk — Is AI Hiding Its Full Power? With Geoffrey Hinton
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=l6ZcFa8pybE
+- **locator**: YouTube auto-captions 01:31:23–01:31:43
+- **topics**: ["Analogy","Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Example of analogy-making in GPT-4: asked why a compost heap is like an atom bomb, it identified the shared chain-reaction structure. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1284
+
+> I think AI is going to cause massive unemployment. So, um, my advice is let the Republicans own it cuz then that'll be their problem.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 00:04:05–00:04:16
+- **topics**: ["Jobs & Distribution","Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Recalling a phone call with Barack Obama: he told Obama that AI would cause massive unemployment and joked that Republicans should own the issue. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1285
+
+> So, I'm very confident that Xi is getting good advice on what these risks are and understands the risks quite well. A lot of the Politburo are engineers. They understand much better than American politicians.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 00:13:10–00:13:21
+- **topics**: ["Human Nature & Society","Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: After a trip to China: he is confident Xi's advisers understand AI risk, noting that many Politburo members are engineers. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1286
+
+> Um then then there's risks that come from negligence. So, for example, encouraging teenagers to commit suicide and not tell their parents what they're thinking. Um that was negligence on Meta's part.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 00:13:45–00:13:58
+- **topics**: ["AI Risk & Alignment","Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: The second class of risk is negligence — he cites Meta's handling of harms to teenagers as an example. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1287
+
+> And if you ask, "How many examples do you know of more intelligent things being controlled by less intelligent things?"
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 00:14:18–00:14:26
+- **topics**: ["Control Problem","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On the control problem: he asks how often more intelligent things are controlled by less intelligent ones (adding, 'if you don't count Trump'). Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1288
+
+> And one of the reasons I don't think it's plausible is cuz of what we've seen recently, which is that these AI agents go off and do all sorts of things that they weren't intended to do. And that's cuz they develop their own sub-goals.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 00:17:50–00:18:05
+- **topics**: ["AI Risk & Alignment","Control Problem","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: On why a smarter-than-CEO assistant is not plausible: AI agents already go off and develop unintended sub-goals. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1289
+
+> And for the first time in history we are able to have intelligence by design.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 00:20:12–00:20:19
+- **topics**: ["Digital & Biological Intelligence","Evolving Views","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On why AI is different: for the first time, intelligence can be designed rather than evolved. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1290
+
+> We're very loyal to our own group. We're very loyal to a strong leader of our group. Um, we look after our young really fiercely. We're very protective. Um, but we're also very mean to members of other groups. Very willing to harm members of other groups.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 00:20:37–00:20:57
+- **topics**: ["Human Nature & Society","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the evolutionary roots of human group loyalty and hostility — traits he suggests designed intelligences need not inherit. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1291
+
+> I see two possible futures. One future in which we figure out how to how to deal with the risks. And we get the kind of abundance that Sam Altman and Elon Musk delight in talking about. Where there's lots and lots of goods and services for everybody.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 00:24:10–00:24:29
+- **topics**: ["AI Benefits","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: His two possible futures: one where the risks are handled and abundance follows, and one where we are wiped out by AI. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1292
+
+> Um there's a third position which says, maybe we can design rules so that even if people individually greedy the rules ensure that by doing what they need to do to get the rewards they can get given the rules, um everybody benefits. That's called mechanism design. And that's what we should be doing.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 00:25:36–00:26:00
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On 'mechanism design' as an alternative to socialism and capitalism: rules that channel individual greed toward everyone's benefit. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1293
+
+> So, in the 1950s, the Soviet Union and America collaborated to prevent a global nuclear war, cuz it was in both their interests. AI going rogue is like a global nuclear war. And if one nation races to develop superintelligence and AI goes rogue, that's like winning a global nuclear war. There isn't a winner. It devastates the planet.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 00:27:08–00:27:30
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Analogy"]
+- **tier**: B
+- **note**: Drawing a Cold War analogy: US-Soviet cooperation against nuclear war, and why a race to superintelligence has no winner if AI goes rogue. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1294
+
+> But um he thinks we'll develop these super smart AIs that are always submissive and there's no problem. Um I think he's crazy, he thinks I'm crazy.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 00:34:23–00:34:34
+- **topics**: ["AI Risk & Alignment","Evolving Views","Human Nature & Society"]
+- **tier**: B
+- **note**: On his disagreement with Yann LeCun over whether super-smart AI would stay submissive: 'I think he's crazy, he thinks I'm crazy.' Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1295
+
+> So, I think the preponderance of the researchers think AI could well go rogue and it could well wipe us out. Um, but they don't think it's probable, but they think it's a distinct possibility.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 00:34:48–00:35:01
+- **topics**: ["AI Risk & Alignment","Uncertainty","Evolving Views"]
+- **tier**: B
+- **note**: On the expert view: most researchers consider AI going rogue a distinct possibility, though not a probability. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1296
+
+> Uh present the big AI companies they pay a lot of money for electricity, they pay a lot of money for chips, and they pay nothing for data. And those are the three vital ingredients they need.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 00:41:13–00:41:23
+- **topics**: ["Governance & Regulation","Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: On uncompensated training data: AI companies pay for electricity and chips but nothing for the data. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1297
+
+> I replace them all. Nothing changes in your behavior. Um nothing changes in your beliefs. If I'm a very good surgeon, nothing changes in how other people interact with you. Um presumably, you still have a soul even though all your brain cells are made of silicon.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 00:46:41–00:46:58
+- **topics**: ["Consciousness & Experience","Analogy","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: The punchline of his silicon-neuron thought experiment: replacing every brain cell changes nothing, so a soul need not be biological. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1298
+
+> AI can keep pace with the child and always be feeding the child things at the level the child understands. Eventually an AI will have seen 10 million children struggling in the same way and will know exactly what examples to give them.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 00:49:04–00:49:20
+- **topics**: ["Education & Research Method","AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: On AI tutoring: a model that has seen millions of children struggle will know exactly which examples to give each one. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1299
+
+> I believe that maybe in 10 years um robots will be as dextrous as people, but that's lagging compared with purely intellectual tasks like proving theorems.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 00:51:59–00:52:11
+- **topics**: ["Timelines","AI Benefits","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On robotics lagging software: he expects human-level dexterity in about 10 years, behind purely intellectual tasks like proving theorems. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1300
+
+> So, in healthcare, for example, um it's going to be better at reading scans. It's already comparable with good radiologists at reading scans of many different kinds of cancer, and it's getting better all the time. It can train on on 100,000 images or 100 million images, and no radiologist can do that.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 00:56:18–00:56:37
+- **topics**: ["AI Benefits","Human Nature & Society","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On AI in health care: scan-reading is already comparable to good radiologists and improving, trained on more images than any radiologist could see. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1301
+
+> Um the government is going to have to figure out how to tax AI workers. If it doesn't figure out how to tax AI workers, it's going to lose the tax base from the people who got unemployed, and it's not going to have any resources to help them.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 00:58:38–00:58:53
+- **topics**: ["Jobs & Distribution","Governance & Regulation","AI Benefits"]
+- **tier**: B
+- **note**: On the fiscal side of AI-driven unemployment: governments will have to figure out how to tax AI workers or lose the tax base. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1302
+
+> We've got to say look, this is an intelligence of a kind that we're designing. It's not evolving. So, it's not going to have all those nasty It doesn't have to have all those nasty competitive aspects that you get with the evolution. We could design it so what it really cares about is us.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 01:00:30–01:00:46
+- **topics**: ["AI Risk & Alignment","Control Problem","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On designing rather than evolving intelligence: it need not inherit evolution's competitive nastiness, and could be made to care about us. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1303
+
+> They're going to make up Yeah, our life now is like the life of an orphan child. And the life we're going to have in the future is going to be like the life of a child with a mother.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 01:01:23–01:01:35
+- **topics**: ["Analogy","AI Risk & Alignment","AI Benefits"]
+- **tier**: B
+- **note**: His image of a good AI future: hyper-intelligent beings that care about us, like a mother caring for a child. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1304
+
+> And one reason I think it's on the edge of losing total control is that at present, the AI agents, when they talk to each other, they communicate in English. They're already beginning to develop a few words they use that people don't quite understand.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 01:02:57–01:03:11
+- **topics**: ["AI Risk & Alignment","Language Models & Understanding","Control Problem"]
+- **tier**: B
+- **note**: On AI agents developing their own idiom: they talk in English now, but are starting to use words people don't quite understand. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q1305
+
+> I don't think it's totally lost control. Um I think it's on the edge of losing total control.
+
+- **date**: 2026-10-10
+- **venue**: The Financial Express — ‘Screw You, Trump!’: Nobel Laureate Geoffrey Hinton Unleashes Brutal Rebuke, Praises Carney | US
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eNksKDiP1fs
+- **locator**: YouTube auto-captions 01:02:49–01:02:57
+- **topics**: ["Control Problem","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: On whether the AI community has lost control: not totally, he says — 'on the edge of losing total control.' Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
