@@ -8,7 +8,7 @@
 
 这是一个以**英文原文**为核心的辛顿语录整理项目：每条语录都能回溯到一手文字稿、演讲/论文原文，或权威媒体的逐字实录，并带有日期、场合、定位、分级和主题标签。仓库同时提供 [`SKILL.md`](SKILL.md)，让 AI Agent 在回答“辛顿说过什么”之前先检索语料，命中就引原文与出处，没命中就明说没有。
 
-**当前版本：v1.47 语料（3741 条，A 级 541、B 级 3200，已逐条与来源正文核对）**，来自 336 个已核验来源，覆盖 13 个主题簇 + 9 个交叉标签（共 22 个标签），时间跨度 1986-10-09 → 2026-12-27；字段规范、校验脚本、主题/时间线视图和 Skill 调用规则均已跑通。
+**当前版本：v1.48 语料（3825 条，A 级 625、B 级 3200，已逐条与来源正文核对）**，来自 359 个已核验来源，覆盖 13 个主题簇 + 9 个交叉标签（共 22 个标签），时间跨度 1986-10-09 → 2026-12-27；字段规范、校验脚本、主题/时间线视图和 Skill 调用规则均已跑通。
 
 ## 语言约定
 
@@ -87,7 +87,7 @@ python3 scripts/validate.py     # 校验 quotes.md：结构、字段、枚举、
 python3 scripts/build_views.py  # 由 quotes.md 重新生成主题/时间线视图
 ```
 
-当前统计：3741 条（A 级 541、B 级 3200），336 个已核验来源，22 个主题标签（13 个主题簇 + 9 个交叉标签），1986-10-09 至 2026-12-27。各主题分布见 [`references/quotes-by-topic.md`](references/quotes-by-topic.md) 与 [`references/timeline.md`](references/timeline.md)，来源清单见 [`references/sources.md`](references/sources.md)。
+当前统计：3825 条（A 级 625、B 级 3200），359 个已核验来源，22 个主题标签（13 个主题簇 + 9 个交叉标签），1986-10-09 至 2026-12-27。各主题分布见 [`references/quotes-by-topic.md`](references/quotes-by-topic.md) 与 [`references/timeline.md`](references/timeline.md)，来源清单见 [`references/sources.md`](references/sources.md)。
 
 ## 作为 Agent Skill 使用
 
@@ -150,7 +150,8 @@ python3 scripts/build_views.py  # 由 quotes.md 重新生成主题/时间线视�
 - [x] v1.45 扩充：3362 条、319 个来源；新增 10 个正式/第一手来源（2018–2026）：归档 X 帖文、多伦多大学关于辛顿讲座与诺奖活动的报道、TIME 观点文章及 MIT 讲座摘要
 - [x] v1.46 扩充：3541 条、327 个来源；新增 8 个带英文字幕的 YouTube 来源（2025–2026）：Atlantic Re:think、彭博 Wall Street Week、国王学院创业实验室、Nayeema Raza、CNN 联合国报道、Starmus VIII、第四频道新闻与 ALDE 都柏林论坛
 - [x] v1.47 扩充：3741 条、336 个来源；新增 9 个 2023 年前带英文字幕的 YouTube 讲座与访谈（2010–2019）：约翰霍普金斯 CLSP、IPAM、剑桥研讨会、TVO、CIFAR 晚宴演讲、BBVA、多伦多大学新闻、RE•WORK 与多伦多全球论坛
-- [ ] 继续向 3741 条以上扩充：YouTube 访谈、X 原帖、国会证词实录、更多讲座与更早年代
+- [x] v1.48 扩充：3825 条、359 个来源；新增 23 篇辛顿合作论文、预印本与序言（1990–2026），含 International AI Safety Report 2025/2026 与 Managing extreme AI risks amid rapid progress
+- [ ] 继续向 3825 条以上扩充：YouTube 访谈、X 原帖、国会证词实录、更多讲座与更早年代
 - [ ] 每月巡检 X 与新访谈，新语录用新 `id` 追加并版本化
 - [ ] 如需中文译文，另立独立字段或文件，不混入英文原文条目
 

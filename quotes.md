@@ -56118,3 +56118,1263 @@
 - **tier**: B
 - **note**: Asked how close we are to the singularity, he reuses the fog analogy to say it lies beyond foreseeable time. Auto-generated YouTube captions (punctuated ASR); ASR errors are preserved verbatim. Joint interview with Yoshua Bengio and Hinton moderated by Heather Reisman; only turns explicitly addressed to Hinton or clearly attributable to him are quoted.
 
+---
+
+## Q3742
+
+> Connectionist networks are composed of relatively simple, neuron-like processing elements that store all their long-term knowledge in the strengths of the connections between processors.
+
+- **date**: 1990-11
+- **venue**: Preface to the Special Issue on Connectionist Symbol Processing — Hinton (Artificial Intelligence 46, 1-4, 1990)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/AIJpreface.pdf
+- **locator**: Opening paragraph 1, sentence 1
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Editorial preface by Hinton introducing the Artificial Intelligence special issue on connectionist symbol processing (Artificial Intelligence 46, 1-4, 1990). The preface has no abstract, so the opening paragraphs are quoted verbatim; the line-break hyphen in 'processing' was joined.
+
+---
+
+## Q3743
+
+> In the last decade there has been considerable progress in developing learning procedures for these networks that allow them to automatically construct their own internal representations [6-8, 10].
+
+- **date**: 1990-11
+- **venue**: Preface to the Special Issue on Connectionist Symbol Processing — Hinton (Artificial Intelligence 46, 1-4, 1990)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/AIJpreface.pdf
+- **locator**: Opening paragraph 1, sentence 2
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Editorial preface by Hinton introducing the Artificial Intelligence special issue on connectionist symbol processing (Artificial Intelligence 46, 1-4, 1990). The preface has no abstract, so the opening paragraphs are quoted verbatim; the line-break hyphen in 'processing' was joined.
+
+---
+
+## Q3744
+
+> Within the connectionist community, there has been a long and unresolved debate between those who favor localist representations in which each processing element corresponds to a meaningful concept [3, 11] and those who favor distributed representations.
+
+- **date**: 1990-11
+- **venue**: Preface to the Special Issue on Connectionist Symbol Processing — Hinton (Artificial Intelligence 46, 1-4, 1990)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/AIJpreface.pdf
+- **locator**: Opening paragraph 2, sentence 1
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: A
+- **note**: Editorial preface by Hinton introducing the Artificial Intelligence special issue on connectionist symbol processing (Artificial Intelligence 46, 1-4, 1990). The preface has no abstract, so the opening paragraphs are quoted verbatim; the line-break hyphen in 'processing' was joined.
+
+---
+
+## Q3745
+
+> The major criticism of distributed representations has been that they cannot handle structured knowledge properly and this criticism has motivated many of the papers in this issue.
+
+- **date**: 1990-11
+- **venue**: Preface to the Special Issue on Connectionist Symbol Processing — Hinton (Artificial Intelligence 46, 1-4, 1990)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/AIJpreface.pdf
+- **locator**: Opening paragraph 2, sentence 2
+- **topics**: ["AI History","Education & Research Method"]
+- **tier**: A
+- **note**: Editorial preface by Hinton introducing the Artificial Intelligence special issue on connectionist symbol processing (Artificial Intelligence 46, 1-4, 1990). The preface has no abstract, so the opening paragraphs are quoted verbatim; the line-break hyphen in 'processing' was joined.
+
+---
+
+## Q3746
+
+> The standard GTM (generative topographic mapping) algorithm assumes that the data on which it is trained consists of independent, identically distributed (i.i.d.) vectors.
+
+- **date**: 1997-09
+- **venue**: GTM Through Time — Bishop, Hinton & Strachan (IEE Fifth International Conference on Artificial Neural Networks, Cambridge, 1997, pp. 111-116)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/gtmtt.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: IEE Fifth International Conference on Artificial Neural Networks (Cambridge, 1997) paper by Bishop, Hinton and Strachan extending generative topographic mapping to time series via an HMM emission density. Quoted from the author-hosted PDF text layer; ligature in 'Geoffrey' normalized; the abstract text is clean ASCII.
+
+---
+
+## Q3747
+
+> In this paper we show how the GTM algorithm can be extended to model time series by incorporating it as the emission density in a hidden Markov model.
+
+- **date**: 1997-09
+- **venue**: GTM Through Time — Bishop, Hinton & Strachan (IEE Fifth International Conference on Artificial Neural Networks, Cambridge, 1997, pp. 111-116)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/gtmtt.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: IEE Fifth International Conference on Artificial Neural Networks (Cambridge, 1997) paper by Bishop, Hinton and Strachan extending generative topographic mapping to time series via an HMM emission density. Quoted from the author-hosted PDF text layer; ligature in 'Geoffrey' normalized; the abstract text is clean ASCII.
+
+---
+
+## Q3748
+
+> We illustrate the performance of GTM through time using flight recorder data from a helicopter.
+
+- **date**: 1997-09
+- **venue**: GTM Through Time — Bishop, Hinton & Strachan (IEE Fifth International Conference on Artificial Neural Networks, Cambridge, 1997, pp. 111-116)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/gtmtt.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: IEE Fifth International Conference on Artificial Neural Networks (Cambridge, 1997) paper by Bishop, Hinton and Strachan extending generative topographic mapping to time series via an HMM emission density. Quoted from the author-hosted PDF text layer; ligature in 'Geoffrey' normalized; the abstract text is clean ASCII.
+
+---
+
+## Q3749
+
+> We describe a learning procedure for a generative model that contains a hidden Markov Random Field (MRF) which has directed connections to the observable variables.
+
+- **date**: 2005-01
+- **venue**: Learning Causally Linked Markov Random Fields — Hinton, Osindero & Bao (AISTATS 2005, 10th International Workshop on Artificial Intelligence and Statistics, Barbados)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/chmrf9.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: AISTATS 2005 paper by Hinton, Osindero and Bao combining variational inference with mean-field contrastive divergence for causally linked Markov random fields. Quoted from the author-hosted PDF text layer; line-break hyphens joined ('generative', 'approximation', 'partition', 'maximizing', 'version', 'extension').
+
+---
+
+## Q3750
+
+> Despite the intractable partition function of the MRF, the weights on the directed connections and the variational approximation itself can be learned by maximizing a lower bound on the log probability of the observed data.
+
+- **date**: 2005-01
+- **venue**: Learning Causally Linked Markov Random Fields — Hinton, Osindero & Bao (AISTATS 2005, 10th International Workshop on Artificial Intelligence and Statistics, Barbados)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/chmrf9.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: AISTATS 2005 paper by Hinton, Osindero and Bao combining variational inference with mean-field contrastive divergence for causally linked Markov random fields. Quoted from the author-hosted PDF text layer; line-break hyphens joined ('generative', 'approximation', 'partition', 'maximizing', 'version', 'extension').
+
+---
+
+## Q3751
+
+> We show that this hybrid model simultaneously learns parts of objects and their inter-relationships from intensity images.
+
+- **date**: 2005-01
+- **venue**: Learning Causally Linked Markov Random Fields — Hinton, Osindero & Bao (AISTATS 2005, 10th International Workshop on Artificial Intelligence and Statistics, Barbados)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/chmrf9.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: AISTATS 2005 paper by Hinton, Osindero and Bao combining variational inference with mean-field contrastive divergence for causally linked Markov random fields. Quoted from the author-hosted PDF text layer; line-break hyphens joined ('generative', 'approximation', 'partition', 'maximizing', 'version', 'extension').
+
+---
+
+## Q3752
+
+> Conditional Restricted Boltzmann Machines (CRBMs) are rich probabilistic models that have recently been applied to a wide range of problems, including collaborative filtering, classification, and modeling motion capture data.
+
+- **date**: 2011-07
+- **venue**: Conditional Restricted Boltzmann Machines for Structured Output Prediction — Mnih, Larochelle & Hinton (UAI 2011, 27th Conference on Uncertainty in Artificial Intelligence)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/uai_crbms.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: UAI 2011 paper by Mnih, Larochelle and Hinton on learning and prediction with conditional restricted Boltzmann machines for structured outputs. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens joined ('algorithms', 'conditional', 'models', 'Contrastive').
+
+---
+
+## Q3753
+
+> While much progress has been made in training non-conditional RBMs, these algorithms are not applicable to conditional models and there has been almost no work on training and generating predictions from conditional RBMs for structured output problems.
+
+- **date**: 2011-07
+- **venue**: Conditional Restricted Boltzmann Machines for Structured Output Prediction — Mnih, Larochelle & Hinton (UAI 2011, 27th Conference on Uncertainty in Artificial Intelligence)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/uai_crbms.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: UAI 2011 paper by Mnih, Larochelle and Hinton on learning and prediction with conditional restricted Boltzmann machines for structured outputs. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens joined ('algorithms', 'conditional', 'models', 'Contrastive').
+
+---
+
+## Q3754
+
+> We first argue that standard Contrastive Divergence-based learning may not be suitable for training CRBMs.
+
+- **date**: 2011-07
+- **venue**: Conditional Restricted Boltzmann Machines for Structured Output Prediction — Mnih, Larochelle & Hinton (UAI 2011, 27th Conference on Uncertainty in Artificial Intelligence)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/uai_crbms.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Independent Thinking"]
+- **tier**: A
+- **note**: UAI 2011 paper by Mnih, Larochelle and Hinton on learning and prediction with conditional restricted Boltzmann machines for structured outputs. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens joined ('algorithms', 'conditional', 'models', 'Contrastive').
+
+---
+
+## Q3755
+
+> We show that the new learning algorithms can work much better than Contrastive Divergence on both types of problems.
+
+- **date**: 2011-07
+- **venue**: Conditional Restricted Boltzmann Machines for Structured Output Prediction — Mnih, Larochelle & Hinton (UAI 2011, 27th Conference on Uncertainty in Artificial Intelligence)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/uai_crbms.pdf
+- **locator**: Abstract, sentence 7
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: UAI 2011 paper by Mnih, Larochelle and Hinton on learning and prediction with conditional restricted Boltzmann machines for structured outputs. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens joined ('algorithms', 'conditional', 'models', 'Contrastive').
+
+---
+
+## Q3756
+
+> Deep Belief Networks (DBNs) are a very competitive alternative to Gaussian mixture models for relating states of a hidden Markov model to frames of coefficients derived from the acoustic input.
+
+- **date**: 2012-03
+- **venue**: Understanding how Deep Belief Networks perform acoustic modelling — Mohamed, Hinton & Penn (ICASSP 2012, IEEE International Conference on Acoustics, Speech and Signal Processing, Kyoto)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/icassp12_dbn.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: ICASSP 2012 paper by Mohamed, Hinton and Penn analyzing which properties of deep belief networks drive their acoustic-modelling accuracy on TIMIT. Quoted from the author-hosted PDF text layer; curly apostrophes normalized and the line-break hyphen in 'recognition' joined.
+
+---
+
+## Q3757
+
+> They are competitive for three reasons: DBNs can be fine-tuned as neural networks; DBNs have many non-linear hidden layers; and DBNs are generatively pre-trained.
+
+- **date**: 2012-03
+- **venue**: Understanding how Deep Belief Networks perform acoustic modelling — Mohamed, Hinton & Penn (ICASSP 2012, IEEE International Conference on Acoustics, Speech and Signal Processing, Kyoto)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/icassp12_dbn.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: ICASSP 2012 paper by Mohamed, Hinton and Penn analyzing which properties of deep belief networks drive their acoustic-modelling accuracy on TIMIT. Quoted from the author-hosted PDF text layer; curly apostrophes normalized and the line-break hyphen in 'recognition' joined.
+
+---
+
+## Q3758
+
+> This paper illustrates how each of these three aspects contributes to the DBN's good recognition performance using both phone recognition performance on the TIMIT corpus and a dimensionally reduced visualization of the relationships between the feature vectors learned by the DBNs that preserves the similarity structure of the feature vectors at multiple scales.
+
+- **date**: 2012-03
+- **venue**: Understanding how Deep Belief Networks perform acoustic modelling — Mohamed, Hinton & Penn (ICASSP 2012, IEEE International Conference on Acoustics, Speech and Signal Processing, Kyoto)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/icassp12_dbn.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: ICASSP 2012 paper by Mohamed, Hinton and Penn analyzing which properties of deep belief networks drive their acoustic-modelling accuracy on TIMIT. Quoted from the author-hosted PDF text layer; curly apostrophes normalized and the line-break hyphen in 'recognition' joined.
+
+---
+
+## Q3759
+
+> The same two methods are also used to investigate the most suitable type of input representation for a DBN.
+
+- **date**: 2012-03
+- **venue**: Understanding how Deep Belief Networks perform acoustic modelling — Mohamed, Hinton & Penn (ICASSP 2012, IEEE International Conference on Acoustics, Speech and Signal Processing, Kyoto)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/icassp12_dbn.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Education & Research Method"]
+- **tier**: A
+- **note**: ICASSP 2012 paper by Mohamed, Hinton and Penn analyzing which properties of deep belief networks drive their acoustic-modelling accuracy on TIMIT. Quoted from the author-hosted PDF text layer; curly apostrophes normalized and the line-break hyphen in 'recognition' joined.
+
+---
+
+## Q3760
+
+> Deep neural nets have also achieved excellent results on various computer vision tasks using a random "dropout" procedure that drastically improves generalization error by randomly omitting a fraction of the hidden units in all layers.
+
+- **date**: 2013-05
+- **venue**: Improving Deep Neural Networks for LVCSR Using Rectified Linear Units and Dropout — Dahl, Sainath & Hinton (ICASSP 2013, IEEE International Conference on Acoustics, Speech and Signal Processing, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/georgerectified.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: ICASSP 2013 paper by Dahl, Sainath and Hinton on rectified linear units trained with dropout for large-vocabulary broadcast-news speech recognition. Quoted from the author-hosted PDF text layer; curly quotes normalized and line-break hyphens joined ('overfitting', 'successful', 'discriminative', 'networks').
+
+---
+
+## Q3761
+
+> Neural networks with rectified linear unit (ReLU) non-linearities have been highly successful for computer vision tasks and proved faster to train than standard sigmoid units, sometimes also improving discriminative performance.
+
+- **date**: 2013-05
+- **venue**: Improving Deep Neural Networks for LVCSR Using Rectified Linear Units and Dropout — Dahl, Sainath & Hinton (ICASSP 2013, IEEE International Conference on Acoustics, Speech and Signal Processing, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/georgerectified.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: ICASSP 2013 paper by Dahl, Sainath and Hinton on rectified linear units trained with dropout for large-vocabulary broadcast-news speech recognition. Quoted from the author-hosted PDF text layer; curly quotes normalized and line-break hyphens joined ('overfitting', 'successful', 'discriminative', 'networks').
+
+---
+
+## Q3762
+
+> In this work, we show on a 50-hour English Broadcast News task that modified deep neural networks using ReLUs trained with dropout during frame level training provide an 4.2% relative improvement over a DNN trained with sigmoid units, and a 14.4% relative improvement over a strong GMM/HMM system.
+
+- **date**: 2013-05
+- **venue**: Improving Deep Neural Networks for LVCSR Using Rectified Linear Units and Dropout — Dahl, Sainath & Hinton (ICASSP 2013, IEEE International Conference on Acoustics, Speech and Signal Processing, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/georgerectified.pdf
+- **locator**: Abstract, sentence 6
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: ICASSP 2013 paper by Dahl, Sainath and Hinton on rectified linear units trained with dropout for large-vocabulary broadcast-news speech recognition. Quoted from the author-hosted PDF text layer; curly quotes normalized and line-break hyphens joined ('overfitting', 'successful', 'discriminative', 'networks').
+
+---
+
+## Q3763
+
+> We were able to obtain our results with minimal human hyper-parameter tuning using publicly available Bayesian optimization code.
+
+- **date**: 2013-05
+- **venue**: Improving Deep Neural Networks for LVCSR Using Rectified Linear Units and Dropout — Dahl, Sainath & Hinton (ICASSP 2013, IEEE International Conference on Acoustics, Speech and Signal Processing, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/georgerectified.pdf
+- **locator**: Abstract, sentence 7
+- **topics**: ["Education & Research Method","Learning Algorithms"]
+- **tier**: A
+- **note**: ICASSP 2013 paper by Dahl, Sainath and Hinton on rectified linear units trained with dropout for large-vocabulary broadcast-news speech recognition. Quoted from the author-hosted PDF text layer; curly quotes normalized and line-break hyphens joined ('overfitting', 'successful', 'discriminative', 'networks').
+
+---
+
+## Q3764
+
+> Augmenting datasets by transforming inputs in a way that does not change the label is a crucial ingredient of the state of the art methods for object recognition using neural networks.
+
+- **date**: 2013-06
+- **venue**: Vocal Tract Length Perturbation (VTLP) improves speech recognition — Jaitly & Hinton (ICML 2013 Workshop on Deep Learning for Audio, Speech and Language Processing; JMLR W&CP 28, 2013)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/perturb.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: ICML 2013 workshop paper by Jaitly and Hinton (JMLR W&CP volume 28; the PDF footer cites the 30th International Conference on Machine Learning, Atlanta 2013) introducing random vocal tract length perturbations as speech data augmentation. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens joined ('successfully', 'transforming', 'transformations', 'especially').
+
+---
+
+## Q3765
+
+> However this approach has (to our knowledge) not been exploited successfully in speech recognition (with or without neural networks).
+
+- **date**: 2013-06
+- **venue**: Vocal Tract Length Perturbation (VTLP) improves speech recognition — Jaitly & Hinton (ICML 2013 Workshop on Deep Learning for Audio, Speech and Language Processing; JMLR W&CP 28, 2013)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/perturb.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: ICML 2013 workshop paper by Jaitly and Hinton (JMLR W&CP volume 28; the PDF footer cites the 30th International Conference on Machine Learning, Atlanta 2013) introducing random vocal tract length perturbations as speech data augmentation. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens joined ('successfully', 'transforming', 'transformations', 'especially').
+
+---
+
+## Q3766
+
+> In this paper we lay the foundation for this approach, and show one way of augmenting speech datasets by transforming spectrograms, using a random linear warping along the frequency dimension.
+
+- **date**: 2013-06
+- **venue**: Vocal Tract Length Perturbation (VTLP) improves speech recognition — Jaitly & Hinton (ICML 2013 Workshop on Deep Learning for Audio, Speech and Language Processing; JMLR W&CP 28, 2013)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/perturb.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Independent Thinking"]
+- **tier**: A
+- **note**: ICML 2013 workshop paper by Jaitly and Hinton (JMLR W&CP volume 28; the PDF footer cites the 30th International Conference on Machine Learning, Atlanta 2013) introducing random vocal tract length perturbations as speech data augmentation. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens joined ('successfully', 'transforming', 'transformations', 'especially').
+
+---
+
+## Q3767
+
+> These improvements were achieved without increasing the number of training epochs, and suggest that data transformations should be an important component of training neural networks for speech, especially for data limited projects.
+
+- **date**: 2013-06
+- **venue**: Vocal Tract Length Perturbation (VTLP) improves speech recognition — Jaitly & Hinton (ICML 2013 Workshop on Deep Learning for Audio, Speech and Language Processing; JMLR W&CP 28, 2013)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/perturb.pdf
+- **locator**: Abstract, sentence 8
+- **topics**: ["Learning Algorithms","Education & Research Method"]
+- **tier**: A
+- **note**: ICML 2013 workshop paper by Jaitly and Hinton (JMLR W&CP volume 28; the PDF footer cites the 30th International Conference on Machine Learning, Atlanta 2013) introducing random vocal tract length perturbations as speech data augmentation. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens joined ('successfully', 'transforming', 'transformations', 'especially').
+
+---
+
+## Q3768
+
+> We describe a simple but effective way of using multi-frame targets to improve the accuracy of Artificial Neural Network-Hidden Markov Model (ANN-HMM) hybrid systems.
+
+- **date**: 2014-09
+- **venue**: Autoregressive product of multi-frame predictions can improve the accuracy of hybrid models — Jaitly, Vanhoucke & Hinton (Interspeech 2014, 15th Annual Conference of the International Speech Communication Association)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/multiframe.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Interspeech 2014 paper by Jaitly, Vanhoucke and Hinton on multi-frame targets and prediction averaging for hybrid ANN-HMM speech recognition. Quoted from the author-hosted PDF text layer; line-break hyphens handled ('Network-Hidden' and 'test-dev93' are hyphenated compounds, while 'predictions' and 'architectures' are joined).
+
+---
+
+## Q3769
+
+> In this approach a Deep Neural Network (DNN) is trained to predict the forced-alignment state of multiple frames using a separate softmax unit for each of the frames.
+
+- **date**: 2014-09
+- **venue**: Autoregressive product of multi-frame predictions can improve the accuracy of hybrid models — Jaitly, Vanhoucke & Hinton (Interspeech 2014, 15th Annual Conference of the International Speech Communication Association)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/multiframe.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Interspeech 2014 paper by Jaitly, Vanhoucke and Hinton on multi-frame targets and prediction averaging for hybrid ANN-HMM speech recognition. Quoted from the author-hosted PDF text layer; line-break hyphens handled ('Network-Hidden' and 'test-dev93' are hyphenated compounds, while 'predictions' and 'architectures' are joined).
+
+---
+
+## Q3770
+
+> However, if we average the predictions for each frame - from the different contexts it is associated with - we achieve state of the art results on TIMIT using a fully connected Deep Neural Network without convolutional architectures or dropout training.
+
+- **date**: 2014-09
+- **venue**: Autoregressive product of multi-frame predictions can improve the accuracy of hybrid models — Jaitly, Vanhoucke & Hinton (Interspeech 2014, 15th Annual Conference of the International Speech Communication Association)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/multiframe.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Interspeech 2014 paper by Jaitly, Vanhoucke and Hinton on multi-frame targets and prediction averaging for hybrid ANN-HMM speech recognition. Quoted from the author-hosted PDF text layer; line-break hyphens handled ('Network-Hidden' and 'test-dev93' are hyphenated compounds, while 'predictions' and 'architectures' are joined).
+
+---
+
+## Q3771
+
+> On a 14 hour subset of Wall Street Journal (WSJ) using a context dependent DNN-HMM system it leads to a relative improvement of 6.4% on the dev set (test-dev93) and 9.3% on test set (test-eval92).
+
+- **date**: 2014-09
+- **venue**: Autoregressive product of multi-frame predictions can improve the accuracy of hybrid models — Jaitly, Vanhoucke & Hinton (Interspeech 2014, 15th Annual Conference of the International Speech Communication Association)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/multiframe.pdf
+- **locator**: Abstract, sentence 6
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Interspeech 2014 paper by Jaitly, Vanhoucke and Hinton on multi-frame targets and prediction averaging for hybrid ANN-HMM speech recognition. Quoted from the author-hosted PDF text layer; line-break hyphens handled ('Network-Hidden' and 'test-dev93' are hyphenated compounds, while 'predictions' and 'architectures' are joined).
+
+---
+
+## Q3772
+
+> Learning long term dependencies in recurrent networks is difficult due to vanishing and exploding gradients.
+
+- **date**: 2015-04-03
+- **venue**: A Simple Way to Initialize Recurrent Networks of Rectified Linear Units — Le, Jaitly & Hinton (arXiv:1504.00941, 2015)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1504.00941
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Memory"]
+- **tier**: A
+- **note**: Paper by Le, Jaitly and Hinton proposing identity-initialized recurrent networks of rectified linear units; arXiv:1504.00941v1 submitted 2015-04-03 (v2 2015-04-07). Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3773
+
+> Key to our solution is the use of the identity matrix or its scaled version to initialize the recurrent weight matrix.
+
+- **date**: 2015-04-03
+- **venue**: A Simple Way to Initialize Recurrent Networks of Rectified Linear Units — Le, Jaitly & Hinton (arXiv:1504.00941, 2015)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1504.00941
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Memory"]
+- **tier**: A
+- **note**: Paper by Le, Jaitly and Hinton proposing identity-initialized recurrent networks of rectified linear units; arXiv:1504.00941v1 submitted 2015-04-03 (v2 2015-04-07). Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3774
+
+> We find that our solution is comparable to LSTM on our four benchmarks: two toy problems involving long-range temporal structures, a large language modeling problem and a benchmark speech recognition problem.
+
+- **date**: 2015-04-03
+- **venue**: A Simple Way to Initialize Recurrent Networks of Rectified Linear Units — Le, Jaitly & Hinton (arXiv:1504.00941, 2015)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1504.00941
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","Language Models & Understanding","Memory"]
+- **tier**: A
+- **note**: Paper by Le, Jaitly and Hinton proposing identity-initialized recurrent networks of rectified linear units; arXiv:1504.00941v1 submitted 2015-04-03 (v2 2015-04-07). Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3775
+
+> The backpropagation of error algorithm (BP) is impossible to implement in a real brain.
+
+- **date**: 2018-07-12
+- **venue**: Assessing the Scalability of Biologically-Motivated Deep Learning Algorithms and Architectures — Bartunov, Santoro, Richards, Marris, Hinton & Lillicrap (arXiv:1807.04587, 2018)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1807.04587
+- **locator**: Abstract, sentence 1
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: A
+- **note**: Paper by Bartunov, Santoro, Richards, Marris, Hinton and Lillicrap testing biologically motivated learning algorithms on MNIST, CIFAR-10 and ImageNet; arXiv:1807.04587v1 submitted 2018-07-12 (v2 2018-11-20). Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3776
+
+> The recent success of deep networks in machine learning and AI, however, has inspired proposals for understanding how the brain might learn across multiple layers, and hence how it might approximate BP.
+
+- **date**: 2018-07-12
+- **venue**: Assessing the Scalability of Biologically-Motivated Deep Learning Algorithms and Architectures — Bartunov, Santoro, Richards, Marris, Hinton & Lillicrap (arXiv:1807.04587, 2018)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1807.04587
+- **locator**: Abstract, sentence 2
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: A
+- **note**: Paper by Bartunov, Santoro, Richards, Marris, Hinton and Lillicrap testing biologically motivated learning algorithms on MNIST, CIFAR-10 and ImageNet; arXiv:1807.04587v1 submitted 2018-07-12 (v2 2018-11-20). Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3777
+
+> As of yet, none of these proposals have been rigorously evaluated on tasks where BP-guided deep learning has proved critical, or in architectures more structured than simple fully-connected networks.
+
+- **date**: 2018-07-12
+- **venue**: Assessing the Scalability of Biologically-Motivated Deep Learning Algorithms and Architectures — Bartunov, Santoro, Richards, Marris, Hinton & Lillicrap (arXiv:1807.04587, 2018)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1807.04587
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Education & Research Method"]
+- **tier**: A
+- **note**: Paper by Bartunov, Santoro, Richards, Marris, Hinton and Lillicrap testing biologically motivated learning algorithms on MNIST, CIFAR-10 and ImageNet; arXiv:1807.04587v1 submitted 2018-07-12 (v2 2018-11-20). Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3778
+
+> Many of these algorithms perform well for MNIST, but for CIFAR and ImageNet we find that TP and FA variants perform significantly worse than BP, especially for networks composed of locally connected units, opening questions about whether new architectures and algorithms are required to scale these approaches.
+
+- **date**: 2018-07-12
+- **venue**: Assessing the Scalability of Biologically-Motivated Deep Learning Algorithms and Architectures — Bartunov, Santoro, Richards, Marris, Hinton & Lillicrap (arXiv:1807.04587, 2018)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1807.04587
+- **locator**: Abstract, sentence 7
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Paper by Bartunov, Santoro, Richards, Marris, Hinton and Lillicrap testing biologically motivated learning algorithms on MNIST, CIFAR-10 and ImageNet; arXiv:1807.04587v1 submitted 2018-07-12 (v2 2018-11-20). Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3779
+
+> As an analytical tool, it provides insights into the evolution of class similarity structures during learning.
+
+- **date**: 2019-02-05
+- **venue**: Analyzing and Improving Representations with the Soft Nearest Neighbor Loss — Frosst, Papernot & Hinton (arXiv:1902.01889, 2019)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1902.01889
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Education & Research Method"]
+- **tier**: A
+- **note**: Paper by Frosst, Papernot and Hinton analyzing class-manifold entanglement with the soft nearest neighbor loss; arXiv:1902.01889v1 submitted 2019-02-05. Quoted verbatim from the arXiv abstract page; sentences containing inline LaTeX markup were deliberately not quoted.
+
+---
+
+## Q3780
+
+> Maximizing the soft nearest neighbor loss in the hidden layers leads not only to improved generalization but also to better-calibrated estimates of uncertainty on outlier data.
+
+- **date**: 2019-02-05
+- **venue**: Analyzing and Improving Representations with the Soft Nearest Neighbor Loss — Frosst, Papernot & Hinton (arXiv:1902.01889, 2019)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1902.01889
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Paper by Frosst, Papernot and Hinton analyzing class-manifold entanglement with the soft nearest neighbor loss; arXiv:1902.01889v1 submitted 2019-02-05. Quoted verbatim from the arXiv abstract page; sentences containing inline LaTeX markup were deliberately not quoted.
+
+---
+
+## Q3781
+
+> Data that is not from the training distribution can be recognized by observing that in the hidden layers, it has fewer than the normal number of neighbors from the predicted class.
+
+- **date**: 2019-02-05
+- **venue**: Analyzing and Improving Representations with the Soft Nearest Neighbor Loss — Frosst, Papernot & Hinton (arXiv:1902.01889, 2019)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1902.01889
+- **locator**: Abstract, sentence 6
+- **topics**: ["Uncertainty","Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Paper by Frosst, Papernot and Hinton analyzing class-manifold entanglement with the soft nearest neighbor loss; arXiv:1902.01889v1 submitted 2019-02-05. Quoted verbatim from the arXiv abstract page; sentences containing inline LaTeX markup were deliberately not quoted.
+
+---
+
+## Q3782
+
+> To generalize to novel visual scenes with new viewpoints and new object poses, a visual system needs representations of the shapes of the parts of an object that are invariant to changes in viewpoint or pose.
+
+- **date**: 2019-05-28
+- **venue**: Cerberus: A Multi-headed Derenderer — Deng, Kornblith & Hinton (3D Scene Understanding Workshop, CVPR 2019; arXiv:1905.11940)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cerberus.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: CVPR 2019 3D Scene Understanding Workshop paper by Deng, Kornblith and Hinton (arXiv:1905.11940v1, 2019-05-28) on a multi-headed 3D derenderer trained through a differentiable renderer. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens joined ('however', 'camera', 'invariant', 'extracting').
+
+---
+
+## Q3783
+
+> At test time, a neural network looks at a single image and extracts the shapes of the parts and their relations to the camera.
+
+- **date**: 2019-05-28
+- **venue**: Cerberus: A Multi-headed Derenderer — Deng, Kornblith & Hinton (3D Scene Understanding Workshop, CVPR 2019; arXiv:1905.11940)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cerberus.pdf
+- **locator**: Abstract, sentence 7
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: CVPR 2019 3D Scene Understanding Workshop paper by Deng, Kornblith and Hinton (arXiv:1905.11940v1, 2019-05-28) on a multi-headed 3D derenderer trained through a differentiable renderer. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens joined ('however', 'camera', 'invariant', 'extracting').
+
+---
+
+## Q3784
+
+> During training, the extracted parts are used as input to a differentiable 3D renderer and the reconstruction error is backpropagated to train the neural net.
+
+- **date**: 2019-05-28
+- **venue**: Cerberus: A Multi-headed Derenderer — Deng, Kornblith & Hinton (3D Scene Understanding Workshop, CVPR 2019; arXiv:1905.11940)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cerberus.pdf
+- **locator**: Abstract, sentence 9
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: CVPR 2019 3D Scene Understanding Workshop paper by Deng, Kornblith and Hinton (arXiv:1905.11940v1, 2019-05-28) on a multi-headed 3D derenderer trained through a differentiable renderer. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens joined ('however', 'camera', 'invariant', 'extracting').
+
+---
+
+## Q3785
+
+> Cerberus, our multi-headed derenderer, outperforms previous methods for extracting 3D parts from single images without part annotations, and it does quite well at extracting natural parts of human figures.
+
+- **date**: 2019-05-28
+- **venue**: Cerberus: A Multi-headed Derenderer — Deng, Kornblith & Hinton (3D Scene Understanding Workshop, CVPR 2019; arXiv:1905.11940)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cerberus.pdf
+- **locator**: Abstract, sentence 11
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: CVPR 2019 3D Scene Understanding Workshop paper by Deng, Kornblith and Hinton (arXiv:1905.11940v1, 2019-05-28) on a multi-headed 3D derenderer trained through a differentiable renderer. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens joined ('however', 'camera', 'invariant', 'extracting').
+
+---
+
+## Q3786
+
+> There has been an ongoing cycle where stronger defenses against adversarial attacks are subsequently broken by a more advanced defense-aware attack.
+
+- **date**: 2020-02-18
+- **venue**: Deflecting Adversarial Attacks — Qin, Frosst, Raffel, Cottrell & Hinton (arXiv:2002.07405, 2020)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2002.07405
+- **locator**: Abstract, sentence 1
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: A
+- **note**: Paper by Qin, Frosst, Raffel, Cottrell and Hinton on capsule-network defenses that deflect adversarial attacks; arXiv:2002.07405v1 submitted 2020-02-18. Quoted verbatim from the arXiv abstract page; the source abstract itself mixes a straight opening quote with two single quotes ("deflect''), reproduced verbatim.
+
+---
+
+## Q3787
+
+> We present a new approach towards ending this cycle where we "deflect'' adversarial attacks by causing the attacker to produce an input that semantically resembles the attack's target class.
+
+- **date**: 2020-02-18
+- **venue**: Deflecting Adversarial Attacks — Qin, Frosst, Raffel, Cottrell & Hinton (arXiv:2002.07405, 2020)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2002.07405
+- **locator**: Abstract, sentence 2
+- **topics**: ["Control Problem","Learning Algorithms"]
+- **tier**: A
+- **note**: Paper by Qin, Frosst, Raffel, Cottrell and Hinton on capsule-network defenses that deflect adversarial attacks; arXiv:2002.07405v1 submitted 2020-02-18. Quoted verbatim from the arXiv abstract page; the source abstract itself mixes a straight opening quote with two single quotes ("deflect''), reproduced verbatim.
+
+---
+
+## Q3788
+
+> To this end, we first propose a stronger defense based on Capsule Networks that combines three detection mechanisms to achieve state-of-the-art detection performance on both standard and defense-aware attacks.
+
+- **date**: 2020-02-18
+- **venue**: Deflecting Adversarial Attacks — Qin, Frosst, Raffel, Cottrell & Hinton (arXiv:2002.07405, 2020)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2002.07405
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Control Problem"]
+- **tier**: A
+- **note**: Paper by Qin, Frosst, Raffel, Cottrell and Hinton on capsule-network defenses that deflect adversarial attacks; arXiv:2002.07405v1 submitted 2020-02-18. Quoted verbatim from the arXiv abstract page; the source abstract itself mixes a straight opening quote with two single quotes ("deflect''), reproduced verbatim.
+
+---
+
+## Q3789
+
+> These attack images can no longer be called "adversarial'' because our network classifies them the same way as humans do.
+
+- **date**: 2020-02-18
+- **venue**: Deflecting Adversarial Attacks — Qin, Frosst, Raffel, Cottrell & Hinton (arXiv:2002.07405, 2020)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2002.07405
+- **locator**: Abstract, sentence 5
+- **topics**: ["Control Problem","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Paper by Qin, Frosst, Raffel, Cottrell and Hinton on capsule-network defenses that deflect adversarial attacks; arXiv:2002.07405v1 submitted 2020-02-18. Quoted verbatim from the arXiv abstract page; the source abstract itself mixes a straight opening quote with two single quotes ("deflect''), reproduced verbatim.
+
+---
+
+## Q3790
+
+> This paper presents the Imputer, a neural sequence model that generates output sequences iteratively via imputations.
+
+- **date**: 2020-02-20
+- **venue**: Imputer: Sequence Modelling via Imputation and Dynamic Programming — Chan, Saharia, Hinton, Norouzi & Jaitly (arXiv:2002.08926, 2020)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2002.08926
+- **locator**: Abstract, sentence 1
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: Paper by Chan, Saharia, Hinton, Norouzi and Jaitly introducing the Imputer iterative sequence model; arXiv:2002.08926v1 submitted 2020-02-20 (v2 2020-04-22). Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3791
+
+> The Imputer can be trained to approximately marginalize over all possible alignments between the input and output sequences, and all possible generation orders.
+
+- **date**: 2020-02-20
+- **venue**: Imputer: Sequence Modelling via Imputation and Dynamic Programming — Chan, Saharia, Hinton, Norouzi & Jaitly (arXiv:2002.08926, 2020)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2002.08926
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Paper by Chan, Saharia, Hinton, Norouzi and Jaitly introducing the Imputer iterative sequence model; arXiv:2002.08926v1 submitted 2020-02-20 (v2 2020-04-22). Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3792
+
+> When applied to end-to-end speech recognition, the Imputer outperforms prior non-autoregressive models and achieves competitive results to autoregressive models.
+
+- **date**: 2020-02-20
+- **venue**: Imputer: Sequence Modelling via Imputation and Dynamic Programming — Chan, Saharia, Hinton, Norouzi & Jaitly (arXiv:2002.08926, 2020)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2002.08926
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Paper by Chan, Saharia, Hinton, Norouzi and Jaitly introducing the Imputer iterative sequence model; arXiv:2002.08926v1 submitted 2020-02-20 (v2 2020-04-22). Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3793
+
+> Effective training of deep neural networks can be challenging, and there remain many open questions on how to best learn these models.
+
+- **date**: 2020-11-05
+- **venue**: Teaching with Commentaries — Raghu, Raghu, Kornblith, Duvenaud & Hinton (arXiv:2011.03037, 2020)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2011.03037
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Education & Research Method"]
+- **tier**: A
+- **note**: Paper by Raghu, Raghu, Kornblith, Duvenaud and Hinton introducing commentaries as learned meta-information for training neural networks; arXiv:2011.03037v1 submitted 2020-11-05 (v2 2021-03-12). Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3794
+
+> We propose a flexible teaching framework using commentaries, learned meta-information helpful for training on a particular task.
+
+- **date**: 2020-11-05
+- **venue**: Teaching with Commentaries — Raghu, Raghu, Kornblith, Duvenaud & Hinton (arXiv:2011.03037, 2020)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2011.03037
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Distillation"]
+- **tier**: A
+- **note**: Paper by Raghu, Raghu, Kornblith, Duvenaud and Hinton introducing commentaries as learned meta-information for training neural networks; arXiv:2011.03037v1 submitted 2020-11-05 (v2 2021-03-12). Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3795
+
+> We also observe that commentaries generalise: they can be reused when training new models to obtain performance benefits, suggesting a use-case where commentaries are stored with a dataset and leveraged in future for improved model training.
+
+- **date**: 2020-11-05
+- **venue**: Teaching with Commentaries — Raghu, Raghu, Kornblith, Duvenaud & Hinton (arXiv:2011.03037, 2020)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2011.03037
+- **locator**: Abstract, sentence 8
+- **topics**: ["Learning Algorithms","Distillation","Education & Research Method"]
+- **tier**: A
+- **note**: Paper by Raghu, Raghu, Kornblith, Duvenaud and Hinton introducing commentaries as learned meta-information for training neural networks; arXiv:2011.03037v1 submitted 2020-11-05 (v2 2021-03-12). Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3796
+
+> We present Pix2Seq, a simple and generic framework for object detection.
+
+- **date**: 2021-09-22
+- **venue**: Pix2seq: A Language Modeling Framework for Object Detection — Chen, Saxena, Li, Fleet & Hinton (arXiv:2109.10852, 2021)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2109.10852
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Language Models & Understanding"]
+- **tier**: A
+- **note**: Google Research paper by Chen, Saxena, Li, Fleet and Hinton casting object detection as language modeling; arXiv:2109.10852v1 submitted 2021-09-22 (v2 2022-03-27). Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3797
+
+> Unlike existing approaches that explicitly integrate prior knowledge about the task, we cast object detection as a language modeling task conditioned on the observed pixel inputs.
+
+- **date**: 2021-09-22
+- **venue**: Pix2seq: A Language Modeling Framework for Object Detection — Chen, Saxena, Li, Fleet & Hinton (arXiv:2109.10852, 2021)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2109.10852
+- **locator**: Abstract, sentence 2
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: Google Research paper by Chen, Saxena, Li, Fleet and Hinton casting object detection as language modeling; arXiv:2109.10852v1 submitted 2021-09-22 (v2 2022-03-27). Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3798
+
+> Our approach is based mainly on the intuition that if a neural network knows about where and what the objects are, we just need to teach it how to read them out.
+
+- **date**: 2021-09-22
+- **venue**: Pix2seq: A Language Modeling Framework for Object Detection — Chen, Saxena, Li, Fleet & Hinton (arXiv:2109.10852, 2021)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2109.10852
+- **locator**: Abstract, sentence 4
+- **topics**: ["Language Models & Understanding","Independent Thinking"]
+- **tier**: A
+- **note**: Google Research paper by Chen, Saxena, Li, Fleet and Hinton casting object detection as language modeling; arXiv:2109.10852v1 submitted 2021-09-22 (v2 2022-03-27). Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3799
+
+> Beyond the use of task-specific data augmentations, our approach makes minimal assumptions about the task, yet it achieves competitive results on the challenging COCO dataset, compared to highly specialized and well optimized detection algorithms.
+
+- **date**: 2021-09-22
+- **venue**: Pix2seq: A Language Modeling Framework for Object Detection — Chen, Saxena, Li, Fleet & Hinton (arXiv:2109.10852, 2021)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2109.10852
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Google Research paper by Chen, Saxena, Li, Fleet and Hinton casting object detection as language modeling; arXiv:2109.10852v1 submitted 2021-09-22 (v2 2022-03-27). Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3800
+
+> However, such systems tend to demonstrate sub-optimal "out-of-distribution" performance when evaluated in clinical settings different from the training environment.
+
+- **date**: 2022-05-19
+- **venue**: Robust and Efficient Medical Imaging with Self-Supervision — Azizi, Culp, Freyberg et al. (including Hinton) (arXiv:2205.09723, 2022)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2205.09723
+- **locator**: Abstract, sentence 2
+- **topics**: ["AI Benefits","Uncertainty"]
+- **tier**: A
+- **note**: Google Health and Google Research paper by Azizi et al. with Hinton among the 34 co-authors introducing REMEDIS for medical imaging; arXiv:2205.09723v1 submitted 2022-05-19 (v2 2022-07-03). Quoted verbatim from the arXiv abstract page; straight double quotes as in the source.
+
+---
+
+## Q3801
+
+> REMEDIS uses a generic combination of large-scale supervised transfer learning with self-supervised learning and requires little task-specific customization.
+
+- **date**: 2022-05-19
+- **venue**: Robust and Efficient Medical Imaging with Self-Supervision — Azizi, Culp, Freyberg et al. (including Hinton) (arXiv:2205.09723, 2022)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2205.09723
+- **locator**: Abstract, sentence 8
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Google Health and Google Research paper by Azizi et al. with Hinton among the 34 co-authors introducing REMEDIS for medical imaging; arXiv:2205.09723v1 submitted 2022-05-19 (v2 2022-07-03). Quoted verbatim from the arXiv abstract page; straight double quotes as in the source.
+
+---
+
+## Q3802
+
+> More importantly, our strategy leads to strong data-efficient generalization of medical imaging AI, matching strong supervised baselines using between 1% to 33% of retraining data across tasks.
+
+- **date**: 2022-05-19
+- **venue**: Robust and Efficient Medical Imaging with Self-Supervision — Azizi, Culp, Freyberg et al. (including Hinton) (arXiv:2205.09723, 2022)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2205.09723
+- **locator**: Abstract, sentence 11
+- **topics**: ["AI Benefits","Learning Algorithms"]
+- **tier**: A
+- **note**: Google Health and Google Research paper by Azizi et al. with Hinton among the 34 co-authors introducing REMEDIS for medical imaging; arXiv:2205.09723v1 submitted 2022-05-19 (v2 2022-07-03). Quoted verbatim from the arXiv abstract page; straight double quotes as in the source.
+
+---
+
+## Q3803
+
+> While language tasks are naturally expressed in a single, unified, modeling framework, i.e., generating sequences of tokens, this has not been the case in computer vision.
+
+- **date**: 2022-06-15
+- **venue**: A Unified Sequence Interface for Vision Tasks — Chen, Saxena, Li, Lin, Fleet & Hinton (NeurIPS 2022, 36th Conference on Neural Information Processing Systems; arXiv:2206.07669)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/unifiedinterface.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: NeurIPS 2022 paper by Chen, Saxena, Li, Lin, Fleet and Hinton (author-hosted PDF of arXiv:2206.07669v2, 2022-10-16; v1 2022-06-15) unifying four vision tasks via a shared pixel-to-sequence interface. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens handled ('framework', 'pixel-to-sequence').
+
+---
+
+## Q3804
+
+> As a result, there is a proliferation of distinct architectures and loss functions for different vision tasks.
+
+- **date**: 2022-06-15
+- **venue**: A Unified Sequence Interface for Vision Tasks — Chen, Saxena, Li, Lin, Fleet & Hinton (NeurIPS 2022, 36th Conference on Neural Information Processing Systems; arXiv:2206.07669)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/unifiedinterface.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: NeurIPS 2022 paper by Chen, Saxena, Li, Lin, Fleet and Hinton (author-hosted PDF of arXiv:2206.07669v2, 2022-10-16; v1 2022-06-15) unifying four vision tasks via a shared pixel-to-sequence interface. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens handled ('framework', 'pixel-to-sequence').
+
+---
+
+## Q3805
+
+> In this work we show that a diverse set of "core" computer vision tasks can also be unified if formulated in terms of a shared pixel-to-sequence interface.
+
+- **date**: 2022-06-15
+- **venue**: A Unified Sequence Interface for Vision Tasks — Chen, Saxena, Li, Lin, Fleet & Hinton (NeurIPS 2022, 36th Conference on Neural Information Processing Systems; arXiv:2206.07669)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/unifiedinterface.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: NeurIPS 2022 paper by Chen, Saxena, Li, Lin, Fleet and Hinton (author-hosted PDF of arXiv:2206.07669v2, 2022-10-16; v1 2022-06-15) unifying four vision tasks via a shared pixel-to-sequence interface. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens handled ('framework', 'pixel-to-sequence'). The line-break hyphen in 'pixel-to-sequence' was retained.
+
+---
+
+## Q3806
+
+> Despite that, by formulating the output of each task as a sequence of discrete tokens with a unified interface, we show that one can train a neural network with a single model architecture and loss function on all these tasks, with no task-specific customization.
+
+- **date**: 2022-06-15
+- **venue**: A Unified Sequence Interface for Vision Tasks — Chen, Saxena, Li, Lin, Fleet & Hinton (NeurIPS 2022, 36th Conference on Neural Information Processing Systems; arXiv:2206.07669)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/unifiedinterface.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: NeurIPS 2022 paper by Chen, Saxena, Li, Lin, Fleet and Hinton (author-hosted PDF of arXiv:2206.07669v2, 2022-10-16; v1 2022-06-15) unifying four vision tasks via a shared pixel-to-sequence interface. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens handled ('framework', 'pixel-to-sequence').
+
+---
+
+## Q3807
+
+> As permutations of instance IDs are also valid solutions, the task requires learning of high-dimensional one-to-many mapping.
+
+- **date**: 2022-10-12
+- **venue**: A Generalist Framework for Panoptic Segmentation of Images and Videos — Chen, Li, Saxena, Hinton & Fleet (arXiv:2210.06366, 2022)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/panoptic.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: arXiv preprint (v1 2022-10-12; v4 2023-10-12) by Chen, Li, Saxena, Hinton and Fleet modeling panoptic segmentation as discrete mask generation with analog-bits diffusion. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens joined ('instance', 'architectures', 'automatically'; 'state-of-the-art' restored as a hyphenated compound).
+
+---
+
+## Q3808
+
+> We formulate panoptic segmentation as a discrete data generation problem, without relying on inductive bias of the task.
+
+- **date**: 2022-10-12
+- **venue**: A Generalist Framework for Panoptic Segmentation of Images and Videos — Chen, Li, Saxena, Hinton & Fleet (arXiv:2210.06366, 2022)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/panoptic.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Independent Thinking"]
+- **tier**: A
+- **note**: arXiv preprint (v1 2022-10-12; v4 2023-10-12) by Chen, Li, Saxena, Hinton and Fleet modeling panoptic segmentation as discrete mask generation with analog-bits diffusion. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens joined ('instance', 'architectures', 'automatically'; 'state-of-the-art' restored as a hyphenated compound).
+
+---
+
+## Q3809
+
+> By simply adding past predictions as a conditioning signal, our method is capable of modeling video (in a streaming setting) and thereby learns to track object instances automatically.
+
+- **date**: 2022-10-12
+- **venue**: A Generalist Framework for Panoptic Segmentation of Images and Videos — Chen, Li, Saxena, Hinton & Fleet (arXiv:2210.06366, 2022)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/panoptic.pdf
+- **locator**: Abstract, sentence 6
+- **topics**: ["Learning Algorithms","Memory"]
+- **tier**: A
+- **note**: arXiv preprint (v1 2022-10-12; v4 2023-10-12) by Chen, Li, Saxena, Hinton and Fleet modeling panoptic segmentation as discrete mask generation with analog-bits diffusion. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens joined ('instance', 'architectures', 'automatically'; 'state-of-the-art' restored as a hyphenated compound).
+
+---
+
+## Q3810
+
+> With extensive experiments, we demonstrate that our generalist approach can perform competitively to state-of-the-art specialist methods in similar settings.
+
+- **date**: 2022-10-12
+- **venue**: A Generalist Framework for Panoptic Segmentation of Images and Videos — Chen, Li, Saxena, Hinton & Fleet (arXiv:2210.06366, 2022)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/panoptic.pdf
+- **locator**: Abstract, sentence 7
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: arXiv preprint (v1 2022-10-12; v4 2023-10-12) by Chen, Li, Saxena, Hinton and Fleet modeling panoptic segmentation as discrete mask generation with analog-bits diffusion. Quoted from the author-hosted PDF text layer; PDF ligatures normalized and line-break hyphens joined ('instance', 'architectures', 'automatically'; 'state-of-the-art' restored as a hyphenated compound).
+
+---
+
+## Q3811
+
+> Dynamic evaluation of language models (LMs) adapts model parameters at test time using gradient information from previous tokens and substantially improves LM performance.
+
+- **date**: 2022-12-05
+- **venue**: Meta-Learning Fast Weight Language Models — Clark, Guu, Chang, Pasupat, Hinton & Norouzi (arXiv:2212.02475, 2022)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2212.02475
+- **locator**: Abstract, sentence 1
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: Google Research paper by Clark, Guu, Chang, Pasupat, Hinton and Norouzi introducing Fast Weight Layers for language models; arXiv:2212.02475v1 submitted 2022-12-05. Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3812
+
+> We present Fast Weight Layers (FWLs), a neural component that provides the benefits of dynamic evaluation much more efficiently by expressing gradient updates as linear attention.
+
+- **date**: 2022-12-05
+- **venue**: Meta-Learning Fast Weight Language Models — Clark, Guu, Chang, Pasupat, Hinton & Norouzi (arXiv:2212.02475, 2022)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2212.02475
+- **locator**: Abstract, sentence 3
+- **topics**: ["Language Models & Understanding","Memory","Learning Algorithms"]
+- **tier**: A
+- **note**: Google Research paper by Clark, Guu, Chang, Pasupat, Hinton and Norouzi introducing Fast Weight Layers for language models; arXiv:2212.02475v1 submitted 2022-12-05. Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3813
+
+> FWLs can easily be added on top of existing transformer models, require relatively little extra compute or memory to run, and significantly improve language modeling perplexity.
+
+- **date**: 2022-12-05
+- **venue**: Meta-Learning Fast Weight Language Models — Clark, Guu, Chang, Pasupat, Hinton & Norouzi (arXiv:2212.02475, 2022)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2212.02475
+- **locator**: Abstract, sentence 5
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: Google Research paper by Clark, Guu, Chang, Pasupat, Hinton and Norouzi introducing Fast Weight Layers for language models; arXiv:2212.02475v1 submitted 2022-12-05. Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3814
+
+> Increases in capabilities and autonomy may soon massively amplify AI's impact, with risks that include large-scale social harms, malicious uses, and an irreversible loss of human control over autonomous AI systems.
+
+- **date**: 2023-10-26
+- **venue**: Managing extreme AI risks amid rapid progress — Bengio, Hinton, Yao et al. (arXiv:2310.17688, 2023; published in Science, 2024, doi:10.1126/science.adn0117)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2310.17688
+- **locator**: Abstract, sentence 2
+- **topics**: ["AI Risk & Alignment","Control Problem","Human Nature & Society"]
+- **tier**: A
+- **note**: Consensus statement by Bengio, Hinton, Yao and 22 other researchers, submitted to arXiv on 2023-10-26 (v3 2024-05-22) and published in Science in 2024 (doi:10.1126/science.adn0117). Quoted verbatim from the arXiv abstract page; only whitespace normalization.
+
+---
+
+## Q3815
+
+> Society's response, despite promising first steps, is incommensurate with the possibility of rapid, transformative progress that is expected by many experts.
+
+- **date**: 2023-10-26
+- **venue**: Managing extreme AI risks amid rapid progress — Bengio, Hinton, Yao et al. (arXiv:2310.17688, 2023; published in Science, 2024, doi:10.1126/science.adn0117)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2310.17688
+- **locator**: Abstract, sentence 4
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: A
+- **note**: Consensus statement by Bengio, Hinton, Yao and 22 other researchers, submitted to arXiv on 2023-10-26 (v3 2024-05-22) and published in Science in 2024 (doi:10.1126/science.adn0117). Quoted verbatim from the arXiv abstract page; only whitespace normalization.
+
+---
+
+## Q3816
+
+> Present governance initiatives lack the mechanisms and institutions to prevent misuse and recklessness, and barely address autonomous systems.
+
+- **date**: 2023-10-26
+- **venue**: Managing extreme AI risks amid rapid progress — Bengio, Hinton, Yao et al. (arXiv:2310.17688, 2023; published in Science, 2024, doi:10.1126/science.adn0117)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2310.17688
+- **locator**: Abstract, sentence 6
+- **topics**: ["Governance & Regulation","AI Risk & Alignment","Control Problem"]
+- **tier**: A
+- **note**: Consensus statement by Bengio, Hinton, Yao and 22 other researchers, submitted to arXiv on 2023-10-26 (v3 2024-05-22) and published in Science in 2024 (doi:10.1126/science.adn0117). Quoted verbatim from the arXiv abstract page; only whitespace normalization.
+
+---
+
+## Q3817
+
+> Drawing on lessons learned from other safety-critical technologies, we then outline a comprehensive plan combining technical research and development with proactive, adaptive governance mechanisms for a more commensurate preparation.
+
+- **date**: 2023-10-26
+- **venue**: Managing extreme AI risks amid rapid progress — Bengio, Hinton, Yao et al. (arXiv:2310.17688, 2023; published in Science, 2024, doi:10.1126/science.adn0117)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2310.17688
+- **locator**: Abstract, sentence 8
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Education & Research Method"]
+- **tier**: A
+- **note**: Consensus statement by Bengio, Hinton, Yao and 22 other researchers, submitted to arXiv on 2023-10-26 (v3 2024-05-22) and published in Science in 2024 (doi:10.1126/science.adn0117). Quoted verbatim from the arXiv abstract page; only whitespace normalization.
+
+---
+
+## Q3818
+
+> This second update to the 2025 International AI Safety Report assesses new developments in general-purpose AI risk management over the past year.
+
+- **date**: 2025-11-25
+- **venue**: International AI Safety Report 2025: Second Key Update: Technical Safeguards and Risk Management — Bengio, Clare, Prunkl et al. (including Hinton) (arXiv:2511.19863, 2025)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2511.19863
+- **locator**: Abstract, sentence 1
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: A
+- **note**: Second key update to the 2025 International AI Safety Report, chaired by Yoshua Bengio with Hinton listed among the senior panel co-authors; arXiv:2511.19863v1, submitted 2025-11-25. Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3819
+
+> In recent months, for example, three leading AI developers applied enhanced safeguards to their new models, as their internal pre-deployment testing could not rule out the possibility that these models could be misused to help create biological weapons.
+
+- **date**: 2025-11-25
+- **venue**: International AI Safety Report 2025: Second Key Update: Technical Safeguards and Risk Management — Bengio, Clare, Prunkl et al. (including Hinton) (arXiv:2511.19863, 2025)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2511.19863
+- **locator**: Abstract, sentence 3
+- **topics**: ["AI Risk & Alignment","Control Problem","Governance & Regulation"]
+- **tier**: A
+- **note**: Second key update to the 2025 International AI Safety Report, chaired by Yoshua Bengio with Hinton listed among the senior panel co-authors; arXiv:2511.19863v1, submitted 2025-11-25. Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3820
+
+> Beyond specific precautionary measures, there have been a range of other advances in techniques for making AI models and systems more reliable and resistant to misuse.
+
+- **date**: 2025-11-25
+- **venue**: International AI Safety Report 2025: Second Key Update: Technical Safeguards and Risk Management — Bengio, Clare, Prunkl et al. (including Hinton) (arXiv:2511.19863, 2025)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2511.19863
+- **locator**: Abstract, sentence 4
+- **topics**: ["AI Risk & Alignment","AI Benefits"]
+- **tier**: A
+- **note**: Second key update to the 2025 International AI Safety Report, chaired by Yoshua Bengio with Hinton listed among the senior panel co-authors; arXiv:2511.19863v1, submitted 2025-11-25. Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3821
+
+> These include new approaches in adversarial training, data curation, and monitoring systems.
+
+- **date**: 2025-11-25
+- **venue**: International AI Safety Report 2025: Second Key Update: Technical Safeguards and Risk Management — Bengio, Clare, Prunkl et al. (including Hinton) (arXiv:2511.19863, 2025)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2511.19863
+- **locator**: Abstract, sentence 5
+- **topics**: ["AI Risk & Alignment","Learning Algorithms"]
+- **tier**: A
+- **note**: Second key update to the 2025 International AI Safety Report, chaired by Yoshua Bengio with Hinton listed among the senior panel co-authors; arXiv:2511.19863v1, submitted 2025-11-25. Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3822
+
+> The International AI Safety Report 2026 synthesises the current scientific evidence on the capabilities, emerging risks, and safety of general-purpose AI systems.
+
+- **date**: 2026-02-24
+- **venue**: International AI Safety Report 2026 — Bengio, Clare, Prunkl et al. (including Hinton) (arXiv:2602.21012, 2026)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2602.21012
+- **locator**: Abstract, sentence 1
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: A
+- **note**: Second full International AI Safety Report, chaired by Yoshua Bengio, with Hinton listed among the 92 arXiv co-authors on the Expert Advisory Panel; arXiv:2602.21012v1, submitted 2026-02-24. Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3823
+
+> The report series was mandated by the nations attending the AI Safety Summit in Bletchley, UK.
+
+- **date**: 2026-02-24
+- **venue**: International AI Safety Report 2026 — Bengio, Clare, Prunkl et al. (including Hinton) (arXiv:2602.21012, 2026)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2602.21012
+- **locator**: Abstract, sentence 2
+- **topics**: ["Governance & Regulation","AI History"]
+- **tier**: A
+- **note**: Second full International AI Safety Report, chaired by Yoshua Bengio, with Hinton listed among the 92 arXiv co-authors on the Expert Advisory Panel; arXiv:2602.21012v1, submitted 2026-02-24. Quoted verbatim from the arXiv abstract page.
+
+---
+
+## Q3824
+
+> 29 nations, the UN, the OECD, and the EU each nominated a representative to the report's Expert Advisory Panel.
+
+- **date**: 2026-02-24
+- **venue**: International AI Safety Report 2026 — Bengio, Clare, Prunkl et al. (including Hinton) (arXiv:2602.21012, 2026)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2602.21012
+- **locator**: Abstract, sentence 3
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: A
+- **note**: Second full International AI Safety Report, chaired by Yoshua Bengio, with Hinton listed among the 92 arXiv co-authors on the Expert Advisory Panel; arXiv:2602.21012v1, submitted 2026-02-24. Quoted verbatim from the arXiv abstract page. This abstract sentence begins with the numeral '29'.
+
+---
+
+## Q3825
+
+> Over 100 AI experts contributed, representing diverse perspectives and disciplines.
+
+- **date**: 2026-02-24
+- **venue**: International AI Safety Report 2026 — Bengio, Clare, Prunkl et al. (including Hinton) (arXiv:2602.21012, 2026)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2602.21012
+- **locator**: Abstract, sentence 4
+- **topics**: ["AI Risk & Alignment","Education & Research Method"]
+- **tier**: A
+- **note**: Second full International AI Safety Report, chaired by Yoshua Bengio, with Hinton listed among the 92 arXiv co-authors on the Expert Advisory Panel; arXiv:2602.21012v1, submitted 2026-02-24. Quoted verbatim from the arXiv abstract page.
+
