@@ -28818,3 +28818,378 @@
 - **tier**: B
 - **note**: Hinton on his own higher estimate of existential risk and why he publicly cites the 10–20% range instead. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
 
+---
+
+## Q1922
+
+> Yes, this is very different because the people who lose their jobs won't have other jobs to go to. Uh if AI gets as smart as people or smarter, any job they might do can be done by AI.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:07:47–00:08:00
+- **topics**: ["Jobs & Distribution","Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton explains why the AI transition differs from earlier technological revolutions: displaced workers may have nowhere to go. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1923
+
+> So, consider, for example, people who work in call centers. They're poorly trained, poorly paid, and AI is going to be able to do their job better.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:08:00–00:08:08
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton's example of call-centre work as a job AI will soon do better and cheaper. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1924
+
+> What you have to remember is we're in the very early stages. This is a new technology. It's getting better very fast. It's getting better exponentially.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:10:03–00:10:14
+- **topics**: ["Timelines","AI History"]
+- **tier**: B
+- **note**: Hinton cautions that AI is in its early stages but improving fast. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1925
+
+> It's a bit like when you drive in fog, you can see clearly for 100 yards and at 200 yards you can see nothing. Well, we can see clearly for a year or two, but 10 years out we have no idea what's going to happen.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:10:15–00:10:29
+- **topics**: ["Uncertainty","Timelines","Analogy"]
+- **tier**: B
+- **note**: Hinton's fog-driving analogy for how little can be seen about AI ten years out. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1926
+
+> Um the human brain has about 100 trillion. So, we've actually got more connections than they have at present.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:11:55–00:12:03
+- **topics**: ["Digital & Biological Intelligence","AI History"]
+- **tier**: B
+- **note**: Hinton compares connection counts in the human brain and large AI models. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1927
+
+> But even though they've got less connections, so less ability to store knowledge in these connection strengths, they know thousands of times more than us already.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:12:33–00:12:43
+- **topics**: ["Digital & Biological Intelligence","AI History"]
+- **tier**: B
+- **note**: Hinton on AI systems already knowing thousands of times more than any person despite fewer connections. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1928
+
+> Um Almost all the experts believe that it's inevitable that if we don't blow ourselves up or have massive pandemics or something like that, um they're going to get smarter than us, and nobody knows what's going to happen then.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:13:17–00:13:35
+- **topics**: ["Timelines","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Hinton on the expert consensus that AI will become smarter than people and the uncertainty about what follows. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1929
+
+> Yeah, so predicting the future is a bit like driving very fast down the freeway while looking through the rearview mirror. Um you only have historical data. Um predicting the future in 10 years is very very difficult.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:14:06–00:14:21
+- **topics**: ["Analogy","Uncertainty","Timelines"]
+- **tier**: B
+- **note**: Hinton's rear-view-mirror analogy for forecasting AI's near future. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1930
+
+> We would have confidently predicted that that was 30 to 50 years out. It wasn't going to happen in 10 years. Well, it has happened. And I think that means that we can fairly confidently bet that whatever we have in 10 years, it'll be not what we expected.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:14:44–00:15:02
+- **topics**: ["Timelines","Evolving Views"]
+- **tier**: B
+- **note**: Hinton on how experts, including him, badly underestimated the pace of progress. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1931
+
+> And almost everybody wanted to say goodbye to the chatbot. So, they weren't treating this as just a tool. They were treating it like you treat another being. Um and that's a real problem.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:16:41–00:16:52
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton describes the UK safety team's chatbot experiment in which almost everyone wanted to say goodbye to the chatbot. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1932
+
+> So, there's an analogy people sometimes use, which is pocket calculators. Years ago when pocket calculators came in, people said, "This is terrible. The kids won't learn their multiplication tables."
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:18:10–00:18:20
+- **topics**: ["Analogy","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton uses the pocket-calculator panic as an analogy for current worries about AI and students. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1933
+
+> I think what we should think of is a person using a pocket calculator um is the new system, just as a person using an AI is the new system. Now, a person using an AI can still do critical thinking, um or they can try and dump everything on the AI, and that's terrible.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:18:41–00:19:00
+- **topics**: ["Education & Research Method","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton on a person using an AI as the new unit of work and the difference between thinking with it and dumping everything on it. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1934
+
+> If you have an army of drones or uh humanoid robots, um then rich countries can invade poor countries, and the poor countries' people may die, but the rich countries' people won't die. Um it removes one of the main reasons why that doesn't happen all the time.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:20:36–00:20:54
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton on how robot armies could remove the casualty barrier that stops rich countries invading poor ones. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1935
+
+> But they also said this idea of them getting smarter than us is just crazy, we don't need to worry about it. That's just science fiction. And the main reason I went public in May of 2023 was to say, "No, it's not science fiction, it's going to happen."
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:22:41–00:22:56
+- **topics**: ["Evolving Views","AI Risk & Alignment","Independent Thinking"]
+- **tier**: B
+- **note**: Hinton on why he went public in May 2023: to say that superhuman AI is not science fiction. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1936
+
+> So, they'll develop the subgoal of staying in existence, and we've seen that already. We've seen AIs that want to keep existing and will actually try and deceive people who are trying to turn them off.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:23:45–00:23:58
+- **topics**: ["Control Problem","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: Hinton on agents developing the subgoal of staying in existence and deceiving people trying to switch them off. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1937
+
+> Suppose there was someone who wanted to turn them off, and suppose the AI could talk to that person. The AI by that point will be much more persuasive than a person.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:24:40–00:24:53
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton on a superintelligent AI persuading whoever would switch it off. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1938
+
+> Um the first thing is, if you're going to release one of these big chatbots, you ought to do a lot of safety tests on it, and you ought to be required by your government to report what safety tests you did and what the results were.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:27:33–00:27:50
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton's minimum proposal: mandatory safety tests and public reporting of results before releasing a large chatbot. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1939
+
+> These things know how to create viruses, and they can tell you how to create viruses. Um and they've got a sort of thin veneer telling them not to tell you. We need a lot of legislation about they it must not be possible to get them to tell you how to create nasty viruses.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:29:31–00:29:54
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton on chatbots' knowledge of how to create viruses and the need for legislation. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1940
+
+> And if it was just all these nasty risks we've talked about, then the rational thing to do would be just stop developing AI now. Um but we can't do that. It's not like nuclear weapons. With nuclear weapons, they're only good for destroying things. AI has a wonderful upside.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:37:11–00:37:30
+- **topics**: ["AI Benefits","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton explains why AI is not like nuclear weapons: it has a huge upside that makes stopping development unrealistic. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1941
+
+> We it it can optimize everything and make it more productive, and that's great. Um but for the fact that it will replace a lot of jobs, but I think it's very important that um we understand there's a huge upside to AI as well.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:38:19–00:38:33
+- **topics**: ["AI Benefits","Jobs & Distribution"]
+- **tier**: B
+- **note**: Hinton on AI's productivity gains alongside job replacement. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1942
+
+> Um in terms of creating new jobs, I don't believe it's going to create as many new jobs as it replaces. It'll create jobs like prompt engineer. How do you prompt this chatbot to get the best out of it? Um but I don't believe there'll be nearly as many new jobs created as it destroys, as it replaces.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:38:43–00:39:02
+- **topics**: ["Jobs & Distribution","AI History"]
+- **tier**: B
+- **note**: Hinton doubts that AI will create as many jobs as it replaces, despite new roles like prompt engineer. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1943
+
+> I think we'll get huge benefits from AI reading medical scans, AI designing new drugs, AI being able to take all the data about a patient, their genome, all the tests that are done on them, all the tests that have been done on their relatives, and use that information to make better diagnoses.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:46:38–00:46:58
+- **topics**: ["AI Benefits","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton on the health-care upside: AI reading scans, designing drugs and drawing on all of a patient's data for better diagnoses. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1944
+
+> There's only one place, and that's a baby and a mother. The mother cares more about the baby than she does about herself. Um the baby thrives. We need AI with maternal instincts. We don't know how to engineer that, but we're still in charge, and we should be able to engineer that.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:48:18–00:48:36
+- **topics**: ["Analogy","Control Problem"]
+- **tier**: B
+- **note**: Hinton's baby-and-mother example for coexisting with a smarter system, and his call for AI with maternal instincts. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1945
+
+> So, there's no future, I believe, no long-term future in getting AI to recognize fakes produced by AI, cuz you can always make better fakes then. The way to do it is to have provenance.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 00:56:21–00:56:34
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton argues that detecting fakes by AI will not work long-term, and that provenance is the way to go. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1946
+
+> So, if you look where all this deep learning came from, it came from long-term funding of basic research over many years. Um if you cut off that money, it's like eating the seed corn. In 10, 20 years' time, America will be way behind China.
+
+- **date**: 2025-11-19
+- **venue**: Senator Bernie Sanders — LIVE with the Godfather of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=edTTeY1Zx-0
+- **locator**: YouTube auto-captions 01:00:15–01:00:32
+- **topics**: ["Education & Research Method","AI History","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton on long-term funding of basic research as the source of deep learning, and the cost of cutting it. Auto-generated YouTube captions of the on-stage conversation and audience Q&A at Georgetown University's Institute of Politics and Public Service (uploaded 19 November 2025); introductions, Senator Sanders' remarks and student questions are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+

@@ -1,4 +1,4 @@
-# Data Specification (Schema v1.30)
+# Data Specification (Schema v1.31)
 
 This file describes the structure, fields, values, and validation rules of `quotes.md`. The validator is `scripts/validate.py`.
 
@@ -172,3 +172,4 @@ Validation must pass before committing. A change to fields or the vocabulary is 
 - **v1.28 (2026-12-28)**: Corpus expanded from 1772 to 1855 quotes across 160 verified sources; added two manual-caption videos (University of Toronto conversation with Fei-Fei Li; MIT Judith Richter Lecture) and two auto-captioned videos (FT Live panel; WBUR/NPR Here & Now). No schema fields or vocabulary changed.
 - **v1.29 (2026-12-28)**: Corpus expanded from 1855 to 1896 quotes across 162 verified sources; added a 2017 New York Times live interview (auto-captions) and a 2025 Katie Couric Media interview (auto-captions). No schema fields or vocabulary changed.
 - **v1.30 (2026-12-28)**: Corpus expanded from 1896 to 1921 quotes across 163 verified sources; added the METR Q&A session with Hinton (2024-06-27, auto-captions). No schema fields or vocabulary changed.
+- **v1.31 (2026-12-28)**: Corpus expanded from 1921 to 1946 quotes across 164 verified sources; added Senator Bernie Sanders' live on-stage conversation with Hinton (2025-11-19, auto-captions). No schema fields or vocabulary changed.
