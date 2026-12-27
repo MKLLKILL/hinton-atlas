@@ -12873,3 +12873,243 @@
 - **tier**: A
 - **note**: From the introduction: RBMs' most important use is as learning modules composed into deep belief nets. Quoted from Hinton's author-hosted technical report PDF; ligatures normalized.
 
+---
+
+## Q0859
+
+> A major goal of research on networks of neuron-like processing units is to discover efficient learning procedures that allow these networks to construct complex internal representations of their environment.
+
+- **date**: 1989-09
+- **venue**: Connectionist Learning Procedures — Geoffrey Hinton (Artificial Intelligence 40, 185–234, 1989)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/clp.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Opening sentence of the abstract: the goal is learning procedures that build complex internal representations.
+
+---
+
+## Q0860
+
+> The learning procedures must be capable of modifying the connection strengths in such a way that internal units which are not part of the input or output come to represent important features of the task domain.
+
+- **date**: 1989-09
+- **venue**: Connectionist Learning Procedures — Geoffrey Hinton (Artificial Intelligence 40, 185–234, 1989)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/clp.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Second sentence of the abstract: hidden units should come to represent important features of the task domain.
+
+---
+
+## Q0861
+
+> Each connection computes the derivative, with respect to the connection strength, of a global measure of the error in the performance of the network.
+
+- **date**: 1989-09
+- **venue**: Connectionist Learning Procedures — Geoffrey Hinton (Artificial Intelligence 40, 185–234, 1989)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/clp.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract describing gradient-descent learning rules for connection strengths.
+
+---
+
+## Q0862
+
+> These relatively simple, gradient-descent learning procedures work well for small tasks and the new challenge is to find ways of improving their convergence rate and their generalization abilities so that they can be applied to larger, more realistic tasks.
+
+- **date**: 1989-09
+- **venue**: Connectionist Learning Procedures — Geoffrey Hinton (Artificial Intelligence 40, 185–234, 1989)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/clp.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Closing sentence of the abstract: the challenge is scaling gradient-descent learning to realistic tasks. Quoted from Hinton's author-hosted PDF; PDF ligatures and line-break hyphenation normalized.
+
+---
+
+## Q0863
+
+> Most of the existing approaches to collaborative filtering cannot handle very large data sets.
+
+- **date**: 2007-06
+- **venue**: Restricted Boltzmann Machines for Collaborative Filtering — Salakhutdinov, Mnih & Hinton (ICML 2007, Proceedings of the 24th International Conference on Machine Learning, Corvallis, Oregon)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/netflix.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract.
+
+---
+
+## Q0864
+
+> In this paper we show how a class of two-layer undirected graphical models, called Restricted Boltzmann Machines (RBM's), can be used to model tabular data, such as user's ratings of movies.
+
+- **date**: 2007-06
+- **venue**: Restricted Boltzmann Machines for Collaborative Filtering — Salakhutdinov, Mnih & Hinton (ICML 2007, Proceedings of the 24th International Conference on Machine Learning, Corvallis, Oregon)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/netflix.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Sentence from the abstract introducing RBMs as models for tabular data such as movie ratings.
+
+---
+
+## Q0865
+
+> We also show that RBM's slightly outperform carefully-tuned SVD models.
+
+- **date**: 2007-06
+- **venue**: Restricted Boltzmann Machines for Collaborative Filtering — Salakhutdinov, Mnih & Hinton (ICML 2007, Proceedings of the 24th International Conference on Machine Learning, Corvallis, Oregon)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/netflix.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Sentence from the abstract comparing RBMs with tuned SVD models.
+
+---
+
+## Q0866
+
+> When the predictions of multiple RBM models and multiple SVD models are linearly combined, we achieve an error rate that is well over 6% better than the score of Netflix's own system.
+
+- **date**: 2007-06
+- **venue**: Restricted Boltzmann Machines for Collaborative Filtering — Salakhutdinov, Mnih & Hinton (ICML 2007, Proceedings of the 24th International Conference on Machine Learning, Corvallis, Oregon)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/netflix.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Closing sentence of the abstract reporting the ensemble result on the Netflix data set. Quoted from Hinton's author-hosted PDF; ligatures normalized.
+
+---
+
+## Q0867
+
+> The use of two quite different techniques for estimating the two types of statistic that enter into the gradient of the log likelihood makes it practical to learn Boltzmann machines with multiple hidden layers and millions of parameters.
+
+- **date**: 2012-08
+- **venue**: An Efficient Learning Procedure for Deep Boltzmann Machines — Salakhutdinov & Hinton (Neural Computation 24(8), 1967–2006, 2012)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/efficientDBM.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Sentence from the abstract explaining how combining two estimation techniques makes large multilayer Boltzmann machines practical.
+
+---
+
+## Q0868
+
+> The learning can be made more efficient by using a layer-by-layer pretraining phase that initializes the weights sensibly.
+
+- **date**: 2012-08
+- **venue**: An Efficient Learning Procedure for Deep Boltzmann Machines — Salakhutdinov & Hinton (Neural Computation 24(8), 1967–2006, 2012)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/efficientDBM.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract on layer-by-layer pretraining.
+
+---
+
+## Q0869
+
+> We present results on the MNIST and NORB data sets showing that deep Boltzmann machines learn very good generative models of handwritten digits and 3D objects.
+
+- **date**: 2012-08
+- **venue**: An Efficient Learning Procedure for Deep Boltzmann Machines — Salakhutdinov & Hinton (Neural Computation 24(8), 1967–2006, 2012)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/efficientDBM.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Results sentence from the abstract on MNIST and NORB.
+
+---
+
+## Q0870
+
+> We also show that the features discovered by deep Boltzmann machines are a very effective way to initialize the hidden layers of feedforward neural nets, which are then discriminatively fine-tuned.
+
+- **date**: 2012-08
+- **venue**: An Efficient Learning Procedure for Deep Boltzmann Machines — Salakhutdinov & Hinton (Neural Computation 24(8), 1967–2006, 2012)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/efficientDBM.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Closing sentence of the abstract on using DBM features to initialize feedforward nets. Quoted from Hinton's author-hosted PDF; ligatures normalized.
+
+---
+
+## Q0871
+
+> Until recently, research on artificial neural networks was largely restricted to systems with only two types of variable: Neural activities that represent the current or recent input and weights that learn to capture regularities among inputs, outputs and payoffs.
+
+- **date**: 2016-12
+- **venue**: Using Fast Weights to Attend to the Recent Past — Ba, Hinton, Mnih, Leibo & Ionescu (NIPS 2016; arXiv:1610.06258)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/FastWeights.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Memory","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract: the traditional restriction of neural network variables to activities and weights.
+
+---
+
+## Q0872
+
+> Synapses have dynamics at many different time-scales and this suggests that artificial neural networks might benefit from variables that change slower than activities but much faster than the standard weights.
+
+- **date**: 2016-12
+- **venue**: Using Fast Weights to Attend to the Recent Past — Ba, Hinton, Mnih, Leibo & Ionescu (NIPS 2016; arXiv:1610.06258)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/FastWeights.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Memory","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract motivating fast weights from synaptic time-scales.
+
+---
+
+## Q0873
+
+> These "fast weights" can be used to store temporary memories of the recent past and they provide a neurally plausible way of implementing the type of attention to the past that has recently proved very helpful in sequence-to-sequence models.
+
+- **date**: 2016-12
+- **venue**: Using Fast Weights to Attend to the Recent Past — Ba, Hinton, Mnih, Leibo & Ionescu (NIPS 2016; arXiv:1610.06258)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/FastWeights.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Memory","Language Models & Understanding"]
+- **tier**: A
+- **note**: Sentence from the abstract linking fast weights to temporary memories and attention in sequence-to-sequence models.
+
+---
+
+## Q0874
+
+> By using fast weights we can avoid the need to store copies of neural activity patterns.
+
+- **date**: 2016-12
+- **venue**: Using Fast Weights to Attend to the Recent Past — Ba, Hinton, Mnih, Leibo & Ionescu (NIPS 2016; arXiv:1610.06258)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/FastWeights.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Memory"]
+- **tier**: A
+- **note**: Closing sentence of the abstract. Quoted from Hinton's author-hosted PDF; ligatures normalized.
+

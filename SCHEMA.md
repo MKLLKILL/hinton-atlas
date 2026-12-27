@@ -1,4 +1,4 @@
-# Data Specification (Schema v1.14)
+# Data Specification (Schema v1.15)
 
 This file describes the structure, fields, values, and validation rules of `quotes.md`. The validator is `scripts/validate.py`.
 
@@ -156,3 +156,4 @@ Validation must pass before committing. A change to fields or the vocabulary is 
 - **v1.12 (2026-12-28)**: Corpus expanded from 710 to 770 quotes across 60 verified sources; added five short video interviews (ABC News, two CNN clips, ITV Peston, EU on AI). No schema fields or vocabulary changed.
 - **v1.13 (2026-12-28)**: Corpus expanded from 770 to 851 quotes across 67 verified sources; added seven text interviews and reports from MIT Technology Review, The Guardian, BBC News, WIRED and CBC (2023–2026). No schema fields or vocabulary changed.
 - **v1.14 (2026-12-28)**: Corpus expanded from 851 to 858 quotes across 69 verified sources; added the 2010 ReLU paper and Hinton's Practical Guide to Training Restricted Boltzmann Machines. No schema fields or vocabulary changed.
+- **v1.15 (2026-12-28)**: Corpus expanded from 858 to 874 quotes across 73 verified sources; added four papers (Connectionist Learning Procedures 1989, RBMs for Collaborative Filtering 2007, Efficient DBM 2012, Fast Weights 2016). No schema fields or vocabulary changed.
