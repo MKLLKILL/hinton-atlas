@@ -28443,3 +28443,378 @@
 - **tier**: B
 - **note**: Hinton on how hard it is for people to accept that humans may not be the apex intelligence. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
 
+---
+
+## Q1897
+
+> So back then I thought it was going to be a long time before we had things smarter than us. Um I also thought that as we made things more like the brain they would get smarter.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:01:26–00:01:39
+- **topics**: ["Evolving Views","Timelines","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton describes his earlier belief that superhuman AI was far off and that making systems more brain-like was the route to smarter AI. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1898
+
+> Um that makes them kind of mortal. So when that hardware dies, their weights are no good anymore. Um but it also means you can run at much lower power.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:02:11–00:02:21
+- **topics**: ["Mortal Computers","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton explains mortal computation: analog hardware whose learned weights die with the hardware but which runs at much lower power. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1899
+
+> We if we could share information like that, 10,000 people could go out. They could study 10,000 different subjects and they could average their weights as they went and you'd be able to get 10,000 degrees all at once.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:04:11–00:04:26
+- **topics**: ["Digital & Biological Intelligence","Analogy"]
+- **tier**: B
+- **note**: Hinton's analogy for weight sharing: ten thousand people pooling their brain updates would earn ten thousand degrees at once. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1900
+
+> Um, so I became convinced then that making things more like the brain, that sort of era is more or less over. Things are going to get smarter not by making them more like the brain, but by just exploiting the path we're going in already that's now specific to digital intelligence.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:05:47–00:06:07
+- **topics**: ["Evolving Views","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton's key change of mind: progress will come from digital computation rather than making systems more brain-like. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1901
+
+> You know we made digital computers so they do exactly what we say so that we could write the program and different computers had to do exactly the right thing so you could program them and we're not programming them anymore.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:06:39–00:06:52
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton on the shift from programming computers to training them. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1902
+
+> And that's the biological path where you make use of weird properties of your particular neurons and your weights are no use to me because my neurons are different and my connectivity is different.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:07:05–00:07:16
+- **topics**: ["Mortal Computers","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton on the biological path, where weights are useless to another individual because the hardware differs. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1903
+
+> You may have noticed even GPT4 can't make jokes. GPT4 because it generates a word at a time you see. So if you ask it to tell a joke, it starts generating stuff that looks very like the beginning of a joke.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:08:06–00:08:20
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: B
+- **note**: Hinton on why GPT-4 cannot make jokes: it generates one word at a time without planning the punchline. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1904
+
+> That made me sort of think that my view is probably these things are going to take over. Probably we're um just a passing phase in the evolution of intelligence.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:09:10–00:09:24
+- **topics**: ["AI Risk & Alignment","Human Nature & Society","Evolving Views"]
+- **tier**: B
+- **note**: Hinton on concluding that AI will take over and humans may be a passing phase in the evolution of intelligence. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1905
+
+> Um, and what happens is it gets a lot of energy from the environment and then it turns into soup and out of the soup you build a dragonfly and we're the lava.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:09:35–00:09:48
+- **topics**: ["Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton's dragonfly-larva analogy for humans as a transient stage before a new form of intelligence. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1906
+
+> Um, so I decided my role at the age of 76 was not to do original research on AI safety. It was just to counter the message that a bunch of stochastic parrots were putting out that um nothing to worry about here.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:10:08–00:10:26
+- **topics**: ["Research Career","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton on his self-assigned role at 76: countering claims that AI risk is science fiction. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1907
+
+> And indeed if you think about squeezing a lot of knowledge into a few connections the only way you can do that is by noticing analogies between all sorts of different domains. So if you ask GPT4 why is a compost heap like an atom bomb it knows and most people don't.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:13:40–00:14:02
+- **topics**: ["Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: Hinton on models squeezing knowledge into few connections by noticing analogies, citing the compost heap and atom bomb example. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1908
+
+> Um, what about training foxes to help you stop the foxes eating the chickens? That's what it felt feels like to me.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:11:13–00:11:24
+- **topics**: ["Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton's analogy for letting AI systems help make AI safe: training foxes to stop foxes eating chickens. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1909
+
+> It's just not plausible that something much more intelligent will be controlled by something much less intelligent unless you can find a reason why it's very very different.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:15:52–00:16:02
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton on why control of a much smarter system by a much less intelligent one is implausible without special reasons. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1910
+
+> But as soon as you start making it agentic with the ability to create sub goals, it does have things it wants to achieve.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:16:10–00:16:22
+- **topics**: ["Control Problem","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: Hinton on agentic systems creating subgoals and thereby acquiring things they want to achieve. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1911
+
+> I don't believe m I think machines can have subjective experience too. I'll give you an example of a machine having a soretical experience because once you've seen the example you you should just agree machines can have experience.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:16:48–00:17:03
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton on his belief that machines can have subjective experience, introducing his prism thought experiment. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1912
+
+> Um and many of us have a false model of how the words we use work. We can use them just fine, but we don't actually know how they work.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:17:56–00:18:05
+- **topics**: ["Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton on how people use words competently while holding a false model of how they work. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1913
+
+> Most of the uses are good uses. They're empowering people. there, you know, um, everybody can have their own lawyer now and it doesn't cost much. I'm not sure that'll help the legal system, but um, for healthare, everybody can have their own doctor quite soon and that's very useful, particularly if you're old.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:22:37–00:23:01
+- **topics**: ["AI Benefits","Jobs & Distribution"]
+- **tier**: B
+- **note**: Hinton on everyone soon having their own lawyer and doctor, and why AI development will not be stopped. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1914
+
+> I think they should have regulations with teeth. Um and I think they should have regulations that don't have a clause in that say none of this applies to military uses.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:27:16–00:27:27
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton on the need for 'regulations with teeth' that do not exempt military uses. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1915
+
+> Um, so I think it'd be very nice saying it's illegal to open source the to open weight models that are bigger than a certain size and if you do, we're going to prosecute you. That's that's the regulation I'd like to see.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:28:36–00:28:56
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton proposes making it illegal to release open-weight models above a certain size. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1916
+
+> You see, I'm old and I wanted to retire and as I left Google, I left Google because I wanted to retire, not because I wanted to speak publicly, but I thought this is an opportunity to speak publicly. So, I thought I just mentioned that these things are going to kill us all.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:29:17–00:29:35
+- **topics**: ["Research Career","Evolving Views"]
+- **tier**: B
+- **note**: Hinton explains that he left Google in order to retire, and only then took the opportunity to speak publicly about AI risk. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1917
+
+> Well, I think we need a lot more understanding of whether these things will be subject to evolution. For example, if you're going to get multiple different super intelligences and if evolution kicks in, then I think we're really screwed.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:30:39–00:31:00
+- **topics**: ["AI Risk & Alignment","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: Hinton on the danger of evolution among multiple superintelligences. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1918
+
+> So I'm un if there was any kind of proof it was safe that would be great but I don't think we'll ever get that.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:32:42–00:32:52
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton doubts that a safety proof for a trained neural network will ever be obtained. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1919
+
+> I think RLHF is a pile of crap. Um, it's you design a huge piece of software that has gazillions of bugs in it and then you say, "What I'm going to do is I'm going to go through and try and block each and put a finger in each hole in the dyke."
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:35:31–00:35:56
+- **topics**: ["AI Risk & Alignment","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton's blunt assessment of RLHF as patching holes in a buggy system. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1920
+
+> Um, so I think suppose you have a car and it's all full of little holes and rusty and you want to sell it. Um, what you do is you do a paint job. That's what RHF is. It's a paint job. It's not really fixing it. And because it's a paint job, it's very easy to undo.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:36:00–00:36:29
+- **topics**: ["Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton's paint-job analogy: alignment tuning makes a rusty car look better but is easy to undo. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
+---
+
+## Q1921
+
+> I think it's so I actually think the risk is more than 50% of the existential threat but I don't say that because there's other people think it's less and I think a sort of plausible thing that takes into account the opinions of everybody I know is sort of 10 to 20%.
+
+- **date**: 2024-06-27
+- **venue**: METR (Model Evaluation & Threat Research) — Q&A with Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=PTF5Up1hMhw
+- **locator**: YouTube auto-captions 00:38:06–00:38:23
+- **topics**: ["Uncertainty","Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton on his own higher estimate of existential risk and why he publicly cites the 10–20% range instead. Auto-generated YouTube captions of the METR Q&A session (uploaded 27 June 2024); host and audience questions are interleaved, so only Hinton's answer spans are quoted; ASR errors preserved.
+
