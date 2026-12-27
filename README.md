@@ -6,7 +6,7 @@
 
 This repository is built around **verbatim English quotes**. Every quote can be traced back to a primary transcript, a lecture or paper, or a word-for-word media record, and comes with a date, venue, locator, source tier, and topic tags. The repo also ships [`SKILL.md`](SKILL.md) so that an AI agent searches the corpus before answering "what did Hinton say": if there is a match, it quotes the English text with its source; if not, it says so.
 
-**Current release: v1.3 corpus — 215 quotes (60 tier A, 155 tier B; each checked against the source text)**, drawn from 17 verified sources, covering 13 thematic clusters plus 9 cross-cutting tags (22 tags in total) and spanning 2015-03-09 → 2026-11-09. The field spec, validator, topic/timeline views, and Skill rules are all in place.
+**Current release: v1.4 corpus — 236 quotes (81 tier A, 155 tier B; each checked against the source text)**, drawn from 25 verified sources, covering 13 thematic clusters plus 9 cross-cutting tags (22 tags in total) and spanning 1986-10-09 → 2026-11-09. The field spec, validator, topic/timeline views, and Skill rules are all in place.
 
 ## Language policy
 
@@ -85,7 +85,7 @@ python3 scripts/validate.py     # structure, fields, enums, word limit, duplicat
 python3 scripts/build_views.py  # regenerate the topic and timeline views from quotes.md
 ```
 
-Current statistics: 215 quotes (60 tier A, 155 tier B), 17 verified sources, 22 topics (13 clusters + 9 cross-cutting tags), 2015-03-09 to 2026-11-09. See [`references/quotes-by-topic.md`](references/quotes-by-topic.md), [`references/timeline.md`](references/timeline.md), and [`references/sources.md`](references/sources.md).
+Current statistics: 236 quotes (81 tier A, 155 tier B), 25 verified sources, 22 topics (13 clusters + 9 cross-cutting tags), 1986-10-09 to 2026-11-09. See [`references/quotes-by-topic.md`](references/quotes-by-topic.md), [`references/timeline.md`](references/timeline.md), and [`references/sources.md`](references/sources.md).
 
 ## Use as an Agent Skill
 
@@ -104,7 +104,8 @@ Use this repository directory as a skill directory (or copy `SKILL.md`, `quotes.
 - [x] English as the primary repository language, with a Simplified Chinese README
 - [x] v1.2 expansion: 134 quotes from 14 sources; added `Learning Algorithms`, `AI History`, `AI Benefits`, and `Human Nature & Society`; added two arXiv papers (2015, 2022) as primary sources
 - [x] v1.3 expansion: 215 quotes from 17 sources; added the 2024 Nobel lecture, the 2024 AI for Good keynote interview and the 2025 TVO Today interview, plus body-text quotes from the 2015 and 2022 arXiv papers
-- [ ] Keep expanding beyond 215 quotes: YouTube interviews, X posts, congressional testimony transcripts, more lectures, and earlier decades
+- [x] v1.4 expansion: 236 quotes from 25 sources; added abstract quotes from eight classic Hinton papers (1986–2021), extending the corpus back to 1986
+- [ ] Keep expanding beyond 236 quotes: YouTube interviews, X posts, congressional testimony transcripts, more lectures, and earlier decades
 - [ ] Audit X and new interviews monthly; append new quotes with new IDs and version them
 - [ ] If Chinese translations are wanted later, add them in a separate field or file, never mixed into the English quote entry
 

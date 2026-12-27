@@ -3227,3 +3227,318 @@
 - **topics**: ["Research Career","Human Nature & Society"]
 - **tier**: B
 - **note**: On trying to retire. Official TVO video; auto-generated YouTube English captions; speaker turns inferred from the interview context; caption errors preserved.
+
+---
+
+## Q0216
+
+> We describe a new learning procedure, back-propagation, for networks of neurone-like units. The procedure repeatedly adjusts the weights of the connections in the network so as to minimize a measure of the difference between the actual output vector of the net and the desired output vector.
+
+- **date**: 1986-10-09
+- **venue**: Learning representations by back-propagating errors — Rumelhart, Hinton & Williams (Nature 323, 533–536, 1986)
+- **medium**: paper
+- **source_url**: https://www.nature.com/articles/323533a0
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening two sentences of the abstract: introduces back-propagation and its weight-adjustment objective. Text verified against OCR of the author-hosted scan of the published Nature paper (nature.com returned HTTP 503 during harvest); 'neurone-like' is the printed British spelling.
+
+---
+
+## Q0217
+
+> As a result of the weight adjustments, internal 'hidden' units which are not part of the input or output come to represent important features of the task domain, and the regularities in the task are captured by the interactions of these units.
+
+- **date**: 1986-10-09
+- **venue**: Learning representations by back-propagating errors — Rumelhart, Hinton & Williams (Nature 323, 533–536, 1986)
+- **medium**: paper
+- **source_url**: https://www.nature.com/articles/323533a0
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Third sentence of the abstract: hidden units come to represent important features of the task domain. Text verified against OCR of the author-hosted scan of the published Nature paper.
+
+---
+
+## Q0218
+
+> The ability to create useful new features distinguishes back-propagation from earlier, simpler methods such as the perceptron-convergence procedure.
+
+- **date**: 1986-10-09
+- **venue**: Learning representations by back-propagating errors — Rumelhart, Hinton & Williams (Nature 323, 533–536, 1986)
+- **medium**: paper
+- **source_url**: https://www.nature.com/articles/323533a0
+- **locator**: Abstract
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: A
+- **note**: Closing sentence of the abstract: contrasts back-propagation with the perceptron-convergence procedure. Text verified against OCR of the author-hosted scan of the published Nature paper; a superscript footnote marker after 'procedure' is omitted.
+
+---
+
+## Q0219
+
+> An autoencoder network uses a set of recognition weights to convert an input vector into a code vector. It then uses a set of generative weights to convert the code vector into an approximate reconstruction of the input vector.
+
+- **date**: 1993-11-29
+- **venue**: Autoencoders, Minimum Description Length and Helmholtz Free Energy — Hinton & Zemel (NIPS 6, 1993)
+- **medium**: paper
+- **source_url**: https://papers.nips.cc/paper_files/paper/1993/hash/9e3cfc48eccf81a0d57663e129aef3cb-Abstract.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening two sentences of the abstract: an autoencoder converts an input vector into a code vector with recognition weights and reconstructs it with generative weights. Text from the NeurIPS proceedings metadata/full text; PDF line-break artifacts in 'distribution' and 'approximation' were joined in the cleaned abstract. Date follows the ACM Digital Library record for NIPS'93 (29 November 1993).
+
+---
+
+## Q0220
+
+> We derive an objective function for training autoencoders based on the Minimum Description Length (MDL) principle. The aim is to minimize the information required to describe both the code vector and the reconstruction error.
+
+- **date**: 1993-11-29
+- **venue**: Autoencoders, Minimum Description Length and Helmholtz Free Energy — Hinton & Zemel (NIPS 6, 1993)
+- **medium**: paper
+- **source_url**: https://papers.nips.cc/paper_files/paper/1993/hash/9e3cfc48eccf81a0d57663e129aef3cb-Abstract.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: From the abstract: the Minimum Description Length objective for training autoencoders. Text from the NeurIPS proceedings metadata/full text.
+
+---
+
+## Q0221
+
+> We show how to use "complementary priors" to eliminate the explaining-away effects that make inference difficult in densely connected belief nets that have many hidden layers.
+
+- **date**: 2006-07
+- **venue**: A Fast Learning Algorithm for Deep Belief Nets — Hinton, Osindero & Teh (Neural Computation 18(7), 1527–1554, 2006)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1162/neco.2006.18.7.1527
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract: complementary priors eliminate explaining-away effects in densely connected belief nets. Abstract text taken from the PubMed/Europe PMC record (PMID 16764513) because the publisher page blocked automated access.
+
+---
+
+## Q0222
+
+> Using complementary priors, we derive a fast, greedy algorithm that can learn deep, directed belief networks one layer at a time, provided the top two layers form an undirected associative memory.
+
+- **date**: 2006-07
+- **venue**: A Fast Learning Algorithm for Deep Belief Nets — Hinton, Osindero & Teh (Neural Computation 18(7), 1527–1554, 2006)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1162/neco.2006.18.7.1527
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: From the abstract: the fast, greedy layer-by-layer algorithm for deep, directed belief networks. Text from the PubMed/Europe PMC record (PMID 16764513).
+
+---
+
+## Q0223
+
+> The low-dimensional manifolds on which the digits lie are modeled by long ravines in the free-energy landscape of the top-level associative memory, and it is easy to explore these ravines by using the directed connections to display what the associative memory has in mind.
+
+- **date**: 2006-07
+- **venue**: A Fast Learning Algorithm for Deep Belief Nets — Hinton, Osindero & Teh (Neural Computation 18(7), 1527–1554, 2006)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1162/neco.2006.18.7.1527
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Memory"]
+- **tier**: A
+- **note**: Closing sentence of the abstract: digit manifolds as long ravines in the free-energy landscape of the top-level associative memory, explored via the directed connections. Text from the PubMed/Europe PMC record (PMID 16764513).
+
+---
+
+## Q0224
+
+> High-dimensional data can be converted to low-dimensional codes by training a multilayer neural network with a small central layer to reconstruct high-dimensional input vectors.
+
+- **date**: 2006-07-28
+- **venue**: Reducing the Dimensionality of Data with Neural Networks — Hinton & Salakhutdinov (Science 313(5786), 504–507, 2006)
+- **medium**: paper
+- **source_url**: https://www.science.org/doi/10.1126/science.1127647
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract: a multilayer network with a small central layer reconstructs high-dimensional input vectors. Abstract text taken from the PubMed/Europe PMC record (PMID 16873662) because the publisher page blocked automated access.
+
+---
+
+## Q0225
+
+> We describe an effective way of initializing the weights that allows deep autoencoder networks to learn low-dimensional codes that work much better than principal components analysis as a tool to reduce the dimensionality of data.
+
+- **date**: 2006-07-28
+- **venue**: Reducing the Dimensionality of Data with Neural Networks — Hinton & Salakhutdinov (Science 313(5786), 504–507, 2006)
+- **medium**: paper
+- **source_url**: https://www.science.org/doi/10.1126/science.1127647
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Closing sentence of the abstract: deep autoencoder networks learn low-dimensional codes that outperform principal components analysis. Text from the PubMed/Europe PMC record (PMID 16873662).
+
+---
+
+## Q0226
+
+> When a large feedforward neural network is trained on a small training set, it typically performs poorly on held-out test data. This "overfitting" is greatly reduced by randomly omitting half of the feature detectors on each training case.
+
+- **date**: 2012-07-03
+- **venue**: Improving neural networks by preventing co-adaptation of feature detectors — Hinton, Srivastava, Krizhevsky, Sutskever & Salakhutdinov (arXiv:1207.0580, 2012)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1207.0580
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening two sentences of the abstract: overfitting on small training sets and randomly omitting half of the feature detectors. Text from the arXiv abstract page (v1, submitted 3 July 2012).
+
+---
+
+## Q0227
+
+> Instead, each neuron learns to detect a feature that is generally helpful for producing the correct answer given the combinatorially large variety of internal contexts in which it must operate.
+
+- **date**: 2012-07-03
+- **venue**: Improving neural networks by preventing co-adaptation of feature detectors — Hinton, Srivastava, Krizhevsky, Sutskever & Salakhutdinov (arXiv:1207.0580, 2012)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1207.0580
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: From the abstract: each neuron learns a generally useful feature across many internal contexts instead of relying on co-adaptation. Text from arXiv:1207.0580.
+
+---
+
+## Q0228
+
+> Random "dropout" gives big improvements on many benchmark tasks and sets new records for speech and object recognition.
+
+- **date**: 2012-07-03
+- **venue**: Improving neural networks by preventing co-adaptation of feature detectors — Hinton, Srivastava, Krizhevsky, Sutskever & Salakhutdinov (arXiv:1207.0580, 2012)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1207.0580
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Closing sentence of the abstract: dropout's benchmark gains and new records for speech and object recognition. Text from arXiv:1207.0580.
+
+---
+
+## Q0229
+
+> Deep neural networks (DNNs) that have many hidden layers and are trained using new methods have been shown to outperform GMMs on a variety of speech recognition benchmarks, sometimes by a large margin.
+
+- **date**: 2012-11
+- **venue**: Deep Neural Networks for Acoustic Modeling in Speech Recognition: The Shared Views of Four Research Groups — Hinton, Deng, Yu, Dahl, Mohamed, Jaitly, Senior, Vanhoucke, Nguyen, Sainath & Kingsbury (IEEE Signal Processing Magazine 29(6), 82–97, 2012)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1109/MSP.2012.2205597
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: From the abstract: deep neural networks with many hidden layers outperform Gaussian mixture models on speech recognition benchmarks. Text verified against Hinton's author-hosted proof PDF (IEEE Xplore blocked automated access); the proof's abstract matches the published abstract text in library records.
+
+---
+
+## Q0230
+
+> This article provides an overview of this progress and represents the shared views of four research groups that have had recent successes in using DNNs for acoustic modeling in speech recognition.
+
+- **date**: 2012-11
+- **venue**: Deep Neural Networks for Acoustic Modeling in Speech Recognition: The Shared Views of Four Research Groups — Hinton, Deng, Yu, Dahl, Mohamed, Jaitly, Senior, Vanhoucke, Nguyen, Sainath & Kingsbury (IEEE Signal Processing Magazine 29(6), 82–97, 2012)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1109/MSP.2012.2205597
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Closing sentence of the abstract: the article is a shared overview from four research groups using DNNs for acoustic modeling. Text verified against Hinton's author-hosted proof PDF.
+
+---
+
+## Q0231
+
+> We trained a large, deep convolutional neural network to classify the 1.2 million high-resolution images in the ImageNet LSVRC-2010 contest into the 1000 different classes.
+
+- **date**: 2012-12
+- **venue**: ImageNet Classification with Deep Convolutional Neural Networks — Krizhevsky, Sutskever & Hinton (NIPS 2012, Advances in Neural Information Processing Systems 25)
+- **medium**: paper
+- **source_url**: https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the paper's abstract. Text follows the official NIPS 2012 paper PDF; the NeurIPS abstract webpage gives a different, apparently later-edited version (1.3 million images, 39.7% and 18.9% error rates, 500,000 neurons, two globally connected layers).
+
+---
+
+## Q0232
+
+> On the test data, we achieved top-1 and top-5 error rates of 37.5% and 17.0% which is considerably better than the previous state-of-the-art.
+
+- **date**: 2012-12
+- **venue**: ImageNet Classification with Deep Convolutional Neural Networks — Krizhevsky, Sutskever & Hinton (NIPS 2012, Advances in Neural Information Processing Systems 25)
+- **medium**: paper
+- **source_url**: https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Second sentence of the paper's abstract (official NIPS 2012 PDF): the ILSVRC-2010 test error rates. The NeurIPS abstract webpage shows different figures (39.7% and 18.9%).
+
+---
+
+## Q0233
+
+> To reduce overfitting in the fully-connected layers we employed a recently-developed regularization method called "dropout" that proved to be very effective. We also entered a variant of this model in the ILSVRC-2012 competition and achieved a winning top-5 test error rate of 15.3%, compared to 26.2% achieved by the second-best entry.
+
+- **date**: 2012-12
+- **venue**: ImageNet Classification with Deep Convolutional Neural Networks — Krizhevsky, Sutskever & Hinton (NIPS 2012, Advances in Neural Information Processing Systems 25)
+- **medium**: paper
+- **source_url**: https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Closing two sentences of the paper's abstract (official NIPS 2012 PDF): the named 'dropout' regularization method and the ILSVRC-2012 result. The NeurIPS abstract webpage omits the name 'dropout' and the ILSVRC-2012 sentence.
+
+---
+
+## Q0234
+
+> This paper does not describe a working system. Instead, it presents a single idea about representation which allows advances made by several different groups to be combined into an imaginary system called GLOM.
+
+- **date**: 2021-02-25
+- **venue**: How to represent part-whole hierarchies in a neural network — Geoffrey Hinton (arXiv:2102.12627, 2021)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2102.12627
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Independent Thinking"]
+- **tier**: A
+- **note**: Opening two sentences of the abstract: the paper offers a single idea about representation, an imaginary system called GLOM, rather than a working system. Text from arXiv:2102.12627 (v1, submitted 25 February 2021).
+
+---
+
+## Q0235
+
+> GLOM answers the question: How can a neural network with a fixed architecture parse an image into a part-whole hierarchy which has a different structure for each image?
+
+- **date**: 2021-02-25
+- **venue**: How to represent part-whole hierarchies in a neural network — Geoffrey Hinton (arXiv:2102.12627, 2021)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2102.12627
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: From the abstract: GLOM addresses how a fixed-architecture network can parse an image into an image-specific part-whole hierarchy. Text from arXiv:2102.12627.
+
+---
+
+## Q0236
+
+> If GLOM can be made to work, it should significantly improve the interpretability of the representations produced by transformer-like systems when applied to vision or language
+
+- **date**: 2021-02-25
+- **venue**: How to represent part-whole hierarchies in a neural network — Geoffrey Hinton (arXiv:2102.12627, 2021)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2102.12627
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Language Models & Understanding"]
+- **tier**: A
+- **note**: Closing sentence of the abstract (the arXiv v1 text ends without a final period): expected interpretability gains for transformer-like systems applied to vision or language. Text from arXiv:2102.12627.

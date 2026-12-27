@@ -1,10 +1,18 @@
-# Verified Sources (v1.3: 215 quotes)
+# Verified Sources (v1.4: 236 quotes)
 
 > Verification date: 2026-12-28. This table lists only the sources actually cited in `quotes.md`. Every quote was compared verbatim against the fetched page, transcript or paper text; the full quote text is stored only in `quotes.md` (whitespace and curly quotes/apostrophes normalized; individual attribution-comma normalizations are noted in the corresponding `note`). Other sources from the research draft were not added until verified.
 
 | Source | Date | Type | Tier | Link | Quote IDs |
 |---|---|---|---|---|---|
+| *Learning representations by back-propagating errors* (Rumelhart, Hinton & Williams; Nature 323, 533–536) | 1986-10-09 | Paper (abstract) | A | <https://www.nature.com/articles/323533a0> | Q0216–Q0218 |
+| *Autoencoders, Minimum Description Length and Helmholtz Free Energy* (Hinton & Zemel; NIPS 6) | 1993-11-29 | Paper (abstract) | A | <https://papers.nips.cc/paper_files/paper/1993/hash/9e3cfc48eccf81a0d57663e129aef3cb-Abstract.html> | Q0219–Q0220 |
+| *A Fast Learning Algorithm for Deep Belief Nets* (Hinton, Osindero & Teh; Neural Computation 18(7), 1527–1554) | 2006-07 | Paper (abstract) | A | <https://doi.org/10.1162/neco.2006.18.7.1527> | Q0221–Q0223 |
+| *Reducing the Dimensionality of Data with Neural Networks* (Hinton & Salakhutdinov; Science 313(5786), 504–507) | 2006-07-28 | Paper (abstract) | A | <https://www.science.org/doi/10.1126/science.1127647> | Q0224–Q0225 |
+| *Improving neural networks by preventing co-adaptation of feature detectors* (Hinton, Srivastava, Krizhevsky, Sutskever & Salakhutdinov; arXiv:1207.0580) | 2012-07-03 | Paper (abstract) | A | <https://arxiv.org/abs/1207.0580> | Q0226–Q0228 |
+| *Deep Neural Networks for Acoustic Modeling in Speech Recognition: The Shared Views of Four Research Groups* (Hinton et al.; IEEE Signal Processing Magazine 29(6), 82–97) | 2012-11 | Paper (abstract) | A | <https://doi.org/10.1109/MSP.2012.2205597> | Q0229–Q0230 |
+| *ImageNet Classification with Deep Convolutional Neural Networks* (Krizhevsky, Sutskever & Hinton; NIPS 2012) | 2012-12 | Paper (abstract) | A | <https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf> | Q0231–Q0233 |
 | *Distilling the Knowledge in a Neural Network* (Hinton, Vinyals & Dean; arXiv:1503.02531) | 2015-03-09 | Paper (arXiv abstract + body) | A | <https://arxiv.org/abs/1503.02531> | Q0066–Q0067, Q0142–Q0144 |
+| *How to represent part-whole hierarchies in a neural network* (Geoffrey Hinton; arXiv:2102.12627) | 2021-02-25 | Paper (abstract) | A | <https://arxiv.org/abs/2102.12627> | Q0234–Q0236 |
 | Theory and Practice Podcast (GV) — *Geoffrey Hinton on the Exploration of Thought* | 2022-04-12 | Podcast transcript | A | <https://podcast.gv.com/what-is-a-thought/> | Q0001, Q0043–Q0047, Q0068–Q0074 |
 | *The Forward-Forward Algorithm: Some Preliminary Investigations* (arXiv:2212.13345) | 2022-12-27 | Paper (arXiv abstract + body) | A | <https://arxiv.org/abs/2212.13345> | Q0075–Q0076, Q0135–Q0141 |
 | CBS News — *"Godfather of artificial intelligence" weighs in on the past and potential of AI* (interview by Brook Silva-Braga) | 2023-03-25 | Direct quotes in a media report | B | <https://www.cbsnews.com/news/godfather-of-artificial-intelligence-weighs-in-on-the-past-and-potential-of-artificial-intelligence/> | Q0035–Q0036 |
@@ -24,7 +32,8 @@
 
 ## Source quality notes
 
-- **arXiv papers (2015, 2022)**: quotes are taken verbatim from the arXiv abstract pages (Q0066–Q0067, Q0075–Q0076) and from the full-text HTML versions on arXiv (Q0135–Q0144); both are author preprints (tier A). No PDF or full text is stored in this repository.
+- **Classic papers (1986–2021)**: Q0216–Q0236 quote the published abstracts of co-authored papers. They are included as tier-A records of the published scientific text (not as personal utterances); each `venue` lists all authors. Where a publisher page blocked automated access, the abstract was checked against an author-hosted scan or proof, Europe PMC/PubMed, Semantic Scholar, or the official proceedings PDF. The 1986 Nature abstract was OCR'd from the author-hosted scan because nature.com returned HTTP 503; the printed British spelling "neurone-like" is kept. For AlexNet (NIPS 2012), the official paper PDF differs from the NeurIPS webpage abstract; the PDF version of record is quoted and the differences are noted in each entry. The GLOM arXiv v1 abstract ends without a final period in the source and the quote preserves that. The Bengio et al. 2003 JMLR paper was checked and excluded because Hinton is not an author.
+- **arXiv papers (2015, 2021, 2022)**: quotes are taken verbatim from the arXiv abstract pages (Q0066–Q0067, Q0075–Q0076, Q0226–Q0228, Q0234–Q0236) and from the full-text HTML versions on arXiv (Q0135–Q0144); all are author preprints (tier A). No PDF or full text is stored in this repository.
 - **CBS News (2023-03-25 article)**: both direct quotes end with a comma inside the quotation marks before the attribution (`...,"`); they were normalized to a period at entry time, as noted in each `note`.
 - **CNN**: the page carries the notice "THIS IS A RUSH TRANSCRIPT. THIS COPY MAY NOT BE IN ITS FINAL FORM AND MAY BE UPDATED." Quotes may contain stenographic errors; follow the notes where flagged.
 - **CBS 60 Minutes**: the page notes it is an updated version of a story first published 2023-10-08; `date` uses the first broadcast date.
@@ -44,10 +53,11 @@
 3. **Stitching NBC sample quotes**: the draft's example joined two separate quotes from the NBC report with an ellipsis. Since each entry must be one continuous passage, Q0014 keeps only the second complete quote and explains the preceding sentence in `note`.
 4. **Hinton Lectures 2026 date**: the draft's 2026-11-09 matches the event site's 9–11 November schedule; the Singju Post page was published 11-10, noted in each entry.
 5. **Transistor episode title**: the draft called it "Five Decades of Neural Networks"; the page title is *Machine Learning: How Did We Get Here?* with episode title *Five Decades of Neural Networks with Geoffrey Hinton*, produced by the Stanford Digital Economy Lab, dated 2026-02-23.
-6. **Date span**: v1.2 added primary paper sources from 2015 and 2022, so the corpus now spans 2015-03-09 to 2026-11-09; the earliest spoken source remains 2022-04-12.
+6. **Date span**: v1.2 added primary paper sources from 2015 and 2022, and v1.4 added classic papers back to 1986, so the corpus now spans 1986-10-09 to 2026-11-09; the earliest spoken source remains 2022-04-12.
 7. **Research draft location**: the original Chinese draft is archived unchanged at `docs/research-notes.zh-CN.md`; repository documentation is now English-primary.
 8. **TVO Today source (v1.3)**: the transcript page on tvo.org is rendered client-side and could not be fetched; the corpus uses the official TVO YouTube upload and its auto-generated English captions instead (tier B), rather than guessing an inaccessible transcript URL.
 9. **AI for Good transcript (v1.3)**: no official transcript is published for the 2024-05-31 keynote interview; the corpus uses Digital Watch Observatory's DiploAI transcript (tier B) and flags its ASR artifacts in each note.
 10. **Nobel lecture transcript (v1.3)**: the corpus cites Singju Post's third-party transcript (tier B) for the 2024-12-08 lecture, with the official Nobel lecture page linked in each note.
+11. **Classic paper abstracts (v1.4)**: abstracts were added for eight co-authored papers from 1986–2021. The NeurIPS 2012 webpage abstract and the official paper PDF disagree on ImageNet numbers; the PDF version of record is quoted. `nature.com` and several publisher pages blocked automated access, so text was checked against author-hosted scans/proofs or PubMed/Europe PMC/Semantic Scholar records, with the substitutions documented in the entries.
 
 > These corrections cover only verified, included entries. The remaining links and dates in the draft (e.g. Theories of Everything, StarTalk, X posts) still lack a reliable transcript and will be handled one by one in later expansions.
