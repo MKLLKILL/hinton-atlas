@@ -3977,3 +3977,1248 @@
 - **topics**: ["AI History","Research Career","Evolving Views"]
 - **tier**: B
 - **note**: On winning the 2024 Nobel Prize in Physics: Hinton notes the prize cited Boltzmann machines, developed with Terry Sejnowski, while backpropagation drove the current AI boom. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0266
+
+> Since the 1950s, there's been the logic-inspired approach, where the essence of intelligence is seen as symbolic expressions operated on by symbolic rules.
+
+- **date**: 2019-06-23
+- **venue**: ACM A.M. Turing Award Lecture — 'The Deep Learning Revolution' (ACM FCRC 2019, Phoenix, Arizona)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-turing-award-lecture-the-deep-learning-revolution-2019
+- **locator**: Opening, on the two paradigms of AI
+- **topics**: ["AI History","Language Models & Understanding"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib, page published 11 Dec 2026) of Hinton's 2019 ACM Turing Award lecture; transcript punctuation has not been independently checked against the audio. Defines the logic-inspired paradigm that dominated AI for decades.
+
+---
+
+## Q0267
+
+> The biological paradigm says the internal representations are nothing at all like language. They're just big vectors of neural activity.
+
+- **date**: 2019-06-23
+- **venue**: ACM A.M. Turing Award Lecture — 'The Deep Learning Revolution' (ACM FCRC 2019, Phoenix, Arizona)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-turing-award-lecture-the-deep-learning-revolution-2019
+- **locator**: Opening, on the biological paradigm's internal representations
+- **topics**: ["AI History","Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib, page published 11 Dec 2026) of Hinton's 2019 ACM Turing Award lecture; transcript punctuation has not been independently checked against the audio. Contrasts biological neural representations with symbolic language.
+
+---
+
+## Q0268
+
+> One method, which I slightly naughtily call intelligent design, is what you would call programming. You figure out how to solve the problem, and then you tell the computer exactly what to do.
+
+- **date**: 2019-06-23
+- **venue**: ACM A.M. Turing Award Lecture — 'The Deep Learning Revolution' (ACM FCRC 2019, Phoenix, Arizona)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-turing-award-lecture-the-deep-learning-revolution-2019
+- **locator**: Section on programming versus learning ('intelligent design')
+- **topics**: ["AI History","Learning Algorithms","Analogy"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib, page published 11 Dec 2026) of Hinton's 2019 ACM Turing Award lecture; transcript punctuation has not been independently checked against the audio. His playful label for conventional programming as against learning from examples.
+
+---
+
+## Q0269
+
+> I guess the major discovery of the neural net community is that stochastic gradient descent, even though it has no real right to work, actually works really well. It works really well at scale.
+
+- **date**: 2019-06-23
+- **venue**: ACM A.M. Turing Award Lecture — 'The Deep Learning Revolution' (ACM FCRC 2019, Phoenix, Arizona)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-turing-award-lecture-the-deep-learning-revolution-2019
+- **locator**: Section explaining stochastic gradient descent
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib, page published 11 Dec 2026) of Hinton's 2019 ACM Turing Award lecture; transcript punctuation has not been independently checked against the audio. On the surprising empirical success of SGD at scale.
+
+---
+
+## Q0270
+
+> In the 1980s, we were very, very pleased by backpropagation. It seemed to have solved the problem. We were convinced it was going to solve everything. It did quite well at speech recognition and some forms of auditory recognition, but it was basically a disappointment. It didn't work nearly as well as we thought.
+
+- **date**: 2019-06-23
+- **venue**: ACM A.M. Turing Award Lecture — 'The Deep Learning Revolution' (ACM FCRC 2019, Phoenix, Arizona)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-turing-award-lecture-the-deep-learning-revolution-2019
+- **locator**: Section on the 1980s disappointment with backpropagation
+- **topics**: ["AI History","Uncertainty","Research Career"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib, page published 11 Dec 2026) of Hinton's 2019 ACM Turing Award lecture; transcript punctuation has not been independently checked against the audio. On the gap between early expectations for backpropagation and its 1980s results.
+
+---
+
+## Q0271
+
+> In fact, they have mathematical theorems that prove you couldn't learn language without prior knowledge. My response is, beware of mathematicians bearing theorems.
+
+- **date**: 2019-06-23
+- **venue**: ACM A.M. Turing Award Lecture — 'The Deep Learning Revolution' (ACM FCRC 2019, Phoenix, Arizona)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-turing-award-lecture-the-deep-learning-revolution-2019
+- **locator**: Section on the second neural-net winter and 'mathematicians bearing theorems'
+- **topics**: ["Independent Thinking","AI History","Education & Research Method"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib, page published 11 Dec 2026) of Hinton's 2019 ACM Turing Award lecture; transcript punctuation has not been independently checked against the audio. His reply to claims that language cannot be learned without innate prior knowledge.
+
+---
+
+## Q0272
+
+> My friend on the program committee told me, "Well, you see, they couldn't accept this because they had two papers on deep learning and they had to decide which one to accept." They'd actually accepted the other one.
+
+- **date**: 2019-06-23
+- **venue**: ACM A.M. Turing Award Lecture — 'The Deep Learning Revolution' (ACM FCRC 2019, Phoenix, Arizona)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-turing-award-lecture-the-deep-learning-revolution-2019
+- **locator**: Anecdote on a rejected NIPS paper
+- **topics**: ["Research Career","AI History","Independent Thinking"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib, page published 11 Dec 2026) of Hinton's 2019 ACM Turing Award lecture; transcript punctuation has not been independently checked against the audio. On the NIPS rejection of his deep-learning paper during the second neural-net winter.
+
+---
+
+## Q0273
+
+> Putting a neural net in your system is a bit like getting gangrene. It'll gradually eat the whole system.
+
+- **date**: 2019-06-23
+- **venue**: ACM A.M. Turing Award Lecture — 'The Deep Learning Revolution' (ACM FCRC 2019, Phoenix, Arizona)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-turing-award-lecture-the-deep-learning-revolution-2019
+- **locator**: Section on speech recognition
+- **topics**: ["Analogy","AI History"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib, page published 11 Dec 2026) of Hinton's 2019 ACM Turing Award lecture; transcript punctuation has not been independently checked against the audio. On how neural networks gradually displaced the other components of speech-recognition systems.
+
+---
+
+## Q0274
+
+> The standard computer vision systems had plateaued at about 25 percent error. Our system, developed by two graduate students, got 16 percent error.
+
+- **date**: 2019-06-23
+- **venue**: ACM A.M. Turing Award Lecture — 'The Deep Learning Revolution' (ACM FCRC 2019, Phoenix, Arizona)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-turing-award-lecture-the-deep-learning-revolution-2019
+- **locator**: Section on the 2012 ImageNet result
+- **topics**: ["AI History","Education & Research Method"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib, page published 11 Dec 2026) of Hinton's 2019 ACM Turing Award lecture; transcript punctuation has not been independently checked against the audio. The error-rate contrast at ImageNet that helped shift the field.
+
+---
+
+## Q0275
+
+> Then exactly what ought to happen in science happened. Leaders of the computer vision community looked at the result and said, "Oh, they really do work. We were wrong." "Okay, we're going to switch." Within a year they all switched.
+
+- **date**: 2019-06-23
+- **venue**: ACM A.M. Turing Award Lecture — 'The Deep Learning Revolution' (ACM FCRC 2019, Phoenix, Arizona)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-turing-award-lecture-the-deep-learning-revolution-2019
+- **locator**: Section on ImageNet and the computer-vision community's switch
+- **topics**: ["AI History","Education & Research Method","Human Nature & Society"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib, page published 11 Dec 2026) of Hinton's 2019 ACM Turing Award lecture; transcript punctuation has not been independently checked against the audio. On the field changing course after the evidence; quotation marks follow the published transcript.
+
+---
+
+## Q0276
+
+> Machine translation is the ideal task for symbolic AI. It's symbols in and symbols out. But it turns out, if you want to do it well, what you need inside is big vectors.
+
+- **date**: 2019-06-23
+- **venue**: ACM A.M. Turing Award Lecture — 'The Deep Learning Revolution' (ACM FCRC 2019, Phoenix, Arizona)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-turing-award-lecture-the-deep-learning-revolution-2019
+- **locator**: Section on neural machine translation
+- **topics**: ["AI History","Language Models & Understanding"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib, page published 11 Dec 2026) of Hinton's 2019 ACM Turing Award lecture; transcript punctuation has not been independently checked against the audio. Why machine translation was, in his view, the final blow to symbolic AI.
+
+---
+
+## Q0277
+
+> Reasoning is the last thing that people do, not the first thing. Reasoning is built on top of all this other stuff.
+
+- **date**: 2019-06-23
+- **venue**: ACM A.M. Turing Award Lecture — 'The Deep Learning Revolution' (ACM FCRC 2019, Phoenix, Arizona)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-turing-award-lecture-the-deep-learning-revolution-2019
+- **locator**: Section on reasoning as the next frontier
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib, page published 11 Dec 2026) of Hinton's 2019 ACM Turing Award lecture; transcript punctuation has not been independently checked against the audio. On reasoning as a late layer built atop other learned capacities.
+
+---
+
+## Q0278
+
+> By forcing you to use an unfamiliar coordinate frame, I destroyed all your knowledge about where the parts of a cube are. You understand things relative to coordinate frames. If I get you to impose a different coordinate frame, it's just a different object as far as you're concerned.
+
+- **date**: 2019-06-23
+- **venue**: ACM A.M. Turing Award Lecture — 'The Deep Learning Revolution' (ACM FCRC 2019, Phoenix, Arizona)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-turing-award-lecture-the-deep-learning-revolution-2019
+- **locator**: Cube demonstration on coordinate frames
+- **topics**: ["Analogy","Human Nature & Society","Education & Research Method"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib, page published 11 Dec 2026) of Hinton's 2019 ACM Turing Award lecture; transcript punctuation has not been independently checked against the audio. After the audience cube demonstration, on how coordinate frames shape object perception.
+
+---
+
+## Q0279
+
+> For the last 50 years, we've been doing something very strange and very unbiological. We've only used two time scales. You have neural activities, and they change rapidly. You have weights, and they change slowly. That's it.
+
+- **date**: 2019-06-23
+- **venue**: ACM A.M. Turing Award Lecture — 'The Deep Learning Revolution' (ACM FCRC 2019, Phoenix, Arizona)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-turing-award-lecture-the-deep-learning-revolution-2019
+- **locator**: Closing section on time scales and fast weights
+- **topics**: ["Memory","Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib, page published 11 Dec 2026) of Hinton's 2019 ACM Turing Award lecture; transcript punctuation has not been independently checked against the audio. Sets up his proposal for adding a faster weight timescale.
+
+---
+
+## Q0280
+
+> It's much more likely that your memory is in fast modifications to the weights of the neural network that allow you to reconstruct it very rapidly. That will decay with time. So you've got a memory that's in the weights, a short-term memory.
+
+- **date**: 2019-06-23
+- **venue**: ACM A.M. Turing Award Lecture — 'The Deep Learning Revolution' (ACM FCRC 2019, Phoenix, Arizona)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-turing-award-lecture-the-deep-learning-revolution-2019
+- **locator**: Closing section on short-term memory in fast weights
+- **topics**: ["Memory","Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib, page published 11 Dec 2026) of Hinton's 2019 ACM Turing Award lecture; transcript punctuation has not been independently checked against the audio. On fast weight changes as the substrate of short-term memory.
+
+---
+
+## Q0281
+
+> I wanted to finish with that because the very first talk I gave in 1973 was about exactly that. I had a system that worked on a computer that had 64K of memory. I haven't got around to publishing it yet. But I think it's becoming fashionable again, so I soon will.
+
+- **date**: 2019-06-23
+- **venue**: ACM A.M. Turing Award Lecture — 'The Deep Learning Revolution' (ACM FCRC 2019, Phoenix, Arizona)
+- **medium**: lecture
+- **source_url**: https://www.speechlib.org/en/speeches/geoffrey-hinton-turing-award-lecture-the-deep-learning-revolution-2019
+- **locator**: Closing anecdote on his 1973 talk and 64K computer
+- **topics**: ["Research Career","AI History","Memory"]
+- **tier**: B
+- **note**: Third-party transcript (SpeechLib, page published 11 Dec 2026) of Hinton's 2019 ACM Turing Award lecture; transcript punctuation has not been independently checked against the audio. On returning at the end of the lecture to the topic of his first talk in 1973.
+
+---
+
+## Q0282
+
+> It wasn't that I couldn't express it freely when I was employed by Google. It's that, inevitably, if you work for a company, you tend to self-censor. You tend to think about the impact it will have on the company.
+
+- **date**: 2023-05-05
+- **venue**: PBS NewsHour — 'Godfather of AI' discusses dangers the developing technologies pose to society (interview by Geoff Bennett)
+- **medium**: interview
+- **source_url**: https://www.pbs.org/newshour/show/godfather-of-ai-discusses-dangers-the-developing-technologies-pose-to-society
+- **locator**: PBS transcript, opening answer on leaving Google and self-censorship
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: PBS NewsHour transcript (published 5 May 2023); PBS states that transcripts are machine and human generated and lightly edited and may contain errors. Asked what he can now say that he could not say while employed at Google.
+
+---
+
+## Q0283
+
+> Biological intelligence has evolved to use very little power, so we only use 30 watts. And we have huge numbers of connections, like 100 trillion connections between neurons. And learning consists of changing the strength of those connections.
+
+- **date**: 2023-05-05
+- **venue**: PBS NewsHour — 'Godfather of AI' discusses dangers the developing technologies pose to society (interview by Geoff Bennett)
+- **medium**: interview
+- **source_url**: https://www.pbs.org/newshour/show/godfather-of-ai-discusses-dangers-the-developing-technologies-pose-to-society
+- **locator**: PBS transcript, answer comparing biological and digital intelligence
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: PBS NewsHour transcript (published 5 May 2023); PBS states that transcripts are machine and human generated and lightly edited and may contain errors. On the power and connection-count contrast between brains and digital networks.
+
+---
+
+## Q0284
+
+> The digital intelligence we have been creating uses a lot of power, like a megawatt when you're training it. It has far fewer connections, only a trillion, but it can learn much, much more than any one person knows, which suggests that it's a better learning algorithm than what the brain has got.
+
+- **date**: 2023-05-05
+- **venue**: PBS NewsHour — 'Godfather of AI' discusses dangers the developing technologies pose to society (interview by Geoff Bennett)
+- **medium**: interview
+- **source_url**: https://www.pbs.org/newshour/show/godfather-of-ai-discusses-dangers-the-developing-technologies-pose-to-society
+- **locator**: PBS transcript, answer comparing biological and digital intelligence
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: PBS NewsHour transcript (published 5 May 2023); PBS states that transcripts are machine and human generated and lightly edited and may contain errors. Concludes from the knowledge gap that digital learning may be a better algorithm than the brain's.
+
+---
+
+## Q0285
+
+> Imagine yourself and a 2-year-old child. You could ask it, do you want the peas or the cauliflower? Well, the 2-year-old child doesn't realize it doesn't actually have to have either.
+
+- **date**: 2023-05-05
+- **venue**: PBS NewsHour — 'Godfather of AI' discusses dangers the developing technologies pose to society (interview by Geoff Bennett)
+- **medium**: interview
+- **source_url**: https://www.pbs.org/newshour/show/godfather-of-ai-discusses-dangers-the-developing-technologies-pose-to-society
+- **locator**: PBS transcript, answer on what smarter-than-human AI might do (two-year-old analogy)
+- **topics**: ["Analogy","AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: PBS NewsHour transcript (published 5 May 2023); PBS states that transcripts are machine and human generated and lightly edited and may contain errors. Analogy for how a more intelligent system can manipulate a less intelligent actor.
+
+---
+
+## Q0286
+
+> We know, for example, that you can invade a building in Washington without ever going there yourself, by just manipulating people. But imagine something that was much better at manipulating people than any of our current politicians.
+
+- **date**: 2023-05-05
+- **venue**: PBS NewsHour — 'Godfather of AI' discusses dangers the developing technologies pose to society (interview by Geoff Bennett)
+- **medium**: interview
+- **source_url**: https://www.pbs.org/newshour/show/godfather-of-ai-discusses-dangers-the-developing-technologies-pose-to-society
+- **locator**: PBS transcript, answer on what smarter-than-human AI might do (manipulation)
+- **topics**: ["AI Risk & Alignment","Human Nature & Society","Control Problem"]
+- **tier**: B
+- **note**: PBS NewsHour transcript (published 5 May 2023); PBS states that transcripts are machine and human generated and lightly edited and may contain errors. On manipulation as a route to real-world power.
+
+---
+
+## Q0287
+
+> Now, one thing it will notice quite quickly is that there's a subgoal, that, if you can achieve it, makes it easier to achieve all the other goals that you have been given by people. And the subgoal that makes it easier is get more control, get more power.
+
+- **date**: 2023-05-05
+- **venue**: PBS NewsHour — 'Godfather of AI' discusses dangers the developing technologies pose to society (interview by Geoff Bennett)
+- **medium**: interview
+- **source_url**: https://www.pbs.org/newshour/show/godfather-of-ai-discusses-dangers-the-developing-technologies-pose-to-society
+- **locator**: PBS transcript, answer on subgoals and control
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: PBS NewsHour transcript (published 5 May 2023); PBS states that transcripts are machine and human generated and lightly edited and may contain errors. The instrumental-subgoal argument for why an AI might seek more power.
+
+---
+
+## Q0288
+
+> There's a huge number of very good applications, and that's why it will be a big mistake to stop developing this stuff. It's going to be tremendously useful in medicine.
+
+- **date**: 2023-05-05
+- **venue**: PBS NewsHour — 'Godfather of AI' discusses dangers the developing technologies pose to society (interview by Geoff Bennett)
+- **medium**: interview
+- **source_url**: https://www.pbs.org/newshour/show/godfather-of-ai-discusses-dangers-the-developing-technologies-pose-to-society
+- **locator**: PBS transcript, answer on beneficial applications
+- **topics**: ["AI Benefits","Research Career"]
+- **tier**: B
+- **note**: PBS NewsHour transcript (published 5 May 2023); PBS states that transcripts are machine and human generated and lightly edited and may contain errors. Asked what applications he had in mind when he began working on neural networks.
+
+---
+
+## Q0289
+
+> It's the combination. Obviously, many of the organizations developing this technology are defense departments. And defense departments don't necessarily want to build in, be nice to people, as the first rule. Some defense departments would like to build in, kill people of a particular kind.
+
+- **date**: 2023-05-05
+- **venue**: PBS NewsHour — 'Godfather of AI' discusses dangers the developing technologies pose to society (interview by Geoff Bennett)
+- **medium**: interview
+- **source_url**: https://www.pbs.org/newshour/show/godfather-of-ai-discusses-dangers-the-developing-technologies-pose-to-society
+- **locator**: PBS transcript, answer on whether the problem is the technology or the people behind it
+- **topics**: ["Human Nature & Society","AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: PBS NewsHour transcript (published 5 May 2023); PBS states that transcripts are machine and human generated and lightly edited and may contain errors. On why the risk lies in the combination of technology and the organizations developing it.
+
+---
+
+## Q0290
+
+> I think it's an area in which we can actually have international collaboration, because the machines taking over is a threat for everybody. It's a threat for the Chinese and for the Americans and for the Europeans, just like a global nuclear war was.
+
+- **date**: 2023-05-05
+- **venue**: PBS NewsHour — 'Godfather of AI' discusses dangers the developing technologies pose to society (interview by Geoff Bennett)
+- **medium**: interview
+- **source_url**: https://www.pbs.org/newshour/show/godfather-of-ai-discusses-dangers-the-developing-technologies-pose-to-society
+- **locator**: PBS transcript, answer on international collaboration
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: PBS NewsHour transcript (published 5 May 2023); PBS states that transcripts are machine and human generated and lightly edited and may contain errors. On the shared interest in preventing machines from taking over, analogised to Cold War collaboration.
+
+---
+
+## Q0291
+
+> We're entering a time of great uncertainty, where we're dealing with kinds of things we have never dealt with before. It's as if aliens have landed, but we didn't really take it in because they speak good English.
+
+- **date**: 2023-05-05
+- **venue**: PBS NewsHour — 'Godfather of AI' discusses dangers the developing technologies pose to society (interview by Geoff Bennett)
+- **medium**: interview
+- **source_url**: https://www.pbs.org/newshour/show/godfather-of-ai-discusses-dangers-the-developing-technologies-pose-to-society
+- **locator**: PBS transcript, answer on whether there is any turning back
+- **topics**: ["Uncertainty","Analogy"]
+- **tier**: B
+- **note**: PBS NewsHour transcript (published 5 May 2023); PBS states that transcripts are machine and human generated and lightly edited and may contain errors. On the unfamiliarity of the situation and why the technology is easy to normalise.
+
+---
+
+## Q0292
+
+> We should realize that we're probably going to get things more intelligent than us quite soon. And they will be wonderful. They will be able to do all sorts of things very easily that we find very difficult. So there's huge positive potential in these things. But, of course, there's also huge negative possibilities.
+
+- **date**: 2023-05-05
+- **venue**: PBS NewsHour — 'Godfather of AI' discusses dangers the developing technologies pose to society (interview by Geoff Bennett)
+- **medium**: interview
+- **source_url**: https://www.pbs.org/newshour/show/godfather-of-ai-discusses-dangers-the-developing-technologies-pose-to-society
+- **locator**: PBS transcript, closing answer on how to think differently about AI
+- **topics**: ["AI Benefits","AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: PBS NewsHour transcript (published 5 May 2023); PBS states that transcripts are machine and human generated and lightly edited and may contain errors. His closing balance of huge positive potential against huge negative possibilities.
+
+---
+
+## Q0293
+
+> And I think we should put more or less equal resources into developing A.I. to make it much more powerful and into figuring out how to keep it under control and how to minimize bad side effects of it.
+
+- **date**: 2023-05-05
+- **venue**: PBS NewsHour — 'Godfather of AI' discusses dangers the developing technologies pose to society (interview by Geoff Bennett)
+- **medium**: interview
+- **source_url**: https://www.pbs.org/newshour/show/godfather-of-ai-discusses-dangers-the-developing-technologies-pose-to-society
+- **locator**: PBS transcript, closing answer on balancing development and safety resources
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: PBS NewsHour transcript (published 5 May 2023); PBS states that transcripts are machine and human generated and lightly edited and may contain errors. Calls for roughly equal resources on capability and on control/bad side effects.
+
+---
+
+## Q0294
+
+> It did until very recently, in fact. I thought, if we built computer models of how the brain learns, we would understand more about how our brain works. And as a side effect we would get better machine learning on computers, and all that was going on very well.
+
+- **date**: 2023-05-09
+- **venue**: CNN Amanpour — Interview with Geoffrey Hinton (Hari Sreenivasan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/ampr/date/2023-05-09/segment/01
+- **locator**: CNN transcript, opening answer on how the field developed
+- **topics**: ["Research Career","Digital & Biological Intelligence","AI History"]
+- **tier**: B
+- **note**: CNN Amanpour rush transcript (aired 9 May 2023); CNN warns this copy may not be in final form and may be updated. Wording, including apparent speech-recognition slips, is copied as printed. Asked whether the development of machine learning matched what he expected when he began.
+
+---
+
+## Q0295
+
+> And then, very suddenly, I realized recently that maybe the digital intelligences we were building on computers we're actually learning better than the brain. And that sort of changed my mind after about 50 years of thinking we would make better digital intelligences by making them more like our brains.
+
+- **date**: 2023-05-09
+- **venue**: CNN Amanpour — Interview with Geoffrey Hinton (Hari Sreenivasan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/ampr/date/2023-05-09/segment/01
+- **locator**: CNN transcript, opening follow-up on the tipping point (before [13:40:00])
+- **topics**: ["Evolving Views","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: CNN Amanpour rush transcript (aired 9 May 2023); CNN warns this copy may not be in final form and may be updated. Wording, including apparent speech-recognition slips, is copied as printed. On his recent reversal after decades of assuming brain-like models would be superior; 'we're' is as printed in the rush transcript.
+
+---
+
+## Q0296
+
+> Like a year or two ago, I used a Google system called Palm, it was a big chatbot. And it could explain my jokes were funny. And I've been using that as a kind of litmus test if whether these things really understood what was going on.
+
+- **date**: 2023-05-09
+- **venue**: CNN Amanpour — Interview with Geoffrey Hinton (Hari Sreenivasan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/ampr/date/2023-05-09/segment/01
+- **locator**: CNN transcript, answer on the tipping point (before [13:40:00])
+- **topics**: ["Language Models & Understanding","Research Career","AI History"]
+- **tier**: B
+- **note**: CNN Amanpour rush transcript (aired 9 May 2023); CNN warns this copy may not be in final form and may be updated. Wording, including apparent speech-recognition slips, is copied as printed. His PaLM anecdote as a litmus test of understanding; 'Palm' and 'if whether' are as printed in the rush transcript.
+
+---
+
+## Q0297
+
+> I can give you a problem that doesn't make any sense in logic the way you know the answer intuitively, and these big models are really models of human intuition.
+
+- **date**: 2023-05-09
+- **venue**: CNN Amanpour — Interview with Geoffrey Hinton (Hari Sreenivasan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/ampr/date/2023-05-09/segment/01
+- **locator**: CNN transcript, answer explaining what large language models do (between [13:40:00] and [13:45:00])
+- **topics**: ["Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: CNN Amanpour rush transcript (aired 9 May 2023); CNN warns this copy may not be in final form and may be updated. Wording, including apparent speech-recognition slips, is copied as printed. On intuition and non-logical similarity as the basis of large-model understanding.
+
+---
+
+## Q0298
+
+> I am very confident that they think.
+
+- **date**: 2023-05-09
+- **venue**: CNN Amanpour — Interview with Geoffrey Hinton (Hari Sreenivasan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/ampr/date/2023-05-09/segment/01
+- **locator**: CNN transcript, answer on sentience and thinking (between [13:40:00] and [13:45:00])
+- **topics**: ["Language Models & Understanding","Consciousness & Experience"]
+- **tier**: B
+- **note**: CNN Amanpour rush transcript (aired 9 May 2023); CNN warns this copy may not be in final form and may be updated. Wording, including apparent speech-recognition slips, is copied as printed. Referring to chatbots; he separates the question of thinking from debates about sentience.
+
+---
+
+## Q0299
+
+> So, lots of people are very confident these things aren't sentient. But if you asked them, what do you mean by sentient? They don't know.
+
+- **date**: 2023-05-09
+- **venue**: CNN Amanpour — Interview with Geoffrey Hinton (Hari Sreenivasan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/ampr/date/2023-05-09/segment/01
+- **locator**: CNN transcript, answer on sentience and thinking (between [13:40:00] and [13:45:00])
+- **topics**: ["Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: CNN Amanpour rush transcript (aired 9 May 2023); CNN warns this copy may not be in final form and may be updated. Wording, including apparent speech-recognition slips, is copied as printed. On the undefined use of 'sentient' in dismissals of AI.
+
+---
+
+## Q0300
+
+> And I think when I say it thinks I'm a teenage girl, I'm using the word think in just the same sense as we normally use it, it really does think that.
+
+- **date**: 2023-05-09
+- **venue**: CNN Amanpour — Interview with Geoffrey Hinton (Hari Sreenivasan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/ampr/date/2023-05-09/segment/01
+- **locator**: CNN transcript, answer on sentience and thinking (between [13:40:00] and [13:45:00])
+- **topics**: ["Language Models & Understanding","Consciousness & Experience"]
+- **tier**: B
+- **note**: CNN Amanpour rush transcript (aired 9 May 2023); CNN warns this copy may not be in final form and may be updated. Wording, including apparent speech-recognition slips, is copied as printed. Following his example of a chatbot inferring from its conversation that he is a teenage girl.
+
+---
+
+## Q0301
+
+> In a decent society, that would be great. It would mean everything got more productive and everyone was better off. But the danger is that it'll make the rich richer and the poor poorer. That's not A.I.'s fault, that's how we organize society.
+
+- **date**: 2023-05-09
+- **venue**: CNN Amanpour — Interview with Geoffrey Hinton (Hari Sreenivasan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/ampr/date/2023-05-09/segment/01
+- **locator**: CNN transcript, answer on jobs and other risks (after [13:45:00])
+- **topics**: ["Jobs & Distribution","Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: CNN Amanpour rush transcript (aired 9 May 2023); CNN warns this copy may not be in final form and may be updated. Wording, including apparent speech-recognition slips, is copied as printed. On productivity gains going to the rich unless society is organised differently.
+
+---
+
+## Q0302
+
+> You go to jail for 10 years if you produce a video with A.I. and it doesn't say it's made with A.I. That's what they do for counterfeit money, and this is as serious a threat as counterfeit money.
+
+- **date**: 2023-05-09
+- **venue**: CNN Amanpour — Interview with Geoffrey Hinton (Hari Sreenivasan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/ampr/date/2023-05-09/segment/01
+- **locator**: CNN transcript, answer on fake media and regulation (after [13:45:00])
+- **topics**: ["Governance & Regulation","AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: CNN Amanpour rush transcript (aired 9 May 2023); CNN warns this copy may not be in final form and may be updated. Wording, including apparent speech-recognition slips, is copied as printed. Proposes treating undisclosed AI-generated media like counterfeiting.
+
+---
+
+## Q0303
+
+> The problem is that some politicians would like to lose democracy.
+
+- **date**: 2023-05-09
+- **venue**: CNN Amanpour — Interview with Geoffrey Hinton (Hari Sreenivasan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/ampr/date/2023-05-09/segment/01
+- **locator**: CNN transcript, reply on why regulators may not act against fake video (after [13:45:00])
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: CNN Amanpour rush transcript (aired 9 May 2023); CNN warns this copy may not be in final form and may be updated. Wording, including apparent speech-recognition slips, is copied as printed. On why agreement to mark fake videos as fake is politically difficult.
+
+---
+
+## Q0304
+
+> It happens to be the case that -- I mean, everybody wants to try and spin the story as I left Google because they were doing bad things. That's more or less the opposite of the truth. I think Google has behaved responsible and I think having left Google, I can say good things about Google and be more credible.
+
+- **date**: 2023-05-09
+- **venue**: CNN Amanpour — Interview with Geoffrey Hinton (Hari Sreenivasan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/ampr/date/2023-05-09/segment/01
+- **locator**: CNN transcript, answer on leaving Google (around [13:50:00])
+- **topics**: ["Research Career","Evolving Views"]
+- **tier**: B
+- **note**: CNN Amanpour rush transcript (aired 9 May 2023); CNN warns this copy may not be in final form and may be updated. Wording, including apparent speech-recognition slips, is copied as printed. Pushes back on the narrative that he left Google because it was doing bad things; 'behaved responsible' is as printed.
+
+---
+
+## Q0305
+
+> I don't think you can leave it to philosophers to speculate about what might happen. Anybody who's ever written a computer program knows that getting a little bit of empirical feedback by playing with things quickly disabuse you of your idea that you really understood what was going on.
+
+- **date**: 2023-05-09
+- **venue**: CNN Amanpour — Interview with Geoffrey Hinton (Hari Sreenivasan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/ampr/date/2023-05-09/segment/01
+- **locator**: CNN transcript, answer on who should conduct safety work (after [13:50:00])
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: CNN Amanpour rush transcript (aired 9 May 2023); CNN warns this copy may not be in final form and may be updated. Wording, including apparent speech-recognition slips, is copied as printed. On why safety work needs empirical experimentation by developers, not only philosophical speculation.
+
+---
+
+## Q0306
+
+> I thought it was completely unrealistic. The point is, these digital intelligences are going to be tremendously useful for things like medicine, for reading scans rapidly and accurately, it's being slightly slower than I expected, but it's coming.
+
+- **date**: 2023-05-09
+- **venue**: CNN Amanpour — Interview with Geoffrey Hinton (Hari Sreenivasan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/ampr/date/2023-05-09/segment/01
+- **locator**: CNN transcript, answer on the six-month pause letter (after [13:50:00])
+- **topics**: ["AI Benefits","Evolving Views","Timelines"]
+- **tier**: B
+- **note**: CNN Amanpour rush transcript (aired 9 May 2023); CNN warns this copy may not be in final form and may be updated. Wording, including apparent speech-recognition slips, is copied as printed. On why he did not sign the March 2023 open letter calling for a six-month pause.
+
+---
+
+## Q0307
+
+> So, at present, sort of 99 percent of the money is going into developing them and 1 percent is going into sort of people saying, oh, these things might be dangerous. It should be more like 50-50, I believe.
+
+- **date**: 2023-05-09
+- **venue**: CNN Amanpour — Interview with Geoffrey Hinton (Hari Sreenivasan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/ampr/date/2023-05-09/segment/01
+- **locator**: CNN transcript, answer on the six-month pause letter (after [13:50:00])
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: CNN Amanpour rush transcript (aired 9 May 2023); CNN warns this copy may not be in final form and may be updated. Wording, including apparent speech-recognition slips, is copied as printed. His proposed rebalancing of spending from capability toward safety.
+
+---
+
+## Q0308
+
+> I think we are entering a time of huge uncertainty. I think one would be foolish to be either optimistic or pessimistic. We just don't know what's going to happen. The best we can do is say, let's put a lot of effort into trying to ensure that whatever happens is as good as it could have been.
+
+- **date**: 2023-05-09
+- **venue**: CNN Amanpour — Interview with Geoffrey Hinton (Hari Sreenivasan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/ampr/date/2023-05-09/segment/01
+- **locator**: CNN transcript, final answer on optimism and uncertainty
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: CNN Amanpour rush transcript (aired 9 May 2023); CNN warns this copy may not be in final form and may be updated. Wording, including apparent speech-recognition slips, is copied as printed. Answer to whether he is optimistic about humanity meeting the challenge.
+
+---
+
+## Q0309
+
+> It's possible that there is no way we will control these super intelligences and that humanity is just a passing phase in the evolution of intelligence. That in a few hundred years' time there won't be any people, it will all digital intelligences, that's possible. We just don't know.
+
+- **date**: 2023-05-09
+- **venue**: CNN Amanpour — Interview with Geoffrey Hinton (Hari Sreenivasan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/ampr/date/2023-05-09/segment/01
+- **locator**: CNN transcript, final answer on control and the long run
+- **topics**: ["AI Risk & Alignment","Uncertainty","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: CNN Amanpour rush transcript (aired 9 May 2023); CNN warns this copy may not be in final form and may be updated. Wording, including apparent speech-recognition slips, is copied as printed. States the possibility of loss of control and human displacement without claiming it is certain.
+
+---
+
+## Q0310
+
+> Predicting the future is a bit like looking into fog. You know how when you look into fog, you can see about 100 yards very clearly and then, 200 yards, you can't see anything. There's a kind of wall. And I think that wall is at about five years.
+
+- **date**: 2023-05-09
+- **venue**: CNN Amanpour — Interview with Geoffrey Hinton (Hari Sreenivasan)
+- **medium**: interview
+- **source_url**: https://transcripts.cnn.com/show/ampr/date/2023-05-09/segment/01
+- **locator**: CNN transcript, final answer on predicting the future
+- **topics**: ["Uncertainty","Analogy","Timelines"]
+- **tier**: B
+- **note**: CNN Amanpour rush transcript (aired 9 May 2023); CNN warns this copy may not be in final form and may be updated. Wording, including apparent speech-recognition slips, is copied as printed. The fog analogy; he places the visibility wall at roughly five years.
+
+---
+
+## Q0311
+
+> Dramatic progress is being made in a new form of artificial intelligence that uses artificial neural networks to learn how to solve difficult computational problems. This new form of AI excels at modelling human intuition rather than human reasoning, and it will enable us to create highly intelligent and knowledgeable assistants who will increase productivity in almost all industries.
+
+- **date**: 2026-02-26
+- **venue**: Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — Study on the impact of artificial intelligence in Canada
+- **medium**: testimony
+- **source_url**: https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480
+- **locator**: Official Senate transcript, opening statement (10:38)
+- **topics**: ["AI Benefits","Language Models & Understanding"]
+- **tier**: A
+- **note**: Official Senate of Canada transcript (SOCI, 26 Feb 2026), retrieved via the Senate transcript search API at sencanada.ca; source_url is the CPAC page for the full hearing video (from 10:36). Opening statement on the promise of neural-network AI and its productivity potential.
+
+---
+
+## Q0312
+
+> If the benefits of the increased productivity can be shared equally, it will be a wonderful advance for all humanity.
+
+- **date**: 2026-02-26
+- **venue**: Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — Study on the impact of artificial intelligence in Canada
+- **medium**: testimony
+- **source_url**: https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480
+- **locator**: Official Senate transcript, opening statement (10:38)
+- **topics**: ["AI Benefits","Jobs & Distribution"]
+- **tier**: A
+- **note**: Official Senate of Canada transcript (SOCI, 26 Feb 2026), retrieved via the Senate transcript search API at sencanada.ca; source_url is the CPAC page for the full hearing video (from 10:36). The conditional attached to his optimistic productivity claim: gains must be shared equally.
+
+---
+
+## Q0313
+
+> In the near future, AI may be used to create terrible new viruses and horrendous lethal weapons that decide by themselves who to kill or maim.
+
+- **date**: 2026-02-26
+- **venue**: Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — Study on the impact of artificial intelligence in Canada
+- **medium**: testimony
+- **source_url**: https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480
+- **locator**: Official Senate transcript, opening statement (10:38)
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: A
+- **note**: Official Senate of Canada transcript (SOCI, 26 Feb 2026), retrieved via the Senate transcript search API at sencanada.ca; source_url is the CPAC page for the full hearing video (from 10:36). He lists near-term biological and autonomous-weapons risks before turning to the existential threat.
+
+---
+
+## Q0314
+
+> We cannot just accept the claims by lobbyists for big tech companies that any regulation will stifle innovation.
+
+- **date**: 2026-02-26
+- **venue**: Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — Study on the impact of artificial intelligence in Canada
+- **medium**: testimony
+- **source_url**: https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480
+- **locator**: Official Senate transcript, opening statement (10:38)
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: A
+- **note**: Official Senate of Canada transcript (SOCI, 26 Feb 2026), retrieved via the Senate transcript search API at sencanada.ca; source_url is the CPAC page for the full hearing video (from 10:36). Rejects the industry framing that regulation is inherently anti-innovation.
+
+---
+
+## Q0315
+
+> But we now have evidence that if they are created by companies motivated by short-term profits, our safety will not be the top priority.
+
+- **date**: 2026-02-26
+- **venue**: Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — Study on the impact of artificial intelligence in Canada
+- **medium**: testimony
+- **source_url**: https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480
+- **locator**: Official Senate transcript, opening statement (10:38)
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Human Nature & Society"]
+- **tier**: A
+- **note**: Official Senate of Canada transcript (SOCI, 26 Feb 2026), retrieved via the Senate transcript search API at sencanada.ca; source_url is the CPAC page for the full hearing video (from 10:36). On why he doubts profit-motivated firms will prioritise safety.
+
+---
+
+## Q0316
+
+> The only way they will make that much money is by replacing jobs. They have not thought through what will happen if you replace a large fraction of workers. You are going to lose your tax base.
+
+- **date**: 2026-02-26
+- **venue**: Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — Study on the impact of artificial intelligence in Canada
+- **medium**: testimony
+- **source_url**: https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480
+- **locator**: Official Senate transcript, reply on short-term priorities (10:50)
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: A
+- **note**: Official Senate of Canada transcript (SOCI, 26 Feb 2026), retrieved via the Senate transcript search API at sencanada.ca; source_url is the CPAC page for the full hearing video (from 10:36). On the trillion-dollar data-centre investment and replacement of workers.
+
+---
+
+## Q0317
+
+> If AI can do any normal human job, humans will cease to have value as labour, and David Duvenaud has pointed out that if they are not being taxed, they won't get properly represented. So his view is that there is no representation without taxation. I believe that.
+
+- **date**: 2026-02-26
+- **venue**: Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — Study on the impact of artificial intelligence in Canada
+- **medium**: testimony
+- **source_url**: https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480
+- **locator**: Official Senate transcript, reply on jobs and taxation (10:50)
+- **topics**: ["Jobs & Distribution","Governance & Regulation","Human Nature & Society"]
+- **tier**: A
+- **note**: Official Senate of Canada transcript (SOCI, 26 Feb 2026), retrieved via the Senate transcript search API at sencanada.ca; source_url is the CPAC page for the full hearing video (from 10:36). Credits David Duvenaud for the 'no representation without taxation' formulation.
+
+---
+
+## Q0318
+
+> I believe a crisis is coming, in which we see massive unemployment caused by AI. I made that prediction in 2016, and it didn't come to pass. We did get AI being used for radiology, but we have a lot more radiology going on, so we now have radiologists working with AI, and a lot more images are being interpreted.
+
+- **date**: 2026-02-26
+- **venue**: Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — Study on the impact of artificial intelligence in Canada
+- **medium**: testimony
+- **source_url**: https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480
+- **locator**: Official Senate transcript, reply on jobs and taxation (10:50)
+- **topics**: ["Jobs & Distribution","Timelines","Uncertainty"]
+- **tier**: A
+- **note**: Official Senate of Canada transcript (SOCI, 26 Feb 2026), retrieved via the Senate transcript search API at sencanada.ca; source_url is the CPAC page for the full hearing video (from 10:36). Admits his 2016 unemployment prediction has not yet played out in radiology, while expecting a broader crisis.
+
+---
+
+## Q0319
+
+> AI isn't like that. We don't know the solution to the existential threat. Right now, we should be doing a lot of research on it. There is hardly any research being done on it. Maybe 1% of AI researchers are working on it, maybe less.
+
+- **date**: 2026-02-26
+- **venue**: Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — Study on the impact of artificial intelligence in Canada
+- **medium**: testimony
+- **source_url**: https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480
+- **locator**: Official Senate transcript, reply on existential risk and research (10:54)
+- **topics**: ["AI Risk & Alignment","Uncertainty","Governance & Regulation"]
+- **tier**: A
+- **note**: Official Senate of Canada transcript (SOCI, 26 Feb 2026), retrieved via the Senate transcript search API at sencanada.ca; source_url is the CPAC page for the full hearing video (from 10:36). Contrasts AI safety with climate change, where the remedy is known; estimates only about 1% of AI researchers work on the problem.
+
+---
+
+## Q0320
+
+> That's a bit like "Big Oil," saying, "If there are any regulations on the environment, we won't be able to get as much oil." That's true, but that doesn't mean you shouldn't have regulations.
+
+- **date**: 2026-02-26
+- **venue**: Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — Study on the impact of artificial intelligence in Canada
+- **medium**: testimony
+- **source_url**: https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480
+- **locator**: Official Senate transcript, reply on regulation (10:54)
+- **topics**: ["Analogy","Governance & Regulation","Human Nature & Society"]
+- **tier**: A
+- **note**: Official Senate of Canada transcript (SOCI, 26 Feb 2026), retrieved via the Senate transcript search API at sencanada.ca; source_url is the CPAC page for the full hearing video (from 10:36). Compares big-tech lobbying against AI rules to Big Oil's arguments against environmental regulation.
+
+---
+
+## Q0321
+
+> When the Industrial Revolution came along, farm labourers could retrain to be waiters in hotels or something. They could go into the service industries or go into paperwork. When AI comes along and replaces their jobs, any new jobs that are created, AI will be able to do those, too.
+
+- **date**: 2026-02-26
+- **venue**: Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — Study on the impact of artificial intelligence in Canada
+- **medium**: testimony
+- **source_url**: https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480
+- **locator**: Official Senate transcript, reply on job displacement (11:03)
+- **topics**: ["Jobs & Distribution","Analogy","AI History"]
+- **tier**: A
+- **note**: Official Senate of Canada transcript (SOCI, 26 Feb 2026), retrieved via the Senate transcript search API at sencanada.ca; source_url is the CPAC page for the full hearing video (from 10:36). On why retraining may not repeat the Industrial Revolution's pattern.
+
+---
+
+## Q0322
+
+> I see my role as educating the public, and that's pretty much all I have to say on that. I don't think governments are doing a very good job of it.
+
+- **date**: 2026-02-26
+- **venue**: Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — Study on the impact of artificial intelligence in Canada
+- **medium**: testimony
+- **source_url**: https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480
+- **locator**: Official Senate transcript, reply on his public role (11:06)
+- **topics**: ["Research Career","Governance & Regulation","Human Nature & Society"]
+- **tier**: A
+- **note**: Official Senate of Canada transcript (SOCI, 26 Feb 2026), retrieved via the Senate transcript search API at sencanada.ca; source_url is the CPAC page for the full hearing video (from 10:36). On his self-described role after leaving Google and why public understanding matters.
+
+---
+
+## Q0323
+
+> Now, for example, if anybody releases a chatbot that hasn't had very extensive testing as to whether it may encourage people to commit suicide, that ought to be a crime.
+
+- **date**: 2026-02-26
+- **venue**: Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — Study on the impact of artificial intelligence in Canada
+- **medium**: testimony
+- **source_url**: https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480
+- **locator**: Official Senate transcript, reply on chatbot testing (11:11)
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: A
+- **note**: Official Senate of Canada transcript (SOCI, 26 Feb 2026), retrieved via the Senate transcript search API at sencanada.ca; source_url is the CPAC page for the full hearing video (from 10:36). Calls for criminal liability for releasing a chatbot without adequate safety testing.
+
+---
+
+## Q0324
+
+> My view is that people's commitment to being moral is something critical. When they're students, they arrive either with it or not much of it. Some people have a lot of it; some people don't have much of it. I don't know how you create it.
+
+- **date**: 2026-02-26
+- **venue**: Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — Study on the impact of artificial intelligence in Canada
+- **medium**: testimony
+- **source_url**: https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480
+- **locator**: Official Senate transcript, reply on the moral commitment of students (11:15)
+- **topics**: ["Education & Research Method","Human Nature & Society"]
+- **tier**: A
+- **note**: Official Senate of Canada transcript (SOCI, 26 Feb 2026), retrieved via the Senate transcript search API at sencanada.ca; source_url is the CPAC page for the full hearing video (from 10:36). Answer to a question about the moral formation of students and researchers.
+
+---
+
+## Q0325
+
+> The first thing to say is that I'm a scientist. I helped develop AI. I understand how it works. I'm not a policy person, so I'm a complete amateur at policy. I'm not testifying as an expert here. I'm testifying as an amateur.
+
+- **date**: 2026-02-26
+- **venue**: Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — Study on the impact of artificial intelligence in Canada
+- **medium**: testimony
+- **source_url**: https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480
+- **locator**: Official Senate transcript, reply on his role as a scientist and policy amateur (11:19)
+- **topics**: ["Research Career","Governance & Regulation"]
+- **tier**: A
+- **note**: Official Senate of Canada transcript (SOCI, 26 Feb 2026), retrieved via the Senate transcript search API at sencanada.ca; source_url is the CPAC page for the full hearing video (from 10:36). His explicit caveat about the limits of his policy expertise.
+
+---
+
+## Q0326
+
+> If we don't find the solution before they become more intelligent than us, I think we're toast, so that seems like a good thing to fund.
+
+- **date**: 2026-02-26
+- **venue**: Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — Study on the impact of artificial intelligence in Canada
+- **medium**: testimony
+- **source_url**: https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480
+- **locator**: Official Senate transcript, reply on funding existential-safety research (11:22)
+- **topics**: ["AI Risk & Alignment","Uncertainty","Control Problem"]
+- **tier**: A
+- **note**: Official Senate of Canada transcript (SOCI, 26 Feb 2026), retrieved via the Senate transcript search API at sencanada.ca; source_url is the CPAC page for the full hearing video (from 10:36). On the urgency of researching how to prevent take-over.
+
+---
+
+## Q0327
+
+> It's crazy that this thing that is going to make huge increases in productivity should be bad. Intrinsically, it's not good or bad; it is just going to lead to a big increase in productivity. It is our political system that doesn't know how to handle it.
+
+- **date**: 2026-02-26
+- **venue**: Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — Study on the impact of artificial intelligence in Canada
+- **medium**: testimony
+- **source_url**: https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480
+- **locator**: Official Senate transcript, reply on productivity and the political system (11:27)
+- **topics**: ["AI Benefits","Human Nature & Society","Jobs & Distribution"]
+- **tier**: A
+- **note**: Official Senate of Canada transcript (SOCI, 26 Feb 2026), retrieved via the Senate transcript search API at sencanada.ca; source_url is the CPAC page for the full hearing video (from 10:36). His view that AI's productivity gains are not intrinsically good or bad; political institutions determine the distribution.
+
+---
+
+## Q0328
+
+> The main comment I have on this is that if you're looking for international collaboration, countries will collaborate where their interests are aligned, and they'll only pretend to collaborate where their interests are not aligned.
+
+- **date**: 2026-02-26
+- **venue**: Standing Senate Committee on Social Affairs, Science and Technology (SOCI), Senate of Canada — Study on the impact of artificial intelligence in Canada
+- **medium**: testimony
+- **source_url**: https://cpac.ca/in-committee-from-the-senate-of-canada/episode/social-affairs-science-and-technology--february-26-2026?id=78679dcf-6ebc-4ebf-a0dd-c5b5a9761480
+- **locator**: Official Senate transcript, reply on international collaboration (11:17)
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: A
+- **note**: Official Senate of Canada transcript (SOCI, 26 Feb 2026), retrieved via the Senate transcript search API at sencanada.ca; source_url is the CPAC page for the full hearing video (from 10:36). On the limits of international AI collaboration: alignment of interests, not shared rhetoric.
+
+---
+
+## Q0329
+
+> And so in 1985, I got that working on something with about 100 neurons and about 100 training cases and about 1,000 connections. So it was tiny, 'cause the computer I did it on took 12 microseconds to do a floating point multiply. Computers are now billions of times faster than that.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Section 'The Tiny Language Model of 1985'
+- **topics**: ["AI History","Language Models & Understanding","Research Career"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. On the scale of his 1985 tiny next-word-prediction model and the hardware of the time.
+
+---
+
+## Q0330
+
+> So you could now generate sentences, and you didn't actually store the sentences at all. You generate them when you need them. That's much more like how human memory works.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Section 'The Tiny Language Model of 1985'
+- **topics**: ["Memory","Language Models & Understanding"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. Links generation on demand to reconstructive human memory.
+
+---
+
+## Q0331
+
+> The word is scrom. And the sentence is, "She scrommed him with the frying pan." Now, it might be she made a very nice omelet which impressed him with the frying pan. But you know it means she did something like hit him over the head with it, and he deserved it.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Section 'Learning a New Word: "Scrom"'
+- **topics**: ["Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. Demonstrates learning an invented word's meaning from a single sentence without a definition.
+
+---
+
+## Q0332
+
+> And what you have to do to understand a sentence is you have to take the words and you have to deform them, without moving the microphone, so that the hands of some words fit in the gloves of other words.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Section 'Hands, Gloves and Multi-Head Attention'
+- **topics**: ["Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. The hands-and-gloves approximation of how words interact in a transformer.
+
+---
+
+## Q0333
+
+> But there's a huge amount of information in the shapes that the words adopt. And that's what meaning is, adopting the right shape so they fit together.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Section 'Understanding Is More Like Protein Folding'
+- **topics**: ["Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. His shape-fitting account of meaning.
+
+---
+
+## Q0334
+
+> And then he gave examples of what they wouldn't understand. And if you type the examples in, they understood those perfectly well. He was so sure they wouldn't understand that he didn't actually try it.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Section 'Chatbots Really Do Understand'
+- **topics**: ["Language Models & Understanding","Independent Thinking"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. Following his mention of Chomsky's New York Times critique of chatbots; Hinton says the examples Chomsky gave were understood when tried.
+
+---
+
+## Q0335
+
+> So a sentence only has about 100 bits of information, a medium-sized sentence. And so there's no way I can communicate more than 100 bits to you with a sentence. So I'm communicating at most 10 bits a second.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Section 'Distillation: How Knowledge Is Transferred'
+- **topics**: ["Distillation","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. On the low bandwidth of human speech as a channel for transferring knowledge.
+
+---
+
+## Q0336
+
+> And if they've got, say, a trillion weights, when they average those changes, they're communicating of the order of a trillion bits. So that means it's not like they're 10 times as efficient as us, they're billions of times more efficient than us at sharing information.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Section 'Why Digital Intelligences Are Billions of Times Better at Sharing'
+- **topics**: ["Digital & Biological Intelligence","Distillation"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. On identical digital copies averaging weight updates and sharing information at enormous bandwidth.
+
+---
+
+## Q0337
+
+> It would be great if you could come to university and you could do one course and you could have 999 buddies, each of whom did a different course.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Section 'Why Digital Intelligences Are Billions of Times Better at Sharing'
+- **topics**: ["Education & Research Method","Digital & Biological Intelligence","Analogy"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. University analogy for digital models sharing what each copy learns.
+
+---
+
+## Q0338
+
+> So we're in the middle of a revolution that I think is as large as Copernicus or Darwin, which is, it used to be the only intelligent things around were biological.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Section 'A Revolution as Large as Copernicus or Darwin'
+- **topics**: ["Human Nature & Society","Digital & Biological Intelligence","AI History"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. Frames non-biological intelligence as a Copernican/Darwinian shift in humanity's place.
+
+---
+
+## Q0339
+
+> I talked at a big machine learning conference— the NeurIPS conference— and said, "If you want to do research on neural nets, you need to buy NVIDIA chips. They're going to be essential for doing research on neural nets." I predicted that in 2009. Jensen predicted that in 2012.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Section 'How Long Do We Have?'
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. His 2009 NeurIPS prediction about NVIDIA chips, contrasted with Jensen Huang's 2012 prediction; part of a reply to claims that he always makes bad predictions.
+
+---
+
+## Q0340
+
+> So I think our current situation is like someone who has a very cute tiger cub as a pet. I mean, tiger cubs are really nice pets. Actually, I just say that, I have no idea. I assume they're really nice pets. This is an example of people confabulating.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Section 'The Tiger Cub Analogy'
+- **topics**: ["Analogy","Memory","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. The tiger-cub analogy for a powerful AI, followed by a self-aware joke about confabulation.
+
+---
+
+## Q0341
+
+> I believe AI can possibly be wonderful. I believe we're looking at 2 alternative futures. In one future, we figure out how to deal with the risks of AI, not just this existential threat, but all the other risks which I haven't been talking about here. And we get a wonderful future where we get huge increases in productivity.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Section 'Two Alternative Futures'
+- **topics**: ["AI Benefits","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. Opens his two-futures contrast with the possibility of a wonderful, high-productivity outcome.
+
+---
+
+## Q0342
+
+> Then they switched and they said, we'll breed from the hens in the cages that produce the most eggs. And then they got very nice hens who were nice to the other hens in the cage, 'cause of course they won if the other hens produced more eggs.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Section 'A Lesson from Battery Chickens: Group Selection'
+- **topics**: ["Human Nature & Society","Education & Research Method","Analogy"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. The battery-chicken group-selection story used as a model for training AI to cooperate; 'Then they switched' follows his account of breeding first from individual high-producing hens.
+
+---
+
+## Q0343
+
+> I believe my perceptual system is lying to me, but if my perceptual system wasn't lying to me, there would have to be little pink elephants floating in front of me.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Section 'Little Pink Elephants and Qualia'
+- **topics**: ["Consciousness & Experience","Analogy"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. His counterfactual paraphrase of 'I have the subjective experience of little pink elephants', offered without using the words 'subjective experience'.
+
+---
+
+## Q0344
+
+> So the chatbots can have subjective experiences in exactly the sense we have them, which is not the sense you thought we were having them in.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Section 'Can a Chatbot Have Subjective Experience?'
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. Conclusion of his prism/robot-arm example: subjective experience is a counterfactual report about perception, not an inner theatre.
+
+---
+
+## Q0345
+
+> And Anthropic has already found that in its models there's directions in feature space, and if you move the internal representation in that direction, it makes it more or less scared, for example, or more or less happy, and it will change its behavior. So functionally, they already have emotions.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Section 'Can AIs Have Emotions?'
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. Cites Anthropic's emotion-direction findings as evidence of functional emotions in models.
+
+---
+
+## Q0346
+
+> I take your brain and I take one neuron and I replace it by a piece of nanotechnology made of silicon that behaves exactly the same way. Are you still conscious? Yes. It's just one neuron, right?
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Audience Q&A, answer on silicon intelligence replacing humans
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence","Analogy"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. Starts his induction argument that consciousness need not be biological.
+
+---
+
+## Q0347
+
+> We don't actually know whether it's possible to create these alien beings so we would like to share a planet with them. But it would be completely crazy if there was a way of doing that and we didn't bother to find out.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Audience Q&A, answer on whether the control problem can be solved
+- **topics**: ["Control Problem","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. Answer to whether the control problem can be solved; he says we don't know but should not fail to look for a way.
+
+---
+
+## Q0348
+
+> So I think the weights of a big model are like fissile material, and you can't buy plutonium on the web for good reason. And if you could buy plutonium on the web, we'd live in a much less safe society.
+
+- **date**: 2026-11-02
+- **venue**: 2026 Maxwell Lecture — 'Are We Creating Alien Beings?' (Cambridge University Physics Society and the Archimedeans, BMS Lecture Theatre, Cambridge)
+- **medium**: lecture
+- **source_url**: https://singjupost.com/transcript-are-we-creating-alien-beings-geoffrey-hinton-lecture/
+- **locator**: Audience Q&A, answer on open sourcing and open-weight models
+- **topics**: ["Governance & Regulation","Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. On why releasing the weights of large models removes the cost barrier to misuse.

@@ -1,4 +1,4 @@
-# Data Specification (Schema v1.5)
+# Data Specification (Schema v1.6)
 
 This file describes the structure, fields, values, and validation rules of `quotes.md`. The validator is `scripts/validate.py`.
 
@@ -147,3 +147,4 @@ Validation must pass before committing. A change to fields or the vocabulary is 
 - **v1.3 (2026-12-28)**: Corpus expanded from 134 to 215 quotes across 17 verified sources; added the 2024 Nobel lecture, the 2024 AI for Good keynote interview, the 2025 TVO Today interview and body-text quotes from the 2015 and 2022 arXiv papers. No schema fields or vocabulary changed.
 - **v1.4 (2026-12-28)**: Corpus expanded from 215 to 236 quotes across 25 verified sources; added abstract quotes from eight classic papers (1986–2021). No schema fields or vocabulary changed.
 - **v1.5 (2026-12-28)**: Corpus expanded from 236 to 265 quotes across 26 verified sources; added the 2025 Theories of Everything interview. No schema fields or vocabulary changed.
+- **v1.6 (2026-12-28)**: Corpus expanded from 265 to 348 quotes across 31 verified sources; added the 2019 Turing Award lecture, 2023 PBS NewsHour and CNN Amanpour interviews, 2026 Senate of Canada testimony, and the 2026 Maxwell Lecture. No schema fields or vocabulary changed.
