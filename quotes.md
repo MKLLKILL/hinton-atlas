@@ -59103,3 +59103,1593 @@
 - **tier**: B
 - **note**: On whether rogue agents could plant self-replicating code online (asked about Andrew Yang's claim); aired 2026-09-17.
 
+---
+
+## Q3941
+
+> He was killed by homeopathy. His wife wrapped him in wet sheets, thinking what caused the pneumonia would cure it.
+
+- **date**: 2004-03-27
+- **venue**: The Globe and Mail — The Isaac Newton of logic (by Siobhan Roberts)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/technology/science/the-isaac-newton-of-logic/article18262363/
+- **locator**: Paragraph beginning 'He was killed by homeopathy. His'
+- **topics**: ["Human Nature & Society","AI History"]
+- **tier**: B
+- **note**: Recounting how his great-great-grandfather George Boole died. Verified against a Wayback Machine snapshot (2023-05-03) because the live page was inaccessible.
+
+---
+
+## Q3942
+
+> I'm entirely on the other side.
+
+- **date**: 2004-03-27
+- **venue**: The Globe and Mail — The Isaac Newton of logic (by Siobhan Roberts)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/technology/science/the-isaac-newton-of-logic/article18262363/
+- **locator**: Paragraph beginning 'I'm entirely on the other side'
+- **topics**: ["Evolving Views","Independent Thinking"]
+- **tier**: B
+- **note**: On not following Boole's Boolean approach to intelligence. Verified against a Wayback Machine snapshot (2023-05-03) because the live page was inaccessible.
+
+---
+
+## Q3943
+
+> Boole thought the human brain worked like a pocket calculator or a standard computer.
+
+- **date**: 2004-03-27
+- **venue**: The Globe and Mail — The Isaac Newton of logic (by Siobhan Roberts)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/technology/science/the-isaac-newton-of-logic/article18262363/
+- **locator**: Paragraph beginning 'Boole thought the human brain worked'
+- **topics**: ["Digital & Biological Intelligence","Analogy"]
+- **tier**: B
+- **note**: Contrasting Boole's view of mind with modern neural views; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2023-05-03) because the live page was inaccessible.
+
+---
+
+## Q3944
+
+> I think we're more like rats.
+
+- **date**: 2004-03-27
+- **venue**: The Globe and Mail — The Isaac Newton of logic (by Siobhan Roberts)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/technology/science/the-isaac-newton-of-logic/article18262363/
+- **locator**: Paragraph beginning 'I think we're more like rats'
+- **topics**: ["Digital & Biological Intelligence","Evolving Views"]
+- **tier**: B
+- **note**: His corrective to Boole's rationalist view of human reasoning. Verified against a Wayback Machine snapshot (2023-05-03) because the live page was inaccessible.
+
+---
+
+## Q3945
+
+> Well, I'm not really interested in the money.
+
+- **date**: 2007-09-21
+- **venue**: U of T Magazine — A Million Dollars, Baby (by Graham F. Scott)
+- **medium**: interview
+- **source_url**: https://magazine.utoronto.ca/research-ideas/technology/geoffrey-hinton-netflix-competition-andriy-mnih-ruslan-salkhutdinov/
+- **locator**: Paragraph beginning 'Well, I'm not really interested in'
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: On the Netflix Prize, with his graduate students Andriy Mnih and Ruslan Salakhutdinov standing beside him; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3946
+
+> But they are.
+
+- **date**: 2007-09-21
+- **venue**: U of T Magazine — A Million Dollars, Baby (by Graham F. Scott)
+- **medium**: interview
+- **source_url**: https://magazine.utoronto.ca/research-ideas/technology/geoffrey-hinton-netflix-competition-andriy-mnih-ruslan-salkhutdinov/
+- **locator**: Paragraph beginning 'But they are'
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: His aside pointing to his graduate students' interest in the $1-million Netflix prize; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3947
+
+> Collaborative filtering is what it's called, and it has many applications besides movies.
+
+- **date**: 2007-09-21
+- **venue**: U of T Magazine — A Million Dollars, Baby (by Graham F. Scott)
+- **medium**: interview
+- **source_url**: https://magazine.utoronto.ca/research-ideas/technology/geoffrey-hinton-netflix-competition-andriy-mnih-ruslan-salkhutdinov/
+- **locator**: Paragraph beginning 'Collaborative filtering is what it's called'
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: B
+- **note**: On the machine-learning technique behind the Netflix competition; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3948
+
+> That's the kind of drop you expect to take ten years to achieve.
+
+- **date**: 2014-01-08
+- **venue**: Nature — Computer science: The learning machines (by Nicola Jones)
+- **medium**: interview
+- **source_url**: https://www.nature.com/news/computer-science-the-learning-machines-1.14481
+- **locator**: Paragraph beginning 'That's the kind of drop you'
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On Google's deep-learning speech-recognition error reduction; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2014-12-21) because the live page returned an error.
+
+---
+
+## Q3949
+
+> That's like ten breakthroughs all together.
+
+- **date**: 2014-01-08
+- **venue**: Nature — Computer science: The learning machines (by Nicola Jones)
+- **medium**: interview
+- **source_url**: https://www.nature.com/news/computer-science-the-learning-machines-1.14481
+- **locator**: Paragraph beginning 'That's like ten breakthroughs all together'
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Continuing his reaction to the speech-recognition improvement. Verified against a Wayback Machine snapshot (2014-12-21) because the live page returned an error.
+
+---
+
+## Q3950
+
+> You're a sceptic. What would convince you?
+
+- **date**: 2014-01-08
+- **venue**: Nature — Computer science: The learning machines (by Nicola Jones)
+- **medium**: interview
+- **source_url**: https://www.nature.com/news/computer-science-the-learning-machines-1.14481
+- **locator**: Paragraph beginning 'You're a sceptic. What would convince'
+- **topics**: ["Independent Thinking","Evolving Views"]
+- **tier**: B
+- **note**: His challenge to computer-vision researcher Jitendra Malik before ImageNet; British spelling 'sceptic' as printed. Verified against a Wayback Machine snapshot (2014-12-21) because the live page returned an error.
+
+---
+
+## Q3951
+
+> Deep nets are really good at finding patterns in data sets.
+
+- **date**: 2014-01-08
+- **venue**: Nature — Computer science: The learning machines (by Nicola Jones)
+- **medium**: interview
+- **source_url**: https://www.nature.com/news/computer-science-the-learning-machines-1.14481
+- **locator**: Paragraph beginning 'Deep nets are really good at'
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: B
+- **note**: On the practical strength of deep networks; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2014-12-21) because the live page returned an error.
+
+---
+
+## Q3952
+
+> I got very excited about that idea.
+
+- **date**: 2014-01-16
+- **venue**: WIRED — Meet the Man Google Hired to Make AI a Reality (by Daniela Hernandez)
+- **medium**: interview
+- **source_url**: https://www.wired.com/2014/01/geoffrey-hinton-deep-learning/
+- **locator**: Paragraph beginning 'I got very excited about that'
+- **topics**: ["Learning Algorithms","Memory"]
+- **tier**: B
+- **note**: Recalling his high-school realization that the brain stores memories across a vast network like a hologram; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3953
+
+> I get very excited when we discover a way of making neural networks better -- and when that's closely related to how the brain works.
+
+- **date**: 2014-01-16
+- **venue**: WIRED — Meet the Man Google Hired to Make AI a Reality (by Daniela Hernandez)
+- **medium**: interview
+- **source_url**: https://www.wired.com/2014/01/geoffrey-hinton-deep-learning/
+- **locator**: Paragraph beginning 'I get very excited when we'
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the pleasure of finding machine-learning improvements that also align with the brain; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3954
+
+> We ceased to be the lunatic fringe.
+
+- **date**: 2014-01-16
+- **venue**: WIRED — Meet the Man Google Hired to Make AI a Reality (by Daniela Hernandez)
+- **medium**: interview
+- **source_url**: https://www.wired.com/2014/01/geoffrey-hinton-deep-learning/
+- **locator**: Paragraph beginning 'We ceased to be the lunatic'
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: On deep learning moving from outsider status to the mainstream; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3955
+
+> We're now the lunatic core.
+
+- **date**: 2014-01-16
+- **venue**: WIRED — Meet the Man Google Hired to Make AI a Reality (by Daniela Hernandez)
+- **medium**: interview
+- **source_url**: https://www.wired.com/2014/01/geoffrey-hinton-deep-learning/
+- **locator**: Paragraph beginning 'We're now the lunatic core'
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: The second half of his remark on deep learning becoming mainstream.
+
+---
+
+## Q3956
+
+> I understand how the brain works now!
+
+- **date**: 2014-01-16
+- **venue**: WIRED — Meet the Man Google Hired to Make AI a Reality (by Daniela Hernandez)
+- **medium**: interview
+- **source_url**: https://www.wired.com/2014/01/geoffrey-hinton-deep-learning/
+- **locator**: Paragraph beginning 'I understand how the brain works'
+- **topics**: ["Digital & Biological Intelligence","Research Career"]
+- **tier**: B
+- **note**: His spontaneous weekly exclamation as recalled by Max Welling; attribution is second-hand in the article.
+
+---
+
+## Q3957
+
+> We want to take AI and CIFAR to wonderful new places.
+
+- **date**: 2014-01-16
+- **venue**: WIRED — Meet the Man Google Hired to Make AI a Reality (by Daniela Hernandez)
+- **medium**: interview
+- **source_url**: https://www.wired.com/2014/01/geoffrey-hinton-deep-learning/
+- **locator**: Paragraph beginning 'We want to take AI and'
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: On where he wants to take AI and the CIFAR program; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q3958
+
+> where no person, no student, no program has gone before.
+
+- **date**: 2014-01-16
+- **venue**: WIRED — Meet the Man Google Hired to Make AI a Reality (by Daniela Hernandez)
+- **medium**: interview
+- **source_url**: https://www.wired.com/2014/01/geoffrey-hinton-deep-learning/
+- **locator**: Paragraph beginning 'where no person, no student, no'
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Lowercase fragment continuing his Star Trek allusion about AI and CIFAR.
+
+---
+
+## Q3959
+
+> The main thing I have been working on is my capsules theory.
+
+- **date**: 2014-12-01
+- **venue**: KDnuggets — Geoffrey Hinton talks about Deep Learning, Google and Everything (by Ran Bi)
+- **medium**: interview
+- **source_url**: https://www.kdnuggets.com/2014/12/geoffrey-hinton-talks-deep-learning-google-everything.html
+- **locator**: Listed AMA-answer paragraph beginning 'The main thing I have been'
+- **topics**: ["Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: On what he was working on at the time (capsule theory). The article reviews Hinton's November 2014 Reddit Ask Me Anything and prints his answers as standalone paragraphs.
+
+---
+
+## Q3960
+
+> One big success was sending my student, Navdeep Jaitly, to be an intern at Google. He took a deep net for acoustic modeling developed by two students in Toronto (George Dahl and Abdel-Rahman Mohamed) and ported it to Google's system.
+
+- **date**: 2014-12-01
+- **venue**: KDnuggets — Geoffrey Hinton talks about Deep Learning, Google and Everything (by Ran Bi)
+- **medium**: interview
+- **source_url**: https://www.kdnuggets.com/2014/12/geoffrey-hinton-talks-deep-learning-google-everything.html
+- **locator**: Listed AMA-answer paragraph beginning 'One big success was sending my'
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: On his group's contribution to Google's speech-recognition work. The article reviews Hinton's November 2014 Reddit Ask Me Anything and prints his answers as standalone paragraphs.
+
+---
+
+## Q3961
+
+> I think the success of deep learning gives a lot of credibility to the idea that we learn multiple layers of distributed representations using stochastic gradient descent. However, I think we are probably a long way from understanding how the brain does this.
+
+- **date**: 2014-12-01
+- **venue**: KDnuggets — Geoffrey Hinton talks about Deep Learning, Google and Everything (by Ran Bi)
+- **medium**: interview
+- **source_url**: https://www.kdnuggets.com/2014/12/geoffrey-hinton-talks-deep-learning-google-everything.html
+- **locator**: Listed AMA-answer paragraph beginning 'I think the success of deep'
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On what deep learning's success does and does not establish about the brain. The article reviews Hinton's November 2014 Reddit Ask Me Anything and prints his answers as standalone paragraphs.
+
+---
+
+## Q3962
+
+> The brain does complex tasks like object recognition and sentence understanding with surprisingly little serial depth to the computation. So artificial neural nets should do the same.
+
+- **date**: 2014-12-01
+- **venue**: KDnuggets — Geoffrey Hinton talks about Deep Learning, Google and Everything (by Ran Bi)
+- **medium**: interview
+- **source_url**: https://www.kdnuggets.com/2014/12/geoffrey-hinton-talks-deep-learning-google-everything.html
+- **locator**: Listed AMA-answer paragraph beginning 'The brain does complex tasks like'
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Arguing that artificial neural nets should mirror the brain's shallow serial depth. The article reviews Hinton's November 2014 Reddit Ask Me Anything and prints his answers as standalone paragraphs.
+
+---
+
+## Q3963
+
+> It is very impressive that DeepMind's Neural Turing Machine can get an RNN to invent a sorting algorithm. Its the first time I've believed that deep learning would be able to do real reasoning in the not too distant future.
+
+- **date**: 2014-12-01
+- **venue**: KDnuggets — Geoffrey Hinton talks about Deep Learning, Google and Everything (by Ran Bi)
+- **medium**: interview
+- **source_url**: https://www.kdnuggets.com/2014/12/geoffrey-hinton-talks-deep-learning-google-everything.html
+- **locator**: Listed AMA-answer paragraph beginning 'It is very impressive that DeepMind's'
+- **topics**: ["Learning Algorithms","Timelines"]
+- **tier**: B
+- **note**: On DeepMind's Neural Turing Machine; the typo 'Its' for 'It's' is preserved as printed. The article reviews Hinton's November 2014 Reddit Ask Me Anything and prints his answers as standalone paragraphs.
+
+---
+
+## Q3964
+
+> From a very young age I was convinced that many of the things that the teachers and other kids believed were just obvious nonsense. That's great training for a scientist and it transferred very well to artificial intelligence.
+
+- **date**: 2014-12-01
+- **venue**: KDnuggets — Geoffrey Hinton talks about Deep Learning, Google and Everything (by Ran Bi)
+- **medium**: interview
+- **source_url**: https://www.kdnuggets.com/2014/12/geoffrey-hinton-talks-deep-learning-google-everything.html
+- **locator**: Listed AMA-answer paragraph beginning 'From a very young age I'
+- **topics**: ["Independent Thinking","Research Career"]
+- **tier**: B
+- **note**: On how childhood skepticism of received wisdom carried into his research. The article reviews Hinton's November 2014 Reddit Ask Me Anything and prints his answers as standalone paragraphs.
+
+---
+
+## Q3965
+
+> I think that the most exciting areas over the next five years will be really understanding videos and text. I will be disappointed if in five years time we do not have something that can watch a YouTube video and tell a story about what happened.
+
+- **date**: 2014-12-01
+- **venue**: KDnuggets — Geoffrey Hinton talks about Deep Learning, Google and Everything (by Ran Bi)
+- **medium**: interview
+- **source_url**: https://www.kdnuggets.com/2014/12/geoffrey-hinton-talks-deep-learning-google-everything.html
+- **locator**: Listed AMA-answer paragraph beginning 'I think that the most exciting'
+- **topics**: ["Timelines","Language Models & Understanding"]
+- **tier**: B
+- **note**: Forecasting progress in video and text understanding within five years. The article reviews Hinton's November 2014 Reddit Ask Me Anything and prints his answers as standalone paragraphs.
+
+---
+
+## Q3966
+
+> The pooling operation used in convolutional neural networks is a big mistake and the fact that it works so well is a disaster.
+
+- **date**: 2014-12-01
+- **venue**: KDnuggets — Geoffrey Hinton talks about Deep Learning, Google and Everything (by Ran Bi)
+- **medium**: interview
+- **source_url**: https://www.kdnuggets.com/2014/12/geoffrey-hinton-talks-deep-learning-google-everything.html
+- **locator**: Listed AMA-answer paragraph beginning 'The pooling operation used in convolutional'
+- **topics**: ["Learning Algorithms","Evolving Views"]
+- **tier**: B
+- **note**: His long-standing criticism of pooling in convolutional neural networks. The article reviews Hinton's November 2014 Reddit Ask Me Anything and prints his answers as standalone paragraphs.
+
+---
+
+## Q3967
+
+> I think the long-term future (of machine learning) is quite likely to be something that most researchers currently regard as utterly ridiculous and would certainly reject as a NIPS paper.
+
+- **date**: 2014-12-01
+- **venue**: KDnuggets — Geoffrey Hinton talks about Deep Learning, Google and Everything (by Ran Bi)
+- **medium**: interview
+- **source_url**: https://www.kdnuggets.com/2014/12/geoffrey-hinton-talks-deep-learning-google-everything.html
+- **locator**: Listed AMA-answer paragraph beginning 'I think the long-term future (of'
+- **topics**: ["Uncertainty","Timelines"]
+- **tier**: B
+- **note**: On how strange the long-term future of machine learning will look to current researchers. The article reviews Hinton's November 2014 Reddit Ask Me Anything and prints his answers as standalone paragraphs.
+
+---
+
+## Q3968
+
+> I think answering questions about pictures is a better form of the Turing test. Methods that manipulate symbol strings without understanding them (like Eliza) can often fool us because we project meaning into their answers.
+
+- **date**: 2014-12-01
+- **venue**: KDnuggets — Geoffrey Hinton talks about Deep Learning, Google and Everything (by Ran Bi)
+- **medium**: interview
+- **source_url**: https://www.kdnuggets.com/2014/12/geoffrey-hinton-talks-deep-learning-google-everything.html
+- **locator**: Listed AMA-answer paragraph beginning 'I think answering questions about pictures'
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the Turing test and why symbol-manipulating systems like Eliza can mislead. The article reviews Hinton's November 2014 Reddit Ask Me Anything and prints his answers as standalone paragraphs.
+
+---
+
+## Q3969
+
+> The stuff that people are doing here is the future.
+
+- **date**: 2015-04-17
+- **venue**: Toronto Star — How a Toronto professor's research revolutionized artificial intelligence (by Kate Allen)
+- **medium**: interview
+- **source_url**: https://www.thestar.com/news/world/2015/04/17/how-a-toronto-professors-research-revolutionized-artificial-intelligence.html
+- **locator**: Paragraph beginning 'The stuff that people are doing'
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: On the work at Google; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2015-04-17) because the live page was inaccessible.
+
+---
+
+## Q3970
+
+> I don't think I'll ever retire.
+
+- **date**: 2015-04-17
+- **venue**: Toronto Star — How a Toronto professor's research revolutionized artificial intelligence (by Kate Allen)
+- **medium**: interview
+- **source_url**: https://www.thestar.com/news/world/2015/04/17/how-a-toronto-professors-research-revolutionized-artificial-intelligence.html
+- **locator**: Paragraph beginning 'I don't think I'll ever retire'
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: On continuing to work at Google and U of T at 67. Verified against a Wayback Machine snapshot (2015-04-17) because the live page was inaccessible.
+
+---
+
+## Q3971
+
+> People said, 'This is crazy. Why are you wasting your time on this stuff? It's already shown to be nonsense,'
+
+- **date**: 2015-04-17
+- **venue**: Toronto Star — How a Toronto professor's research revolutionized artificial intelligence (by Kate Allen)
+- **medium**: interview
+- **source_url**: https://www.thestar.com/news/world/2015/04/17/how-a-toronto-professors-research-revolutionized-artificial-intelligence.html
+- **locator**: Paragraph beginning 'People said, 'This is crazy. Why'
+- **topics**: ["AI History","Independent Thinking"]
+- **tier**: B
+- **note**: Recalling the reaction to his neural-network PhD work in the first 'neural net winter'; nested single quotation marks and trailing comma preserved as printed. Verified against a Wayback Machine snapshot (2015-04-17) because the live page was inaccessible.
+
+---
+
+## Q3972
+
+> that some of the prevailing wisdom was hopelessly wrong — but not necessarily which bit
+
+- **date**: 2015-04-17
+- **venue**: Toronto Star — How a Toronto professor's research revolutionized artificial intelligence (by Kate Allen)
+- **medium**: interview
+- **source_url**: https://www.thestar.com/news/world/2015/04/17/how-a-toronto-professors-research-revolutionized-artificial-intelligence.html
+- **locator**: Paragraph beginning 'that some of the prevailing wisdom'
+- **topics**: ["Independent Thinking","Evolving Views"]
+- **tier**: B
+- **note**: Lowercase fragment describing what he learned as a student questioning received wisdom (he adds that he was confident it was the religion part). Verified against a Wayback Machine snapshot (2015-04-17) because the live page was inaccessible.
+
+---
+
+## Q3973
+
+> obviously the only way it could possibly be.
+
+- **date**: 2015-04-17
+- **venue**: Toronto Star — How a Toronto professor's research revolutionized artificial intelligence (by Kate Allen)
+- **medium**: interview
+- **source_url**: https://www.thestar.com/news/world/2015/04/17/how-a-toronto-professors-research-revolutionized-artificial-intelligence.html
+- **locator**: Paragraph beginning 'obviously the only way it could'
+- **topics**: ["Learning Algorithms","Independent Thinking"]
+- **tier**: B
+- **note**: Lowercase fragment on his early conviction about brain-like systems, quoted without the introductory 'were'. Verified against a Wayback Machine snapshot (2015-04-17) because the live page was inaccessible.
+
+---
+
+## Q3974
+
+> There is a lot of pressure to make things more applied; I think it's a big mistake.
+
+- **date**: 2015-04-17
+- **venue**: Toronto Star — How a Toronto professor's research revolutionized artificial intelligence (by Kate Allen)
+- **medium**: interview
+- **source_url**: https://www.thestar.com/news/world/2015/04/17/how-a-toronto-professors-research-revolutionized-artificial-intelligence.html
+- **locator**: Paragraph beginning 'There is a lot of pressure'
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: Criticizing the push toward applied research; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2015-04-17) because the live page was inaccessible.
+
+---
+
+## Q3975
+
+> In the long run, curiosity-driven research just works better … Real breakthroughs come from people focusing on what they're excited about.
+
+- **date**: 2015-04-17
+- **venue**: Toronto Star — How a Toronto professor's research revolutionized artificial intelligence (by Kate Allen)
+- **medium**: interview
+- **source_url**: https://www.thestar.com/news/world/2015/04/17/how-a-toronto-professors-research-revolutionized-artificial-intelligence.html
+- **locator**: Paragraph beginning 'In the long run, curiosity-driven research'
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: Continuing his case for curiosity-driven research; ellipsis as printed. Verified against a Wayback Machine snapshot (2015-04-17) because the live page was inaccessible.
+
+---
+
+## Q3976
+
+> In the past, neural networks were academically interesting.
+
+- **date**: 2015-04-17
+- **venue**: Toronto Star — How a Toronto professor's research revolutionized artificial intelligence (by Kate Allen)
+- **medium**: interview
+- **source_url**: https://www.thestar.com/news/world/2015/04/17/how-a-toronto-professors-research-revolutionized-artificial-intelligence.html
+- **locator**: Paragraph beginning 'In the past, neural networks were'
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: On how neural networks moved from academic curiosity to ubiquitous applications; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2015-04-17) because the live page was inaccessible.
+
+---
+
+## Q3977
+
+> They're not just going to sort of fade away.
+
+- **date**: 2015-04-17
+- **venue**: Toronto Star — How a Toronto professor's research revolutionized artificial intelligence (by Kate Allen)
+- **medium**: interview
+- **source_url**: https://www.thestar.com/news/world/2015/04/17/how-a-toronto-professors-research-revolutionized-artificial-intelligence.html
+- **locator**: Paragraph beginning 'They're not just going to sort'
+- **topics**: ["Timelines","AI History"]
+- **tier**: B
+- **note**: On the durability of neural networks; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2015-04-17) because the live page was inaccessible.
+
+---
+
+## Q3978
+
+> They really work.
+
+- **date**: 2015-04-17
+- **venue**: Toronto Star — How a Toronto professor's research revolutionized artificial intelligence (by Kate Allen)
+- **medium**: interview
+- **source_url**: https://www.thestar.com/news/world/2015/04/17/how-a-toronto-professors-research-revolutionized-artificial-intelligence.html
+- **locator**: Paragraph beginning 'They really work'
+- **topics**: ["AI History","Timelines"]
+- **tier**: B
+- **note**: His closing verdict on neural networks after describing their spread into everyday applications. Verified against a Wayback Machine snapshot (2015-04-17) because the live page was inaccessible.
+
+---
+
+## Q3979
+
+> The brain is clearly very good at taking very high dimensional data, like the information that comes along the optic nerve is a million weights changing quite fast with time, and making sense of it.
+
+- **date**: 2016-06-20
+- **venue**: Forbes — Deep Learning Pioneer Geoff Hinton Helps Shape Google's Drive To Put AI Everywhere (by Peter High)
+- **medium**: interview
+- **source_url**: https://www.forbes.com/sites/peterhigh/2016/06/20/deep-learning-pioneer-geoff-hinton-helps-shape-googles-drive-to-put-ai-everywhere/
+- **locator**: Q&A — Hinton answer beginning 'The brain is clearly very good'
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Starting his answer on what the brain does well and what computers lack. Verified against a Wayback Machine snapshot (2017-12-30) because the live page was inaccessible.
+
+---
+
+## Q3980
+
+> We cannot see an elephant when there is really a dog there.
+
+- **date**: 2016-06-20
+- **venue**: Forbes — Deep Learning Pioneer Geoff Hinton Helps Shape Google's Drive To Put AI Everywhere (by Peter High)
+- **medium**: interview
+- **source_url**: https://www.forbes.com/sites/peterhigh/2016/06/20/deep-learning-pioneer-geoff-hinton-helps-shape-googles-drive-to-put-ai-everywhere/
+- **locator**: Q&A — Hinton answer beginning 'We cannot see an elephant when'
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Illustrating how reliably human vision interprets ambiguous high-dimensional input. Verified against a Wayback Machine snapshot (2017-12-30) because the live page was inaccessible.
+
+---
+
+## Q3981
+
+> That is a very impressive ability that computers do not have. We are getting closer.
+
+- **date**: 2016-06-20
+- **venue**: Forbes — Deep Learning Pioneer Geoff Hinton Helps Shape Google's Drive To Put AI Everywhere (by Peter High)
+- **medium**: interview
+- **source_url**: https://www.forbes.com/sites/peterhigh/2016/06/20/deep-learning-pioneer-geoff-hinton-helps-shape-googles-drive-to-put-ai-everywhere/
+- **locator**: Q&A — Hinton answer beginning 'That is a very impressive ability'
+- **topics**: ["Digital & Biological Intelligence","Timelines"]
+- **tier**: B
+- **note**: On machine vision's remaining gap from human perception. Verified against a Wayback Machine snapshot (2017-12-30) because the live page was inaccessible.
+
+---
+
+## Q3982
+
+> The thing that fascinates me about the brain is that it has hugely more parameters than it has training data.
+
+- **date**: 2016-06-20
+- **venue**: Forbes — Deep Learning Pioneer Geoff Hinton Helps Shape Google's Drive To Put AI Everywhere (by Peter High)
+- **medium**: interview
+- **source_url**: https://www.forbes.com/sites/peterhigh/2016/06/20/deep-learning-pioneer-geoff-hinton-helps-shape-googles-drive-to-put-ai-everywhere/
+- **locator**: Q&A — Hinton answer beginning 'The thing that fascinates me about'
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: On the parameter-to-data ratio that distinguishes the brain from contemporary neural nets. Verified against a Wayback Machine snapshot (2017-12-30) because the live page was inaccessible.
+
+---
+
+## Q3983
+
+> The brain has about ten thousand parameters for every second of experience.
+
+- **date**: 2016-06-20
+- **venue**: Forbes — Deep Learning Pioneer Geoff Hinton Helps Shape Google's Drive To Put AI Everywhere (by Peter High)
+- **medium**: interview
+- **source_url**: https://www.forbes.com/sites/peterhigh/2016/06/20/deep-learning-pioneer-geoff-hinton-helps-shape-googles-drive-to-put-ai-everywhere/
+- **locator**: Q&A — Hinton answer beginning 'The brain has about ten thousand'
+- **topics**: ["Digital & Biological Intelligence","Memory"]
+- **tier**: B
+- **note**: His estimate of the brain's learning capacity from lived experience. Verified against a Wayback Machine snapshot (2017-12-30) because the live page was inaccessible.
+
+---
+
+## Q3984
+
+> I think we have crossed a very important threshold.
+
+- **date**: 2016-06-20
+- **venue**: Forbes — Deep Learning Pioneer Geoff Hinton Helps Shape Google's Drive To Put AI Everywhere (by Peter High)
+- **medium**: interview
+- **source_url**: https://www.forbes.com/sites/peterhigh/2016/06/20/deep-learning-pioneer-geoff-hinton-helps-shape-googles-drive-to-put-ai-everywhere/
+- **locator**: Q&A — Hinton answer beginning 'I think we have crossed a'
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: On the shift in AI away from logic-inspired approaches. Verified against a Wayback Machine snapshot (2017-12-30) because the live page was inaccessible.
+
+---
+
+## Q3985
+
+> Until fairly recently, most people in AI were doing a kind of AI that was inspired by logic.
+
+- **date**: 2016-06-20
+- **venue**: Forbes — Deep Learning Pioneer Geoff Hinton Helps Shape Google's Drive To Put AI Everywhere (by Peter High)
+- **medium**: interview
+- **source_url**: https://www.forbes.com/sites/peterhigh/2016/06/20/deep-learning-pioneer-geoff-hinton-helps-shape-googles-drive-to-put-ai-everywhere/
+- **locator**: Q&A — Hinton answer beginning 'Until fairly recently, most people in'
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: Describing the old logic-based paradigm in AI. Verified against a Wayback Machine snapshot (2017-12-30) because the live page was inaccessible.
+
+---
+
+## Q3986
+
+> We now think of internal representation as great big vectors and we do not think of logic as the paradigm for how to get things to work.
+
+- **date**: 2016-06-20
+- **venue**: Forbes — Deep Learning Pioneer Geoff Hinton Helps Shape Google's Drive To Put AI Everywhere (by Peter High)
+- **medium**: interview
+- **source_url**: https://www.forbes.com/sites/peterhigh/2016/06/20/deep-learning-pioneer-geoff-hinton-helps-shape-googles-drive-to-put-ai-everywhere/
+- **locator**: Q&A — Hinton answer beginning 'We now think of internal representation'
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Contrasting vector representations with symbolic logic. Verified against a Wayback Machine snapshot (2017-12-30) because the live page was inaccessible.
+
+---
+
+## Q3987
+
+> For many, many years, people in AI thought that was just fantasy.
+
+- **date**: 2016-06-20
+- **venue**: Forbes — Deep Learning Pioneer Geoff Hinton Helps Shape Google's Drive To Put AI Everywhere (by Peter High)
+- **medium**: interview
+- **source_url**: https://www.forbes.com/sites/peterhigh/2016/06/20/deep-learning-pioneer-geoff-hinton-helps-shape-googles-drive-to-put-ai-everywhere/
+- **locator**: Q&A — Hinton answer beginning 'For many, many years, people in'
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: On how long neural-network learning was dismissed in AI. Verified against a Wayback Machine snapshot (2017-12-30) because the live page was inaccessible.
+
+---
+
+## Q3988
+
+> The idea that a relatively dumb, simple learning algorithm could just learn it all from data with no real knowledge about language built in would have seemed completely ridiculous.
+
+- **date**: 2016-06-20
+- **venue**: Forbes — Deep Learning Pioneer Geoff Hinton Helps Shape Google's Drive To Put AI Everywhere (by Peter High)
+- **medium**: interview
+- **source_url**: https://www.forbes.com/sites/peterhigh/2016/06/20/deep-learning-pioneer-geoff-hinton-helps-shape-googles-drive-to-put-ai-everywhere/
+- **locator**: Q&A — Hinton answer beginning 'The idea that a relatively dumb'
+- **topics**: ["Learning Algorithms","Language Models & Understanding"]
+- **tier**: B
+- **note**: On why statistical learning of translation once seemed absurd to AI researchers. Verified against a Wayback Machine snapshot (2017-12-30) because the live page was inaccessible.
+
+---
+
+## Q3989
+
+> Most people in AI, particularly the younger ones, now believe that if you want a system that has a lot of knowledge in, like an amount of knowledge that would take millions of bits to quantify, the only way to get a good system with all that knowledge in it is to make it learn it.
+
+- **date**: 2016-06-20
+- **venue**: Forbes — Deep Learning Pioneer Geoff Hinton Helps Shape Google's Drive To Put AI Everywhere (by Peter High)
+- **medium**: interview
+- **source_url**: https://www.forbes.com/sites/peterhigh/2016/06/20/deep-learning-pioneer-geoff-hinton-helps-shape-googles-drive-to-put-ai-everywhere/
+- **locator**: Q&A — Hinton answer beginning 'Most people in AI, particularly the'
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On the field's shift toward learning rather than hand-coding knowledge. Verified against a Wayback Machine snapshot (2017-12-30) because the live page was inaccessible.
+
+---
+
+## Q3990
+
+> You are not going to be able to put it in by hand.
+
+- **date**: 2016-06-20
+- **venue**: Forbes — Deep Learning Pioneer Geoff Hinton Helps Shape Google's Drive To Put AI Everywhere (by Peter High)
+- **medium**: interview
+- **source_url**: https://www.forbes.com/sites/peterhigh/2016/06/20/deep-learning-pioneer-geoff-hinton-helps-shape-googles-drive-to-put-ai-everywhere/
+- **locator**: Q&A — Hinton answer beginning 'You are not going to be'
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Closing his point that knowledge must be learned rather than hand-coded. Verified against a Wayback Machine snapshot (2017-12-30) because the live page was inaccessible.
+
+---
+
+## Q3991
+
+> I feel slightly embarrassed by being called the godfather.
+
+- **date**: 2017-08-26
+- **venue**: The Telegraph — The 'Godfather of AI' on making machines clever and whether robots really will learn to kill us all? (by Joe Shute)
+- **medium**: interview
+- **source_url**: https://www.telegraph.co.uk/technology/2017/08/26/godfather-ai-making-machines-clever-whether-robots-really-will/
+- **locator**: Paragraph beginning 'I feel slightly embarrassed by being'
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: On the 'Godfather of AI' nickname in his first British newspaper interview; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2017-12-27) because the live page was inaccessible.
+
+---
+
+## Q3992
+
+> I have a Reagan-like ability to believe in my own data.
+
+- **date**: 2017-08-26
+- **venue**: The Telegraph — The 'Godfather of AI' on making machines clever and whether robots really will learn to kill us all? (by Joe Shute)
+- **medium**: interview
+- **source_url**: https://www.telegraph.co.uk/technology/2017/08/26/godfather-ai-making-machines-clever-whether-robots-really-will/
+- **locator**: Paragraph beginning 'I have a Reagan-like ability to'
+- **topics**: ["Independent Thinking","Research Career"]
+- **tier**: B
+- **note**: On his confidence in his own data; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2017-12-27) because the live page was inaccessible.
+
+---
+
+## Q3993
+
+> I was 18 it was the first time I had lived apart from home. It was awfully hard work, there weren't any girls and I got depressed.
+
+- **date**: 2017-08-26
+- **venue**: The Telegraph — The 'Godfather of AI' on making machines clever and whether robots really will learn to kill us all? (by Joe Shute)
+- **medium**: interview
+- **source_url**: https://www.telegraph.co.uk/technology/2017/08/26/godfather-ai-making-machines-clever-whether-robots-really-will/
+- **locator**: Paragraph beginning 'I was 18 it was the'
+- **topics**: ["Education & Research Method","Research Career"]
+- **tier**: B
+- **note**: Recalling dropping out of Cambridge at 18 (the missing comma after '18' in the original is preserved); attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2017-12-27) because the live page was inaccessible.
+
+---
+
+## Q3994
+
+> I have a sort of educational ADHD.
+
+- **date**: 2017-08-26
+- **venue**: The Telegraph — The 'Godfather of AI' on making machines clever and whether robots really will learn to kill us all? (by Joe Shute)
+- **medium**: interview
+- **source_url**: https://www.telegraph.co.uk/technology/2017/08/26/godfather-ai-making-machines-clever-whether-robots-really-will/
+- **locator**: Paragraph beginning 'I have a sort of educational'
+- **topics**: ["Education & Research Method","Human Nature & Society"]
+- **tier**: B
+- **note**: On switching fields repeatedly at Cambridge; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2017-12-27) because the live page was inaccessible.
+
+---
+
+## Q3995
+
+> I made shelves, hung doors, nothing fancy. The sort of stuff people get paid for.
+
+- **date**: 2017-08-26
+- **venue**: The Telegraph — The 'Godfather of AI' on making machines clever and whether robots really will learn to kill us all? (by Joe Shute)
+- **medium**: interview
+- **source_url**: https://www.telegraph.co.uk/technology/2017/08/26/godfather-ai-making-machines-clever-whether-robots-really-will/
+- **locator**: Paragraph beginning 'I made shelves, hung doors, nothing'
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: On his years as a jobbing carpenter in Islington before returning to academia. Verified against a Wayback Machine snapshot (2017-12-27) because the live page was inaccessible.
+
+---
+
+## Q3996
+
+> When I left, I took an American penny and blew it up with a Xerox machine and put it up on my office door.
+
+- **date**: 2017-08-26
+- **venue**: The Telegraph — The 'Godfather of AI' on making machines clever and whether robots really will learn to kill us all? (by Joe Shute)
+- **medium**: interview
+- **source_url**: https://www.telegraph.co.uk/technology/2017/08/26/godfather-ai-making-machines-clever-whether-robots-really-will/
+- **locator**: Paragraph beginning 'When I left, I took an'
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: Recalling leaving Carnegie Mellon over U.S. defense funding; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2017-12-27) because the live page was inaccessible.
+
+---
+
+## Q3997
+
+> But I changed the 'G' to a 'D' so it read: in DoD we trust.
+
+- **date**: 2017-08-26
+- **venue**: The Telegraph — The 'Godfather of AI' on making machines clever and whether robots really will learn to kill us all? (by Joe Shute)
+- **medium**: interview
+- **source_url**: https://www.telegraph.co.uk/technology/2017/08/26/godfather-ai-making-machines-clever-whether-robots-really-will/
+- **locator**: Paragraph beginning 'But I changed the 'G' to'
+- **topics**: ["Independent Thinking","Research Career"]
+- **tier**: B
+- **note**: Completing the story of the penny pinned to his office door, altering 'In God we trust' to 'In DoD we trust'. Verified against a Wayback Machine snapshot (2017-12-27) because the live page was inaccessible.
+
+---
+
+## Q3998
+
+> The reply said there is no need to do anything about this now because the technology is a long way away, and anyway, it might be quite useful.
+
+- **date**: 2017-08-26
+- **venue**: The Telegraph — The 'Godfather of AI' on making machines clever and whether robots really will learn to kill us all? (by Joe Shute)
+- **medium**: interview
+- **source_url**: https://www.telegraph.co.uk/technology/2017/08/26/godfather-ai-making-machines-clever-whether-robots-really-will/
+- **locator**: Paragraph beginning 'The reply said there is no'
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On writing to the UK Ministry of Defence about killer robots; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2017-12-27) because the live page was inaccessible.
+
+---
+
+## Q3999
+
+> But they certainly have the capacity to do this.
+
+- **date**: 2017-08-26
+- **venue**: The Telegraph — The 'Godfather of AI' on making machines clever and whether robots really will learn to kill us all? (by Joe Shute)
+- **medium**: interview
+- **source_url**: https://www.telegraph.co.uk/technology/2017/08/26/godfather-ai-making-machines-clever-whether-robots-really-will/
+- **locator**: Paragraph beginning 'But they certainly have the capacity'
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: His warning that the Ministry of Defence already has the capacity for autonomous weapons. Verified against a Wayback Machine snapshot (2017-12-27) because the live page was inaccessible.
+
+---
+
+## Q4000
+
+> In a sensibly organised society, if you improve productivity there is room for everybody to benefit.
+
+- **date**: 2017-08-26
+- **venue**: The Telegraph — The 'Godfather of AI' on making machines clever and whether robots really will learn to kill us all? (by Joe Shute)
+- **medium**: interview
+- **source_url**: https://www.telegraph.co.uk/technology/2017/08/26/godfather-ai-making-machines-clever-whether-robots-really-will/
+- **locator**: Paragraph beginning 'In a sensibly organised society, if'
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: On sharing the gains from AI; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2017-12-27) because the live page was inaccessible.
+
+---
+
+## Q4001
+
+> The problem is not the technology, but the way the benefits are shared out.
+
+- **date**: 2017-08-26
+- **venue**: The Telegraph — The 'Godfather of AI' on making machines clever and whether robots really will learn to kill us all? (by Joe Shute)
+- **medium**: interview
+- **source_url**: https://www.telegraph.co.uk/technology/2017/08/26/godfather-ai-making-machines-clever-whether-robots-really-will/
+- **locator**: Paragraph beginning 'The problem is not the technology'
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Continuing his argument that AI's risks are distributional. Verified against a Wayback Machine snapshot (2017-12-27) because the live page was inaccessible.
+
+---
+
+## Q4002
+
+> This is a much more robust way to detect objects than what we have at present.
+
+- **date**: 2017-11-02
+- **venue**: University of Toronto News — How U of T's 'godfather' of deep learning is reimagining AI (by Chris Sorensen)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/how-u-t-s-godfather-deep-learning-reimagining-ai
+- **locator**: Paragraph beginning 'This is a much more robust'
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: B
+- **note**: On capsule networks at the Go North conference; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2019-04-06) of the U of T News page.
+
+---
+
+## Q4003
+
+> What we showed is early days.
+
+- **date**: 2017-11-02
+- **venue**: University of Toronto News — How U of T's 'godfather' of deep learning is reimagining AI (by Chris Sorensen)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/how-u-t-s-godfather-deep-learning-reimagining-ai
+- **locator**: Paragraph beginning 'What we showed is early days'
+- **topics**: ["Uncertainty","Learning Algorithms"]
+- **tier**: B
+- **note**: Caveat about capsule-network results at Go North; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2019-04-06) of the U of T News page.
+
+---
+
+## Q4004
+
+> It works quite impressively on small datasets. But until it works on large datasets, you shouldn't believe it.
+
+- **date**: 2017-11-02
+- **venue**: University of Toronto News — How U of T's 'godfather' of deep learning is reimagining AI (by Chris Sorensen)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/how-u-t-s-godfather-deep-learning-reimagining-ai
+- **locator**: Paragraph beginning 'It works quite impressively on small'
+- **topics**: ["Uncertainty","Learning Algorithms"]
+- **tier**: B
+- **note**: His caution about capsule-network results before large-scale validation. Verified against a Wayback Machine snapshot (2019-04-06) of the U of T News page.
+
+---
+
+## Q4005
+
+> I sometimes think I use the things to do with numbers and math as a defence against the emotional side of me.
+
+- **date**: 2018-01-29
+- **venue**: Toronto Life — The AI superstars at Google, Facebook, Apple—they all studied under this guy (by Katrina Onstad)
+- **medium**: interview
+- **source_url**: https://torontolife.com/life/ai-superstars-google-facebook-apple-studied-guy/
+- **locator**: Paragraph beginning 'I sometimes think I use the'
+- **topics**: ["Human Nature & Society","Research Career"]
+- **tier**: B
+- **note**: On using mathematical work as a defence against emotion; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2021-02-20) because the live page was blocked.
+
+---
+
+## Q4006
+
+> We aren't programmed. We have common sense.
+
+- **date**: 2018-01-29
+- **venue**: Toronto Life — The AI superstars at Google, Facebook, Apple—they all studied under this guy (by Katrina Onstad)
+- **medium**: interview
+- **source_url**: https://torontolife.com/life/ai-superstars-google-facebook-apple-studied-guy/
+- **locator**: Paragraph beginning 'We aren't programmed. We have common'
+- **topics**: ["Digital & Biological Intelligence","Human Nature & Society"]
+- **tier**: B
+- **note**: Continuing his contrast between programmed machines and the brain. Verified against a Wayback Machine snapshot (2021-02-20) because the live page was blocked.
+
+---
+
+## Q4007
+
+> The reason I have had a big influence was because I was one of the very few who believed in this approach, and all the students who spontaneously believed in that approach too came and worked with me.
+
+- **date**: 2018-01-29
+- **venue**: Toronto Life — The AI superstars at Google, Facebook, Apple—they all studied under this guy (by Katrina Onstad)
+- **medium**: interview
+- **source_url**: https://torontolife.com/life/ai-superstars-google-facebook-apple-studied-guy/
+- **locator**: Paragraph beginning 'The reason I have had a'
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: On why his group had outsized influence in neural-network research. Verified against a Wayback Machine snapshot (2021-02-20) because the live page was blocked.
+
+---
+
+## Q4008
+
+> I got to pick from the very best people who had good judgment.
+
+- **date**: 2018-01-29
+- **venue**: Toronto Life — The AI superstars at Google, Facebook, Apple—they all studied under this guy (by Katrina Onstad)
+- **medium**: interview
+- **source_url**: https://torontolife.com/life/ai-superstars-google-facebook-apple-studied-guy/
+- **locator**: Paragraph beginning 'I got to pick from the'
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: On the students who came to work with him; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2021-02-20) because the live page was blocked.
+
+---
+
+## Q4009
+
+> Good judgment means they agreed with me.
+
+- **date**: 2018-01-29
+- **venue**: Toronto Life — The AI superstars at Google, Facebook, Apple—they all studied under this guy (by Katrina Onstad)
+- **medium**: interview
+- **source_url**: https://torontolife.com/life/ai-superstars-google-facebook-apple-studied-guy/
+- **locator**: Paragraph beginning 'Good judgment means they agreed with'
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: His smiling punchline about what 'good judgment' meant among his students. Verified against a Wayback Machine snapshot (2021-02-20) because the live page was blocked.
+
+---
+
+## Q4010
+
+> It's much closer to Freud, the idea that there's this thin film of consciousness and deliberate reasoning and all this seething stuff underneath. The seething stuff underneath isn't the conscious deliberate reasoning, it's something else—something that works by analogies.
+
+- **date**: 2018-01-29
+- **venue**: Toronto Life — The AI superstars at Google, Facebook, Apple—they all studied under this guy (by Katrina Onstad)
+- **medium**: interview
+- **source_url**: https://torontolife.com/life/ai-superstars-google-facebook-apple-studied-guy/
+- **locator**: Paragraph beginning 'It's much closer to Freud, the'
+- **topics**: ["Consciousness & Experience","Analogy"]
+- **tier**: B
+- **note**: On the unconscious, analogy-driven part of the mind; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2021-02-20) because the live page was blocked.
+
+---
+
+## Q4011
+
+> Some people are quite capable of seeing things they don't understand and being okay with it. I wasn't okay that something had violated my model of the world. I really am not okay with things that do that.
+
+- **date**: 2018-01-29
+- **venue**: Toronto Life — The AI superstars at Google, Facebook, Apple—they all studied under this guy (by Katrina Onstad)
+- **medium**: interview
+- **source_url**: https://torontolife.com/life/ai-superstars-google-facebook-apple-studied-guy/
+- **locator**: Paragraph beginning 'Some people are quite capable of'
+- **topics**: ["Independent Thinking","Human Nature & Society"]
+- **tier**: B
+- **note**: Recalling how a penny that seemed to slide uphill on a bus seat bothered him for a decade; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2021-02-20) because the live page was blocked.
+
+---
+
+## Q4012
+
+> He liked people thinking clearly, and if you said anything that was kind of rubbish, he would call it rubbish. He wasn't a touchy-feely kind of thinker. He wasn't abusive, but he was extremely tough.
+
+- **date**: 2018-01-29
+- **venue**: Toronto Life — The AI superstars at Google, Facebook, Apple—they all studied under this guy (by Katrina Onstad)
+- **medium**: interview
+- **source_url**: https://torontolife.com/life/ai-superstars-google-facebook-apple-studied-guy/
+- **locator**: Paragraph beginning 'He liked people thinking clearly, and'
+- **topics**: ["Human Nature & Society","Research Career"]
+- **tier**: B
+- **note**: On his father's intellectual style and high expectations. Verified against a Wayback Machine snapshot (2021-02-20) because the live page was blocked.
+
+---
+
+## Q4013
+
+> I felt I wasn't—well, I finally made it, and it's a huge relief.
+
+- **date**: 2018-01-29
+- **venue**: Toronto Life — The AI superstars at Google, Facebook, Apple—they all studied under this guy (by Katrina Onstad)
+- **medium**: interview
+- **source_url**: https://torontolife.com/life/ai-superstars-google-facebook-apple-studied-guy/
+- **locator**: Paragraph beginning 'I felt I wasn't—well, I finally'
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: Continuing after 'For a long time,' on the relief when deep learning succeeded. Verified against a Wayback Machine snapshot (2021-02-20) because the live page was blocked.
+
+---
+
+## Q4014
+
+> I cannot imagine how a woman with children can have an academic career.
+
+- **date**: 2018-01-29
+- **venue**: Toronto Life — The AI superstars at Google, Facebook, Apple—they all studied under this guy (by Katrina Onstad)
+- **medium**: interview
+- **source_url**: https://torontolife.com/life/ai-superstars-google-facebook-apple-studied-guy/
+- **locator**: Paragraph beginning 'I cannot imagine how a woman'
+- **topics**: ["Human Nature & Society","Research Career"]
+- **tier**: B
+- **note**: Commenting on academic life and family, a view he frames around his own working habits. Verified against a Wayback Machine snapshot (2021-02-20) because the live page was blocked.
+
+---
+
+## Q4015
+
+> I didn't want to be a better person, it just happened. It wasn't one of my goals.
+
+- **date**: 2018-01-29
+- **venue**: Toronto Life — The AI superstars at Google, Facebook, Apple—they all studied under this guy (by Katrina Onstad)
+- **medium**: interview
+- **source_url**: https://torontolife.com/life/ai-superstars-google-facebook-apple-studied-guy/
+- **locator**: Paragraph beginning 'I didn't want to be a'
+- **topics**: ["Human Nature & Society","Evolving Views"]
+- **tier**: B
+- **note**: On becoming more understanding after caring for his children. Verified against a Wayback Machine snapshot (2021-02-20) because the live page was blocked.
+
+---
+
+## Q4016
+
+> I see a lot of the inefficiencies in how medical professionals use data. There's more information in a patient's history than gets used. I see the fact that doctors really can't read CT scans very well. If you get two radiologists reading the same scan, they get two different readings.
+
+- **date**: 2018-01-29
+- **venue**: Toronto Life — The AI superstars at Google, Facebook, Apple—they all studied under this guy (by Katrina Onstad)
+- **medium**: interview
+- **source_url**: https://torontolife.com/life/ai-superstars-google-facebook-apple-studied-guy/
+- **locator**: Paragraph beginning 'I see a lot of the'
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: On inefficiencies in medicine he hopes AI will address. Verified against a Wayback Machine snapshot (2021-02-20) because the live page was blocked.
+
+---
+
+## Q4017
+
+> Ultimately, AI engineers will figure out how to train your immune system to attack cancer cells.
+
+- **date**: 2018-01-29
+- **venue**: Toronto Life — The AI superstars at Google, Facebook, Apple—they all studied under this guy (by Katrina Onstad)
+- **medium**: interview
+- **source_url**: https://torontolife.com/life/ai-superstars-google-facebook-apple-studied-guy/
+- **locator**: Paragraph beginning 'Ultimately, AI engineers will figure out'
+- **topics**: ["AI Benefits","Timelines"]
+- **tier**: B
+- **note**: On the medical potential he expects AI to unlock; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2021-02-20) because the live page was blocked.
+
+---
+
+## Q4018
+
+> I think it's going to make life a lot easier. The potential effects people talk about have nothing to do with the technology itself but have to do with how society is organized. Being a socialist, I feel that when the technology comes along that increases productivity, everyone should share in those gains.
+
+- **date**: 2018-01-29
+- **venue**: Toronto Life — The AI superstars at Google, Facebook, Apple—they all studied under this guy (by Katrina Onstad)
+- **medium**: interview
+- **source_url**: https://torontolife.com/life/ai-superstars-google-facebook-apple-studied-guy/
+- **locator**: Paragraph beginning 'I think it's going to make'
+- **topics**: ["Jobs & Distribution","AI Benefits"]
+- **tier**: B
+- **note**: On AI's benefits and the need for fair distribution, expressing his socialist view. Verified against a Wayback Machine snapshot (2021-02-20) because the live page was blocked.
+
+---
+
+## Q4019
+
+> The apocalypse scenario where computers take over—that's not something that could happen for a very long time.
+
+- **date**: 2018-01-29
+- **venue**: Toronto Life — The AI superstars at Google, Facebook, Apple—they all studied under this guy (by Katrina Onstad)
+- **medium**: interview
+- **source_url**: https://torontolife.com/life/ai-superstars-google-facebook-apple-studied-guy/
+- **locator**: Paragraph beginning 'The apocalypse scenario where computers take'
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: Dismissing near-term takeover scenarios; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1. Verified against a Wayback Machine snapshot (2021-02-20) because the live page was blocked.
+
+---
+
+## Q4020
+
+> We're a long, long way away from anything like that. It's fine for philosophers to think about, but I'm not particularly interested in that issue because it's not something I'm going to have to deal with in my lifetime.
+
+- **date**: 2018-01-29
+- **venue**: Toronto Life — The AI superstars at Google, Facebook, Apple—they all studied under this guy (by Katrina Onstad)
+- **medium**: interview
+- **source_url**: https://torontolife.com/life/ai-superstars-google-facebook-apple-studied-guy/
+- **locator**: Paragraph beginning 'We're a long, long way away'
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: Continuing his dismissal of takeover scenarios as a distant concern. Verified against a Wayback Machine snapshot (2021-02-20) because the live page was blocked.
+
+---
+
+## Q4021
+
+> Do you feel less human when you use a pocket calculator?
+
+- **date**: 2018-01-29
+- **venue**: Toronto Life — The AI superstars at Google, Facebook, Apple—they all studied under this guy (by Katrina Onstad)
+- **medium**: interview
+- **source_url**: https://torontolife.com/life/ai-superstars-google-facebook-apple-studied-guy/
+- **locator**: Paragraph beginning 'Do you feel less human when'
+- **topics**: ["Human Nature & Society","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Answering the author's worry that relying on machines makes us less human. Verified against a Wayback Machine snapshot (2021-02-20) because the live page was blocked.
+
+---
+
+## Q4022
+
+> We're just produced biologically. Most people doing AI don't have doubt that we're machines. We're just extremely fancy machines. And I shouldn't say just. We're special, wonderful machines.
+
+- **date**: 2018-01-29
+- **venue**: Toronto Life — The AI superstars at Google, Facebook, Apple—they all studied under this guy (by Katrina Onstad)
+- **medium**: interview
+- **source_url**: https://torontolife.com/life/ai-superstars-google-facebook-apple-studied-guy/
+- **locator**: Paragraph beginning 'We're just produced biologically. Most people'
+- **topics**: ["Digital & Biological Intelligence","Human Nature & Society"]
+- **tier**: B
+- **note**: Elaborating on his view that humans are machines. Verified against a Wayback Machine snapshot (2021-02-20) because the live page was blocked.
+
+---
+
+## Q4023
+
+> My goal is to ensure Vector Institute serves as a beacon for the world's most talented, elite computer scientists and AI specialists.
+
+- **date**: 2019-02-05
+- **venue**: University of Toronto News — Toronto Region Board of Trade honours 'visionary' Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/toronto-region-board-trade-honours-visionary-geoffrey-hinton
+- **locator**: Paragraph beginning 'My goal is to ensure Vector'
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: On the Vector Institute after receiving the Toronto Region Builder Award; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q4024
+
+> This award signals we are on the right track and Canadian business, academia and all levels of government recognize the vast potential of Toronto in shaping the future of this important technology.
+
+- **date**: 2019-02-05
+- **venue**: University of Toronto News — Toronto Region Board of Trade honours 'visionary' Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/toronto-region-board-trade-honours-visionary-geoffrey-hinton
+- **locator**: Paragraph beginning 'This award signals we are on'
+- **topics**: ["AI Benefits","Governance & Regulation"]
+- **tier**: B
+- **note**: Accepting the award and crediting Toronto institutions for backing AI research.
+
+---
+
+## Q4025
+
+> incredible global AI capabilities
+
+- **date**: 2019-02-05
+- **venue**: University of Toronto News — Toronto Region Board of Trade honours 'visionary' Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/toronto-region-board-trade-honours-visionary-geoffrey-hinton
+- **locator**: Paragraph beginning 'incredible global AI capabilities'
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Lowercase fragment from his indirect quotation describing the Toronto region's AI strengths; no terminal punctuation because the phrase is embedded in the sentence.
+
+---
+
+## Q4026
+
+> It's my current best bet about how things fit together.
+
+- **date**: 2021-04-16
+- **venue**: MIT Technology Review — Geoffrey Hinton has a hunch about what's next for AI (by Siobhan Roberts)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2021/04/16/1021871/geoffrey-hinton-glom-godfather-ai-neural-networks/
+- **locator**: Paragraph beginning 'It's my current best bet about'
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Describing his GLOM paper on part-whole hierarchies; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q4027
+
+> An echo chamber is a complete disaster for politics and society, but for neural nets it's a great thing.
+
+- **date**: 2021-04-16
+- **venue**: MIT Technology Review — Geoffrey Hinton has a hunch about what's next for AI (by Siobhan Roberts)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2021/04/16/1021871/geoffrey-hinton-glom-godfather-ai-neural-networks/
+- **locator**: Paragraph beginning 'An echo chamber is a complete'
+- **topics**: ["Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: Comparing GLOM's agreement among vectors to political echo chambers; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q4028
+
+> Similarities of big vectors explain how neural networks do intuitive analogical reasoning.
+
+- **date**: 2021-04-16
+- **venue**: MIT Technology Review — Geoffrey Hinton has a hunch about what's next for AI (by Siobhan Roberts)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2021/04/16/1021871/geoffrey-hinton-glom-godfather-ai-neural-networks/
+- **locator**: Paragraph beginning 'Similarities of big vectors explain how'
+- **topics**: ["Analogy","Learning Algorithms"]
+- **tier**: B
+- **note**: On vectors and analogical reasoning; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q4029
+
+> it's going to do perception in a way that's much more human-like than current neural nets.
+
+- **date**: 2021-04-16
+- **venue**: MIT Technology Review — Geoffrey Hinton has a hunch about what's next for AI (by Siobhan Roberts)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2021/04/16/1021871/geoffrey-hinton-glom-godfather-ai-neural-networks/
+- **locator**: Paragraph beginning 'it's going to do perception in'
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Lowercase fragment continuing 'If GLOM ever works,' on how GLOM would model perception more like people.
+
+---
+
+## Q4030
+
+> I have a strong intuition that we need to use part-whole hierarchies.
+
+- **date**: 2021-04-16
+- **venue**: MIT Technology Review — Geoffrey Hinton has a hunch about what's next for AI (by Siobhan Roberts)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2021/04/16/1021871/geoffrey-hinton-glom-godfather-ai-neural-networks/
+- **locator**: Paragraph beginning 'I have a strong intuition that'
+- **topics**: ["Learning Algorithms","Analogy"]
+- **tier**: B
+- **note**: On the core representational bet behind GLOM.
+
+---
+
+## Q4031
+
+> This is kind of well-known in America, this is called an echo chamber.
+
+- **date**: 2021-04-16
+- **venue**: MIT Technology Review — Geoffrey Hinton has a hunch about what's next for AI (by Siobhan Roberts)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2021/04/16/1021871/geoffrey-hinton-glom-godfather-ai-neural-networks/
+- **locator**: Paragraph beginning 'This is kind of well-known in'
+- **topics**: ["Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: Introducing the echo-chamber analogy for GLOM; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q4032
+
+> What you do is you only accept opinions from people who already agree with you; and then what happens is that you get an echo chamber where a whole bunch of people have exactly the same opinion. GLOM actually uses that in a constructive way.
+
+- **date**: 2021-04-16
+- **venue**: MIT Technology Review — Geoffrey Hinton has a hunch about what's next for AI (by Siobhan Roberts)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2021/04/16/1021871/geoffrey-hinton-glom-godfather-ai-neural-networks/
+- **locator**: Paragraph beginning 'What you do is you only'
+- **topics**: ["Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: Explaining how GLOM turns echo-chamber dynamics into a constructive mechanism.
+
+---
+
+## Q4033
+
+> On Twitter, I got a lot of likes.
+
+- **date**: 2021-04-16
+- **venue**: MIT Technology Review — Geoffrey Hinton has a hunch about what's next for AI (by Siobhan Roberts)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2021/04/16/1021871/geoffrey-hinton-glom-godfather-ai-neural-networks/
+- **locator**: Paragraph beginning 'On Twitter, I got a lot'
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: On the reception of his GLOM paper, which he called 'vaporware'; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q4034
+
+> If an idea sounds good in philosophy, it is good.
+
+- **date**: 2021-04-16
+- **venue**: MIT Technology Review — Geoffrey Hinton has a hunch about what's next for AI (by Siobhan Roberts)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2021/04/16/1021871/geoffrey-hinton-glom-godfather-ai-neural-networks/
+- **locator**: Paragraph beginning 'If an idea sounds good in'
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: On why he values philosophical plausibility in an idea; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q4035
+
+> How would you ever have a philosophical idea that just sounds like rubbish, but actually turns out to be true? That wouldn't pass as a philosophical idea.
+
+- **date**: 2021-04-16
+- **venue**: MIT Technology Review — Geoffrey Hinton has a hunch about what's next for AI (by Siobhan Roberts)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2021/04/16/1021871/geoffrey-hinton-glom-godfather-ai-neural-networks/
+- **locator**: Paragraph beginning 'How would you ever have a'
+- **topics**: ["Education & Research Method","Uncertainty"]
+- **tier**: B
+- **note**: Contrasting philosophy with science, which he says is full of ideas that sound like rubbish but work.
+
+---
+
+## Q4036
+
+> A simple version of GLOM can look at 10 ellipses and see a face and a sheep based on the spatial relationships between the ellipses.
+
+- **date**: 2021-04-16
+- **venue**: MIT Technology Review — Geoffrey Hinton has a hunch about what's next for AI (by Siobhan Roberts)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2021/04/16/1021871/geoffrey-hinton-glom-godfather-ai-neural-networks/
+- **locator**: Paragraph beginning 'A simple version of GLOM can'
+- **topics**: ["Learning Algorithms","Analogy"]
+- **tier**: B
+- **note**: On the early GLOM simulation with ten ellipses; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q4037
+
+> This is tricky, because an individual ellipse conveys nothing about which type of object it belongs to or which part of that object it is.
+
+- **date**: 2021-04-16
+- **venue**: MIT Technology Review — Geoffrey Hinton has a hunch about what's next for AI (by Siobhan Roberts)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2021/04/16/1021871/geoffrey-hinton-glom-godfather-ai-neural-networks/
+- **locator**: Paragraph beginning 'This is tricky, because an individual'
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: Explaining why the ellipse demonstration is harder than it looks.
+
+---
+
+## Q4038
+
+> I just wanted to put it out there for the community, so anybody who likes can try it out.
+
+- **date**: 2021-04-16
+- **venue**: MIT Technology Review — Geoffrey Hinton has a hunch about what's next for AI (by Siobhan Roberts)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2021/04/16/1021871/geoffrey-hinton-glom-godfather-ai-neural-networks/
+- **locator**: Paragraph beginning 'I just wanted to put it'
+- **topics**: ["Education & Research Method","Research Career"]
+- **tier**: B
+- **note**: On releasing GLOM for others to test; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q4039
+
+> Or try some sub-combination of these ideas. And then that will turn philosophy into science.
+
+- **date**: 2021-04-16
+- **venue**: MIT Technology Review — Geoffrey Hinton has a hunch about what's next for AI (by Siobhan Roberts)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2021/04/16/1021871/geoffrey-hinton-glom-godfather-ai-neural-networks/
+- **locator**: Paragraph beginning 'Or try some sub-combination of these'
+- **topics**: ["Education & Research Method","Learning Algorithms"]
+- **tier**: B
+- **note**: Hoping others will test parts of the idea and turn it into science.
+
+---
+
+## Q4040
+
+> They use lots of texture information, which people are insensitive to, and they use a lot of shape information that people are sensitive to.
+
+- **date**: 2021-04-21
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton and Allen Lau help kick off 2021 Collision conference (by Rahul Kalvapalle)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-s-geoffrey-hinton-and-allen-lau-help-kick-2021-collision-conference
+- **locator**: Paragraph beginning 'They use lots of texture information'
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On how convolutional neural nets differ from human vision; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q4041
+
+> They also aren't very good at extrapolating to new viewpoints. People can see an object from one viewpoint and then extrapolate to many different viewpoints. But convolutional neural nets need to see objects from lots of different viewpoints to understand them.
+
+- **date**: 2021-04-21
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton and Allen Lau help kick off 2021 Collision conference (by Rahul Kalvapalle)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-s-geoffrey-hinton-and-allen-lau-help-kick-2021-collision-conference
+- **locator**: Paragraph beginning 'They also aren't very good at'
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Continuing his critique of convolutional nets at Collision 2021.
+
+---
+
+## Q4042
+
+> What I want to do is design neural nets so they have different ways of seeing the same thing, just as people do, and they see things the way people see things.
+
+- **date**: 2021-04-21
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton and Allen Lau help kick off 2021 Collision conference (by Rahul Kalvapalle)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-s-geoffrey-hinton-and-allen-lau-help-kick-2021-collision-conference
+- **locator**: Paragraph beginning 'What I want to do is'
+- **topics**: ["Learning Algorithms","Analogy"]
+- **tier**: B
+- **note**: Describing the goal of GLOM; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q4043
+
+> That would make them far more interpretable and far less likely to make crazy errors – like that school bus.
+
+- **date**: 2021-04-21
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton and Allen Lau help kick off 2021 Collision conference (by Rahul Kalvapalle)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-s-geoffrey-hinton-and-allen-lau-help-kick-2021-collision-conference
+- **locator**: Paragraph beginning 'That would make them far more'
+- **topics**: ["AI Risk & Alignment","Learning Algorithms"]
+- **tier**: B
+- **note**: On interpretability and errors such as convolutional nets mistaking a noisy school bus for an ostrich.
+
+---
+
+## Q4044
+
+> We now know that if you take a neural net and you just make it bigger and give it more data and more computing power, it'll work better. So even with no new scientific insights, things are going to improve.
+
+- **date**: 2022-09-26
+- **venue**: University of Toronto News — South Korean President Yoon Suk-yeol visits U of T for AI roundtable (by Rahul Kalvapalle)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/south-korean-president-yoon-suk-yeol-visits-u-t-ai-roundtable
+- **locator**: Paragraph beginning 'We now know that if you'
+- **topics**: ["Learning Algorithms","Timelines"]
+- **tier**: B
+- **note**: On scaling at the U of T AI roundtable; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+
+---
+
+## Q4045
+
+> But we also know there are tens of thousands of brilliant young minds now thinking about how to make these networks better, so there will be many new scientific insights.
+
+- **date**: 2022-09-26
+- **venue**: University of Toronto News — South Korean President Yoon Suk-yeol visits U of T for AI roundtable (by Rahul Kalvapalle)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/south-korean-president-yoon-suk-yeol-visits-u-t-ai-roundtable
+- **locator**: Paragraph beginning 'But we also know there are'
+- **topics**: ["AI History","Timelines"]
+- **tier**: B
+- **note**: Continuing that new scientific insights will also come from the field's growing talent pool.
+
+---
+
+## Q4046
+
+> I think Korea may have a big role to play in this.
+
+- **date**: 2022-09-26
+- **venue**: University of Toronto News — South Korean President Yoon Suk-yeol visits U of T for AI roundtable (by Rahul Kalvapalle)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/south-korean-president-yoon-suk-yeol-visits-u-t-ai-roundtable
+- **locator**: Paragraph beginning 'I think Korea may have a'
+- **topics**: ["Timelines","AI Benefits"]
+- **tier**: B
+- **note**: On South Korea's potential role in neuromorphic hardware, after citing Sebastian Seung; attribution comma inside closing quotation marks normalized to a period per SCHEMA v1.1.
+

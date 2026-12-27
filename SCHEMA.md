@@ -1,4 +1,4 @@
-# Data Specification (Schema v1.49)
+# Data Specification (Schema v1.50)
 
 This file describes the structure, fields, values, and validation rules of `quotes.md`. The validator is `scripts/validate.py`.
 
@@ -191,3 +191,4 @@ Validation must pass before committing. A change to fields or the vocabulary is 
 - **v1.47 (2026-12-28)**: Corpus expanded from 3541 to 3741 quotes across 336 verified sources; added 9 pre-2023 English-captioned YouTube talks and interviews dated 2010–2019. No schema fields or vocabulary changed.
 - **v1.48 (2026-12-28)**: Corpus expanded from 3741 to 3825 quotes across 359 verified sources; added 23 more Hinton co-authored papers, preprints and prefaces dated 1990–2026. No schema fields or vocabulary changed.
 - **v1.49 (2026-12-28)**: Corpus expanded from 3825 to 3940 quotes across 369 verified sources; added 10 transcript-page and text sources dated 2015–2026. No schema fields or vocabulary changed.
+- **v1.50 (2026-12-28)**: Corpus expanded from 3940 to 4046 quotes across 383 verified sources; added 14 pre-2023 text sources dated 2004–2022. No schema fields or vocabulary changed.
