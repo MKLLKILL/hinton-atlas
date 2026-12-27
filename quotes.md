@@ -27828,3 +27828,618 @@
 - **tier**: B
 - **note**: Hinton's alternative metaphor: regulation as the steering wheel rather than the brakes. Auto-generated YouTube captions from the programme's video upload; host Scott Tong's questions are interleaved in the same caption stream and speaker turns are marked with >>, so only Hinton's answer spans are quoted; ASR errors preserved.
 
+---
+
+## Q1856
+
+> Inside the system, there's lots of little processes, which are a little bit like brain cells. They work a little bit like brain cells. They have connections between them, and you learn the weights on those connections, and by changing the weights on the connections, you change the outputs the system will give.
+
+- **date**: 2017-11-02
+- **venue**: The New York Times — The Times Interviews Geoffrey Hinton, An A.I. Pioneer in Canada
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=rtGXv88UQ-c
+- **locator**: YouTube auto-captions 00:01:41–00:01:59
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton gives the audience a plain-language introduction to neural networks as brain-like units with learned connection weights. Auto-generated YouTube captions of the live-streamed interview at Google's Go North Canada conference; Times reporter Cade Metz's questions and audience/slide talk are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1857
+
+> There's a slightly less obvious algorithm, which is you look at the difference between what came out with the current connection strengths, and what you would like to come out, and then you do some calculus and figure out for every connection strength how you should change it to make the output a little bit more like you'd like it.
+
+- **date**: 2017-11-02
+- **venue**: The New York Times — The Times Interviews Geoffrey Hinton, An A.I. Pioneer in Canada
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=rtGXv88UQ-c
+- **locator**: YouTube auto-captions 00:02:18–00:02:35
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Hinton explains backpropagation as calculus applied to the difference between actual and desired outputs (60 words). Auto-generated YouTube captions of the live-streamed interview at Google's Go North Canada conference; Times reporter Cade Metz's questions and audience/slide talk are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1858
+
+> And you change all the connection strengths a little bit to make the output a bit better, and you just do that for thousands and thousands of examples or millions of examples, and you might think it would get stuck, but it doesn't.
+
+- **date**: 2017-11-02
+- **venue**: The New York Times — The Times Interviews Geoffrey Hinton, An A.I. Pioneer in Canada
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=rtGXv88UQ-c
+- **locator**: YouTube auto-captions 00:02:33–00:02:46
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: Hinton on repeating the weight updates over huge numbers of examples and not getting stuck. Auto-generated YouTube captions of the live-streamed interview at Google's Go North Canada conference; Times reporter Cade Metz's questions and audience/slide talk are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1859
+
+> And it was perfectly reasonable for people in conventional artificial intelligence to think these things would never work. But it turned out when we got big data sets and big computers, they worked amazingly well.
+
+- **date**: 2017-11-02
+- **venue**: The New York Times — The Times Interviews Geoffrey Hinton, An A.I. Pioneer in Canada
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=rtGXv88UQ-c
+- **locator**: YouTube auto-captions 00:02:49–00:03:02
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton on why conventional AI researchers reasonably doubted neural networks, and what changed. Auto-generated YouTube captions of the live-streamed interview at Google's Go North Canada conference; Times reporter Cade Metz's questions and audience/slide talk are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1860
+
+> So, a long time ago I used to be a psychologist and I'm now very interested in mental imagery. And I developed some theories about what happens when people do mental imagery.
+
+- **date**: 2017-11-02
+- **venue**: The New York Times — The Times Interviews Geoffrey Hinton, An A.I. Pioneer in Canada
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=rtGXv88UQ-c
+- **locator**: YouTube auto-captions 00:06:32–00:06:46
+- **topics**: ["Consciousness & Experience","Research Career"]
+- **tier**: B
+- **note**: Hinton connects his early psychology work to his interest in mental imagery. Auto-generated YouTube captions of the live-streamed interview at Google's Go North Canada conference; Times reporter Cade Metz's questions and audience/slide talk are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1861
+
+> Now, a convolutional net can't do that. A convolutional net, you show it something, it does some processing, and it doesn't get different representations depending on what coordinate frame it chose to use.
+
+- **date**: 2017-11-02
+- **venue**: The New York Times — The Times Interviews Geoffrey Hinton, An A.I. Pioneer in Canada
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=rtGXv88UQ-c
+- **locator**: YouTube auto-captions 00:07:22–00:07:34
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton on a limitation of convolutional nets: they do not represent objects relative to a chosen coordinate frame. Auto-generated YouTube captions of the live-streamed interview at Google's Go North Canada conference; Times reporter Cade Metz's questions and audience/slide talk are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1862
+
+> Um there's two systems that don't have any problem with viewpoint. One is our perceptual system and the other is computer graphics. Therefore, they work the same way.
+
+- **date**: 2017-11-02
+- **venue**: The New York Times — The Times Interviews Geoffrey Hinton, An A.I. Pioneer in Canada
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=rtGXv88UQ-c
+- **locator**: YouTube auto-captions 00:12:44–00:12:57
+- **topics**: ["Analogy","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton's 'impeccable logic' that perception and computer graphics must work the same way because neither has trouble with viewpoint. Auto-generated YouTube captions of the live-streamed interview at Google's Go North Canada conference; Times reporter Cade Metz's questions and audience/slide talk are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1863
+
+> So, computer graphics starts with the whole object and goes down until it gets primitive little things like little triangles. And then it does rendering, which means then it starts dealing with properties of light and surfaces and actually producing pixels. But up to that point, it's just doing geometry.
+
+- **date**: 2017-11-02
+- **venue**: The New York Times — The Times Interviews Geoffrey Hinton, An A.I. Pioneer in Canada
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=rtGXv88UQ-c
+- **locator**: YouTube auto-captions 00:13:46–00:14:03
+- **topics**: ["Analogy","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton describes how computer graphics decomposes objects into coordinate frames, a model he wants to reverse for vision. Auto-generated YouTube captions of the live-streamed interview at Google's Go North Canada conference; Times reporter Cade Metz's questions and audience/slide talk are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1864
+
+> If you've been in the field for a long time like I have um you know that the neural nets we use now there's nothing really special about them. We just made them up.
+
+- **date**: 2017-11-02
+- **venue**: The New York Times — The Times Interviews Geoffrey Hinton, An A.I. Pioneer in Canada
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=rtGXv88UQ-c
+- **locator**: YouTube auto-captions 00:14:46–00:14:56
+- **topics**: ["AI History","Independent Thinking"]
+- **tier**: B
+- **note**: Hinton reminds the audience that today's neural nets are not special: 'We just made them up.' Auto-generated YouTube captions of the live-streamed interview at Google's Go North Canada conference; Times reporter Cade Metz's questions and audience/slide talk are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1865
+
+> So for 30 years we used the wrong thing and then we find something that that works better and then we use that. Well, if we could be that dumb about something that straightforward just imagine how much we've got wrong in all the rest of your own nets.
+
+- **date**: 2017-11-02
+- **venue**: The New York Times — The Times Interviews Geoffrey Hinton, An A.I. Pioneer in Canada
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=rtGXv88UQ-c
+- **locator**: YouTube auto-captions 00:15:24–00:15:42
+- **topics**: ["AI History","Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: Hinton on thirty years of using sigmoid units before ReLUs, as a lesson in how much may still be wrong in neural nets. Auto-generated YouTube captions of the live-streamed interview at Google's Go North Canada conference; Times reporter Cade Metz's questions and audience/slide talk are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1866
+
+> I'll call that group a capsule. And in the capsule you're going to have a bunch of numbers. Those are the activities of the neurons, but they're going to be a bunch that go together.
+
+- **date**: 2017-11-02
+- **venue**: The New York Times — The Times Interviews Geoffrey Hinton, An A.I. Pioneer in Canada
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=rtGXv88UQ-c
+- **locator**: YouTube auto-captions 00:15:48–00:16:00
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton introduces capsules as groups of neurons whose activities are interpreted together. Auto-generated YouTube captions of the live-streamed interview at Google's Go North Canada conference; Times reporter Cade Metz's questions and audience/slide talk are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1867
+
+> Most people doing convolution nets are trying to make the activities independent of viewpoint, and that's a mistake. You make the activities dependent on viewpoint, you make the weights on the connections be completely independent of viewpoint. That's where the knowledge about shapes is.
+
+- **date**: 2017-11-02
+- **venue**: The New York Times — The Times Interviews Geoffrey Hinton, An A.I. Pioneer in Canada
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=rtGXv88UQ-c
+- **locator**: YouTube auto-captions 00:19:35–00:19:50
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton argues that activities, not weights, should depend on viewpoint, with shape knowledge stored in the weights. Auto-generated YouTube captions of the live-streamed interview at Google's Go North Canada conference; Times reporter Cade Metz's questions and audience/slide talk are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1868
+
+> So what we showed is early days um it's sort of embarrassing to go public with this so soon, but we show for this one small data set um that's designed to be a test of shape recognition, we get half the error rate of convolutional nets.
+
+- **date**: 2017-11-02
+- **venue**: The New York Times — The Times Interviews Geoffrey Hinton, An A.I. Pioneer in Canada
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=rtGXv88UQ-c
+- **locator**: YouTube auto-captions 00:21:50–00:22:06
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: B
+- **note**: Hinton cautions that capsule results were early and on a small shape-recognition data set. Auto-generated YouTube captions of the live-streamed interview at Google's Go North Canada conference; Times reporter Cade Metz's questions and audience/slide talk are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1869
+
+> A much more powerful way to recognize things is to get two different measured things, but multi-dimensional things, to make predictions and see if the predictions agree. And if you get this agreement of predictions in a high-dimensional space, in multiple numbers, that's a much more indicative um sign that you've really found something.
+
+- **date**: 2017-11-02
+- **venue**: The New York Times — The Times Interviews Geoffrey Hinton, An A.I. Pioneer in Canada
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=rtGXv88UQ-c
+- **locator**: YouTube auto-captions 00:23:10–00:23:33
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton contrasts template matching with agreement of high-dimensional predictions as a way to recognize things. Auto-generated YouTube captions of the live-streamed interview at Google's Go North Canada conference; Times reporter Cade Metz's questions and audience/slide talk are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1870
+
+> Um so, I started on this 38 years ago, and it's just coming to fruition now. Um but I'm a bit slow.
+
+- **date**: 2017-11-02
+- **venue**: The New York Times — The Times Interviews Geoffrey Hinton, An A.I. Pioneer in Canada
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=rtGXv88UQ-c
+- **locator**: YouTube auto-captions 00:23:49–00:24:00
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: Hinton notes that the idea he began 38 years earlier was only then coming to fruition. Auto-generated YouTube captions of the live-streamed interview at Google's Go North Canada conference; Times reporter Cade Metz's questions and audience/slide talk are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1871
+
+> Um this is just a theory. This is something that works on a small data set. It works quite impressively on the small data set, but we don't know it's going to work on big data sets, and until it works on big data sets, you shouldn't believe it.
+
+- **date**: 2017-11-02
+- **venue**: The New York Times — The Times Interviews Geoffrey Hinton, An A.I. Pioneer in Canada
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=rtGXv88UQ-c
+- **locator**: YouTube auto-captions 00:24:11–00:24:24
+- **topics**: ["Uncertainty","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton's caution that the capsule approach was still just a theory pending tests on large data sets. Auto-generated YouTube captions of the live-streamed interview at Google's Go North Canada conference; Times reporter Cade Metz's questions and audience/slide talk are interleaved, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1872
+
+> Um, my main concern has been not the short-term risks of bad actors misusing AI, which are very serious, um, but the longerterm risk of AI itself taking over. And I think until quite recently, almost everybody thought that was just science fiction.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:03:03–00:03:23
+- **topics**: ["AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: Hinton separates short-term misuse risks from his main worry, the longer-term risk of AI taking over. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1873
+
+> So most of the experts believe that sometime between 5 and 20 years from now AI will get smarter than people. And when it gets smarter, it won't get a little bit smarter, it'll get a lot smarter. And the problem is we know very few examples of smarter things being controlled by less smart things.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:03:29–00:03:51
+- **topics**: ["Timelines","Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton on expert forecasts of superhuman AI and why control by a less intelligent agent is hard. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1874
+
+> It's important to realize nobody has a good way of estimating these things. So, all the estimates are just guesses. But there's sort of a consensus among experts that between 5 and 20 years from now um it's quite likely that we'll get things a lot smarter than us.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:04:20–00:04:36
+- **topics**: ["Uncertainty","Timelines"]
+- **tier**: B
+- **note**: Hinton on why forecasts of superhuman AI are guesses and where the expert consensus lies. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1875
+
+> For about the first 50 years of artificial intelligence, the second half of the last century, um almost everybody in artificial intelligence thought the way to make a machine intelligent was to mimic logic.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:08:20–00:08:33
+- **topics**: ["AI History","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton summarizes the logic-inspired paradigm that dominated the first fifty years of AI. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1876
+
+> There was a very different theory sort of utterly different which was instead of looking for logic as the inspiration for how to make a computer intelligent look at how the brain actually works. We have a big network of brain cells. We have billions of them.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:09:09–00:09:25
+- **topics**: ["AI History","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton contrasts the symbolic view with the biologically inspired view of intelligence. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1877
+
+> It's a other neurons going ping are votes for me to either go ping or not go ping. And then it decides whether to go ping. And I think you can see that if you change the strengths of those votes, those weights, then how neurons go ping will change. And that's how your brain learns.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:10:23–00:10:42
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton explains neurons as votes ('ping') whose connection strengths change with learning. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1878
+
+> And at large language models um work on neural networks. Almost all AI now uses neural networks.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:10:47–00:10:57
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: B
+- **note**: Hinton notes that large language models are built on neural networks and that almost all AI now uses them. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1879
+
+> And all these sets of neurons going ping in response to words that have come in can activate other neurons to go ping that are the neurons that represent the meanings of the next word. So which neurons go ping when a word comes in are the meaning of the word.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:13:22–00:13:40
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton on how neuron activations for words capture meaning and drive prediction of the next word. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1880
+
+> My guess is to be efficient, they don't use your personal information. and they're just using a large language model um that's looking at quite a long context of what you said and is just predicting features of the next word.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:15:12–00:15:29
+- **topics**: ["Language Models & Understanding","Uncertainty"]
+- **tier**: B
+- **note**: Hinton guesses how Gmail-style next-word suggestions use context rather than personal data. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1881
+
+> But the precise timing was so that I could speak freely because I'd become acutely aware of um the risks of AI in my last few years at Google and I wanted to tell the public about them. But I thought it was wrong to say things that would impact a company while taking money from the company.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:16:50–00:17:10
+- **topics**: ["AI Risk & Alignment","Independent Thinking","Research Career"]
+- **tier**: B
+- **note**: Hinton explains why he timed his departure from Google to match speaking commitments and avoid criticizing his employer. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1882
+
+> There's shorter term risks to do with people misusing AI. And those risks are things like cyber attacks or creating nasty viruses or creating fake videos. And for all of those shorterterm risks, each risk has a different solution.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:18:55–00:19:16
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton lists shorter-term misuse risks and notes that each has a different solution. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1883
+
+> And if it's your website and the identical video is on your website, we know it's a real video. If it takes you to something that isn't your website or on your website the video isn't the same, we know it's a fake video.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:20:15–00:20:28
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton describes a QR-code scheme for verifying whether a video is authentic. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1884
+
+> Um, so we're not going to get collaboration on those things between countries because they're doing it to each other. But we will get collaboration on how to prevent AI from taking over because no country wants AI to take over.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:21:42–00:22:01
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton distinguishes areas where countries compete from the shared interest in preventing AI takeover. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1885
+
+> And the question is, how do you build an AI so it will never want to take over? And the techniques for doing that are somewhat different from the techniques for making the AI smarter.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:22:24–00:22:38
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton on building AI that never wants to take over, and how that differs from making it smarter. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1886
+
+> It'll increase productivity in a huge number of industries. it'll be um very very helpful in improving healthcare and improving education and because of all the good things it can do we're not going to be able to stop the development.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:24:00–00:24:15
+- **topics**: ["AI Benefits","Jobs & Distribution"]
+- **tier**: B
+- **note**: Hinton argues the benefits of AI make halting its development impossible. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1887
+
+> So rather than thinking in terms of putting brakes on it think in terms of how do you develop a form of it that um is nice to people that can coexist with people and I think we will get collaboration on that.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:24:13–00:24:27
+- **topics**: ["Analogy","AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton reframes the problem from 'brakes' to designing AI that is nice to people and can coexist. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1888
+
+> So the first thing to say is this really isn't a technological problem. It's a political problem.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:31:51–00:31:59
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton's framing of the jobs crisis as a political rather than technological problem. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1889
+
+> Uh yes, this is why they're going to get better than us at everything. Um which is why it's rather urgent to figure out whether there's a way whether when they're better than us at everything and they're more powerful than us, we can coexist with them or we'll just be history.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:37:00–00:37:19
+- **topics**: ["AI Risk & Alignment","Timelines","Control Problem"]
+- **tier**: B
+- **note**: Hinton on AI becoming better at everything and the urgency of coexistence. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1890
+
+> So I made a prediction in 2016 that by now all medical scans will be read by AI. That was a bit overenthusiastic. Um, I was off by a factor of two or three in the time scale of that. It's going to happen, but it hasn't happened yet.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:42:10–00:42:26
+- **topics**: ["Timelines","AI Benefits","Uncertainty"]
+- **tier**: B
+- **note**: Hinton revisits his 2016 prediction that AI would read all medical scans by now. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1891
+
+> The medical profession is very conservative, but in the end, an AI can look at millions and millions of images and look at all the outcomes and correlate the two and so find the evidence that predicts all these things. And doctors can't do that.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:43:22–00:43:39
+- **topics**: ["AI Benefits","Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton on why AI comparing millions of images can find evidence doctors cannot. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1892
+
+> Um, they want to make lots of money out of AI. They also want to develop AI. They'd like to be the first to make super smart AI. Um, so it's not just the money, it's the sort of the excitement of making something more intelligent than us.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:51:02–00:51:22
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton on what drives AI leaders: money, the race, and the excitement of creating something smarter than us. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1893
+
+> Um but they also understand that um it's just implausible to say that we'll have extremely intelligent assistants that can create their own sub goals, figure out for make plans for themselves about how to get stuff done and won't fairly quickly realize that if they just got rid of us, life would be much easier.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:52:34–00:52:57
+- **topics**: ["AI Risk & Alignment","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: Hinton on intelligent assistants creating subgoals and realizing life would be easier without humans. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1894
+
+> And it's because I think there is a way that we can coexist with things that are smarter and more powerful than ourselves that we built. Because we're building them as well as making them very intelligent, we can try and build in something like a maternal instinct.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:53:50–00:54:10
+- **topics**: ["AI Risk & Alignment","Control Problem","Analogy"]
+- **tier**: B
+- **note**: Hinton's hope: building something like a maternal instinct into AI. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1895
+
+> That's not feasible, I think, for a super powerful super intelligence. What is feasible is for it to be the mother and us to be the baby. And even though it can rewrite its own code if it wants to, it won't want to.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:54:54–00:55:09
+- **topics**: ["Control Problem","Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton argues that AI as the mother and humans as the baby is the feasible arrangement. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
+---
+
+## Q1896
+
+> We're so used to thinking of ourselves as the apex intelligence. It's very hard for most people to conceptualize a world in which we're not the apex intelligence. We're the babies and they're the mothers.
+
+- **date**: 2025-08-27
+- **venue**: Katie Couric Media — The “Godfather of AI,” Dr. Geoffrey Hinton, on AI’s Existential Risk
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=NnA2OoH_NFY
+- **locator**: YouTube auto-captions 00:55:55–00:56:07
+- **topics**: ["Human Nature & Society","Analogy"]
+- **tier**: B
+- **note**: Hinton on how hard it is for people to accept that humans may not be the apex intelligence. Auto-generated YouTube captions; Katie Couric's questions are interleaved in the same caption stream, so only Hinton's answer passages are quoted; ASR errors preserved.
+
