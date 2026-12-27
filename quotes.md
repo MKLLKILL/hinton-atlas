@@ -23538,3 +23538,1038 @@
 - **tier**: B
 - **note**: Hinton notes the model covers only fast, feed-forward processing, not sequential reasoning. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
 
+---
+
+## Q1570
+
+> Three different ways of mapping part-whole hierarchies into connectionist networks are described.
+
+- **date**: 1990-11
+- **venue**: Mapping Part-Whole Hierarchies into Connectionist Networks — Hinton (Artificial Intelligence 46(1–2), 47–75, 1990)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/AIJmapping.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","AI History","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Opening sentence of the abstract introducing three connectionist schemes for part-whole hierarchies. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1571
+
+> The simplest scheme uses a fixed mapping and is inadequate for most tasks because it fails to share units and connections between different pieces of the part-whole hierarchy.
+
+- **date**: 1990-11
+- **venue**: Mapping Part-Whole Hierarchies into Connectionist Networks — Hinton (Artificial Intelligence 46(1–2), 47–75, 1990)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/AIJmapping.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract on why a fixed mapping is inadequate. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1572
+
+> Simple "intuitive" inferences can be performed by a single settling of a network without changing the way in which the world is mapped into the network.
+
+- **date**: 1990-11
+- **venue**: Mapping Part-Whole Hierarchies into Connectionist Networks — Hinton (Artificial Intelligence 46(1–2), 47–75, 1990)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/AIJmapping.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract distinguishing single-settling "intuitive" inference; the paper's quotation marks are retained as ASCII. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1573
+
+> More complex "rational" inferences involve a sequence of such settlings with mapping changes after each settling.
+
+- **date**: 1990-11
+- **venue**: Mapping Part-Whole Hierarchies into Connectionist Networks — Hinton (Artificial Intelligence 46(1–2), 47–75, 1990)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/AIJmapping.pdf
+- **locator**: Abstract, closing sentence
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Closing sentence of the abstract describing multi-settling "rational" inference. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1574
+
+> We present a new supervised learning procedure for systems composed of many separate networks, each of which learns to handle a subset of the complete set of training cases.
+
+- **date**: 1991-02
+- **venue**: Adaptive Mixtures of Local Experts — Jacobs, Jordan, Nowlan & Hinton (Neural Computation 3(1), 79–87, 1991)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/jacobs.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract introducing adaptive mixtures of local experts. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1575
+
+> The new procedure can be viewed either as a modular version of a multilayer supervised network, or as an associative version of competitive learning.
+
+- **date**: 1991-02
+- **venue**: Adaptive Mixtures of Local Experts — Jacobs, Jordan, Nowlan & Hinton (Neural Computation 3(1), 79–87, 1991)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/jacobs.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","AI History","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract framing the procedure both as a modular network and as associative competitive learning. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1576
+
+> We demonstrate that the learning procedure divides up a vowel discrimination task into appropriate subtasks, each of which can be solved by a very simple expert network.
+
+- **date**: 1991-02
+- **venue**: Adaptive Mixtures of Local Experts — Jacobs, Jordan, Nowlan & Hinton (Neural Computation 3(1), 79–87, 1991)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/jacobs.pdf
+- **locator**: Abstract, closing sentence
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Closing sentence of the abstract on the vowel discrimination demonstration. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1577
+
+> Directed graphical models with one layer of observed random variables and one or more layers of hidden random variables have been the dominant modelling paradigm in many research fields.
+
+- **date**: 2004-12
+- **venue**: Exponential Family Harmoniums with an Application to Information Retrieval — Welling, Rosen-Zvi & Hinton (NIPS 2004, Advances in Neural Information Processing Systems 17, published 2005)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/maxharmonium.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract on directed latent-variable models. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1578
+
+> Although this approach has met with considerable success, the causal semantics of these models can make it difficult to infer the posterior distribution over the hidden variables.
+
+- **date**: 2004-12
+- **venue**: Exponential Family Harmoniums with an Application to Information Retrieval — Welling, Rosen-Zvi & Hinton (NIPS 2004, Advances in Neural Information Processing Systems 17, published 2005)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/maxharmonium.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Sentence from the abstract on inference difficulties in directed models. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1579
+
+> In this paper we propose an alternative two-layer model based on exponential family distributions and the semantics of undirected models.
+
+- **date**: 2004-12
+- **venue**: Exponential Family Harmoniums with an Application to Information Retrieval — Welling, Rosen-Zvi & Hinton (NIPS 2004, Advances in Neural Information Processing Systems 17, published 2005)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/maxharmonium.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract introducing the exponential family harmonium. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1580
+
+> Inference in these "exponential family harmoniums" is fast while learning is performed by minimizing contrastive divergence.
+
+- **date**: 2004-12
+- **venue**: Exponential Family Harmoniums with an Application to Information Retrieval — Welling, Rosen-Zvi & Hinton (NIPS 2004, Advances in Neural Information Processing Systems 17, published 2005)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/maxharmonium.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract on fast inference and contrastive divergence learning; curly quotes normalized to ASCII. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1581
+
+> If neurons are treated as latent variables, our visual systems are non-linear, densely-connected graphical models containing billions of variables and thousands of billions of parameters.
+
+- **date**: 2005-07
+- **venue**: What Kind of a Graphical Model Is the Brain? — Hinton (IJCAI 2005, Proceedings of the Nineteenth International Joint Conference on Artificial Intelligence, Edinburgh)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ijcai05.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract framing the visual system as a huge graphical model. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1582
+
+> Starting with an algorithm that has difficulty learning more than a few thousand parameters, I describe a series of progressively better learning algorithms all of which are designed to run on neuron-like hardware.
+
+- **date**: 2005-07
+- **venue**: What Kind of a Graphical Model Is the Brain? — Hinton (IJCAI 2005, Proceedings of the Nineteenth International Joint Conference on Artificial Intelligence, Edinburgh)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ijcai05.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","AI History","Research Career"]
+- **tier**: A
+- **note**: Sentence from the abstract describing the progression of learning algorithms in the talk. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1583
+
+> It turns a generic network with three hidden layers and 1.7 million connections into a very good generative model of handwritten digits.
+
+- **date**: 2005-07
+- **venue**: What Kind of a Graphical Model Is the Brain? — Hinton (IJCAI 2005, Proceedings of the Nineteenth International Joint Conference on Artificial Intelligence, Edinburgh)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ijcai05.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Sentence from the abstract on the deep belief net result for handwritten digits. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1584
+
+> After learning, the model gives classification performance that is comparable to the best discriminative methods.
+
+- **date**: 2005-07
+- **venue**: What Kind of a Graphical Model Is the Brain? — Hinton (IJCAI 2005, Proceedings of the Nineteenth International Joint Conference on Artificial Intelligence, Edinburgh)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ijcai05.pdf
+- **locator**: Abstract, closing sentence
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Closing sentence of the abstract on classification performance. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1585
+
+> One of the central problems in computational neuroscience is to understand how the object-recognition pathway of the cortex learns a deep hierarchy of nonlinear feature detectors.
+
+- **date**: 2010-01-12
+- **venue**: Learning to Represent Visual Input — Hinton (Philosophical Transactions of the Royal Society B 365(1537), 177–184, 2010)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/Philtrans2010.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract stating the central computational-neuroscience problem. Quoted from the Royal Society PDF text layer after its cover page.
+
+---
+
+## Q1586
+
+> Recent progress in machine learning shows that it is possible to learn deep hierarchies without requiring any labelled data.
+
+- **date**: 2010-01-12
+- **venue**: Learning to Represent Visual Input — Hinton (Philosophical Transactions of the Royal Society B 365(1537), 177–184, 2010)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/Philtrans2010.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract on learning deep hierarchies without labels. Quoted from the Royal Society PDF text layer.
+
+---
+
+## Q1587
+
+> The feature detectors are learned one layer at a time and the goal of the learning procedure is to form a good generative model of images, not to predict the class of each image.
+
+- **date**: 2010-01-12
+- **venue**: Learning to Represent Visual Input — Hinton (Philosophical Transactions of the Royal Society B 365(1537), 177–184, 2010)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/Philtrans2010.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract on layer-wise generative learning. Quoted from the Royal Society PDF text layer.
+
+---
+
+## Q1588
+
+> The learning procedure only requires the pairwise correlations between the activations of neuron-like processing units in adjacent layers.
+
+- **date**: 2010-01-12
+- **venue**: Learning to Represent Visual Input — Hinton (Philosophical Transactions of the Royal Society B 365(1537), 177–184, 2010)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/Philtrans2010.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract on the locality of the learning rule. Quoted from the Royal Society PDF text layer.
+
+---
+
+## Q1589
+
+> The artificial neural networks that are used to recognize shapes typically use one or more layers of learned feature detectors that produce scalar outputs.
+
+- **date**: 2011-06
+- **venue**: Transforming Auto-Encoders — Hinton, Krizhevsky & Wang (ICANN 2011, 21st International Conference on Artificial Neural Networks)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/transauto6.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Opening sentence of the abstract contrasting scalar feature detectors with pose-aware features. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1590
+
+> By contrast, the computer vision community uses complicated, hand-engineered features, like SIFT [6], that produce a whole vector of outputs including an explicit representation of the pose of the feature.
+
+- **date**: 2011-06
+- **venue**: Transforming Auto-Encoders — Hinton, Krizhevsky & Wang (ICANN 2011, 21st International Conference on Artificial Neural Networks)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/transauto6.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract on hand-engineered pose-vector features. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1591
+
+> We show how neural networks can be used to learn features that output a whole vector of instantiation parameters and we argue that this is a much more promising way of dealing with variations in position, orientation, scale and lighting than the methods currently employed in the neural networks community.
+
+- **date**: 2011-06
+- **venue**: Transforming Auto-Encoders — Hinton, Krizhevsky & Wang (ICANN 2011, 21st International Conference on Artificial Neural Networks)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/transauto6.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract on learning features that output instantiation parameters. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1592
+
+> An efficient way to learn deep density models that have many layers of latent variables is to learn one layer at a time using a model that has only one layer of latent variables.
+
+- **date**: 2012-06
+- **venue**: Deep Mixtures of Factor Analysers — Tang, Salakhutdinov & Hinton (ICML 2012, Proceedings of the 29th International Conference on Machine Learning, Edinburgh)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/deep_mfa.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract on greedy layer-wise learning. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1593
+
+> After learning each layer, samples from the posterior distributions for that layer are used as training data for learning the next layer.
+
+- **date**: 2012-06
+- **venue**: Deep Mixtures of Factor Analysers — Tang, Salakhutdinov & Hinton (ICML 2012, Proceedings of the 29th International Conference on Machine Learning, Edinburgh)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/deep_mfa.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract on using posterior samples to train the next layer. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1594
+
+> In this paper, we present a greedy layer-wise learning algorithm for Deep Mixtures of Factor Analysers (DMFAs).
+
+- **date**: 2012-06
+- **venue**: Deep Mixtures of Factor Analysers — Tang, Salakhutdinov & Hinton (ICML 2012, Proceedings of the 29th International Conference on Machine Learning, Edinburgh)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/deep_mfa.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract introducing the learning algorithm for DMFAs. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1595
+
+> We demonstrate empirically that DMFAs learn better density models than both MFAs and two types of Restricted Boltzmann Machine on a wide variety of datasets.
+
+- **date**: 2012-06
+- **venue**: Deep Mixtures of Factor Analysers — Tang, Salakhutdinov & Hinton (ICML 2012, Proceedings of the 29th International Conference on Machine Learning, Edinburgh)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/deep_mfa.pdf
+- **locator**: Abstract, closing sentence
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Closing sentence of the abstract on empirical results. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1596
+
+> Syntactic constituency parsing is a fundamental problem in natural language processing and has been the subject of intensive research and engineering for decades.
+
+- **date**: 2014-12-23
+- **venue**: Grammar as a Foreign Language — Vinyals, Kaiser, Koo, Petrov, Sutskever & Hinton (arXiv:1412.7449, 2014; later NeurIPS 2015)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/grammar.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract on syntactic constituency parsing. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1597
+
+> In this paper we show that the domain agnostic attention-enhanced sequence-to-sequence model achieves state-of-the-art results on the most widely used syntactic constituency parsing dataset, when trained on a large synthetic corpus that was annotated using existing parsers.
+
+- **date**: 2014-12-23
+- **venue**: Grammar as a Foreign Language — Vinyals, Kaiser, Koo, Petrov, Sutskever & Hinton (arXiv:1412.7449, 2014; later NeurIPS 2015)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/grammar.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: Sentence from the abstract on the attention-enhanced sequence-to-sequence parser. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1598
+
+> It also matches the performance of standard parsers when trained only on a small human-annotated dataset, which shows that this model is highly data-efficient, in contrast to sequence-to-sequence models without the attention mechanism.
+
+- **date**: 2014-12-23
+- **venue**: Grammar as a Foreign Language — Vinyals, Kaiser, Koo, Petrov, Sutskever & Hinton (arXiv:1412.7449, 2014; later NeurIPS 2015)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/grammar.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: Sentence from the abstract on data efficiency of the attention model. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1599
+
+> Deep learning allows computational models that are composed of multiple processing layers to learn representations of data with multiple levels of abstraction.
+
+- **date**: 2015-05-28
+- **venue**: Deep Learning — LeCun, Bengio & Hinton (Nature 521(7553), 436–444, 2015)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","AI History","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Opening sentence of the abstract defining deep learning. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1600
+
+> These methods have dramatically improved the state-of-the-art in speech recognition, visual object recognition, object detection and many other domains such as drug discovery and genomics.
+
+- **date**: 2015-05-28
+- **venue**: Deep Learning — LeCun, Bengio & Hinton (Nature 521(7553), 436–444, 2015)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["AI Benefits","Learning Algorithms"]
+- **tier**: A
+- **note**: Sentence from the abstract listing domains improved by deep learning. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1601
+
+> Deep learning discovers intricate structure in large data sets by using the backpropagation algorithm to indicate how a machine should change its internal parameters that are used to compute the representation in each layer from the representation in the previous layer.
+
+- **date**: 2015-05-28
+- **venue**: Deep Learning — LeCun, Bengio & Hinton (Nature 521(7553), 436–444, 2015)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract explaining backpropagation in deep learning. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1602
+
+> Deep convolutional nets have brought about breakthroughs in processing images, video, speech and audio, whereas recurrent nets have shone light on sequential data such as text and speech.
+
+- **date**: 2015-05-28
+- **venue**: Deep Learning — LeCun, Bengio & Hinton (Nature 521(7553), 436–444, 2015)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf
+- **locator**: Abstract, closing sentence
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Closing sentence of the abstract on convolutional and recurrent nets. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1603
+
+> The capacity of a neural network to absorb information is limited by its number of parameters.
+
+- **date**: 2017-04
+- **venue**: Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer — Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton & Dean (ICLR 2017; arXiv:1701.06538)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/Outrageously.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","Language Models & Understanding"]
+- **tier**: A
+- **note**: Opening sentence of the abstract on network capacity. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1604
+
+> Conditional computation, where parts of the network are active on a per-example basis, has been proposed in theory as a way of dramatically increasing model capacity without a proportional increase in computation.
+
+- **date**: 2017-04
+- **venue**: Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer — Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton & Dean (ICLR 2017; arXiv:1701.06538)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/Outrageously.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Sentence from the abstract on conditional computation. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1605
+
+> In this work, we address these challenges and finally realize the promise of conditional computation, achieving greater than 1000x improvements in model capacity with only minor losses in computational efficiency on modern GPU clusters.
+
+- **date**: 2017-04
+- **venue**: Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer — Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton & Dean (ICLR 2017; arXiv:1701.06538)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/Outrageously.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Sentence from the abstract stating the main result for conditional computation. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1606
+
+> We apply the MoE to the tasks of language modeling and machine translation, where model capacity is critical for absorbing the vast quantities of knowledge available in the training corpora.
+
+- **date**: 2017-04
+- **venue**: Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer — Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton & Dean (ICLR 2017; arXiv:1701.06538)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/Outrageously.pdf
+- **locator**: Abstract, sentence 6
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: Sentence from the abstract on applying the mixture-of-experts layer to language tasks. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1607
+
+> A capsule is a group of neurons whose outputs represent different properties of the same entity.
+
+- **date**: 2018-05
+- **venue**: Matrix Capsules with EM Routing — Hinton, Sabour & Frosst (ICLR 2018, Sixth International Conference on Learning Representations, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/EMcapsules.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Opening sentence of the abstract defining a capsule. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1608
+
+> We describe a version of capsules in which each capsule has a logistic unit to represent the presence of an entity and a 4x4 matrix which could learn to represent the relationship between that entity and the viewer (the pose).
+
+- **date**: 2018-05
+- **venue**: Matrix Capsules with EM Routing — Hinton, Sabour & Frosst (ICLR 2018, Sixth International Conference on Learning Representations, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/EMcapsules.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract describing the matrix capsule representation. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1609
+
+> A capsule in one layer votes for the pose matrix of many different capsules in the layer above by multiplying its own pose matrix by trainable viewpoint-invariant transformation matrices that could learn to represent part-whole relationships.
+
+- **date**: 2018-05
+- **venue**: Matrix Capsules with EM Routing — Hinton, Sabour & Frosst (ICLR 2018, Sixth International Conference on Learning Representations, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/EMcapsules.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract describing the voting procedure between capsule layers. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1610
+
+> Capsules also show far more resistance to white box adversarial attacks than our baseline convolutional neural network.
+
+- **date**: 2018-05
+- **venue**: Matrix Capsules with EM Routing — Hinton, Sabour & Frosst (ICLR 2018, Sixth International Conference on Learning Representations, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/EMcapsules.pdf
+- **locator**: Abstract, closing sentence
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Closing sentence of the abstract on robustness to adversarial attacks. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1611
+
+> Objects are composed of a set of geometrically organized parts.
+
+- **date**: 2019-12
+- **venue**: Stacked Capsule Autoencoders — Kosiorek, Sabour, Teh & Hinton (NeurIPS 2019, Advances in Neural Information Processing Systems 32; arXiv:1906.06818)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/capsules2019.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Opening sentence of the abstract on objects as geometrically organized parts. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1612
+
+> We introduce an unsupervised capsule autoencoder (SCAE), which explicitly uses geometric relationships between parts to reason about objects.
+
+- **date**: 2019-12
+- **venue**: Stacked Capsule Autoencoders — Kosiorek, Sabour, Teh & Hinton (NeurIPS 2019, Advances in Neural Information Processing Systems 32; arXiv:1906.06818)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/capsules2019.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract introducing the unsupervised capsule autoencoder. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1613
+
+> Inference in this model is amortized and performed by off-the-shelf neural encoders, unlike in previous capsule networks.
+
+- **date**: 2019-12
+- **venue**: Stacked Capsule Autoencoders — Kosiorek, Sabour, Teh & Hinton (NeurIPS 2019, Advances in Neural Information Processing Systems 32; arXiv:1906.06818)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/capsules2019.pdf
+- **locator**: Abstract, sentence 7
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract contrasting amortized inference with earlier capsule networks. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1614
+
+> We find that object capsule presences are highly informative of the object class, which leads to state-of-the-art results for unsupervised classification on SVHN (55%) and MNIST (98.7%).
+
+- **date**: 2019-12
+- **venue**: Stacked Capsule Autoencoders — Kosiorek, Sabour, Teh & Hinton (NeurIPS 2019, Advances in Neural Information Processing Systems 32; arXiv:1906.06818)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/capsules2019.pdf
+- **locator**: Abstract, closing sentence
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Closing sentence of the abstract on unsupervised classification results. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1615
+
+> During learning, the brain modifies synapses to improve behaviour.
+
+- **date**: 2020-04-17
+- **venue**: Backpropagation and the Brain — Lillicrap, Santoro, Marris, Akerman & Hinton (Nature Reviews Neuroscience 21(6), 335–346, 2020)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/backpropandbrain.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Opening sentence of the abstract on synaptic learning in the brain. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1616
+
+> The backpropagation algorithm solves this problem in deep artificial neural networks, but historically it has been viewed as biologically problematic.
+
+- **date**: 2020-04-17
+- **venue**: Backpropagation and the Brain — Lillicrap, Santoro, Marris, Akerman & Hinton (Nature Reviews Neuroscience 21(6), 335–346, 2020)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/backpropandbrain.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract on backpropagation and its biological plausibility. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1617
+
+> Although feedback connections are ubiquitous in the cortex, it is difficult to see how they could deliver the error signals required by strict formulations of backpropagation.
+
+- **date**: 2020-04-17
+- **venue**: Backpropagation and the Brain — Lillicrap, Santoro, Marris, Akerman & Hinton (Nature Reviews Neuroscience 21(6), 335–346, 2020)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/backpropandbrain.pdf
+- **locator**: Abstract, sentence 6
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: A
+- **note**: Sentence from the abstract on the difficulty of delivering backprop error signals in cortex. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1618
+
+> Here we build on past and recent developments to argue that feedback connections may instead induce neural activities whose differences can be used to locally approximate these signals and hence drive effective learning in deep networks in the brain.
+
+- **date**: 2020-04-17
+- **venue**: Backpropagation and the Brain — Lillicrap, Santoro, Marris, Akerman & Hinton (Nature Reviews Neuroscience 21(6), 335–346, 2020)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/backpropandbrain.pdf
+- **locator**: Abstract, closing sentence
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Closing sentence of the abstract stating the review's main proposal. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1619
+
+> This paper presents SimCLR: a simple framework for contrastive learning of visual representations.
+
+- **date**: 2020-07
+- **venue**: A Simple Framework for Contrastive Learning of Visual Representations — Chen, Kornblith, Norouzi & Hinton (ICML 2020, Proceedings of the 37th International Conference on Machine Learning, PMLR 119; arXiv:2002.05709)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/simclr.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Opening sentence of the abstract introducing SimCLR. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1620
+
+> We show that (1) composition of data augmentations plays a critical role in defining effective predictive tasks, (2) introducing a learnable nonlinear transformation between the representation and the contrastive loss substantially improves the quality of the learned representations, and (3) contrastive learning benefits from larger batch sizes and more training steps compared to supervised learning.
+
+- **date**: 2020-07
+- **venue**: A Simple Framework for Contrastive Learning of Visual Representations — Chen, Kornblith, Norouzi & Hinton (ICML 2020, Proceedings of the 37th International Conference on Machine Learning, PMLR 119; arXiv:2002.05709)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/simclr.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Sentence from the abstract summarizing the three main findings. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1621
+
+> By combining these findings, we are able to considerably outperform previous methods for self-supervised and semi-supervised learning on ImageNet.
+
+- **date**: 2020-07
+- **venue**: A Simple Framework for Contrastive Learning of Visual Representations — Chen, Kornblith, Norouzi & Hinton (ICML 2020, Proceedings of the 37th International Conference on Machine Learning, PMLR 119; arXiv:2002.05709)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/simclr.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Sentence from the abstract on outperforming prior self-supervised methods. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1622
+
+> When fine-tuned on only 1% of the labels, we achieve 85.8% top-5 accuracy, outperforming AlexNet with 100× fewer labels.
+
+- **date**: 2020-07
+- **venue**: A Simple Framework for Contrastive Learning of Visual Representations — Chen, Kornblith, Norouzi & Hinton (ICML 2020, Proceedings of the 37th International Conference on Machine Learning, PMLR 119; arXiv:2002.05709)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/simclr.pdf
+- **locator**: Abstract, closing sentence
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Closing sentence of the abstract on semi-supervised fine-tuning with few labels. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1623
+
+> RESEARCH ON ARTIFICIAL neural networks was motivated by the observation that human intelligence emerges from highly parallel networks of relatively simple, non-linear neurons that learn by adjusting the strengths of their connections.
+
+- **date**: 2021-07
+- **venue**: Deep Learning for AI — Bengio, LeCun & Hinton (Communications of the ACM 64(7), 58–65, 2021; ACM Turing Lecture)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ACM21.pdf
+- **locator**: Opening paragraphs (Turing Lecture), paragraph 1, sentence 1
+- **topics**: ["Learning Algorithms","AI History","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Opening sentence of the article's introductory summary; all-caps opening preserved from the magazine layout. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1624
+
+> This observation leads to a central computational question: How is it possible for networks of this general kind to learn the complicated internal representations that are required for difficult tasks such as recognizing objects or understanding language?
+
+- **date**: 2021-07
+- **venue**: Deep Learning for AI — Bengio, LeCun & Hinton (Communications of the ACM 64(7), 58–65, 2021; ACM Turing Lecture)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ACM21.pdf
+- **locator**: Opening paragraphs (Turing Lecture), paragraph 1, sentence 2
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the introductory summary posing the central computational question. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1625
+
+> Deep learning seeks to answer this question by using many layers of activity vectors as representations and learning the connection strengths that give rise to these vectors by following the stochastic gradient of an objective function that measures how well the network is performing.
+
+- **date**: 2021-07
+- **venue**: Deep Learning for AI — Bengio, LeCun & Hinton (Communications of the ACM 64(7), 58–65, 2021; ACM Turing Lecture)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ACM21.pdf
+- **locator**: Opening paragraphs (Turing Lecture), paragraph 1, sentence 3
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the introductory summary describing deep learning's approach. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1626
+
+> It is very surprising that such a conceptually simple approach has proved to be so effective when applied to large training sets using huge amounts of computation and it appears that a key ingredient is depth: shallow networks simply do not work as well.
+
+- **date**: 2021-07
+- **venue**: Deep Learning for AI — Bengio, LeCun & Hinton (Communications of the ACM 64(7), 58–65, 2021; ACM Turing Lecture)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ACM21.pdf
+- **locator**: Opening paragraphs (Turing Lecture), paragraph 1, sentence 4
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the introductory summary on the importance of depth. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1627
+
+> The GLOM architecture proposed by Hinton [2021] is a recurrent neural network for parsing an image into a hierarchy of wholes and parts.
+
+- **date**: 2022-11-29
+- **venue**: Testing GLOM's Ability to Infer Wholes from Ambiguous Parts — Culp, Sabour & Hinton (arXiv:2211.16564, 2022)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/glomculp.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Opening sentence of the abstract summarizing the GLOM architecture being tested. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1628
+
+> When a part is ambiguous, GLOM assumes that the ambiguity can be resolved by allowing the part to make multi-modal predictions for the pose and identity of the whole to which it belongs and then using attention to similar predictions coming from other possibly ambiguous parts to settle on a common mode that is predicted by several different parts.
+
+- **date**: 2022-11-29
+- **venue**: Testing GLOM's Ability to Infer Wholes from Ambiguous Parts — Culp, Sabour & Hinton (arXiv:2211.16564, 2022)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/glomculp.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract on resolving ambiguous parts through multi-modal predictions and attention. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1629
+
+> In this study, we describe a highly simplified version of GLOM that allows us to assess the effectiveness of this way of dealing with ambiguity.
+
+- **date**: 2022-11-29
+- **venue**: Testing GLOM's Ability to Infer Wholes from Ambiguous Parts — Culp, Sabour & Hinton (arXiv:2211.16564, 2022)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/glomculp.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract describing the simplified GLOM tested in the paper. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1630
+
+> Our results show that, with supervised training, GLOM is able to successfully form islands of very similar embedding vectors for all of the locations occupied by the same object and it is also robust to strong noise injections in the input and to out-of-distribution input transformations.
+
+- **date**: 2022-11-29
+- **venue**: Testing GLOM's Ability to Infer Wholes from Ambiguous Parts — Culp, Sabour & Hinton (arXiv:2211.16564, 2022)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/glomculp.pdf
+- **locator**: Abstract, closing sentence
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Closing sentence of the abstract reporting the main results. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1631
+
+> To solve difficult computational tasks, artificial neural networks need to construct appropriate internal representations by adapting the weights on their connections in the direction that improves performance.
+
+- **date**: 2025-08-25
+- **venue**: Nobel Lecture: Boltzmann Machines — Hinton (Reviews of Modern Physics 97(3), 030502, 2025)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/nobelboltzmann.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract of the Nobel Lecture published in Reviews of Modern Physics. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1632
+
+> In the 1980s, there were two promising techniques for computing the gradients required to adapt the weights.
+
+- **date**: 2025-08-25
+- **venue**: Nobel Lecture: Boltzmann Machines — Hinton (Reviews of Modern Physics 97(3), 030502, 2025)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/nobelboltzmann.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: A
+- **note**: Sentence from the abstract on the two gradient techniques of the 1980s. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1633
+
+> One technique was backpropagation, which is now used in almost all artificial intelligence systems.
+
+- **date**: 2025-08-25
+- **venue**: Nobel Lecture: Boltzmann Machines — Hinton (Reviews of Modern Physics 97(3), 030502, 2025)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/nobelboltzmann.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: A
+- **note**: Sentence from the abstract on backpropagation's dominance. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1634
+
+> After describing two of the major successes of backpropagation, this Nobel Lecture explains the Boltzmann machine learning algorithm, which uses a property of the Boltzmann distribution to compute gradients in an elegant and unexpected way.
+
+- **date**: 2025-08-25
+- **venue**: Nobel Lecture: Boltzmann Machines — Hinton (Reviews of Modern Physics 97(3), 030502, 2025)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/nobelboltzmann.pdf
+- **locator**: Abstract, closing sentence
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Closing sentence of the abstract stating the lecture's aim. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1635
+
+> Artificial intelligence (AI) is commonly framed as a technological force transforming economies, labor markets, scientific discovery, and social interaction.
+
+- **date**: 2026-02-26
+- **venue**: Artificial Intelligence as the Fourth Decentering Revolution: From Cosmic, Biological, and Psychological Displacement to Cognitive Decentering — Cambria, Mao, Bianchi, Hussain, Oatley & Hinton (Cognitive Computation 18(1), 20, 2026)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cognitivedecentering.pdf
+- **locator**: Abstract, opening sentence
+- **topics**: ["Human Nature & Society","AI History","AI Benefits"]
+- **tier**: A
+- **note**: Opening sentence of the abstract on common framings of AI. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1636
+
+> We argue that AI constitutes a fourth major decentering revolution in human self-understanding.
+
+- **date**: 2026-02-26
+- **venue**: Artificial Intelligence as the Fourth Decentering Revolution: From Cosmic, Biological, and Psychological Displacement to Cognitive Decentering — Cambria, Mao, Bianchi, Hussain, Oatley & Hinton (Cognitive Computation 18(1), 20, 2026)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cognitivedecentering.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Human Nature & Society","AI History","Evolving Views"]
+- **tier**: A
+- **note**: Sentence from the abstract stating the paper's central thesis. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1637
+
+> The Copernican revolution displaced humans from the center of the universe, the Darwinian revolution displaced humans from the pinnacle of biological life, the Freudian revolution displaced the conscious ego from the throne of the mind, and today AI initiates a cognitive decentering revolution, challenging the long-held assumption that humans occupy a unique and unassailable position at the apex of intelligence.
+
+- **date**: 2026-02-26
+- **venue**: Artificial Intelligence as the Fourth Decentering Revolution: From Cosmic, Biological, and Psychological Displacement to Cognitive Decentering — Cambria, Mao, Bianchi, Hussain, Oatley & Hinton (Cognitive Computation 18(1), 20, 2026)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cognitivedecentering.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Human Nature & Society","AI History","Consciousness & Experience","Evolving Views"]
+- **tier**: A
+- **note**: Sentence from the abstract situating AI after the Copernican, Darwinian, and Freudian decenterings. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+## Q1638
+
+> By situating AI within historical, philosophical, and technological contexts, incorporating detailed case studies, illustrative examples, and policy analysis, this paper provides a comprehensive account of cognitive decentering and its societal implications.
+
+- **date**: 2026-02-26
+- **venue**: Artificial Intelligence as the Fourth Decentering Revolution: From Cosmic, Biological, and Psychological Displacement to Cognitive Decentering — Cambria, Mao, Bianchi, Hussain, Oatley & Hinton (Cognitive Computation 18(1), 20, 2026)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cognitivedecentering.pdf
+- **locator**: Abstract, closing sentence
+- **topics**: ["Human Nature & Society","Education & Research Method"]
+- **tier**: A
+- **note**: Closing sentence of the abstract outlining the paper's scope. Quoted from Hinton's author-hosted PDF text layer.
+

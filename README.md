@@ -6,7 +6,7 @@
 
 This repository is built around **verbatim English quotes**. Every quote can be traced back to a primary transcript, a lecture or paper, or a word-for-word media record, and comes with a date, venue, locator, source tier, and topic tags. The repo also ships [`SKILL.md`](SKILL.md) so that an AI agent searches the corpus before answering "what did Hinton say": if there is a match, it quotes the English text with its source; if not, it says so.
 
-**Current release: v1.25 corpus — 1569 quotes (202 tier A, 1367 tier B; each checked against the source text)**, drawn from 125 verified sources, covering 13 thematic clusters plus 9 cross-cutting tags (22 tags in total) and spanning 1986-10-09 → 2026-12-27. The field spec, validator, topic/timeline views, and Skill rules are all in place.
+**Current release: v1.26 corpus — 1638 quotes (271 tier A, 1367 tier B; each checked against the source text)**, drawn from 143 verified sources, covering 13 thematic clusters plus 9 cross-cutting tags (22 tags in total) and spanning 1986-10-09 → 2026-12-27. The field spec, validator, topic/timeline views, and Skill rules are all in place.
 
 ## Language policy
 
@@ -85,7 +85,7 @@ python3 scripts/validate.py     # structure, fields, enums, word limit, duplicat
 python3 scripts/build_views.py  # regenerate the topic and timeline views from quotes.md
 ```
 
-Current statistics: 1569 quotes (202 tier A, 1367 tier B), 125 verified sources, 22 topics (13 clusters + 9 cross-cutting tags), 1986-10-09 to 2026-12-27. See [`references/quotes-by-topic.md`](references/quotes-by-topic.md), [`references/timeline.md`](references/timeline.md), and [`references/sources.md`](references/sources.md).
+Current statistics: 1638 quotes (271 tier A, 1367 tier B), 143 verified sources, 22 topics (13 clusters + 9 cross-cutting tags), 1986-10-09 to 2026-12-27. See [`references/quotes-by-topic.md`](references/quotes-by-topic.md), [`references/timeline.md`](references/timeline.md), and [`references/sources.md`](references/sources.md).
 
 ## Use as an Agent Skill
 
@@ -126,7 +126,8 @@ Use this repository directory as a skill directory (or copy `SKILL.md`, `quotes.
 - [x] v1.23 expansion: 1537 quotes from 123 sources; added three YouTube sources (The Robot Brains Podcast 2023, VinFuture Prize 2024, King's Entrepreneurship Lab 2026)
 - [x] v1.24 expansion: 1551 quotes from 124 sources; added an LBC interview (2026-01-28)
 - [x] v1.25 expansion: 1569 quotes from 125 sources; added the 2010 Google Tech Talk 'Recent Developments in Deep Learning'
-- [ ] Keep expanding beyond 1569 quotes: YouTube interviews, X posts, congressional testimony transcripts, more lectures, and earlier decades
+- [x] v1.26 expansion: 1638 quotes from 143 sources; added eighteen more Hinton co-authored papers (1990–2026), including Adaptive Mixtures of Experts, Deep Learning (Nature 2015), SimCLR, Mixture-of-Experts, Matrix Capsules, Stacked Capsule Autoencoders, Backpropagation and the Brain, and the 2025 Reviews of Modern Physics Nobel Lecture
+- [ ] Keep expanding beyond 1638 quotes: YouTube interviews, X posts, congressional testimony transcripts, more lectures, and earlier decades
 - [ ] Audit X and new interviews monthly; append new quotes with new IDs and version them
 - [ ] If Chinese translations are wanted later, add them in a separate field or file, never mixed into the English quote entry
 
