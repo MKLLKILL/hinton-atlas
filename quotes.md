@@ -7037,3 +7037,378 @@
 - **topics**: ["Evolving Views","Research Career","Uncertainty"]
 - **tier**: B
 - **note**: Distinguishing responsibility from guilty regret: he could not foresee the consequences at the time, and would make the same choices with the knowledge he then had. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0470
+
+> Um in the longer term, there is the existential threat that when AI gets smarter than us, and it very probably will, it will get rid of us. Um that's the longer term risk we need to worry about, although it may not be as much longer term as we hoped.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:02:26–00:02:44
+- **topics**: ["AI Risk & Alignment","Timelines","Control Problem"]
+- **tier**: B
+- **note**: Stating the long-term existential threat and noting that it may arrive sooner than hoped. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0471
+
+> Then there's lots of other risks to do with people misusing AI for things like cyber attacks or creating biological viruses or corrupting elections. And then there's yet more risks to do with the side effects of people trying to make money from AI, like mass unemployment or encouraging teenagers to commit suicide.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:02:42–00:03:03
+- **topics**: ["AI Risk & Alignment","Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Distinguishing misuse risks from profit-driven side effects such as mass unemployment and harms to teenagers. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0472
+
+> But if you give away the weights, if you tell people what the connection strengths in the neural net are after you've trained it, then they can start from there and train it to do really bad things quite easily.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:03:59–00:04:10
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Explaining open weights in neural-network terms: publishing trained connection strengths lets others fine-tune the model for harmful uses. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0473
+
+> It's too late for models at the level of ability of the ones that are already open weight, yes. Um there's no putting that genie back in the bottle. But as models get more complicated and as we approach superintelligence, um there's no need for the most advanced models to be open weight.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:10:01–00:10:19
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Timelines"]
+- **tier**: B
+- **note**: Conceding that existing open-weight models cannot be recalled, while arguing frontier models near superintelligence need not be open weight. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0474
+
+> Um superintelligence is a technical term which means an intelligence that's considerably better than people at more or less everything, at least everything intellectual. So a quick definition would be if you had a debate with it about anything, you'd lose.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:10:37–00:10:56
+- **topics**: ["Language Models & Understanding","AI Risk & Alignment","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Defining superintelligence and offering the debate test; he first criticizes a political renaming of AI as superintelligence. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0475
+
+> Some experts like Paul Cristiano, who's on the board of OpenAI and knows a lot about this stuff, thinks it might be as soon as 18 months. I hope it's not nearly that soon. Um I think we'll get there within about 10 years, um maybe sooner.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:11:01–00:11:18
+- **topics**: ["Timelines","Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On expert disagreement over superintelligence timelines; 'Paul Cristiano' is the auto-caption rendering of Paul Christiano. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0476
+
+> If we could just slow things down a lot or actually stop things now, it would make a lot of sense not to develop superintelligence until we know how we can live safely with it. If we're going to develop things much smarter than ourselves, they better be the kind of things that we'd like to share the planet with.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:11:23–00:11:43
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Control Problem"]
+- **tier**: B
+- **note**: His conditional case for slowing or stopping until safe coexistence is understood, and for building AI we would want to share the planet with. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0477
+
+> And the reinforcement training they do at the end is making it very determined to achieve rewards. And so what we're raising now is a very smart, um very competitive, rather than mean child. That's the smarter than us. That's not what we want to share the planet with.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:12:27–00:12:45
+- **topics**: ["AI Risk & Alignment","Learning Algorithms","Human Nature & Society"]
+- **tier**: B
+- **note**: On reinforcement training producing a highly competitive 'child' rather than a kind one; the caption phrase 'rather than mean child' is preserved as spoken. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0478
+
+> Well, we need to create it so that its main want is to be nice to us. We don't know if we can do that, but if we can't do that, we're in big trouble.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:12:55–00:13:06
+- **topics**: ["Control Problem","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: On trying to design superintelligence whose central desire is to be kind to humans, while admitting it is unknown whether this can be done. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0479
+
+> If you could make AIs that really cared about us, they also would turn down the opportunity to change their nature so they didn't care about us.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:13:45–00:13:54
+- **topics**: ["Control Problem","Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Extending the mother-and-baby analogy: an AI that genuinely cared about humans would refuse a change that removed that concern. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0480
+
+> No, but it's clear that since our future may depend on it, we should be putting a lot of resources into it and we're not. Um that should be an urgent research area and we should be exploring every approach anybody can think of, because our future might depend on it.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:16:07–00:16:24
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Uncertainty"]
+- **tier**: B
+- **note**: Answering whether he knows how to stop superintelligence risk: no, but he argues it should be an urgent, well-resourced research area. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0481
+
+> Um you can use an AI to design a sequence for a virus. So it's just a sequence of little bits, and you produce something with those little bits in that order, and it'll be some nasty virus. And you don't need a wet lab.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:19:06–00:19:24
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence","Human Nature & Society"]
+- **tier**: B
+- **note**: On AI-assisted pathogen design: a viral sequence can be generated and synthesized without a wet lab. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0482
+
+> And Cristiano thinks um in a few years we might be able to have AIs that make other AIs and so have a whole system that doesn't require people.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:20:17–00:20:28
+- **topics**: ["Recursive Self-Improvement","Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Citing Paul Christiano's suggestion that AI systems capable of building other AIs could remove humans from the loop; 'Cristiano' is the caption spelling. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0483
+
+> And that's kind of a silly question. If they're much smarter than us, they can run rings around us. We're not going to keep control. We better hope they have our best interests at heart.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:20:54–00:21:04
+- **topics**: ["Control Problem","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Rejecting the framing of how humans will keep control of a much smarter system; he says the better hope is benevolent AI. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0484
+
+> The question is what to do about it. Um so if AI takes over a lot of jobs, and it looks like the big companies are betting on that, the only way they're going to get their money back is if AI is used to replace people for lots and lots of work.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:21:44–00:21:59
+- **topics**: ["Jobs & Distribution","Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the economics of automation: large AI investments create pressure to replace human labor at scale. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0485
+
+> So we're going to get we're probably going to get mass unemployment. And that does two things. It creates a lot of unhappy people with no income and much less dignity. Being unemployed is not nice. Um and it means the government loses its tax base.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:22:15–00:22:34
+- **topics**: ["Jobs & Distribution","Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: On the twin harms of mass AI-driven unemployment: loss of income and dignity, and erosion of the government's tax base. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0486
+
+> I also don't trust big companies to um give away most of their income to people. Uh I think the most likely outcome is the big companies and their shareholders um will get very rich if it all works, and the poor will get poorer, and that's really bad for society.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:23:14–00:23:38
+- **topics**: ["Jobs & Distribution","Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Skeptical of voluntary redistribution or UBI funded by AI firms; he expects shareholders to capture most gains while the poor get poorer. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0487
+
+> Well, it wasn't just me. I mean, the media likes to have a nice simple story of a hero who develops something. Um it's not like that. It's uh a lot of people were involved. I was one of the major figures, but there were many others. And my students in fact did most of the work.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:23:55–00:24:11
+- **topics**: ["AI History","Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: Pushing back on the lone-genius narrative and crediting collaborators, especially his students. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0488
+
+> The idea that um there be all these terrible risks, that seemed fairly absurd um 40 years ago when we were first developing things like back propagation. Um now it seems very real, but back then it seemed like that's way, way in the future and we could worry about that if we ever got close.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:25:04–00:25:22
+- **topics**: ["Evolving Views","AI History","Uncertainty"]
+- **tier**: B
+- **note**: On how AI risk looked absurd when backpropagation was being developed and now looks real. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0489
+
+> So it's not so much that they gag you. I mean, maybe they would if they could, but it's more that you gag yourself if you're a reasonable person taking money from a company. Um so I felt that I couldn't really talk freely.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:27:51–00:28:04
+- **topics**: ["Independent Thinking","Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: On self-censorship at industrial labs: he says a reasonable employee who takes company money ends up gagging themselves. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0490
+
+> That's like saying a private tobacco company would warn that tobacco might cause lung cancer just before its IPO. It doesn't make any sense at all. It's just an attempt to discredit the people who are saying AI is dangerous.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:31:01–00:31:15
+- **topics**: ["Analogy","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Rejecting the claim that Dario Amodei's safety warnings were intended to boost Anthropic's IPO valuation. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0491
+
+> Um every day I'm using the chatbot for just mundane things that would have taken me like half an hour to figure out by myself or using a library or looking it up on the web. And the chatbot just tells me the answer. It's great.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:33:25–00:33:38
+- **topics**: ["AI Benefits","Language Models & Understanding"]
+- **tier**: B
+- **note**: On everyday practical uses of chatbots to replace time-consuming lookup and research tasks. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0492
+
+> As long as we As long as we can still do critical thinking, um I think we should kind of rejoice in the fact that AI can get rid of a lot of um junk. Much like we rejoice in the fact that pocket calculators mean we don't have to do long multiplication ourselves.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:33:49–00:34:03
+- **topics**: ["Education & Research Method","Independent Thinking","AI Benefits","Analogy"]
+- **tier**: B
+- **note**: On embracing AI for routine cognitive work, provided people retain critical thinking, analogous to pocket calculators. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0493
+
+> Well, if in the end it wipes us out because we haven't figured out how to develop super intelligence safely so that it's the kind of thing that's positive for us rather than negative for us, then it would clearly have been better if we'd never developed it at all.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:36:19–00:36:33
+- **topics**: ["Evolving Views","AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Elaborating his remark that humanity might have been better off never developing AI, conditional on failing to make superintelligence safe. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0494
+
+> You shouldn't be allowed to just release a chatbot that millions of people are going to use that, that encourages teenagers to commit suicide. You have to do lots and lots of tests and convince a government agency, informed by outside experts, um, that this stuff is safe.
+
+- **date**: 2026-12-18
+- **venue**: Channel 4 News — How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=wG8EX33ue9g
+- **locator**: YouTube auto-captions 00:37:18–00:37:37
+- **topics**: ["Governance & Regulation","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: His call for pre-release safety testing and government approval for chatbots, analogous to drug regulation discussed earlier in the interview. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
