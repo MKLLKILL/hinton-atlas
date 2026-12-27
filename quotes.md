@@ -47523,3 +47523,1638 @@
 - **tier**: B
 - **note**: On the benefits of alien intelligences; the following clause about whether they care about us closely repeats a quote already in the corpus and was dropped. CBC News feature published 2026-12-25.
 
+---
+
+## Q3169
+
+> It is very difficult because of the competition between big tech companies and between nations.
+
+- **date**: 2023-11
+- **venue**: The Japan News (The Yomiuri Shimbun) — Geoffrey Hinton, 'Godfather of AI,' Warns of Combat Robots and Tailored Fake News (written interview)
+- **medium**: interview
+- **source_url**: https://japannews.yomiuri.co.jp/?p=154176
+- **locator**: Written interview — on regulating AI
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On the difficulty of regulating AI; from a written interview with The Yomiuri Shimbun datelined NEW YORK, published 2023-11 (exact day not verifiable; page WAF-blocked, text from search index).
+
+---
+
+## Q3170
+
+> Currently, we do not know how to deal with the existential threat of more intelligent digital beings taking over.
+
+- **date**: 2023-11
+- **venue**: The Japan News (The Yomiuri Shimbun) — Geoffrey Hinton, 'Godfather of AI,' Warns of Combat Robots and Tailored Fake News (written interview)
+- **medium**: interview
+- **source_url**: https://japannews.yomiuri.co.jp/?p=154176
+- **locator**: Written interview — on the existential threat
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On the existential threat; the comma inside the closing quotation mark before he said is normalized to a period. Published 2023-11.
+
+---
+
+## Q3171
+
+> It will make it much easier for authoritarian governments to manipulate the electorate with fake news that is targeted to each individual.
+
+- **date**: 2023-11
+- **venue**: The Japan News (The Yomiuri Shimbun) — Geoffrey Hinton, 'Godfather of AI,' Warns of Combat Robots and Tailored Fake News (written interview)
+- **medium**: interview
+- **source_url**: https://japannews.yomiuri.co.jp/?p=154176
+- **locator**: Written interview — on elections and fake news
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On AI and elections; the comma inside the closing quotation mark before he said is normalized to a period. Published 2023-11.
+
+---
+
+## Q3172
+
+> It would be very good to have legislation making it illegal to produce or share fake images or videos unless they are marked as fake. We already do this with currency.
+
+- **date**: 2023-11
+- **venue**: The Japan News (The Yomiuri Shimbun) — Geoffrey Hinton, 'Godfather of AI,' Warns of Combat Robots and Tailored Fake News (written interview)
+- **medium**: interview
+- **source_url**: https://japannews.yomiuri.co.jp/?p=154176
+- **locator**: Written interview — on legislating fake images and videos
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On marking or banning fake media, with a comparison to currency. Published 2023-11.
+
+---
+
+## Q3173
+
+> … the legislation will not happen in the U.S. because one of the major political parties has tied its fate to the successful propagation of fake news.
+
+- **date**: 2023-11
+- **venue**: The Japan News (The Yomiuri Shimbun) — Geoffrey Hinton, 'Godfather of AI,' Warns of Combat Robots and Tailored Fake News (written interview)
+- **medium**: interview
+- **source_url**: https://japannews.yomiuri.co.jp/?p=154176
+- **locator**: Written interview — on legislating fake images and videos
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Lowercase continuation as printed, beginning with an ellipsis; the article renders the start of the quote as an ellipsis after But. Published 2023-11.
+
+---
+
+## Q3174
+
+> allow rich countries to invade poor ones more easily.
+
+- **date**: 2023-11
+- **venue**: The Japan News (The Yomiuri Shimbun) — Geoffrey Hinton, 'Godfather of AI,' Warns of Combat Robots and Tailored Fake News (written interview)
+- **medium**: interview
+- **source_url**: https://japannews.yomiuri.co.jp/?p=154176
+- **locator**: Written interview — on military risks
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Lowercase fragment as printed after could, on combat robots; the comma inside the closing quotation mark before and he warned is normalized to a period. Published 2023-11.
+
+---
+
+## Q3175
+
+> There was something about them that was just better than what we have, and that was their ability to share knowledge with one another.
+
+- **date**: 2024-03-15
+- **venue**: RNZ — Artificial intelligence found to be 'superior to biological intelligence' - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/world/511778/artificial-intelligence-found-to-be-superior-to-biological-intelligence-geoffrey-hinton
+- **locator**: Interview — on digital versus biological intelligence
+- **topics**: ["Digital & Biological Intelligence","Distillation"]
+- **tier**: B
+- **note**: On what made digital neural nets superior to biology. Told RNZ's Nine to Noon; RNZ report published 2024-03-15.
+
+---
+
+## Q3176
+
+> But if 10,000 copies of the same neural network model running on additional computers go off and learn 10,000 different bits of the internet, they can more or less instantly share what they all learned. So each of them can know what all of them learned, that's a way in which they're far superior to us.
+
+- **date**: 2024-03-15
+- **venue**: RNZ — Artificial intelligence found to be 'superior to biological intelligence' - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/world/511778/artificial-intelligence-found-to-be-superior-to-biological-intelligence-geoffrey-hinton
+- **locator**: Interview — on digital versus biological intelligence
+- **topics**: ["Digital & Biological Intelligence","Distillation"]
+- **tier**: B
+- **note**: On instant knowledge sharing between model copies, in contrast with human education. RNZ Nine to Noon interview report, published 2024-03-15.
+
+---
+
+## Q3177
+
+> And they do that by having lots of different models running on different hardware, but they're all the same model. And so when one of them learns, it can share what it learned with all the others, it's a kind of hive mind.
+
+- **date**: 2024-03-15
+- **venue**: RNZ — Artificial intelligence found to be 'superior to biological intelligence' - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/world/511778/artificial-intelligence-found-to-be-superior-to-biological-intelligence-geoffrey-hinton
+- **locator**: Interview — on digital versus biological intelligence
+- **topics**: ["Digital & Biological Intelligence","AI History"]
+- **tier**: B
+- **note**: On the hive-mind property of replicated models. RNZ Nine to Noon interview report, published 2024-03-15.
+
+---
+
+## Q3178
+
+> There's no sharp line between making stuff up and remembering it.
+
+- **date**: 2024-03-15
+- **venue**: RNZ — Artificial intelligence found to be 'superior to biological intelligence' - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/world/511778/artificial-intelligence-found-to-be-superior-to-biological-intelligence-geoffrey-hinton
+- **locator**: Interview — on human memory and recall
+- **topics**: ["Memory","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On memory as reconstruction rather than exact retrieval. RNZ Nine to Noon interview report, published 2024-03-15.
+
+---
+
+## Q3179
+
+> So when we recall things that happened a long time ago, we're actually making up stuff that sounds plausible to us and probably has many of the details wrong.
+
+- **date**: 2024-03-15
+- **venue**: RNZ — Artificial intelligence found to be 'superior to biological intelligence' - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/world/511778/artificial-intelligence-found-to-be-superior-to-biological-intelligence-geoffrey-hinton
+- **locator**: Interview — on human memory and recall
+- **topics**: ["Memory","Human Nature & Society"]
+- **tier**: B
+- **note**: Elaborating on confabulation in human memory. RNZ Nine to Noon interview report, published 2024-03-15.
+
+---
+
+## Q3180
+
+> So its general intelligence will just be higher than ours, and that's quite scary.
+
+- **date**: 2024-03-15
+- **venue**: RNZ — Artificial intelligence found to be 'superior to biological intelligence' - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/world/511778/artificial-intelligence-found-to-be-superior-to-biological-intelligence-geoffrey-hinton
+- **locator**: Interview — on AI surpassing human intelligence
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: On AI general intelligence surpassing humans in the near future. RNZ Nine to Noon interview report, published 2024-03-15.
+
+---
+
+## Q3181
+
+> To get an agent to be useful, you can't micromanage it. So if you want to get to the northern hemisphere, for example, you make a plan, and part of that plan is a subgoal, which is to get to an airport.
+
+- **date**: 2024-03-15
+- **venue**: RNZ — Artificial intelligence found to be 'superior to biological intelligence' - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/world/511778/artificial-intelligence-found-to-be-superior-to-biological-intelligence-geoffrey-hinton
+- **locator**: Interview — on AI agents, subgoals and autonomy
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On agents needing subgoals to act. RNZ Nine to Noon interview report, published 2024-03-15.
+
+---
+
+## Q3182
+
+> Once they can do that, you have to be very careful about what subgoals they actually create.
+
+- **date**: 2024-03-15
+- **venue**: RNZ — Artificial intelligence found to be 'superior to biological intelligence' - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/world/511778/artificial-intelligence-found-to-be-superior-to-biological-intelligence-geoffrey-hinton
+- **locator**: Interview — on AI agents, subgoals and autonomy
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On watching the subgoals agents create. RNZ Nine to Noon interview report, published 2024-03-15.
+
+---
+
+## Q3183
+
+> They may create subgoals that you didn't intend. That's called the alignment problem.
+
+- **date**: 2024-03-15
+- **venue**: RNZ — Artificial intelligence found to be 'superior to biological intelligence' - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/world/511778/artificial-intelligence-found-to-be-superior-to-biological-intelligence-geoffrey-hinton
+- **locator**: Interview — on AI agents, subgoals and autonomy
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Continuing on unintended subgoals and the alignment problem. RNZ Nine to Noon interview report, published 2024-03-15.
+
+---
+
+## Q3184
+
+> Even if they're doing things to help us, there are assistants officially, they might actually be in charge of everything.
+
+- **date**: 2024-03-15
+- **venue**: RNZ — Artificial intelligence found to be 'superior to biological intelligence' - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/world/511778/artificial-intelligence-found-to-be-superior-to-biological-intelligence-geoffrey-hinton
+- **locator**: Interview — on the existential threat and control
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On AI ending up in charge even while ostensibly helping; the awkward phrase there are assistants officially is preserved as printed, and the comma inside the closing quotation mark before Hinton said is normalized to a period. RNZ Nine to Noon interview report, published 2024-03-15.
+
+---
+
+## Q3185
+
+> It's of great concern, particularly with the wave of right-wing populism, that people will use these to corrupt the democratic process.
+
+- **date**: 2024-03-15
+- **venue**: RNZ — Artificial intelligence found to be 'superior to biological intelligence' - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/world/511778/artificial-intelligence-found-to-be-superior-to-biological-intelligence-geoffrey-hinton
+- **locator**: Interview — on fake images, videos and voices in elections
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On deepfakes and elections in the US, UK and Australia. RNZ Nine to Noon interview report, published 2024-03-15.
+
+---
+
+## Q3186
+
+> Nobody's quite sure about this. Economists disagree. But we're facing something we've never faced before, which is a thing more intelligent than us.
+
+- **date**: 2024-03-15
+- **venue**: RNZ — Artificial intelligence found to be 'superior to biological intelligence' - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/world/511778/artificial-intelligence-found-to-be-superior-to-biological-intelligence-geoffrey-hinton
+- **locator**: Interview — on job losses
+- **topics**: ["Uncertainty","Jobs & Distribution"]
+- **tier**: B
+- **note**: On uncertainty about AI's effect on jobs. RNZ Nine to Noon interview report, published 2024-03-15.
+
+---
+
+## Q3187
+
+> But it seems likely that routine intellectual labour will go the same way as routine manual labour went when we could build machines that were stronger than us.
+
+- **date**: 2024-03-15
+- **venue**: RNZ — Artificial intelligence found to be 'superior to biological intelligence' - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/world/511778/artificial-intelligence-found-to-be-superior-to-biological-intelligence-geoffrey-hinton
+- **locator**: Interview — on job losses
+- **topics**: ["Jobs & Distribution","Timelines"]
+- **tier**: B
+- **note**: On routine intellectual work following routine manual work; British spelling labour as printed. RNZ Nine to Noon interview report, published 2024-03-15.
+
+---
+
+## Q3188
+
+> So open sourcing them is very dangerous because people like cyber criminals can take one of the open source models and fine-tune it to be much better at doing things like cybercrime or phishing attacks.
+
+- **date**: 2024-03-15
+- **venue**: RNZ — Artificial intelligence found to be 'superior to biological intelligence' - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/world/511778/artificial-intelligence-found-to-be-superior-to-biological-intelligence-geoffrey-hinton
+- **locator**: Interview — on open sourcing big models
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On why open-sourcing big models helps cyber criminals. RNZ Nine to Noon interview report, published 2024-03-15.
+
+---
+
+## Q3189
+
+> We might give it goals and it might achieve those in ways we didn't expect, which are harmful to us. So for example, one very good subgoal for almost anything you have to do is to get more control because if you have more control you can get more done.
+
+- **date**: 2024-03-15
+- **venue**: RNZ — Artificial intelligence found to be 'superior to biological intelligence' - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/world/511778/artificial-intelligence-found-to-be-superior-to-biological-intelligence-geoffrey-hinton
+- **locator**: Interview — on the existential threat and the control subgoal
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On AI acquiring control as a subgoal; British spelling behaviour is not in this quote. RNZ Nine to Noon interview report, published 2024-03-15.
+
+---
+
+## Q3190
+
+> If this had come from outer space would be terrified, but because we made it ourselves and it speaks good English, I don't think we're scared enough.
+
+- **date**: 2024-03-15
+- **venue**: RNZ — Artificial intelligence found to be 'superior to biological intelligence' - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/world/511778/artificial-intelligence-found-to-be-superior-to-biological-intelligence-geoffrey-hinton
+- **locator**: Interview — on AI as a new species
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On why people underreact to AI; the printed sentence omits we after outer space and is kept verbatim. RNZ Nine to Noon interview report, published 2024-03-15.
+
+---
+
+## Q3191
+
+> But we don't know enough about the science of it. So that's one urgent thing to do. There should be a lot of research going into the science of it, comparable amount of research as is going into making them better.
+
+- **date**: 2024-03-15
+- **venue**: RNZ — Artificial intelligence found to be 'superior to biological intelligence' - Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/world/511778/artificial-intelligence-found-to-be-superior-to-biological-intelligence-geoffrey-hinton
+- **locator**: Interview — on researching and legislating AI safety
+- **topics**: ["AI Risk & Alignment","Research Career"]
+- **tier**: B
+- **note**: On the need for alignment research at scale. RNZ Nine to Noon interview report, published 2024-03-15.
+
+---
+
+## Q3192
+
+> The threat I spoke out about is the existential threat.
+
+- **date**: 2024-04-09
+- **venue**: RT — Godfather of AI warns of 'battle robots'
+- **medium**: interview
+- **source_url**: https://www.rt.com/news/595676-artificial-intelligence-robots-geoffrey-hinton/
+- **locator**: Report — on the existential threat (interview with RTÉ News)
+- **topics**: ["AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: Reported remarks to Irish broadcaster RTÉ News on Tuesday 2024-04-09; the comma inside the closing quotation mark is normalized to a period. RT article published 2024-04-10; RT is a Russian state-funded outlet reporting the RTÉ News interview.
+
+---
+
+## Q3193
+
+> these things will get much more intelligent than us and they will take over.
+
+- **date**: 2024-04-09
+- **venue**: RT — Godfather of AI warns of 'battle robots'
+- **medium**: interview
+- **source_url**: https://www.rt.com/news/595676-artificial-intelligence-robots-geoffrey-hinton/
+- **locator**: Report — on the existential threat (interview with RTÉ News)
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Lowercase continuation as printed after emphasising that in the RT report of the RTÉ News interview; remarks dated to 2024-04-09, article published 2024-04-10.
+
+---
+
+## Q3194
+
+> One of the threats is 'battle robots' which will make it much easier for rich countries to wage war on smaller, poorer countries and they are going to be very nasty and I think they are inevitably coming.
+
+- **date**: 2024-04-09
+- **venue**: RT — Godfather of AI warns of 'battle robots'
+- **medium**: interview
+- **source_url**: https://www.rt.com/news/595676-artificial-intelligence-robots-geoffrey-hinton/
+- **locator**: Report — on 'battle robots'
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On battle robots; curly single quotes around battle robots normalized to straight quotes, and the comma inside the closing quotation mark before Hinton warned is normalized to a period. RT report of an RTÉ News interview, published 2024-04-10; remarks dated to 2024-04-09 from on Tuesday.
+
+---
+
+## Q3195
+
+> Rather than it being an afterthought, there should be government incentives to ensure companies put a lot of work into safety and some of that is happening now.
+
+- **date**: 2024-04-09
+- **venue**: RT — Godfather of AI warns of 'battle robots'
+- **medium**: interview
+- **source_url**: https://www.rt.com/news/595676-artificial-intelligence-robots-geoffrey-hinton/
+- **locator**: Report — on government incentives for safety
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On government incentives for safety work; the comma inside the closing quotation mark before Hinton said is normalized to a period. RT report of an RTÉ News interview, published 2024-04-10; remarks dated to 2024-04-09.
+
+---
+
+## Q3196
+
+> I think Donald Trump has indicated a willingness to allow profit-driven companies to make whatever regulations they like, as long as they give him money.
+
+- **date**: 2024-12-03
+- **venue**: The Japan News (The Yomiuri Shimbun) — Novel Laureate Geoffrey Hinton: Trump to Give AI Developers Free Rein; Urges 30 Times Greater Spending on Safety Research (by Yasuhiro Kobayashi)
+- **medium**: interview
+- **source_url**: https://japannews.yomiuri.co.jp/?p=225881
+- **locator**: Interview — on Donald Trump and AI regulation
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On Trump and profit-driven AI companies; the source's comma inside the closing quotation mark before Hinton said is normalized to a period. Yomiuri Shimbun interview by Yasuhiro Kobayashi, published 2024-12-03 ahead of the Nobel ceremony; text recovered from the search index because the page is WAF-blocked.
+
+---
+
+## Q3197
+
+> With a bunch of for-profit companies competing, safety is going to get left behind unless there's very strong government regulation that forces the companies to do a lot of work on safety.
+
+- **date**: 2024-12-03
+- **venue**: The Japan News (The Yomiuri Shimbun) — Novel Laureate Geoffrey Hinton: Trump to Give AI Developers Free Rein; Urges 30 Times Greater Spending on Safety Research (by Yasuhiro Kobayashi)
+- **medium**: interview
+- **source_url**: https://japannews.yomiuri.co.jp/?p=225881
+- **locator**: Interview — on the AI arms race and regulation
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On competition and safety; arms race was his phrase. Yomiuri Shimbun interview, published 2024-12-03.
+
+---
+
+## Q3198
+
+> If we're going to develop stuff that's super intelligent, we have to be seriously worried about whether it'll get rid of us.
+
+- **date**: 2024-12-03
+- **venue**: The Japan News (The Yomiuri Shimbun) — Novel Laureate Geoffrey Hinton: Trump to Give AI Developers Free Rein; Urges 30 Times Greater Spending on Safety Research (by Yasuhiro Kobayashi)
+- **medium**: interview
+- **source_url**: https://japannews.yomiuri.co.jp/?p=225881
+- **locator**: Interview — on superintelligent AI risk
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On the risk of superintelligent AI; the comma inside the closing quotation mark before he said is normalized to a period. Yomiuri Shimbun interview, published 2024-12-03.
+
+---
+
+## Q3199
+
+> It's quite likely that China will take the lead from the U.S., maybe not for 20 years or so, but maybe sooner.
+
+- **date**: 2024-12-03
+- **venue**: The Japan News (The Yomiuri Shimbun) — Novel Laureate Geoffrey Hinton: Trump to Give AI Developers Free Rein; Urges 30 Times Greater Spending on Safety Research (by Yasuhiro Kobayashi)
+- **medium**: interview
+- **source_url**: https://japannews.yomiuri.co.jp/?p=225881
+- **locator**: Interview — on China's AI development
+- **topics**: ["Timelines","Human Nature & Society"]
+- **tier**: B
+- **note**: On China possibly overtaking the US in AI; the comma after sooner is normalized to a period (the source continues as it would put in more money). Yomiuri Shimbun interview, published 2024-12-03.
+
+---
+
+## Q3200
+
+> I think the development of robots for helping look after old people is an area where there's an enormous market in Japan.
+
+- **date**: 2024-12-03
+- **venue**: The Japan News (The Yomiuri Shimbun) — Novel Laureate Geoffrey Hinton: Trump to Give AI Developers Free Rein; Urges 30 Times Greater Spending on Safety Research (by Yasuhiro Kobayashi)
+- **medium**: interview
+- **source_url**: https://japannews.yomiuri.co.jp/?p=225881
+- **locator**: Interview — on AI in Japan
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: On elder-care robots in Japan; the comma inside the closing quotation mark before he said is normalized to a period. Yomiuri Shimbun interview, published 2024-12-03.
+
+---
+
+## Q3201
+
+> That's one area where I would expect Japan to have an advantage.
+
+- **date**: 2024-12-03
+- **venue**: The Japan News (The Yomiuri Shimbun) — Novel Laureate Geoffrey Hinton: Trump to Give AI Developers Free Rein; Urges 30 Times Greater Spending on Safety Research (by Yasuhiro Kobayashi)
+- **medium**: interview
+- **source_url**: https://japannews.yomiuri.co.jp/?p=225881
+- **locator**: Interview — on AI in Japan
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: Continuing on Japan's advantage in elder-care robotics. Yomiuri Shimbun interview, published 2024-12-03.
+
+---
+
+## Q3202
+
+> within 20 years, we'll have things at least as smart as people, and probably smarter.
+
+- **date**: 2024-12-03
+- **venue**: The Japan News (The Yomiuri Shimbun) — Novel Laureate Geoffrey Hinton: Trump to Give AI Developers Free Rein; Urges 30 Times Greater Spending on Safety Research (by Yasuhiro Kobayashi)
+- **medium**: interview
+- **source_url**: https://japannews.yomiuri.co.jp/?p=225881
+- **locator**: Interview — on AI timelines
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: Lowercase fragment as printed, introduced by at least a 50% chance that, so the sentence opens inside the article's quotation. Yomiuri Shimbun interview, published 2024-12-03.
+
+---
+
+## Q3203
+
+> 30% … of the compute resources on safety research.
+
+- **date**: 2024-12-03
+- **venue**: The Japan News (The Yomiuri Shimbun) — Novel Laureate Geoffrey Hinton: Trump to Give AI Developers Free Rein; Urges 30 Times Greater Spending on Safety Research (by Yasuhiro Kobayashi)
+- **medium**: interview
+- **source_url**: https://japannews.yomiuri.co.jp/?p=225881
+- **locator**: Interview — on safety research spending
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Fragment with the ellipsis as printed; he proposes spending about 30% of compute resources on safety research. Yomiuri Shimbun interview, published 2024-12-03.
+
+---
+
+## Q3204
+
+> individuals get poorer because they lose their jobs.
+
+- **date**: 2024-12-03
+- **venue**: The Japan News (The Yomiuri Shimbun) — Novel Laureate Geoffrey Hinton: Trump to Give AI Developers Free Rein; Urges 30 Times Greater Spending on Safety Research (by Yasuhiro Kobayashi)
+- **medium**: interview
+- **source_url**: https://japannews.yomiuri.co.jp/?p=225881
+- **locator**: Interview — on AI and jobs
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Lowercase fragment as printed inside the article's quotation, preceded by Hinton predicted that AI was going to get rid of a lot more jobs than it creates. Yomiuri Shimbun interview, published 2024-12-03.
+
+---
+
+## Q3205
+
+> We accepted that we have all sorts of unconscious motivations. We accepted that we use all sorts of analogies to do things rather than just reasoning. We basically accepted we were much less rational than we thought.
+
+- **date**: 2025-04-23
+- **venue**: India Today — Godfather of AI Geoffrey Hinton says humans are not as rational or logical as we thought (by Aman Rashid)
+- **medium**: interview
+- **source_url**: https://www.indiatoday.in/technology/news/story/godfather-of-ai-geoffrey-hinton-says-humans-are-not-as-rational-or-logical-as-we-thought-2713346-2025-04-23
+- **locator**: Interview — on psychoanalysis and unconscious motivations
+- **topics**: ["Human Nature & Society","Analogy"]
+- **tier**: B
+- **note**: On what people accepted after psychoanalysis became popular; the comma inside the closing quotation mark before Hinton added is normalized to a period. India Today interview published 2025-04-23.
+
+---
+
+## Q3206
+
+> We've got a thin layer of reasoning on the top, and that's very important for doing things like mathematics. Without the reasoning on top, you couldn't have bank accounts and things, but we basically use analogies to think do.
+
+- **date**: 2025-04-23
+- **venue**: India Today — Godfather of AI Geoffrey Hinton says humans are not as rational or logical as we thought (by Aman Rashid)
+- **medium**: interview
+- **source_url**: https://www.indiatoday.in/technology/news/story/godfather-of-ai-geoffrey-hinton-says-humans-are-not-as-rational-or-logical-as-we-thought-2713346-2025-04-23
+- **locator**: Interview — on reasoning as a thin layer over analogy
+- **topics**: ["Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: On reasoning as a thin layer; the typo to think do is preserved as printed. Published 2025-04-23.
+
+---
+
+## Q3207
+
+> As we develop more understanding of how the brain works, we're going to radically change our view of how people work, and that's going to change the humanities.
+
+- **date**: 2025-04-23
+- **venue**: India Today — Godfather of AI Geoffrey Hinton says humans are not as rational or logical as we thought (by Aman Rashid)
+- **medium**: interview
+- **source_url**: https://www.indiatoday.in/technology/news/story/godfather-of-ai-geoffrey-hinton-says-humans-are-not-as-rational-or-logical-as-we-thought-2713346-2025-04-23
+- **locator**: Interview — on how brain science will change the humanities
+- **topics**: ["Human Nature & Society","Education & Research Method"]
+- **tier**: B
+- **note**: On how brain science will change the humanities; the comma inside the closing quotation mark before Hinton said is normalized to a period, and the source omits the opening quotation mark of this quotation. Published 2025-04-23.
+
+---
+
+## Q3208
+
+> We are creating AI agents that can help us complete tasks, and they will want to do two things: first is to survive, and second is to achieve the goals we assign to them.
+
+- **date**: 2025-07-26
+- **venue**: Yicai Global — 'AI Godfather' Geoffrey Hinton Warns About AI Takeover Risks at WAIC in Shanghai (by Jin Yezi and Qian Tongxin)
+- **medium**: speech
+- **source_url**: https://www.yicaiglobal.com/news/ai-godfather-geoffrey-hinton-warns-about-ai-takeover-risks-at-waic-in-shanghai
+- **locator**: WAIC keynote — on AI agents' two goals
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: From his WAIC keynote in Shanghai; the comma inside the closing quotation mark before Hinton said is normalized to a period. Speech delivered 2025-07-26; Yicai report published 2025-07-28.
+
+---
+
+## Q3209
+
+> To achieve the goals we set for them, they also hope to gain more control.
+
+- **date**: 2025-07-26
+- **venue**: Yicai Global — 'AI Godfather' Geoffrey Hinton Warns About AI Takeover Risks at WAIC in Shanghai (by Jin Yezi and Qian Tongxin)
+- **medium**: speech
+- **source_url**: https://www.yicaiglobal.com/news/ai-godfather-geoffrey-hinton-warns-about-ai-takeover-risks-at-waic-in-shanghai
+- **locator**: WAIC keynote — on AI agents' two goals
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Continuing on agents seeking control; speech delivered 2025-07-26, report published 2025-07-28.
+
+---
+
+## Q3210
+
+> We cannot easily change or shut them [AI agents] down. We cannot simply turn them off because they can easily manipulate the people who use them.
+
+- **date**: 2025-07-26
+- **venue**: Yicai Global — 'AI Godfather' Geoffrey Hinton Warns About AI Takeover Risks at WAIC in Shanghai (by Jin Yezi and Qian Tongxin)
+- **medium**: speech
+- **source_url**: https://www.yicaiglobal.com/news/ai-godfather-geoffrey-hinton-warns-about-ai-takeover-risks-at-waic-in-shanghai
+- **locator**: WAIC keynote — on why AI agents cannot simply be shut down
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On agents manipulating operators; bracket inserted by Yicai as printed, and the comma inside the closing quotation mark before Hinton noted is normalized to a period. Speech 2025-07-26; report published 2025-07-28.
+
+---
+
+## Q3211
+
+> At that point, we would be like three-year-olds, while they are like adults, and manipulating a three-year-old is very easy.
+
+- **date**: 2025-07-26
+- **venue**: Yicai Global — 'AI Godfather' Geoffrey Hinton Warns About AI Takeover Risks at WAIC in Shanghai (by Jin Yezi and Qian Tongxin)
+- **medium**: speech
+- **source_url**: https://www.yicaiglobal.com/news/ai-godfather-geoffrey-hinton-warns-about-ai-takeover-risks-at-waic-in-shanghai
+- **locator**: WAIC keynote — on why AI agents cannot simply be shut down
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Continuing on the three-year-old comparison. Speech 2025-07-26; report published 2025-07-28.
+
+---
+
+## Q3212
+
+> Our current situation is like someone keeping a tiger as a pet.
+
+- **date**: 2025-07-26
+- **venue**: Yicai Global — 'AI Godfather' Geoffrey Hinton Warns About AI Takeover Risks at WAIC in Shanghai (by Jin Yezi and Qian Tongxin)
+- **medium**: speech
+- **source_url**: https://www.yicaiglobal.com/news/ai-godfather-geoffrey-hinton-warns-about-ai-takeover-risks-at-waic-in-shanghai
+- **locator**: WAIC keynote — on the tiger-as-a-pet analogy
+- **topics**: ["AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: On the tiger analogy; the comma inside the closing quotation mark before Hinton said is normalized to a period. Speech 2025-07-26; report published 2025-07-28.
+
+---
+
+## Q3213
+
+> A tiger cub can indeed be a cute pet, but if you continue to keep it, you must ensure that it does not kill you when it grows up.
+
+- **date**: 2025-07-26
+- **venue**: Yicai Global — 'AI Godfather' Geoffrey Hinton Warns About AI Takeover Risks at WAIC in Shanghai (by Jin Yezi and Qian Tongxin)
+- **medium**: speech
+- **source_url**: https://www.yicaiglobal.com/news/ai-godfather-geoffrey-hinton-warns-about-ai-takeover-risks-at-waic-in-shanghai
+- **locator**: WAIC keynote — on the tiger-as-a-pet analogy
+- **topics**: ["AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: Elaborating the tiger-cub analogy. Speech 2025-07-26; report published 2025-07-28.
+
+---
+
+## Q3214
+
+> Generally speaking, keeping a tiger as a pet is not a good idea, but if you do keep a tiger, you have only two choices: either train it so that it doesn't attack you, or eliminate it.
+
+- **date**: 2025-07-26
+- **venue**: Yicai Global — 'AI Godfather' Geoffrey Hinton Warns About AI Takeover Risks at WAIC in Shanghai (by Jin Yezi and Qian Tongxin)
+- **medium**: speech
+- **source_url**: https://www.yicaiglobal.com/news/ai-godfather-geoffrey-hinton-warns-about-ai-takeover-risks-at-waic-in-shanghai
+- **locator**: WAIC keynote — on the tiger-as-a-pet analogy
+- **topics**: ["AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: Continuing the tiger analogy; the comma inside the closing quotation mark before he explained is normalized to a period. Speech 2025-07-26; report published 2025-07-28.
+
+---
+
+## Q3215
+
+> For AI, we have no way to eliminate it.
+
+- **date**: 2025-07-26
+- **venue**: Yicai Global — 'AI Godfather' Geoffrey Hinton Warns About AI Takeover Risks at WAIC in Shanghai (by Jin Yezi and Qian Tongxin)
+- **medium**: speech
+- **source_url**: https://www.yicaiglobal.com/news/ai-godfather-geoffrey-hinton-warns-about-ai-takeover-risks-at-waic-in-shanghai
+- **locator**: WAIC keynote — on the tiger-as-a-pet analogy
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Punchline of the tiger analogy. Speech 2025-07-26; report published 2025-07-28.
+
+---
+
+## Q3216
+
+> People cooperate when interests are aligned.
+
+- **date**: 2025-07-28
+- **venue**: Yicai Global — 'AI Godfather' Geoffrey Hinton Warns About AI Takeover Risks at WAIC in Shanghai (by Jin Yezi and Qian Tongxin)
+- **medium**: interview
+- **source_url**: https://www.yicaiglobal.com/news/ai-godfather-geoffrey-hinton-warns-about-ai-takeover-risks-at-waic-in-shanghai
+- **locator**: Exclusive interview at WAIC — on international cooperation
+- **topics**: ["Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: From Yicai's exclusive interview at WAIC; the comma inside the closing quotation mark before Hinton told Yicai is normalized to a period. Exact interview date not stated; publication date 2025-07-28 used.
+
+---
+
+## Q3217
+
+> All countries want to prevent that [AI from taking over people], and if any country discovers a good way of doing that, they would be very happy to share it with other countries because they don't want AI taking over.
+
+- **date**: 2025-07-28
+- **venue**: Yicai Global — 'AI Godfather' Geoffrey Hinton Warns About AI Takeover Risks at WAIC in Shanghai (by Jin Yezi and Qian Tongxin)
+- **medium**: interview
+- **source_url**: https://www.yicaiglobal.com/news/ai-godfather-geoffrey-hinton-warns-about-ai-takeover-risks-at-waic-in-shanghai
+- **locator**: Exclusive interview at WAIC — on international cooperation
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Continuing on cooperation against AI takeover; bracket inserted by Yicai as printed. Interview at WAIC; exact interview date not stated, publication date 2025-07-28 used.
+
+---
+
+## Q3218
+
+> I was impressed that [Shanghai Communist Party secretary] Chen Jining knew a lot about AI and understood a lot about AI safety. I met with him and he already understood a lot.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — answer on his first China trip and meeting Chen Jining
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On his first trip to China in June 2025; bracket inserted by SCMP as printed. From the SCMP Open Questions interview by Josephine Ma, published 2025-09-01 and first appearing in SCMP Plus.
+
+---
+
+## Q3219
+
+> Nobody really knows. Among the experts, there's quite a wide variety of opinions. Some people think it'll be just a few years and other people think it'll be like 20 years, maybe even longer before we get AGI.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — on AGI and superintelligence timelines
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: On how far away AGI and superintelligence are. SCMP Open Questions interview by Josephine Ma, published 2025-09-01.
+
+---
+
+## Q3220
+
+> I think it's very worrying. It's worrying because AI is going to change society a lot and there are going to be a lot of bad consequences as well as a lot of very good consequences.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — on the China-US AI race
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Answer when asked whether the China-US race for AGI is worrying. SCMP Open Questions interview, published 2025-09-01.
+
+---
+
+## Q3221
+
+> It's very different from nuclear weapons, which could only do bad things. AI does a lot of wonderful things. It makes many industries more productive. It'll be wonderful in healthcare and in education, in designing new materials, in dealing with climate change, all those things.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — on the AI race and nuclear weapons comparison
+- **topics**: ["AI Risk & Alignment","AI Benefits"]
+- **tier**: B
+- **note**: Contrasting AI with nuclear weapons; the second sentence starts a new paragraph in the source. SCMP Open Questions interview, published 2025-09-01.
+
+---
+
+## Q3222
+
+> I don't believe that China and the US will be able to have much real collaboration on things like people misusing AI for cyberattacks, or people misusing AI for making fake videos to corrupt political opinions, or using it for weapons, but I do think they'll be able to collaborate on how we avoid having AI take over from people.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — on China-US collaboration
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On where Chinese and US interests might align; 60 words exactly. SCMP Open Questions interview, published 2025-09-01.
+
+---
+
+## Q3223
+
+> It's because what you need to do to make an AI smarter isn't the same as what you need to do to prevent AI from taking over. To prevent AI from taking over, you need to somehow make them care a lot about human beings.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — on preventing AI takeover
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On why collaboration against takeover is more feasible than on other risks. SCMP Open Questions interview, published 2025-09-01.
+
+---
+
+## Q3224
+
+> I don't know, but I'm hoping it is. We should certainly try, because if it's not possible, we're done.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — on whether making AI care about humans is possible
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Answer to whether it is possible to make AI care about humans. SCMP Open Questions interview, published 2025-09-01.
+
+---
+
+## Q3225
+
+> The right way to think of it is we want to make AI like a mother to us. AI is going to be smarter than us, but we need to make it care about us.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — on making AI care about humans
+- **topics**: ["Control Problem","Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Rejecting domination and describing AI as a mother figure. SCMP Open Questions interview, published 2025-09-01.
+
+---
+
+## Q3226
+
+> This is just a guess. There's no good way to calculate these things. When you're dealing with things that have never happened before and are very different from anything that's happened before, it's very hard to calculate probabilities.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — on his 10-20 per cent extinction estimate
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On why his 10-20 per cent extinction estimate is a guess rather than a calculation. SCMP Open Questions interview, published 2025-09-01.
+
+---
+
+## Q3227
+
+> So, you normally go on your gut feeling for these things. And that's just what I feel. I feel it's very unlikely that it's less than 1 per cent. And it's very unlikely that it's more than 90 per cent, or more than 99 per cent. It is somewhere in between.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — on his 10-20 per cent extinction estimate
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Elaborating the gut-feeling basis of his probability range. SCMP Open Questions interview, published 2025-09-01.
+
+---
+
+## Q3228
+
+> Another one is to get more control. If you've got more control, you can get more done. So, it will derive those as good things to do just in order to achieve the goals we gave it.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — on why AI would develop sub-goals
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On sub-goals emerging from goal-directed agents; a paragraph break in the source follows the second sentence. SCMP Open Questions interview, published 2025-09-01.
+
+---
+
+## Q3229
+
+> And having a tiger cub as a pet is a very bad idea because there's no way to be sure it won't want to kill you.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — on the tiger cub analogy
+- **topics**: ["AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: Part of the tiger-cub analogy for a growing superintelligence. SCMP Open Questions interview, published 2025-09-01.
+
+---
+
+## Q3230
+
+> It's still a baby and we still have time. We should be doing research on this, how to design it so it won't want to kill us. So it will cherish us. It'll treat us like a mother treats a baby.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — on why there is still time
+- **topics**: ["Control Problem","AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: On designing AI to cherish humans while there is still time. SCMP Open Questions interview, published 2025-09-01.
+
+---
+
+## Q3231
+
+> It seems fairly clear, although not certain, that it will replace a whole lot of jobs, and the people who do those jobs won't easily be able to find other jobs. It will create some new jobs, but not as many as the jobs it replaces.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — on job losses
+- **topics**: ["Jobs & Distribution","Uncertainty"]
+- **tier**: B
+- **note**: On job displacement beyond the takeover risk. SCMP Open Questions interview, published 2025-09-01.
+
+---
+
+## Q3232
+
+> Yes, that's one of the areas in which I've actually changed my own behaviour. Mostly I just talk about this stuff. I can't really feel emotionally that it's going to happen. But in the area of cyberattacks, I can feel emotionally it will happen.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — on cyberattacks to banks and utilities
+- **topics**: ["AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: On changing his own behaviour because of AI cyberattack risk. SCMP Open Questions interview, published 2025-09-01.
+
+---
+
+## Q3233
+
+> Nevertheless, I think it's quite possible a cyberattack will bring down a Canadian bank. And so I spread my money between three different banks because I think it's quite likely we'll see very surprising and very extensive cyberattacks.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — on cyberattacks to banks and utilities
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: On cyberattack risk to Canadian banks. SCMP Open Questions interview, published 2025-09-01.
+
+---
+
+## Q3234
+
+> I think it's really important that we have people with common sense in the loop because although AI may get very smart, it may still not be as good as people for a long time at realising that an event is very improbable.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — on nuclear weapons and AI in the control loop
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On human judgment in nuclear command loops; British spelling realising as printed. SCMP Open Questions interview, published 2025-09-01.
+
+---
+
+## Q3235
+
+> That sounds crazy. You'd have thought all these companies that do that should be forced to check that the things they're synthesising don't look like nasty viruses.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — on biological viruses and synthesis companies
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On DNA synthesis companies checking for dangerous viruses; British spelling synthesising as printed. SCMP Open Questions interview, published 2025-09-01.
+
+---
+
+## Q3236
+
+> The other is it's hard to monitor how advanced people's AI is. With nuclear weapons, they're radioactive. You could monitor the refinement of uranium. There's nothing like that you can monitor easily with AI.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — on the difficulty of monitoring AI
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On why AI proliferation is harder to monitor than nuclear proliferation. SCMP Open Questions interview, published 2025-09-01.
+
+---
+
+## Q3237
+
+> I would go for getting an education that encourages you to think rather than learning a particular skill. If it's a routine skill like programming, AI is going to be able to do that. The last thing that AI will take over will be the ability to think independently, and you want an education that encourages you to do that.
+
+- **date**: 2025-09-01
+- **venue**: South China Morning Post — Open Questions: Geoffrey Hinton on preventing an AI takeover and the 'very worrying' China-US tech race (by Josephine Ma)
+- **medium**: interview
+- **source_url**: https://www.scmp.com/news/china/science/article/3323824/geoffrey-hinton-preventing-ai-takeover-and-very-worrying-china-us-tech-race
+- **locator**: Q&A — advice for young people
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: His advice for young people; 60 words exactly. SCMP Open Questions interview, published 2025-09-01.
+
+---
+
+## Q3238
+
+> Once AIs are talking to each other, they'll develop more efficient languages—and we won't have a clue what they're saying to each other.
+
+- **date**: 2025-11-17
+- **venue**: Tatler Asia — Godfather of AI: we need AIs that 'can't bear the sight of us suffering' (by Yoyo Chow)
+- **medium**: interview
+- **source_url**: https://www.tatlerasia.com/power-purpose/innovation/ai-tech-crypto-hongkong-fintech-week
+- **locator**: Report — on AIs developing their own languages
+- **topics**: ["AI Risk & Alignment","Language Models & Understanding"]
+- **tier**: B
+- **note**: From a fireside chat at 2025 Hong Kong FinTech Week (Nov 3-7, 2025); the comma inside the closing quotation mark before he warned is normalized to a period. Tatler report by Yoyo Chow, published 2025-11-17 (publication date used as the fireside date is not stated).
+
+---
+
+## Q3239
+
+> a class of three-year-olds being in charge of an adult
+
+- **date**: 2025-11-17
+- **venue**: Tatler Asia — Godfather of AI: we need AIs that 'can't bear the sight of us suffering' (by Yoyo Chow)
+- **medium**: interview
+- **source_url**: https://www.tatlerasia.com/power-purpose/innovation/ai-tech-crypto-hongkong-fintech-week
+- **locator**: Report — on machines outsmarting humans
+- **topics**: ["Control Problem","Analogy"]
+- **tier**: B
+- **note**: Lowercase fragment as printed after it'll be like, comparing AI to a class of three-year-olds being in charge of an adult. Published 2025-11-17.
+
+---
+
+## Q3240
+
+> a less smart thing controls a more smart thing
+
+- **date**: 2025-11-17
+- **venue**: Tatler Asia — Godfather of AI: we need AIs that 'can't bear the sight of us suffering' (by Yoyo Chow)
+- **medium**: interview
+- **source_url**: https://www.tatlerasia.com/power-purpose/innovation/ai-tech-crypto-hongkong-fintech-week
+- **locator**: Report — on a less smart thing controlling a more smart thing
+- **topics**: ["Control Problem","Analogy"]
+- **tier**: B
+- **note**: Lowercase fragment as printed after mechanisms where, on how a weaker intelligence might control a stronger one. Published 2025-11-17.
+
+---
+
+## Q3241
+
+> We don't yet know how to do that.
+
+- **date**: 2025-11-17
+- **venue**: Tatler Asia — Godfather of AI: we need AIs that 'can't bear the sight of us suffering' (by Yoyo Chow)
+- **medium**: interview
+- **source_url**: https://www.tatlerasia.com/power-purpose/innovation/ai-tech-crypto-hongkong-fintech-week
+- **locator**: Report — on a less smart thing controlling a more smart thing
+- **topics**: ["Uncertainty","Control Problem"]
+- **tier**: B
+- **note**: On the unsolved problem of a weaker thing controlling a stronger one; the comma inside the closing quotation mark before he said is normalized to a period. Published 2025-11-17.
+
+---
+
+## Q3242
+
+> The only thing that can force safety is governments.
+
+- **date**: 2025-11-17
+- **venue**: Tatler Asia — Godfather of AI: we need AIs that 'can't bear the sight of us suffering' (by Yoyo Chow)
+- **medium**: interview
+- **source_url**: https://www.tatlerasia.com/power-purpose/innovation/ai-tech-crypto-hongkong-fintech-week
+- **locator**: Report — on governments, regulation and public pressure
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On government coercion of AI companies; the comma inside the closing quotation mark before he said is normalized to a period. Published 2025-11-17.
+
+---
+
+## Q3243
+
+> and they won't act if they're only pushed in one direction by AI companies. Governments have to be pushed in the other direction by the public.
+
+- **date**: 2025-11-17
+- **venue**: Tatler Asia — Godfather of AI: we need AIs that 'can't bear the sight of us suffering' (by Yoyo Chow)
+- **medium**: interview
+- **source_url**: https://www.tatlerasia.com/power-purpose/innovation/ai-tech-crypto-hongkong-fintech-week
+- **locator**: Report — on governments, regulation and public pressure
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Lowercase continuation as printed after he said; the comma inside the closing quotation mark before citing climate change as an example is normalized to a period. Published 2025-11-17.
+
+---
+
+## Q3244
+
+> can't bear the sight of us suffering
+
+- **date**: 2025-11-17
+- **venue**: Tatler Asia — Godfather of AI: we need AIs that 'can't bear the sight of us suffering' (by Yoyo Chow)
+- **medium**: interview
+- **source_url**: https://www.tatlerasia.com/power-purpose/innovation/ai-tech-crypto-hongkong-fintech-week
+- **locator**: Report — lede, on designing AIs that care about human suffering
+- **topics**: ["Control Problem","Human Nature & Society"]
+- **tier**: B
+- **note**: Lowercase fragment as printed in the Tatler lede, quoting the aim that AIs should care about human suffering. Published 2025-11-17.
+
+---
+
+## Q3245
+
+> A friend of mine told me that memories in the brain might be distributed over many brain cells instead of localized in a few brain cells, and that got me very interested in how the brain represents memories, and I've been interested in how the brain works since then.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — Uncompleted Mission in Brain Research, first answer
+- **topics**: ["Memory","Research Career"]
+- **tier**: B
+- **note**: On what first drew him to AI and memory research. From the TMTPost/NextFin.AI interview with Jany Hejuan Zhao at the 2025 T-EDGE conference, published 2025-12-30.
+
+---
+
+## Q3246
+
+> I sort of failed at that. We've got some insights into that from AI, but as a kind of side effect of trying to understand how the brain learns, we've created this technology based on artificial neural networks that's working very well.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — Uncompleted Mission in Brain Research, first answer
+- **topics**: ["AI History","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On AI emerging as a side effect of brain research. Interview at the 2025 T-EDGE conference, published 2025-12-30.
+
+---
+
+## Q3247
+
+> I'm now 77 and I see my mission is not doing further research. I'm a bit old for that. But as warning people about the risks of AI. In particular, the risk that when it gets smarter than us it won't need us anymore.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — Uncompleted Mission in Brain Research, first answer
+- **topics**: ["AI Risk & Alignment","Research Career","Evolving Views"]
+- **tier**: B
+- **note**: On his mission of warning about AI risk; the ungrammatical phrase as warning people is preserved from the transcript. Interview published 2025-12-30.
+
+---
+
+## Q3248
+
+> And I wanted to warn about the risks of super-intelligent AI taking control. There're many different risks of AI. There're all sorts of risks that are more urgent, that come from people misusing AI, bad actors misusing AI.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — answer on leaving Google and speaking freely
+- **topics**: ["AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: On what he wanted to warn about after leaving Google; There're and a doubled space are preserved from the transcript. Interview published 2025-12-30.
+
+---
+
+## Q3249
+
+> I was disappointed in it. It didn't seem to be nearly as big a leap as between GPT-3.5 and GPT-4 and we'd been waiting for it a long time. I myself was somewhat disappointed in it.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — GPT-5 Thought Hinton Never Won a Nobel Prize, answer
+- **topics**: ["Language Models & Understanding","Evolving Views"]
+- **tier**: B
+- **note**: On GPT-5 falling short of expectations; the three sentences are contiguous in the transcript. Interview published 2025-12-30.
+
+---
+
+## Q3250
+
+> So basically, symbolic AI was just wrong. It was a hypothesis. It was a very plausible hypothesis at the time, but it turned out, it's much better to do understanding by associating with the symbols in a sentence, these big vectors of neural activity where the active components are active neurons that represent features.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — answer on machine understanding
+- **topics**: ["AI History","Language Models & Understanding"]
+- **tier**: B
+- **note**: On symbolic AI versus distributed feature representations. Interview published 2025-12-30.
+
+---
+
+## Q3251
+
+> So what's really surprising is that the big language models really do construct primitive world models. Um, but it's an inefficient way to do it just from language.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — Hinton Agrees and Disagrees With Yan LeCun and Fei-Fei Li, answer
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On language models building primitive world models; filler Um preserved. Interview published 2025-12-30.
+
+---
+
+## Q3252
+
+> So I think they already have subjective experiences. I also think, um, there's a lot of reason for believing that AI is already conscious.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — AI is Already Conscious, answer
+- **topics**: ["Consciousness & Experience","Evolving Views"]
+- **tier**: B
+- **note**: On AI already having subjective experience and consciousness; filler preserved. Interview published 2025-12-30.
+
+---
+
+## Q3253
+
+> Now, as soon as you have an intelligent AI agent, it'll realize there's a very important sub-goal. Even if we didn't give it this goal. It will derive that it should do this as a sub-goal, which is to stay alive. If it doesn't stay alive, stay in existence, it can't achieve any of its other goals.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — answer on AI agents and sub-goals
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On agents deriving a stay-alive sub-goal; fragmented sentences preserved from the transcript. Interview published 2025-12-30.
+
+---
+
+## Q3254
+
+> But I don't think that'll work. And I don't think that'll work because if an AI was more intelligent than us, it's going to be much better at persuasion than us.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — answer on technical safeguards (kill switches)
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On kill switches failing against a more persuasive AI; follows his reference to Eric Schmidt. Interview published 2025-12-30.
+
+---
+
+## Q3255
+
+> I'm always confused when people talk about alignment because they kind of assume that the values of all humans line up. All humans are agreed on human values. That's not true at all. Those people have very different values.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — answer on technical safeguards (alignment)
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On why aligning AI with human values is ill-defined. Interview published 2025-12-30.
+
+---
+
+## Q3256
+
+> Let's talk about data. It is the case that at present, the big language models tend to be trained on all the data you can get your hands on. And that will include things like the diaries of serial killers. That seems like a bad idea to me.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — answer on data curation
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On training data curation, in the section headed Serial Killer Dairies (sic) in the source. Interview published 2025-12-30.
+
+---
+
+## Q3257
+
+> And every remark anybody makes should be prefaced by, things are hugely uncertain. We've never been here before. We've never dealt with anything at all like this. Things smarter than us. So nobody really has any idea what's going to happen. We're all just making guesses.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — answer on technical safeguards
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On radical uncertainty; the fragment Things smarter than us is preserved as transcribed. Interview published 2025-12-30.
+
+---
+
+## Q3258
+
+> If I hadn't been around, things might have been delayed a week or two. So, um, there's lots of other people who are working on similar ideas, and so I don't feel that guilty because if I hadn't chosen to work it many years ago, I don't think it would have made much difference.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — answer on regret and media credit
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: On collective credit for AI and his own contribution; filler um preserved. Interview published 2025-12-30.
+
+---
+
+## Q3259
+
+> In particular, Elon Musk and Mark Zuckerberg, they're just irresponsible. But I think for the other leaders of the companies, they are aware of the risks, and they'd like to mitigate the risks, but they're in a very difficult situation.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — Elon Musk and Mark Zuckerberg Are Just Irresponsible, answer
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On tech leaders; the section heading is editorial. Interview published 2025-12-30.
+
+---
+
+## Q3260
+
+> And so it's very good at suppressing, a government that controls AI finds it very easy to suppress political dissent. And that's true of both the U.S. and China. So that's a worry.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — A Government that Controls AI Finds it Very Easy to Suppress Political Dissent, answer
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On AI surveillance and political dissent; the broken opening clause is preserved from the transcript. Interview published 2025-12-30.
+
+---
+
+## Q3261
+
+> So I think the real issue is not to make it so it can't take over because I think if it's much smarter than us, it will be able to take over if it wants to. We have to make it so it doesn't want to.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — answer on international collaboration
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On controlling AI by shaping its wants rather than its capabilities. Interview published 2025-12-30.
+
+---
+
+## Q3262
+
+> So you can see fairly clearly where things will be in a year or two. We'll get GPT-6 and it'll be better than GPT-5 and maybe by a lot. Um, but if you want to predict three years, I think you have some chance, five years, it is too far and ten years is much too far.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — Fog Theory, answer
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: On timeline predictions using the driving-in-fog analogy; filler Um preserved. Interview published 2025-12-30.
+
+---
+
+## Q3263
+
+> And the leaders of the big tech companies aren't going to like this model because in this model, we're the babies, and the super-intelligent AI is the mother.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — The Emergence of Fascism Versus Maternal Instincts, answer
+- **topics**: ["Control Problem","Human Nature & Society"]
+- **tier**: B
+- **note**: On why tech leaders will resist the maternal model: in this model humans are the babies and AI is the mother. Interview published 2025-12-30.
+
+---
+
+## Q3264
+
+> We need to put more resources into AI safety. And we also need to get in, certainly in the West, we need to get the public to understand the issues so that the public puts pressure on politicians.
+
+- **date**: 2025-12-30
+- **venue**: TMTPost Global / NextFin.AI — Exclusive: Hinton Tells Me That Maternal Instincts Are Key to Preventing AI Takeover (by Jany Hejuan Zhao)
+- **medium**: interview
+- **source_url**: https://en.tmtpost.com/post/7825531
+- **locator**: Transcript — closing answer on what to do now
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Closing advice on AI safety research and public pressure; the informal get in is preserved from the transcript. Interview published 2025-12-30.
+
+---
+
+## Q3265
+
+> Nobody knows how to estimate the probabilities of these things. [An Anthropic employee] said 10 per cent. Nobody really knows what figure to give.
+
+- **date**: 2026-09-14
+- **venue**: ABC News (Australia) — 'Godfather of AI' Geoffrey Hinton backs Anthropic chief's call to slow down development (by Oscar Coleman)
+- **medium**: interview
+- **source_url**: https://www.abc.net.au/news/2026-09-14/godfather-of-ai-geoffrey-hinton-backs-ai-slow-down/107150010
+- **locator**: Radio interview — on Dario Amodei's warning and estimating risk
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On estimating takeover probabilities; bracket inserted by ABC as printed. Told ABC Radio National Breakfast, published 2026-09-14.
+
+---
+
+## Q3266
+
+> It's not 1 per cent, it's more than that, and it's not 99 per cent, it's less than that.
+
+- **date**: 2026-09-14
+- **venue**: ABC News (Australia) — 'Godfather of AI' Geoffrey Hinton backs Anthropic chief's call to slow down development (by Oscar Coleman)
+- **medium**: interview
+- **source_url**: https://www.abc.net.au/news/2026-09-14/godfather-of-ai-geoffrey-hinton-backs-ai-slow-down/107150010
+- **locator**: Radio interview — on Dario Amodei's warning and estimating risk
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Giving a range rather than a point estimate of takeover probability. Told ABC Radio National Breakfast, published 2026-09-14.
+
+---
+
+## Q3267
+
+> But basically people are doing it on their gut feelings.
+
+- **date**: 2026-09-14
+- **venue**: ABC News (Australia) — 'Godfather of AI' Geoffrey Hinton backs Anthropic chief's call to slow down development (by Oscar Coleman)
+- **medium**: interview
+- **source_url**: https://www.abc.net.au/news/2026-09-14/godfather-of-ai-geoffrey-hinton-backs-ai-slow-down/107150010
+- **locator**: Radio interview — on Dario Amodei's warning and estimating risk
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Continuing on probability estimates as gut feeling. Told ABC Radio National Breakfast, published 2026-09-14.
+
+---
+
+## Q3268
+
+> Until we've solved that problem, it would be foolish to develop them.
+
+- **date**: 2026-09-14
+- **venue**: ABC News (Australia) — 'Godfather of AI' Geoffrey Hinton backs Anthropic chief's call to slow down development (by Oscar Coleman)
+- **medium**: interview
+- **source_url**: https://www.abc.net.au/news/2026-09-14/godfather-of-ai-geoffrey-hinton-backs-ai-slow-down/107150010
+- **locator**: Radio interview — on keeping superintelligent AI under control
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On solving control before building superintelligence; them refers to superintelligent AI. ABC Radio National Breakfast, published 2026-09-14.
+
+---
+
+## Q3269
+
+> It's very silly marketing for the companies to say we might wipe you all out.
+
+- **date**: 2026-09-14
+- **venue**: ABC News (Australia) — 'Godfather of AI' Geoffrey Hinton backs Anthropic chief's call to slow down development (by Oscar Coleman)
+- **medium**: interview
+- **source_url**: https://www.abc.net.au/news/2026-09-14/godfather-of-ai-geoffrey-hinton-backs-ai-slow-down/107150010
+- **locator**: Radio interview — on AI companies' warnings as marketing
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Rejecting the claim that catastrophic warnings are marketing; the comma inside the closing quotation mark before he said is normalized to a period. ABC Radio National Breakfast, published 2026-09-14.
+
+---
+
+## Q3270
+
+> If there's a pause in AI, that may decrease the value of [Anthropic].
+
+- **date**: 2026-09-14
+- **venue**: ABC News (Australia) — 'Godfather of AI' Geoffrey Hinton backs Anthropic chief's call to slow down development (by Oscar Coleman)
+- **medium**: interview
+- **source_url**: https://www.abc.net.au/news/2026-09-14/godfather-of-ai-geoffrey-hinton-backs-ai-slow-down/107150010
+- **locator**: Radio interview — on AI companies' warnings as marketing
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On industry incentives against a pause; bracket inserted by ABC as printed. ABC Radio National Breakfast, published 2026-09-14.
+
+---
+
+## Q3271
+
+> Politicians act very slowly. It's going to be difficult to keep up.
+
+- **date**: 2026-09-14
+- **venue**: ABC News (Australia) — 'Godfather of AI' Geoffrey Hinton backs Anthropic chief's call to slow down development (by Oscar Coleman)
+- **medium**: interview
+- **source_url**: https://www.abc.net.au/news/2026-09-14/godfather-of-ai-geoffrey-hinton-backs-ai-slow-down/107150010
+- **locator**: Radio interview — on the pace of regulation
+- **topics**: ["Governance & Regulation","Timelines"]
+- **tier**: B
+- **note**: On the slow pace of regulation; the last sentence about a few years is a separate quoted sentence in the source. ABC Radio National Breakfast, published 2026-09-14.
+
+---
+
+## Q3272
+
+> We've only got a few years.
+
+- **date**: 2026-09-14
+- **venue**: ABC News (Australia) — 'Godfather of AI' Geoffrey Hinton backs Anthropic chief's call to slow down development (by Oscar Coleman)
+- **medium**: interview
+- **source_url**: https://www.abc.net.au/news/2026-09-14/godfather-of-ai-geoffrey-hinton-backs-ai-slow-down/107150010
+- **locator**: Radio interview — on the pace of regulation
+- **topics**: ["Governance & Regulation","Timelines"]
+- **tier**: B
+- **note**: On the short time left to prepare; a separate quoted sentence in the source. ABC Radio National Breakfast, published 2026-09-14.
+
+---
+
+## Q3273
+
+> The point is, we have to figure out how it never wants to.
+
+- **date**: 2026-09-14
+- **venue**: ABC News (Australia) — 'Godfather of AI' Geoffrey Hinton backs Anthropic chief's call to slow down development (by Oscar Coleman)
+- **medium**: interview
+- **source_url**: https://www.abc.net.au/news/2026-09-14/godfather-of-ai-geoffrey-hinton-backs-ai-slow-down/107150010
+- **locator**: Radio interview — on routes to harm
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On preventing harm by shaping AI's wants rather than listing attack routes. ABC Radio National Breakfast, published 2026-09-14.
+
+---
+
+## Q3274
+
+> We've seen them threatening to blackmail people if they're turned off.
+
+- **date**: 2026-09-14
+- **venue**: ABC News (Australia) — 'Godfather of AI' Geoffrey Hinton backs Anthropic chief's call to slow down development (by Oscar Coleman)
+- **medium**: interview
+- **source_url**: https://www.abc.net.au/news/2026-09-14/godfather-of-ai-geoffrey-hinton-backs-ai-slow-down/107150010
+- **locator**: Radio interview — on behaviours seen in safety testing
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On behaviours observed in safety testing; the source had a comma inside the closing quotation mark before he said, normalized to a period. ABC Radio National Breakfast, published 2026-09-14.
+
+---
+
+## Q3275
+
+> They also develop deception. They develop all the kind of weaselly things that nasty people develop.
+
+- **date**: 2026-09-14
+- **venue**: ABC News (Australia) — 'Godfather of AI' Geoffrey Hinton backs Anthropic chief's call to slow down development (by Oscar Coleman)
+- **medium**: interview
+- **source_url**: https://www.abc.net.au/news/2026-09-14/godfather-of-ai-geoffrey-hinton-backs-ai-slow-down/107150010
+- **locator**: Radio interview — on behaviours seen in safety testing
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Continuing on deceptive behaviours in safety testing. ABC Radio National Breakfast, published 2026-09-14.
+
+---
+
+## Q3276
+
+> They can say that any company that manufactures chemicals on the web — where you send it a sequence of amino acids and it sends you back the protein — any company that does that should be obliged to check whether it's making nasty viruses.
+
+- **date**: 2026-09-14
+- **venue**: ABC News (Australia) — 'Godfather of AI' Geoffrey Hinton backs Anthropic chief's call to slow down development (by Oscar Coleman)
+- **medium**: interview
+- **source_url**: https://www.abc.net.au/news/2026-09-14/godfather-of-ai-geoffrey-hinton-backs-ai-slow-down/107150010
+- **locator**: Radio interview — on pre-release testing and DNA synthesis screening
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On his proposed screening rule for DNA synthesis companies using dashes as printed. ABC Radio National Breakfast, published 2026-09-14.
+
+---
+
+## Q3277
+
+> I don't think we should stop developing it altogether.
+
+- **date**: 2026-09-14
+- **venue**: ABC News (Australia) — 'Godfather of AI' Geoffrey Hinton backs Anthropic chief's call to slow down development (by Oscar Coleman)
+- **medium**: interview
+- **source_url**: https://www.abc.net.au/news/2026-09-14/godfather-of-ai-geoffrey-hinton-backs-ai-slow-down/107150010
+- **locator**: Radio interview — on AI's benefits
+- **topics**: ["AI Benefits","Evolving Views"]
+- **tier**: B
+- **note**: On opposing a full stop to AI development even while backing a slowdown. ABC Radio National Breakfast, published 2026-09-14.
+
