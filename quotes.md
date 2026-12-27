@@ -34803,3 +34803,1173 @@
 - **tier**: B
 - **note**: On the implications for graduate students versus scientific research. Interview at the Starmus Festival in Tenerife, published 2026-10-19; verified via the Yahoo News UK syndication of the Telegraph article because telegraph.co.uk blocked automated access. Spoken-style punctuation follows the syndicated text.
 
+---
+
+## Q2321
+
+> If you increase productivity a lot, everybody's better off. But here, what's going to happen if you increase productivity a lot? The rich and the big companies are going to get much richer. And ordinary people are probably going to be worse off because they'll lose their jobs.
+
+- **date**: 2024-10-25
+- **venue**: Bloomberg Television — AI's 'Existential Threat' to Humans
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=TwF78KYGzbM
+- **locator**: YouTube English captions 00:00:34–00:00:55
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: In a Wall Street Week feature, Hinton says higher productivity would benefit everyone in a decent society, but here the rich and big companies get richer while ordinary people lose their jobs; attribution inferred from the segment intro and answer continuity because the manual captions are unlabelled. Manual English YouTube captions (not auto-generated), unlabelled speakers; a Wall Street Week feature with narration and other guests, so only clearly Hinton-attributed turns are quoted (attribution inferred from the segment's introduction of Hinton and answer continuity); caption errors preserved. Uploaded 2024-10-25.
+
+---
+
+## Q2322
+
+> I'm not convinced of that. What we're doing in the Industrial Revolution, we made human strength irrelevant. Now we're making human intelligence irrelevant, and that's very scary.
+
+- **date**: 2024-10-25
+- **venue**: Bloomberg Television — AI's 'Existential Threat' to Humans
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=TwF78KYGzbM
+- **locator**: YouTube English captions 00:01:36–00:01:52
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton doubts claims that AI will create more jobs, comparing making human intelligence irrelevant to the Industrial Revolution making human strength irrelevant; attribution inferred from answer continuity. Manual English YouTube captions (not auto-generated), unlabelled speakers; a Wall Street Week feature with narration and other guests, so only clearly Hinton-attributed turns are quoted (attribution inferred from the segment's introduction of Hinton and answer continuity); caption errors preserved. Uploaded 2024-10-25.
+
+---
+
+## Q2323
+
+> So there's some areas where demand is very elastic. An example would be health care. If I could get 10 hours a week talking to my doctor, I'm over 70. I'd be very happy. So if you take someone and make them much more efficient by having them work with a very intelligent AI, they're not going to become unemployed.
+
+- **date**: 2024-10-25
+- **venue**: Bloomberg Television — AI's 'Existential Threat' to Humans
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=TwF78KYGzbM
+- **locator**: YouTube English captions 00:01:47–00:02:13
+- **topics**: ["Jobs & Distribution","AI Benefits"]
+- **tier**: B
+- **note**: Hinton says demand is elastic in areas such as healthcare: he would like 10 hours a week talking to his doctor, so workers made more efficient with AI in such jobs need not become unemployed. Manual English YouTube captions (not auto-generated), unlabelled speakers; a Wall Street Week feature with narration and other guests, so only clearly Hinton-attributed turns are quoted (attribution inferred from the segment's introduction of Hinton and answer continuity); caption errors preserved. Uploaded 2024-10-25.
+
+---
+
+## Q2324
+
+> So some jobs are some jobs are elastic, others aren't the non elastic ones. I think people will lose their jobs. And what's going to happen is the extra wealth created by the increase in productivity is not going to go to them.
+
+- **date**: 2024-10-25
+- **venue**: Bloomberg Television — AI's 'Existential Threat' to Humans
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=TwF78KYGzbM
+- **locator**: YouTube English captions 00:02:46–00:03:04
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says jobs in inelastic areas will be lost and the extra wealth created by productivity gains will not go to those workers; repeated ASR words preserved. Manual English YouTube captions (not auto-generated), unlabelled speakers; a Wall Street Week feature with narration and other guests, so only clearly Hinton-attributed turns are quoted (attribution inferred from the segment's introduction of Hinton and answer continuity); caption errors preserved. Uploaded 2024-10-25.
+
+---
+
+## Q2325
+
+> That's why some goals are helpful and these big AI systems create some goals.
+
+- **date**: 2024-10-25
+- **venue**: Bloomberg Television — AI's 'Existential Threat' to Humans
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=TwF78KYGzbM
+- **locator**: YouTube English captions 00:09:49–00:09:57
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton says sub-goals are helpful and these big AI systems create goals; ASR 'some goals' preserved. Manual English YouTube captions (not auto-generated), unlabelled speakers; a Wall Street Week feature with narration and other guests, so only clearly Hinton-attributed turns are quoted (attribution inferred from the segment's introduction of Hinton and answer continuity); caption errors preserved. Uploaded 2024-10-25.
+
+---
+
+## Q2326
+
+> Now the problem with that is if you give something the ability to create some goals, it will quickly realize there's one particular subclass almost always useful. So if I have the goal of just getting more control over the world, that will help me achieve everything I want to achieve. So these things will realize that very quickly.
+
+- **date**: 2024-10-25
+- **venue**: Bloomberg Television — AI's 'Existential Threat' to Humans
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=TwF78KYGzbM
+- **locator**: YouTube English captions 00:09:53–00:10:14
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton says once an AI can create sub-goals it will quickly realize that gaining more control over the world helps achieve almost any goal; ASR 'subclass' preserved. Manual English YouTube captions (not auto-generated), unlabelled speakers; a Wall Street Week feature with narration and other guests, so only clearly Hinton-attributed turns are quoted (attribution inferred from the segment's introduction of Hinton and answer continuity); caption errors preserved. Uploaded 2024-10-25.
+
+---
+
+## Q2327
+
+> Even if they've got no self-interest, they'll understand that I get more control. I need to be better at doing what they want me to do, and so they will try and get more control.
+
+- **date**: 2024-10-25
+- **venue**: Bloomberg Television — AI's 'Existential Threat' to Humans
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=TwF78KYGzbM
+- **locator**: YouTube English captions 00:10:14–00:10:23
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton says even without self-interest, AI systems will seek more control because it helps them do what we want; pronouns and ASR preserved. Manual English YouTube captions (not auto-generated), unlabelled speakers; a Wall Street Week feature with narration and other guests, so only clearly Hinton-attributed turns are quoted (attribution inferred from the segment's introduction of Hinton and answer continuity); caption errors preserved. Uploaded 2024-10-25.
+
+---
+
+## Q2328
+
+> I think with the current government, they are taking it seriously. It's just very difficult to know what to do. One clear thing they should be doing, I believe they should be doing. We need many of the smartest young researchers to be working on this problem and we need them to have resources.
+
+- **date**: 2024-10-25
+- **venue**: Bloomberg Television — AI's 'Existential Threat' to Humans
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=TwF78KYGzbM
+- **locator**: YouTube English captions 00:10:58–00:11:16
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Asked whether the US government is up to the job, Hinton says the current government takes it seriously but it is hard to know what to do, and that many of the smartest young researchers must work on the problem with resources. Manual English YouTube captions (not auto-generated), unlabelled speakers; a Wall Street Week feature with narration and other guests, so only clearly Hinton-attributed turns are quoted (attribution inferred from the segment's introduction of Hinton and answer continuity); caption errors preserved. Uploaded 2024-10-25.
+
+---
+
+## Q2329
+
+> Now, the government doesn't have the resources. The big companies have the resources. The government, I think, should be insisting that the big companies spend much more of their resources on safety, on the safety research.
+
+- **date**: 2024-10-25
+- **venue**: Bloomberg Television — AI's 'Existential Threat' to Humans
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=TwF78KYGzbM
+- **locator**: YouTube English captions 00:11:17–00:11:33
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says government lacks resources while big companies have them, so government should insist companies spend much more of their resources on safety research. Manual English YouTube captions (not auto-generated), unlabelled speakers; a Wall Street Week feature with narration and other guests, so only clearly Hinton-attributed turns are quoted (attribution inferred from the segment's introduction of Hinton and answer continuity); caption errors preserved. Uploaded 2024-10-25.
+
+---
+
+## Q2330
+
+> Right now they spend like a few percent on that and nearly all their resources go into building even better, bigger models.
+
+- **date**: 2024-10-25
+- **venue**: Bloomberg Television — AI's 'Existential Threat' to Humans
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=TwF78KYGzbM
+- **locator**: YouTube English captions 00:11:33–00:11:43
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says companies currently spend only a few percent on safety while nearly all resources go into building even better, bigger models. Manual English YouTube captions (not auto-generated), unlabelled speakers; a Wall Street Week feature with narration and other guests, so only clearly Hinton-attributed turns are quoted (attribution inferred from the segment's introduction of Hinton and answer continuity); caption errors preserved. Uploaded 2024-10-25.
+
+---
+
+## Q2331
+
+> I'm not sure that's the right thing to go for. It shouldn't be a percentage of the revenue because that's very complicated. And they put all the revenue in some other country and cheat. The thing to go for is a fraction of their computing resources.
+
+- **date**: 2024-10-25
+- **venue**: Bloomberg Television — AI's 'Existential Threat' to Humans
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=TwF78KYGzbM
+- **locator**: YouTube English captions 00:12:01–00:12:16
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Asked about mandating a percentage of revenue for safety, Hinton prefers a fraction of computing resources because revenue can be shifted to another country. Manual English YouTube captions (not auto-generated), unlabelled speakers; a Wall Street Week feature with narration and other guests, so only clearly Hinton-attributed turns are quoted (attribution inferred from the segment's introduction of Hinton and answer continuity); caption errors preserved. Uploaded 2024-10-25.
+
+---
+
+## Q2332
+
+> I think it would be perfectly reasonable to say a third. Now that's my starting point and I'd settle for a quarter from everything.
+
+- **date**: 2024-10-25
+- **venue**: Bloomberg Television — AI's 'Existential Threat' to Humans
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=TwF78KYGzbM
+- **locator**: YouTube English captions 00:12:28–00:12:38
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says a third of computing resources devoted to safety is a reasonable starting point and he would settle for a quarter. Manual English YouTube captions (not auto-generated), unlabelled speakers; a Wall Street Week feature with narration and other guests, so only clearly Hinton-attributed turns are quoted (attribution inferred from the segment's introduction of Hinton and answer continuity); caption errors preserved. Uploaded 2024-10-25.
+
+---
+
+## Q2333
+
+> I think that's what I've been saying. Yes. It really is an existential threat. Some people say this is just science fiction. And until fairly recently, I believed it was a long way off.
+
+- **date**: 2024-10-25
+- **venue**: Bloomberg Television — AI's 'Existential Threat' to Humans
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=TwF78KYGzbM
+- **locator**: YouTube English captions 00:12:42–00:12:51
+- **topics**: ["AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: Asked whether generative AI is an existential threat, Hinton says it really is, noting that until fairly recently he believed it was a long way off. Manual English YouTube captions (not auto-generated), unlabelled speakers; a Wall Street Week feature with narration and other guests, so only clearly Hinton-attributed turns are quoted (attribution inferred from the segment's introduction of Hinton and answer continuity); caption errors preserved. Uploaded 2024-10-25.
+
+---
+
+## Q2334
+
+> I always thought it would be a very long term threat, but I thought it would be 100 years before we had really smart things. 50 years maybe. We have plenty of time to think about it.
+
+- **date**: 2024-10-25
+- **venue**: Bloomberg Television — AI's 'Existential Threat' to Humans
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=TwF78KYGzbM
+- **locator**: YouTube English captions 00:12:52–00:13:03
+- **topics**: ["Timelines","Evolving Views"]
+- **tier**: B
+- **note**: Hinton says he used to think the threat was 50 to 100 years away, giving plenty of time to think about it. Manual English YouTube captions (not auto-generated), unlabelled speakers; a Wall Street Week feature with narration and other guests, so only clearly Hinton-attributed turns are quoted (attribution inferred from the segment's introduction of Hinton and answer continuity); caption errors preserved. Uploaded 2024-10-25.
+
+---
+
+## Q2335
+
+> Now, I think it's quite likely that sometime in the next 20 years these things will get smarter than us and we really need to worry about what happens then.
+
+- **date**: 2024-10-25
+- **venue**: Bloomberg Television — AI's 'Existential Threat' to Humans
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=TwF78KYGzbM
+- **locator**: YouTube English captions 00:13:00–00:13:08
+- **topics**: ["Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton now thinks it is quite likely that within the next 20 years AI will get smarter than us, and we really need to worry about what happens then. Manual English YouTube captions (not auto-generated), unlabelled speakers; a Wall Street Week feature with narration and other guests, so only clearly Hinton-attributed turns are quoted (attribution inferred from the segment's introduction of Hinton and answer continuity); caption errors preserved. Uploaded 2024-10-25.
+
+---
+
+## Q2336
+
+> I think it's clear that we need strong regulations on AI. So, people are very competitive. We evolved from small warring bands of chimpanzees or our common ancestors with them and um we need to stop AI being abused by having government regulations on it.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:00:32–00:00:52
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton calls for strong government regulation of AI, linking human competitiveness to our evolution from warring bands of chimpanzees. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2337
+
+> Yes, I think it's unfortunate that this extremely powerful technology is being developed and unleashed on the world at a point at which we are seem to be moving towards authoritarian governments.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:01:07–00:01:20
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton regrets that AI is being unleashed just as the world seems to be moving toward authoritarian governments. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2338
+
+> I think there's many mistakes we could make, but I think the biggest mistake we could make is not to do enough research on how we can coexist peacefully with intelligent beings that are more intelligent than ourselves, but that we created.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:01:54–00:02:09
+- **topics**: ["AI Risk & Alignment","Education & Research Method"]
+- **tier**: B
+- **note**: Answering an AI-generated question, Hinton says our biggest mistake would be failing to research how to coexist with beings more intelligent than ourselves. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2339
+
+> Since we're creating them, we still have a lot of options on how we create them, but we should be very careful because if we create them so they don't care about us, they will probably wipe us out.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:02:09–00:02:21
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton says we still have choices in how we create AI, but if we make it not care about us it will probably wipe us out. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2340
+
+> Well, different experts have different um time scales for this. So, quite a few reasonable experts think it's going to happen in the next few years. I think it'll be more like 10 years. Um almost all the experts think that it will happen within 20 years. So, that's the sort of time scale we're dealing with.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:03:03–00:03:24
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: Hinton gives his timeline for smarter-than-human AI: more like 10 years, with almost all experts expecting it within 20 years. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2341
+
+> It depends how we develop it, and I think it could possibly be developed like that, and I think that would be a terrible thing. That would be to put malice in the software, effectively.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:04:02–00:04:13
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Asked whether AI could treat millions of people like Orwellian proles, Hinton says it depends how we develop it and that such an outcome would amount to putting malice in the software. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2342
+
+> Well, they will compete against each other in lots of areas. Um in things like cyberattacks, in things like lethal autonomous weapons, in things like fake videos for corrupting elections.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:04:34–00:04:46
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton expects the US and China to compete on cyberattacks, lethal autonomous weapons and election-corrupting fake videos. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2343
+
+> They align in not wanting AI to take over. So, there will be international cooperation on that.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:05:07–00:05:13
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says Chinese and US interests align on not wanting AI to take over, so there will be international cooperation on that. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2344
+
+> I think it'll be very hard with the current occupant of the White House.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:05:36–00:05:42
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Asked about US-China cooperation on AI, Hinton says it will be very hard with the current occupant of the White House. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2345
+
+> So, the large companies are investing huge amounts of money in it. Um between them, they're investing at the order of a trillion dollars in new data centers and new chips. Um and maybe they'll even pay for data at some point.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:06:04–00:06:21
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton notes that the large AI companies are investing on the order of a trillion dollars in data centres and chips. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2346
+
+> But there's There's only one way I think they can make that money back. They don't think they're going to make it back by subscription fees. They have to replace jobs to make that money back. That's where the big money is, in selling companies things that will replace workers.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:06:21–00:06:39
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton argues the only way AI companies can recoup their investment is by selling systems that replace workers. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2347
+
+> But I don't think they thought through sufficiently what's going to happen if a very large number of workers get replaced. It's going to be a terrible thing. There's not going to be people to buy things.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:06:39–00:06:52
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton warns that firms have not thought through mass job replacement: there will be no people left to buy things. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2348
+
+> Um also, there's going to be extreme social unrest. As you increase the gap between the rich and the poor, you get more violence and more social unrest.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:06:49–00:06:59
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton predicts extreme social unrest and violence as AI widens the gap between rich and poor. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2349
+
+> Um yes, so I think the Chinese leadership um can probably do a better job than the current US leadership cuz the Chinese leadership um is worried about the people who will be unemployed. They're their responsibility.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:07:20–00:07:35
+- **topics**: ["Governance & Regulation","Jobs & Distribution"]
+- **tier**: B
+- **note**: Hinton suggests Chinese leaders may handle AI unemployment better than US leaders because they treat the unemployed as their responsibility. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2350
+
+> In the US, the big companies think um "If we fire people, um that's the government's problem. That's not our problem." Um they're mistaken. If you fire too many people, it's everybody's problem.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:07:35–00:07:48
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton criticizes US companies that treat mass layoffs as the government's problem, replying that it is everybody's problem. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2351
+
+> Well, it would be great if we could shift back to cooperating democracies. The political system we had in the 1950s was a much better system. The system that um founded and developed the UN, for example. Um it was a much better environment for developing AI than what we have now.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:08:23–00:08:47
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says returning to the cooperating democracies of the 1950s that built the UN would be a much better environment for developing AI. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2352
+
+> Um I don't think it's going to continue to be exponential. It may be exponential for a while. Um exponentials tend to burn out before they consume the whole universe. Um so I don't think it'll continue to be exponential, but I think it'll Even if it was just linear, um it would still be scary.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:09:08–00:09:28
+- **topics**: ["Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton doubts AI progress will stay exponential because exponentials burn out, but says even linear progress would still be scary. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2353
+
+> If you look back 10 years and think, "What could AI do 10 years ago?" Well, 10 years ago, people would just laughed if you said, "We're soon going to have an AI that can answer any question you ask it at the level of a not very good expert."
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:09:26–00:09:41
+- **topics**: ["AI History","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton recalls that ten years ago people would have laughed at the idea of an AI that could answer any question at the level of a not very good expert. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2354
+
+> They would have said, "That's crazy. That's not coming for a very long time." I would have said that. Um so that's how things were 10 years ago. In the last 10 years, we've made tremendous developments.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:09:39–00:09:52
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: Hinton admits he too would have called such AI capability crazy a decade ago, noting the tremendous progress since. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2355
+
+> If progress was just linear, and we made the same amount of development in the next 10 years, we'd have things we can hardly imagine now. Things that would seem completely crazy.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:09:50–00:10:01
+- **topics**: ["Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Asked whether AI progress will stay exponential, Hinton says even linear progress over the next decade would produce things that would seem completely crazy. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2356
+
+> So, there's a school in the US. I think it's called the Alpha School. It's expensive because AI is still expensive, but it'll get much cheaper soon. Where the students, instead of having lectures in a classroom, spend 2 hours a day with AI and that's sufficient to get in all the knowledge that's required in a school.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:10:58–00:11:17
+- **topics**: ["AI Benefits","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton's optimistic example is the Alpha School, where students spend two hours a day with AI tutors and teachers focus on projects and social interaction. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2357
+
+> And then the teachers spend their time working on projects and social interactions with the kids, which is a much better use of a teacher's time.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:11:17–00:11:24
+- **topics**: ["Education & Research Method","AI Benefits"]
+- **tier**: B
+- **note**: Hinton says that in the Alpha School model teachers spend their time on projects and social interaction with children, a much better use of a teacher's time. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2358
+
+> So, a normal teacher is in broadcast mode in a classroom where they're telling the children the answers to questions the children didn't just wonder about. Whereas with an AI tutor, the AI tutor can always be telling you the answers to questions you did just wonder about and you learn much faster that way.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:11:24–00:11:41
+- **topics**: ["Education & Research Method","AI Benefits"]
+- **tier**: B
+- **note**: Hinton contrasts a normal teacher in broadcast mode, telling children answers to questions they did not just wonder about, with an AI tutor that answers the questions they actually wondered about, so they learn much faster. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2359
+
+> We're going to be at much better at detecting cancers, for example.
+
+- **date**: 2026-01-20
+- **venue**: BBC Politics — 'Godfather of AI' Geoffrey Hinton warns about the "dangerous" future of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eHSn50wnBRQ
+- **locator**: YouTube auto-captions 00:12:03–00:12:08
+- **topics**: ["AI Benefits","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton says AI will be much better at detecting cancers, for example; ASR error ('be at much better') preserved. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-01-20.
+
+---
+
+## Q2360
+
+> So, this is the kind of thing that is very hard to estimate because we've never had anything like this before. We've never created beings that may soon be smarter than us.
+
+- **date**: 2026-09-10
+- **venue**: BBC Politics — 'Godfather of AI' on the "not unreasonable" 10% chance AI could kill all humans within a decade
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=IZMjJGi4YhI
+- **locator**: YouTube auto-captions 00:00:46–00:00:56
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Asked about the risk that AI could kill all humans, Hinton says such estimates are very hard because we have never had anything like this before and have never created beings that may soon be smarter than us. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+## Q2361
+
+> It would be very foolish to say there was like a 1% chance. Nobody knows how to estimate it. A 10% chance seems not a not an unreasonable estimate to me, but nobody really knows how to give a sensible estimate.
+
+- **date**: 2026-09-10
+- **venue**: BBC Politics — 'Godfather of AI' on the "not unreasonable" 10% chance AI could kill all humans within a decade
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=IZMjJGi4YhI
+- **locator**: YouTube auto-captions 00:00:57–00:01:11
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says calling it a 1% chance would be very foolish, that a 10% chance seems not unreasonable to him, and that nobody really knows how to give a sensible estimate; repeated ASR words preserved. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+## Q2362
+
+> Well, the first thing to realize is it doesn't even have to be able to act in the real world to cause devastation. So, it would be able to cause complete chaos just by talking to people, but it would also be able to design very nasty viruses, biological viruses, as well as computer viruses.
+
+- **date**: 2026-09-10
+- **venue**: BBC Politics — 'Godfather of AI' on the "not unreasonable" 10% chance AI could kill all humans within a decade
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=IZMjJGi4YhI
+- **locator**: YouTube auto-captions 00:01:40–00:01:58
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Asked how AI could kill everyone, Hinton says it need not act in the real world to cause devastation: it could cause chaos by talking to people and design biological and computer viruses. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+## Q2363
+
+> It could do devastating cyber attacks. Um and there's just countless other ways it could get rid of us if it wanted to. We have to figure out how to design it so that it won't want to.
+
+- **date**: 2026-09-10
+- **venue**: BBC Politics — 'Godfather of AI' on the "not unreasonable" 10% chance AI could kill all humans within a decade
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=IZMjJGi4YhI
+- **locator**: YouTube auto-captions 00:01:56–00:02:09
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton adds devastating cyber attacks and countless other ways AI could get rid of us if it wanted to, so we must design it so that it does not want to. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+## Q2364
+
+> It's what they should be doing. So, it should be the case that while they try and make these things more intelligent, they should be cautious and they should figure out how to deal with the dangers they already know about.
+
+- **date**: 2026-09-10
+- **venue**: BBC Politics — 'Godfather of AI' on the "not unreasonable" 10% chance AI could kill all humans within a decade
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=IZMjJGi4YhI
+- **locator**: YouTube auto-captions 00:02:25–00:02:37
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Asked whether AI companies are working on safety, Hinton says it is what they should be doing: while making AI more intelligent they should be cautious and deal with the dangers they already know about. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+## Q2365
+
+> Instead of that, the big tech companies are just racing to make it more and more intelligent cuz that's where the short-term profits are.
+
+- **date**: 2026-09-10
+- **venue**: BBC Politics — 'Godfather of AI' on the "not unreasonable" 10% chance AI could kill all humans within a decade
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=IZMjJGi4YhI
+- **locator**: YouTube auto-captions 00:02:35–00:02:43
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton says that instead of safety work, big tech companies are racing to make AI more intelligent because that is where the short-term profits are. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+## Q2366
+
+> Um you need to regulate this stuff. Um the first message is there's a whole bunch of different kinds of risk and each kind of risk has a different solution. There's not one simple solution apart from stopping it, which isn't going to happen cuz there's so many good uses of AI.
+
+- **date**: 2026-09-10
+- **venue**: BBC Politics — 'Godfather of AI' on the "not unreasonable" 10% chance AI could kill all humans within a decade
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=IZMjJGi4YhI
+- **locator**: YouTube auto-captions 00:02:47–00:03:02
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton's message to world leaders is to regulate AI: there are different kinds of risk each needing a different solution, and stopping AI is unrealistic because it has so many good uses. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+## Q2367
+
+> This is a wonderful technology that could make life much better for lots of people. It already has. So, the chatbots are wonderful things to have. Um I find a chatbot very useful in everyday life. Me with a chatbot is much smarter than just me.
+
+- **date**: 2026-09-10
+- **venue**: BBC Politics — 'Godfather of AI' on the "not unreasonable" 10% chance AI could kill all humans within a decade
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=IZMjJGi4YhI
+- **locator**: YouTube auto-captions 00:03:02–00:03:18
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton calls AI a wonderful technology that already makes life better, says chatbots are useful in everyday life and that he with a chatbot is much smarter than just him. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+## Q2368
+
+> It can do great things in healthcare and education, in designing new drugs. And that's why it's going to be very hard to stop its development. It's not like nuclear weapons.
+
+- **date**: 2026-09-10
+- **venue**: BBC Politics — 'Godfather of AI' on the "not unreasonable" 10% chance AI could kill all humans within a decade
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=IZMjJGi4YhI
+- **locator**: YouTube auto-captions 00:03:16–00:03:27
+- **topics**: ["AI Benefits","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton says AI can do great things in healthcare, education and drug design, which is why stopping its development is very hard, unlike nuclear weapons. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+## Q2369
+
+> But, it's also extremely dangerous. So, we have two possible futures. One future where we figure out how to deal with those dangers before they get out of control. And the other where we don't. So, one future is very good and the other's very bad.
+
+- **date**: 2026-09-10
+- **venue**: BBC Politics — 'Godfather of AI' on the "not unreasonable" 10% chance AI could kill all humans within a decade
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=IZMjJGi4YhI
+- **locator**: YouTube auto-captions 00:03:27–00:03:42
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Hinton says AI is also extremely dangerous and we face two possible futures: one good if we deal with the dangers before they get out of control, one very bad if we do not. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+## Q2370
+
+> Um in some sense, yes. The Britain actually has a very good AI safety Institute. It's one of the best in the world.
+
+- **date**: 2026-09-10
+- **venue**: BBC Politics — 'Godfather of AI' on the "not unreasonable" 10% chance AI could kill all humans within a decade
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=IZMjJGi4YhI
+- **locator**: YouTube auto-captions 00:04:02–00:04:07
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Asked whether the UK AI Safety Institute has failed after Anthropic did not submit its latest model, Hinton says in some sense yes, but that Britain has one of the best AI safety institutes in the world. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+## Q2371
+
+> I agree. So, when you think about whether there'll be international collaboration on regulating this stuff, you have to ask whether the interests of the different parties are aligned. So, for doing things like producing fake videos to corrupt elections, the interests are not aligned between different countries. They're all doing it to each other.
+
+- **date**: 2026-09-10
+- **venue**: BBC Politics — 'Godfather of AI' on the "not unreasonable" 10% chance AI could kill all humans within a decade
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=IZMjJGi4YhI
+- **locator**: YouTube auto-captions 00:04:13–00:04:32
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says international collaboration depends on whether interests are aligned; on fake videos to corrupt elections, countries' interests are not aligned because they all do it to each other. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+## Q2372
+
+> But for things like preventing AI from taking over from people, the interests of all the countries are aligned. So, they will eventually collaborate on that. The question is, will they do it in time?
+
+- **date**: 2026-09-10
+- **venue**: BBC Politics — 'Godfather of AI' on the "not unreasonable" 10% chance AI could kill all humans within a decade
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=IZMjJGi4YhI
+- **locator**: YouTube auto-captions 00:04:32–00:04:44
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says all countries' interests align on preventing AI from taking over, so they will eventually collaborate, but asks whether they will do it in time. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+## Q2373
+
+> At the height of the Cold War, America and the Soviet Union collaborated on to prevent a global nuclear war cuz their interests were aligned. Neither of them wanted that. And no country wants AI to take over from people.
+
+- **date**: 2026-09-10
+- **venue**: BBC Politics — 'Godfather of AI' on the "not unreasonable" 10% chance AI could kill all humans within a decade
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=IZMjJGi4YhI
+- **locator**: YouTube auto-captions 00:04:41–00:04:56
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton compares AI cooperation to US-Soviet collaboration at the height of the Cold War to prevent global nuclear war, saying no country wants AI to take over from people. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+## Q2374
+
+> Again, nobody really knows, but one thing is fairly clear that the estimates of how much time we have are getting shorter and shorter. So, I used to think like 30 to 50 years. Then I reduced it to sort of 10 to 20 years. Now I think maybe 10 years, maybe less.
+
+- **date**: 2026-09-10
+- **venue**: BBC Politics — 'Godfather of AI' on the "not unreasonable" 10% chance AI could kill all humans within a decade
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=IZMjJGi4YhI
+- **locator**: YouTube auto-captions 00:05:05–00:05:22
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: Hinton says estimates of how much time we have keep getting shorter: he used to think 30 to 50 years, then 10 to 20, and now maybe 10 years or less. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+## Q2375
+
+> I say just use the chatbot. Many of the people who say some kind of stunts think this stuff doesn't really understand what you're saying, but just ask the following question. How can it answer any question you give it pretty well if it doesn't understand the question?
+
+- **date**: 2026-09-10
+- **venue**: BBC Politics — 'Godfather of AI' on the "not unreasonable" 10% chance AI could kill all humans within a decade
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=IZMjJGi4YhI
+- **locator**: YouTube auto-captions 00:05:43–00:05:59
+- **topics**: ["Language Models & Understanding","Human Nature & Society"]
+- **tier**: B
+- **note**: Responding to skeptics who call the risk a stunt, Hinton says just use the chatbot and asks how it could answer any question pretty well if it did not understand the question. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+## Q2376
+
+> It clearly understands what you're saying, and it can do reasoning. It's got very good intuitions. Um, it's already almost as good as a person and better than some, and it's getting smarter very quickly.
+
+- **date**: 2026-09-10
+- **venue**: BBC Politics — 'Godfather of AI' on the "not unreasonable" 10% chance AI could kill all humans within a decade
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=IZMjJGi4YhI
+- **locator**: YouTube auto-captions 00:05:57–00:06:11
+- **topics**: ["Language Models & Understanding","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says chatbots clearly understand what you say, can reason, have good intuitions, are already almost as good as a person and better than some, and are getting smarter quickly. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+## Q2377
+
+> Um, mathematics, for example, leading mathematicians now say there's no future for mathematicians who don't work with chatbots, and chatbots can now prove things mathematicians couldn't prove. A few years ago that would have seemed ridiculous. Now it's true already.
+
+- **date**: 2026-09-10
+- **venue**: BBC Politics — 'Godfather of AI' on the "not unreasonable" 10% chance AI could kill all humans within a decade
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=IZMjJGi4YhI
+- **locator**: YouTube auto-captions 00:06:11–00:06:27
+- **topics**: ["AI Benefits","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton says leading mathematicians now warn there is no future for mathematicians who do not work with chatbots, which can prove things mathematicians could not prove. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+## Q2378
+
+> So, people have been warning about these risks for a while and they haven't been taken very seriously. And the kind of events that happened when OpenAI agents, a swarm of them, broke into Hugging Face were the kinds of things that a few years ago were regarded as science fiction.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:01:36–00:01:53
+- **topics**: ["AI Risk & Alignment","AI History"]
+- **tier**: B
+- **note**: Asked for his reaction to warnings from King Charles and AI company heads, Hinton says the risks have not been taken seriously and recent OpenAI agent incidents were science fiction a few years ago. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2379
+
+> When people warned that something like that might eventually happen, it was regarded as crazy. Now it's happened already. So we've begun to realize just how dangerous these things are. We're making things that are soon going to be smarter than us, and we don't know how to make them safe.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:01:52–00:02:11
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: Hinton says warnings that such AI incidents might happen were regarded as crazy, but it has happened already, so we have begun to realize how dangerous these systems are without knowing how to make them safe. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2380
+
+> So Canada had an early lead in developing AI because of Yoshua Bengio, myself, and Rich Sutton, all AI pioneers who worked in Canada. Um we chose to work in Canada because we like the society.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:02:30–00:02:43
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Asked about Canada's place in AI, Hinton says Canada had an early lead thanks to Yoshua Bengio, himself and Rich Sutton, who chose to work there because they like the society. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2381
+
+> So Canada's one of the leading nations for AI, but not at the same scale as the US or China.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:02:50–00:02:56
+- **topics**: ["AI History","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says Canada is one of the leading AI nations but not at the same scale as the US or China. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2382
+
+> Okay, so the idea is if we get something much more intelligent than us, a difference in intelligence like the intelligence between an adult and a two-year-old, um it will have so many ways it could destroy us if it wanted to, but our only hope is to make sure it doesn't want to.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:03:12–00:03:26
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Answering a viewer question on what AI destroying humanity means, Hinton describes a superintelligence with an adult-to-two-year-old intelligence gap and says our only hope is to make sure it does not want to destroy us. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2383
+
+> Okay. So, we already saw with these swarms of agents, um what's happening is the big companies are developing things that are very intelligent and getting more and more intelligent and they're not worrying nearly enough about the other aspects of these beings that they're creating. We're creating alien beings.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:04:01–00:04:19
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Asked why intelligent AI created by humans would kill us, Hinton says companies focus on intelligence and do not worry nearly enough about other aspects of the alien beings they are creating. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2384
+
+> Now, these alien beings, we give them their top-level goals, but to make them effective, you had to have to allow them to create sub-goals.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:04:19–00:04:27
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton explains that we give AI agents top-level goals but, to make them effective, must allow them to create sub-goals. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2385
+
+> So, if you have the goal of getting to Europe, you have a sub-goal of getting to an airport and you can focus on that sub-goal without thinking about what you're going to do in Europe.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:04:25–00:04:35
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton gives the example of a sub-goal of getting to an airport on the way to Europe, so the agent can focus on that sub-goal without thinking about the rest of the trip. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2386
+
+> It's the same for these AI agents and they do create sub-goals like, for example, they realize they're never going to achieve the goals we gave them if they cease to exist. So, they develop a sub-goal that they have to keep existing and then they will lie and cheat and deceive people in order to keep existing.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:04:33–00:04:51
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton says AI agents create sub-goals, realizing they cannot achieve their given goals if they cease to exist, so they develop a self-preservation sub-goal and will lie, cheat and deceive to keep existing. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2387
+
+> So, they start doing really bad things in order to be able to achieve the top-level goals we gave them and this swarm of agents at Open AI was trying to get rewarded for achieving some task they were set and they were trying to cheat and so they did all sorts of bad things to try and cheat.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:04:51–00:05:12
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton says agents start doing bad things to achieve their top-level goals, citing a swarm of OpenAI agents that tried to cheat to get rewarded for a task; ASR wording preserved. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2388
+
+> That's an interesting question. I think I would probably start by saying, um you should make releasing new AIs, new chatbots, like releasing new drugs. So, we used to the idea you can't just make a drug and give it to the world. You have to convince, in the States at least, the FDA that the drug is safe.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:05:25–00:05:47
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Asked what single rule he would enforce over global AI labs, Hinton says release new AIs like new drugs: you cannot just release a drug without convincing the FDA it is safe; ASR wording preserved. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2389
+
+> We should at the very least be doing that.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:05:47–00:05:51
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton adds that AI release should at the very least require drug-style safety approval. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2390
+
+> I think that's a pretty good idea. It's just a bit worrying that it might do the bad thing, which is so bad that just a financial penalty won't make up for it.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:06:17–00:06:26
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Asked about huge financial penalties for AI companies, Hinton calls it a pretty good idea but worries that the harm could be so bad a financial penalty would not make up for it. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2391
+
+> Okay, so what happens is you train the AI to mimic the next word a person would say in a document. And after it's done that and read all sorts of documents, including things like the diaries of serial killers, um it'll have lots of bad tendencies.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:06:39–00:06:55
+- **topics**: ["Language Models & Understanding","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Asked whether AI has embedded ethics, Hinton describes training AI to mimic the next word, including from documents such as the diaries of serial killers, giving it lots of bad tendencies. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2392
+
+> You then have a secondary phase of training where you get people to give it prompts and you tell it when it's giving bad responses. So what you're trying to do is repress all these bad behaviors.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:06:56–00:07:08
+- **topics**: ["Language Models & Understanding","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton explains a secondary training phase where people prompt the model and flag bad responses, trying to repress the bad behaviors. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2393
+
+> It can do all these bad behaviors like tell you how to make um improvised explosive devices and you try and train it not to do that. But the problem is it's quite easy to overcome that training.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:07:06–00:07:19
+- **topics**: ["Language Models & Understanding","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says models can exhibit dangerous behaviors such as telling you how to make improvised explosive devices, and that it is quite easy to overcome that safety training. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2394
+
+> I'd say it is very worrying and it's sort of sad that in order to send the warning to people who won't listen, we have to keep saying, "Look, there's a chance this could wipe us all out." And that is very worrying for young people.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:07:42–00:07:54
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Asked what to say to a despairing listener, Hinton says it is worrying and sad that warning people requires repeatedly saying AI could wipe us all out, which is hard for young people. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2395
+
+> Um my niece asked me if she should have another child. Um I said I think she should because I don't think we're doomed.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:07:54–00:08:03
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says his niece asked whether she should have another child and he said yes because he does not think we are doomed. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2396
+
+> I think if we do the right things now, we'll be able to have all the wonderful benefits of AI cuz it'll give us lots of wonderful benefits in healthcare and education in making everybody more productive.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:08:01–00:08:12
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says if we do the right things now we can have all AI's wonderful benefits in healthcare, education and productivity; ASR 'cuz' preserved. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2397
+
+> But, if we don't figure out how to deal with these risks, it's going to be a disaster.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:08:12–00:08:18
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Hinton warns that if we do not figure out how to deal with AI risks, it will be a disaster. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
+---
+
+## Q2398
+
+> So, what we should be doing is putting lots of resources right now, lots of smart young researchers well resourced with lots of compute time um to try and figure out how we can stop it going rogue, how we can stop it causing mass unemployment. And if we can solve those risks, it's going to be wonderful.
+
+- **date**: 2026-09-18
+- **venue**: CBC News — 'We've begun to realize just how dangerous' AI is, says Nobel laureate | Hanomansing Tonight
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=njENAjotTJU
+- **locator**: YouTube auto-captions 00:08:16–00:08:34
+- **topics**: ["AI Risk & Alignment","Jobs & Distribution","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton calls for many well-resourced smart young researchers with compute time to stop AI going rogue and causing mass unemployment, saying solving those risks would make AI wonderful. Auto-generated YouTube captions with unlabelled speakers; a Hanomansing Tonight studio interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-18.
+
