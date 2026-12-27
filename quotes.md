@@ -12768,3 +12768,108 @@
 - **tier**: B
 - **note**: Direct quotation to the Guardian on his remaining hope that catastrophe can be averted.
 
+---
+
+## Q0852
+
+> Unlike binary units, rectified linear units preserve information about relative intensities as information travels through multiple layers of feature detectors.
+
+- **date**: 2010-06
+- **venue**: Rectified Linear Units Improve Restricted Boltzmann Machines — Nair & Hinton (ICML 2010, Proceedings of the 27th International Conference on Machine Learning)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/reluICML.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Closing sentence of the abstract: unlike binary units, rectified linear units preserve relative intensity information across layers. Quoted from Hinton's author-hosted PDF; PDF ligatures and line-break hyphenation normalized.
+
+---
+
+## Q0853
+
+> Compared with binary units, these units learn features that are better for object recognition on the NORB dataset and face verification on the Labeled Faces in the Wild dataset.
+
+- **date**: 2010-06
+- **venue**: Rectified Linear Units Improve Restricted Boltzmann Machines — Nair & Hinton (ICML 2010, Proceedings of the 27th International Conference on Machine Learning)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/reluICML.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Results sentence from the abstract on NORB object recognition and Labeled Faces in the Wild verification. Quoted from Hinton's author-hosted PDF; PDF ligatures and line-break hyphenation normalized.
+
+---
+
+## Q0854
+
+> Restricted Boltzmann machines were developed using binary stochastic hidden units.
+
+- **date**: 2010-06
+- **venue**: Rectified Linear Units Improve Restricted Boltzmann Machines — Nair & Hinton (ICML 2010, Proceedings of the 27th International Conference on Machine Learning)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/reluICML.pdf
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract. Quoted from Hinton's author-hosted PDF; PDF ligatures and line-break hyphenation normalized.
+
+---
+
+## Q0855
+
+> This requires a certain amount of practical experience to decide how to set the values of numerical meta-parameters such as the learning rate, the momentum, the weight-cost, the sparsity target, the initial values of the weights, the number of hidden units and the size of each mini-batch.
+
+- **date**: 2010-08-02
+- **venue**: A Practical Guide to Training Restricted Boltzmann Machines — Geoffrey Hinton (University of Toronto, UTML TR 2010-003, Version 1)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/guideTR.pdf
+- **locator**: Section 1 (Introduction), paragraph 2
+- **topics**: ["Learning Algorithms","Education & Research Method"]
+- **tier**: A
+- **note**: From the introduction: training RBMs with contrastive divergence requires practical experience in setting numerical meta-parameters. Quoted from Hinton's author-hosted technical report PDF; ligatures normalized.
+
+---
+
+## Q0856
+
+> There are also decisions to be made about what types of units to use, whether to update their states stochastically or deterministically, how many times to update the states of the hidden units for each training case, and whether to start each sequence of state updates at a data-vector.
+
+- **date**: 2010-08-02
+- **venue**: A Practical Guide to Training Restricted Boltzmann Machines — Geoffrey Hinton (University of Toronto, UTML TR 2010-003, Version 1)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/guideTR.pdf
+- **locator**: Section 1 (Introduction), paragraph 2
+- **topics**: ["Learning Algorithms","Education & Research Method"]
+- **tier**: A
+- **note**: From the introduction: the further design decisions involved in training RBMs. Quoted from Hinton's author-hosted technical report PDF; ligatures normalized.
+
+---
+
+## Q0857
+
+> In addition, it is useful to know how to monitor the progress of learning and when to terminate the training.
+
+- **date**: 2010-08-02
+- **venue**: A Practical Guide to Training Restricted Boltzmann Machines — Geoffrey Hinton (University of Toronto, UTML TR 2010-003, Version 1)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/guideTR.pdf
+- **locator**: Section 1 (Introduction), paragraph 2
+- **topics**: ["Learning Algorithms","Education & Research Method"]
+- **tier**: A
+- **note**: Closing sentence of the introduction's second paragraph. Quoted from Hinton's author-hosted technical report PDF; ligatures normalized.
+
+---
+
+## Q0858
+
+> Their most important use is as learning modules that are composed to form deep belief nets (Hinton et al., 2006a).
+
+- **date**: 2010-08-02
+- **venue**: A Practical Guide to Training Restricted Boltzmann Machines — Geoffrey Hinton (University of Toronto, UTML TR 2010-003, Version 1)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/guideTR.pdf
+- **locator**: Section 1 (Introduction), paragraph 1
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: From the introduction: RBMs' most important use is as learning modules composed into deep belief nets. Quoted from Hinton's author-hosted technical report PDF; ligatures normalized.
+
