@@ -1,4 +1,4 @@
-# Data Specification (Schema v1.27)
+# Data Specification (Schema v1.28)
 
 This file describes the structure, fields, values, and validation rules of `quotes.md`. The validator is `scripts/validate.py`.
 
@@ -169,3 +169,4 @@ Validation must pass before committing. A change to fields or the vocabulary is 
 - **v1.25 (2026-12-28)**: Corpus expanded from 1551 to 1569 quotes across 125 verified sources; added the 2010 Google Tech Talk 'Recent Developments in Deep Learning' (manual captions). A YouTube re-upload of the official Nobel Prize interview (2024-12-06) was checked and excluded as a duplicate of the existing Nobel transcript source. No schema fields or vocabulary changed.
 - **v1.26 (2026-12-28)**: Corpus expanded from 1569 to 1638 quotes across 143 verified sources; added eighteen Hinton co-authored papers (1990–2026) quoted from author-hosted PDFs. No schema fields or vocabulary changed.
 - **v1.27 (2026-12-28)**: Corpus expanded from 1638 to 1772 quotes across 156 verified sources; added thirteen English text sources from 2023–2026, including Hinton's own TIME guest essay (tier A). No schema fields or vocabulary changed.
+- **v1.28 (2026-12-28)**: Corpus expanded from 1772 to 1855 quotes across 160 verified sources; added two manual-caption videos (University of Toronto conversation with Fei-Fei Li; MIT Judith Richter Lecture) and two auto-captioned videos (FT Live panel; WBUR/NPR Here & Now). No schema fields or vocabulary changed.
