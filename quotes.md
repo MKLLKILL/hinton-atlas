@@ -43983,3 +43983,1683 @@
 - **tier**: B
 - **note**: Hinton says much more curation of pre-training data is needed. Uploaded 2026-11-20. Auto-generated YouTube captions with '>>' speaker-turn markers; Hinton is introduced as the opening remote speaker at 00:18:45 and these are his keynote and Q&A remarks, attribution inferred from the turn markers and question context, and caption errors are preserved.
 
+---
+
+## Q2933
+
+> Likewise, the search for controllers that enable physics-based models to produce desired animations usually entails formidable computational cost.
+
+- **date**: 1998-07
+- **venue**: NeuroAnimator: Fast Neural Network Emulation and Control of Physics-Based Models — Grzeszczuk, Terzopoulos & Hinton (Proc. ACM SIGGRAPH 98, 1998)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/siggraph98.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: SIGGRAPH 1998 paper showing that neural networks can emulate and control physics-based animation models; quoted from the author-hosted PDF text layer, in which a few line-broken hyphens are lost (e.g. "physicsbased" in sentences 1 and 5), so only clean sentences are quoted.
+
+---
+
+## Q2934
+
+> This paper demonstrates the possibility of replacing the numerical simulation and control of dynamic models with a dramatically more efficient alternative.
+
+- **date**: 1998-07
+- **venue**: NeuroAnimator: Fast Neural Network Emulation and Control of Physics-Based Models — Grzeszczuk, Terzopoulos & Hinton (Proc. ACM SIGGRAPH 98, 1998)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/siggraph98.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: SIGGRAPH 1998 paper showing that neural networks can emulate and control physics-based animation models; quoted from the author-hosted PDF text layer, in which a few line-broken hyphens are lost (e.g. "physicsbased" in sentences 1 and 5), so only clean sentences are quoted.
+
+---
+
+## Q2935
+
+> Depending on the model, its neural network emulator can yield physically realistic animation one or two orders of magnitude faster than conventional numerical simulation.
+
+- **date**: 1998-07
+- **venue**: NeuroAnimator: Fast Neural Network Emulation and Control of Physics-Based Models — Grzeszczuk, Terzopoulos & Hinton (Proc. ACM SIGGRAPH 98, 1998)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/siggraph98.pdf
+- **locator**: Abstract, sentence 6
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: SIGGRAPH 1998 paper showing that neural networks can emulate and control physics-based animation models; quoted from the author-hosted PDF text layer, in which a few line-broken hyphens are lost (e.g. "physicsbased" in sentences 1 and 5), so only clean sentences are quoted.
+
+---
+
+## Q2936
+
+> Furthermore, by exploiting the network structure of the NeuroAnimator, we introduce a fast algorithm for learning controllers that enables either physics-based models or their neural network emulators to synthesize motions satisfying prescribed animation goals.
+
+- **date**: 1998-07
+- **venue**: NeuroAnimator: Fast Neural Network Emulation and Control of Physics-Based Models — Grzeszczuk, Terzopoulos & Hinton (Proc. ACM SIGGRAPH 98, 1998)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/siggraph98.pdf
+- **locator**: Abstract, sentence 7
+- **topics**: ["Learning Algorithms","Research Career"]
+- **tier**: A
+- **note**: SIGGRAPH 1998 paper showing that neural networks can emulate and control physics-based animation models; quoted from the author-hosted PDF text layer, in which a few line-broken hyphens are lost (e.g. "physicsbased" in sentences 1 and 5), so only clean sentences are quoted.
+
+---
+
+## Q2937
+
+> High dimensional data that lies on or near a low dimensional manifold can be described by a collection of local linear models.
+
+- **date**: 2001-12
+- **venue**: Global Coordination of Local Linear Models — Roweis, Saul & Hinton (NIPS 2001, Advances in Neural Information Processing Systems 14, published 2002)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/globalcoord.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: NIPS 2001 paper on globally coordinating local linear models of a low-dimensional manifold; quoted from the author-hosted PDF text layer, whose abstract is clean except for the usual dropped author-affiliation markers in the header.
+
+---
+
+## Q2938
+
+> Such a description, however, does not provide a global parameterization of the manifold—arguably an important goal of unsupervised learning.
+
+- **date**: 2001-12
+- **venue**: Global Coordination of Local Linear Models — Roweis, Saul & Hinton (NIPS 2001, Advances in Neural Information Processing Systems 14, published 2002)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/globalcoord.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: NIPS 2001 paper on globally coordinating local linear models of a low-dimensional manifold; quoted from the author-hosted PDF text layer, whose abstract is clean except for the usual dropped author-affiliation markers in the header.
+
+---
+
+## Q2939
+
+> Our local linear models are represented by a mixture of factor analyzers, and the "global coordination" of these models is achieved by adding a regularizing term to the standard maximum likelihood objective function.
+
+- **date**: 2001-12
+- **venue**: Global Coordination of Local Linear Models — Roweis, Saul & Hinton (NIPS 2001, Advances in Neural Information Processing Systems 14, published 2002)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/globalcoord.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: NIPS 2001 paper on globally coordinating local linear models of a low-dimensional manifold; quoted from the author-hosted PDF text layer, whose abstract is clean except for the usual dropped author-affiliation markers in the header.
+
+---
+
+## Q2940
+
+> The regularizer takes the form of a Kullback-Leibler divergence and illustrates an unexpected application of variational methods: not to perform approximate inference in intractable probabilistic models, but to learn more useful internal representations in tractable ones.
+
+- **date**: 2001-12
+- **venue**: Global Coordination of Local Linear Models — Roweis, Saul & Hinton (NIPS 2001, Advances in Neural Information Processing Systems 14, published 2002)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/globalcoord.pdf
+- **locator**: Abstract, sentence 7
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: NIPS 2001 paper on globally coordinating local linear models of a low-dimensional manifold; quoted from the author-hosted PDF text layer, whose abstract is clean except for the usual dropped author-affiliation markers in the header.
+
+---
+
+## Q2941
+
+> We present a new way of interpreting ICA as a probability density model and a new way of fitting this model to data.
+
+- **date**: 2001-12
+- **venue**: A New View of ICA — Hinton, Welling, Teh & Osindero (ICA 2001, Proceedings of the 3rd International Conference on Independent Component Analysis and Blind Signal Separation, San Diego)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ica2001.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: ICA 2001 paper reinterpreting independent component analysis as a probability density model; quoted from the author-hosted PDF text layer. The abstract consists of only two sentences, both clean.
+
+---
+
+## Q2942
+
+> The advantage of our approach is that it suggests simple, novel extensions to overcomplete, undercomplete and multilayer non-linear versions of ICA.
+
+- **date**: 2001-12
+- **venue**: A New View of ICA — Hinton, Welling, Teh & Osindero (ICA 2001, Proceedings of the 3rd International Conference on Independent Component Analysis and Blind Signal Separation, San Diego)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ica2001.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: ICA 2001 paper reinterpreting independent component analysis as a probability density model; quoted from the author-hosted PDF text layer. The abstract consists of only two sentences, both clean.
+
+---
+
+## Q2943
+
+> In models that define probabilities via energies, maximum likelihood learning typically involves using Markov Chain Monte Carlo to sample from the model's distribution.
+
+- **date**: 2003-12
+- **venue**: Wormholes Improve Contrastive Divergence — Hinton & Welling (NIPS 2003, Advances in Neural Information Processing Systems 16, published 2004)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/worm.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: NIPS 2003 paper proposing long-range data-suggested MCMC moves ("wormholes") to improve contrastive divergence; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q2944
+
+> But if the data distribution contains modes separated by regions of very low density, brief MCMC will not ensure that different modes have the correct relative energies because it cannot move particles from one mode to another.
+
+- **date**: 2003-12
+- **venue**: Wormholes Improve Contrastive Divergence — Hinton & Welling (NIPS 2003, Advances in Neural Information Processing Systems 16, published 2004)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/worm.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: NIPS 2003 paper proposing long-range data-suggested MCMC moves ("wormholes") to improve contrastive divergence; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q2945
+
+> We show how to improve brief MCMC by allowing long-range moves that are suggested by the data distribution.
+
+- **date**: 2003-12
+- **venue**: Wormholes Improve Contrastive Divergence — Hinton & Welling (NIPS 2003, Advances in Neural Information Processing Systems 16, published 2004)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/worm.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: NIPS 2003 paper proposing long-range data-suggested MCMC moves ("wormholes") to improve contrastive divergence; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q2946
+
+> Maximum-likelihood (ML) learning of Markov random fields is challenging because it requires estimates of averages that have an exponential number of terms.
+
+- **date**: 2005-01
+- **venue**: On Contrastive Divergence Learning — Carreira-Perpiñán & Hinton (AISTATS 2005, Proceedings of the 10th International Workshop on Artificial Intelligence and Statistics, Barbados)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cdmiguel.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: AISTATS 2005 paper analyzing the bias of contrastive divergence (CD) learning; quoted from the author-hosted PDF text layer, whose abstract is clean (the author line itself has garbled accents in the text layer, not quoted).
+
+---
+
+## Q2947
+
+> Markov chain Monte Carlo methods typically take a long time to converge on unbiased estimates, but Hinton (2002) showed that if the Markov chain is only run for a few steps, the learning can still work well and it approximately minimizes a different function called "contrastive divergence" (CD).
+
+- **date**: 2005-01
+- **venue**: On Contrastive Divergence Learning — Carreira-Perpiñán & Hinton (AISTATS 2005, Proceedings of the 10th International Workshop on Artificial Intelligence and Statistics, Barbados)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cdmiguel.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: AISTATS 2005 paper analyzing the bias of contrastive divergence (CD) learning; quoted from the author-hosted PDF text layer, whose abstract is clean (the author line itself has garbled accents in the text layer, not quoted).
+
+---
+
+## Q2948
+
+> Here, we study the properties of CD learning and show that it provides biased estimates in general, but that the bias is typically very small.
+
+- **date**: 2005-01
+- **venue**: On Contrastive Divergence Learning — Carreira-Perpiñán & Hinton (AISTATS 2005, Proceedings of the 10th International Workshop on Artificial Intelligence and Statistics, Barbados)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cdmiguel.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: AISTATS 2005 paper analyzing the bias of contrastive divergence (CD) learning; quoted from the author-hosted PDF text layer, whose abstract is clean (the author line itself has garbled accents in the text layer, not quoted).
+
+---
+
+## Q2949
+
+> Fast CD learning can therefore be used to get close to an ML solution and slow ML learning can then be used to fine-tune the CD solution.
+
+- **date**: 2005-01
+- **venue**: On Contrastive Divergence Learning — Carreira-Perpiñán & Hinton (AISTATS 2005, Proceedings of the 10th International Workshop on Artificial Intelligence and Statistics, Barbados)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cdmiguel.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: AISTATS 2005 paper analyzing the bias of contrastive divergence (CD) learning; quoted from the author-hosted PDF text layer, whose abstract is clean (the author line itself has garbled accents in the text layer, not quoted).
+
+---
+
+## Q2950
+
+> We describe a way of modelling high-dimensional data-vectors by using an unsupervised, non-linear, multilayer neural network in which the activity of each neuron-like unit makes an additive contribution to a global energy score that indicates how surprised the network is by the data-vector.
+
+- **date**: 2006-07
+- **venue**: Unsupervised Discovery of Non-Linear Structure using Contrastive Backpropagation — Hinton, Osindero, Welling & Teh (Cognitive Science 30(4), 725–731, 2006)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cbpweb.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Cognitive Science 2006 paper on learning features and constraints without a supervision signal via contrastive backpropagation; quoted from the author-hosted PDF text layer. The abstract has two sentences; one further quote comes from the opening body paragraph, which is clean.
+
+---
+
+## Q2951
+
+> The connection weights which determine how the activity of each unit depends on the activities in earlier layers are learned by minimizing the energy assigned to data-vectors that are actually observed and maximizing the energy assigned to "confabulations" that are generated by perturbing an observed data-vector in a direction that decreases its energy under the current model.
+
+- **date**: 2006-07
+- **venue**: Unsupervised Discovery of Non-Linear Structure using Contrastive Backpropagation — Hinton, Osindero, Welling & Teh (Cognitive Science 30(4), 725–731, 2006)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cbpweb.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Cognitive Science 2006 paper on learning features and constraints without a supervision signal via contrastive backpropagation; quoted from the author-hosted PDF text layer. The abstract has two sentences; one further quote comes from the opening body paragraph, which is clean.
+
+---
+
+## Q2952
+
+> In this paper we show how to use backpropagation to learn features and constraints when each input vector is not accompanied by a supervision signal that specifies the desired output.
+
+- **date**: 2006-07
+- **venue**: Unsupervised Discovery of Non-Linear Structure using Contrastive Backpropagation — Hinton, Osindero, Welling & Teh (Cognitive Science 30(4), 725–731, 2006)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cbpweb.pdf
+- **locator**: Body, opening paragraph, sentence 3
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Cognitive Science 2006 paper on learning features and constraints without a supervision signal via contrastive backpropagation; quoted from the author-hosted PDF text layer. The abstract has two sentences; one further quote comes from the opening body paragraph, which is clean.
+
+---
+
+## Q2953
+
+> There have been many attempts to design such an algorithm, but until recently they all suffered from serious computational weaknesses.
+
+- **date**: 2006-10-26
+- **venue**: To Recognize Shapes, First Learn to Generate Images — Hinton (University of Toronto Technical Report UTML TR 2006-004, 2006-10-26; later published in Computational Neuroscience: Theoretical Insights into Brain Function, Elsevier, 2007)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/montrealTR.pdf
+- **locator**: Opening summary, sentence 2
+- **topics**: ["Learning Algorithms","AI History","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: University of Toronto technical report (later an Elsevier chapter) on combining generative learning strategies into hybrid methods for multilayer networks; quoted from the author-hosted PDF text layer, in which the first summary sentence loses the hyphen in "highdimensional", so only clean sentences are quoted.
+
+---
+
+## Q2954
+
+> This chapter describes several of the proposed algorithms and shows how they can be combined to produce hybrid methods that work efficiently in networks with many layers and millions of adaptive connections.
+
+- **date**: 2006-10-26
+- **venue**: To Recognize Shapes, First Learn to Generate Images — Hinton (University of Toronto Technical Report UTML TR 2006-004, 2006-10-26; later published in Computational Neuroscience: Theoretical Insights into Brain Function, Elsevier, 2007)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/montrealTR.pdf
+- **locator**: Opening summary, sentence 3
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: University of Toronto technical report (later an Elsevier chapter) on combining generative learning strategies into hybrid methods for multilayer networks; quoted from the author-hosted PDF text layer, in which the first summary sentence loses the hyphen in "highdimensional", so only clean sentences are quoted.
+
+---
+
+## Q2955
+
+> Learning the weights of a single feature detector is quite easy if we are given both the inputs to the feature detector and its desired firing behaviour, but learning is much more difficult if we are not told how the intermediate layers of feature detectors ought to behave.
+
+- **date**: 2006-10-26
+- **venue**: To Recognize Shapes, First Learn to Generate Images — Hinton (University of Toronto Technical Report UTML TR 2006-004, 2006-10-26; later published in Computational Neuroscience: Theoretical Insights into Brain Function, Elsevier, 2007)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/montrealTR.pdf
+- **locator**: Section "Five strategies for learning multilayer networks", paragraph 1, sentence 5
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: University of Toronto technical report (later an Elsevier chapter) on combining generative learning strategies into hybrid methods for multilayer networks; quoted from the author-hosted PDF text layer, in which the first summary sentence loses the hyphen in "highdimensional", so only clean sentences are quoted.
+
+---
+
+## Q2956
+
+> These intermediate feature detectors are called "hidden units" because their desired states cannot be observed.
+
+- **date**: 2006-10-26
+- **venue**: To Recognize Shapes, First Learn to Generate Images — Hinton (University of Toronto Technical Report UTML TR 2006-004, 2006-10-26; later published in Computational Neuroscience: Theoretical Insights into Brain Function, Elsevier, 2007)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/montrealTR.pdf
+- **locator**: Section "Five strategies for learning multilayer networks", paragraph 1, sentence 6
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: University of Toronto technical report (later an Elsevier chapter) on combining generative learning strategies into hybrid methods for multilayer networks; quoted from the author-hosted PDF text layer, in which the first summary sentence loses the hyphen in "highdimensional", so only clean sentences are quoted.
+
+---
+
+## Q2957
+
+> The supremacy of n-gram models in statistical language modelling has recently been challenged by parametric models that use distributed representations to counteract the difficulties caused by data sparsity.
+
+- **date**: 2007-06
+- **venue**: Three New Graphical Models for Statistical Language Modelling — Mnih & Hinton (ICML 2007, Proceedings of the 24th International Conference on Machine Learning, Corvallis, Oregon)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/threenew.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: ICML 2007 paper proposing three probabilistic language models with distributed word representations; quoted from the author-hosted PDF text layer, in which the final abstract sentence loses a hyphen in "ngram", so only clean sentences are quoted.
+
+---
+
+## Q2958
+
+> We propose three new probabilistic language models that define the distribution of the next word in a sequence given several preceding words by using distributed representations of those words.
+
+- **date**: 2007-06
+- **venue**: Three New Graphical Models for Statistical Language Modelling — Mnih & Hinton (ICML 2007, Proceedings of the 24th International Conference on Machine Learning, Corvallis, Oregon)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/threenew.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: ICML 2007 paper proposing three probabilistic language models with distributed word representations; quoted from the author-hosted PDF text layer, in which the final abstract sentence loses a hyphen in "ngram", so only clean sentences are quoted.
+
+---
+
+## Q2959
+
+> We show how real-valued distributed representations for words can be learned at the same time as learning a large set of stochastic binary hidden features that are used to predict the distributed representation of the next word from previous distributed representations.
+
+- **date**: 2007-06
+- **venue**: Three New Graphical Models for Statistical Language Modelling — Mnih & Hinton (ICML 2007, Proceedings of the 24th International Conference on Machine Learning, Corvallis, Oregon)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/threenew.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: ICML 2007 paper proposing three probabilistic language models with distributed word representations; quoted from the author-hosted PDF text layer, in which the final abstract sentence loses a hyphen in "ngram", so only clean sentences are quoted.
+
+---
+
+## Q2960
+
+> Adding connections from the previous states of the binary hidden features improves performance as does adding direct connections between the real-valued distributed representations.
+
+- **date**: 2007-06
+- **venue**: Three New Graphical Models for Statistical Language Modelling — Mnih & Hinton (ICML 2007, Proceedings of the 24th International Conference on Machine Learning, Corvallis, Oregon)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/threenew.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: ICML 2007 paper proposing three probabilistic language models with distributed word representations; quoted from the author-hosted PDF text layer, in which the final abstract sentence loses a hyphen in "ngram", so only clean sentences are quoted.
+
+---
+
+## Q2961
+
+> We show how to use unlabeled data and a deep belief net (DBN) to learn a good covariance kernel for a Gaussian process.
+
+- **date**: 2007-12
+- **venue**: Using Deep Belief Nets to Learn Covariance Kernels for Gaussian Processes — Salakhutdinov & Hinton (NIPS 2007, Advances in Neural Information Processing Systems 20)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/dbngp.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: NIPS 2007 paper using deep belief nets to learn covariance kernels for Gaussian processes; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q2962
+
+> We first learn a deep generative model of the unlabeled data using the fast, greedy algorithm introduced by [7].
+
+- **date**: 2007-12
+- **venue**: Using Deep Belief Nets to Learn Covariance Kernels for Gaussian Processes — Salakhutdinov & Hinton (NIPS 2007, Advances in Neural Information Processing Systems 20)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/dbngp.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: NIPS 2007 paper using deep belief nets to learn covariance kernels for Gaussian processes; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q2963
+
+> If the data is high-dimensional and highly-structured, a Gaussian kernel applied to the top layer of features in the DBN works much better than a similar kernel applied to the raw input.
+
+- **date**: 2007-12
+- **venue**: Using Deep Belief Nets to Learn Covariance Kernels for Gaussian Processes — Salakhutdinov & Hinton (NIPS 2007, Advances in Neural Information Processing Systems 20)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/dbngp.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: NIPS 2007 paper using deep belief nets to learn covariance kernels for Gaussian processes; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q2964
+
+> Performance at both regression and classification can then be further improved by using backpropagation through the DBN to discriminatively fine-tune the covariance kernel.
+
+- **date**: 2007-12
+- **venue**: Using Deep Belief Nets to Learn Covariance Kernels for Gaussian Processes — Salakhutdinov & Hinton (NIPS 2007, Advances in Neural Information Processing Systems 20)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/dbngp.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: NIPS 2007 paper using deep belief nets to learn covariance kernels for Gaussian processes; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q2965
+
+> We describe an efficient learning procedure for multilayer generative models that combine the best aspects of Markov random fields and deep, directed belief nets.
+
+- **date**: 2007-12
+- **venue**: Modeling image patches with a directed hierarchy of Markov random fields — Osindero & Hinton (NIPS 2007, Advances in Neural Information Processing Systems 20)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/lateral.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: NIPS 2007 paper on multilayer generative models combining directed belief nets with lateral Markov random fields; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q2966
+
+> The generative models can be learned one layer at a time and when learning is complete they have a very fast inference procedure for computing a good approximation to the posterior distribution in all of the hidden layers.
+
+- **date**: 2007-12
+- **venue**: Modeling image patches with a directed hierarchy of Markov random fields — Osindero & Hinton (NIPS 2007, Advances in Neural Information Processing Systems 20)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/lateral.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: NIPS 2007 paper on multilayer generative models combining directed belief nets with lateral Markov random fields; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q2967
+
+> Each hidden layer has its own MRF whose energy function is modulated by the top-down directed connections from the layer above.
+
+- **date**: 2007-12
+- **venue**: Modeling image patches with a directed hierarchy of Markov random fields — Osindero & Hinton (NIPS 2007, Advances in Neural Information Processing Systems 20)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/lateral.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: NIPS 2007 paper on multilayer generative models combining directed belief nets with lateral Markov random fields; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q2968
+
+> We show that this type of model is good at capturing the statistics of patches of natural images.
+
+- **date**: 2007-12
+- **venue**: Modeling image patches with a directed hierarchy of Markov random fields — Osindero & Hinton (NIPS 2007, Advances in Neural Information Processing Systems 20)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/lateral.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: NIPS 2007 paper on multilayer generative models combining directed belief nets with lateral Markov random fields; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q2969
+
+> In this note, we show that exponentially deep belief networks can approximate any distribution over binary vectors to arbitrary accuracy, even when the width of each layer is limited to the dimensionality of the data.
+
+- **date**: 2008-11
+- **venue**: Deep, Narrow Sigmoid Belief Networks Are Universal Approximators — Sutskever & Hinton (Neural Computation 20(11), 2629–2636, 2008)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/universal.pdf
+- **locator**: Opening summary, sentence 1
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: Neural Computation 2008 note showing that exponentially deep, narrow sigmoid belief networks are universal approximators; quoted from the author-hosted PDF text layer. The note has no separate abstract, so the two opening sentences of the note are quoted.
+
+---
+
+## Q2970
+
+> We further show that such networks can be greedily learned in an easy yet impractical way.
+
+- **date**: 2008-11
+- **venue**: Deep, Narrow Sigmoid Belief Networks Are Universal Approximators — Sutskever & Hinton (Neural Computation 20(11), 2629–2636, 2008)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/universal.pdf
+- **locator**: Opening summary, sentence 2
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Neural Computation 2008 note showing that exponentially deep, narrow sigmoid belief networks are universal approximators; quoted from the author-hosted PDF text layer. The note has no separate abstract, so the two opening sentences of the note are quoted.
+
+---
+
+## Q2971
+
+> Neural probabilistic language models (NPLMs) have been shown to be competitive with and occasionally superior to the widely-used n-gram language models.
+
+- **date**: 2008-12
+- **venue**: A Scalable Hierarchical Distributed Language Model — Mnih & Hinton (NIPS 2008, Advances in Neural Information Processing Systems 21, published 2009)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/andriytree.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: NIPS 2008 paper on a fast hierarchical neural language model with automatically constructed word trees; quoted from the author-hosted PDF text layer, in which sentence 3 has "nonhierarchical" without its line-break hyphen, so only clean sentences are quoted.
+
+---
+
+## Q2972
+
+> The main drawback of NPLMs is their extremely long training and testing times.
+
+- **date**: 2008-12
+- **venue**: A Scalable Hierarchical Distributed Language Model — Mnih & Hinton (NIPS 2008, Advances in Neural Information Processing Systems 21, published 2009)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/andriytree.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: NIPS 2008 paper on a fast hierarchical neural language model with automatically constructed word trees; quoted from the author-hosted PDF text layer, in which sentence 3 has "nonhierarchical" without its line-break hyphen, so only clean sentences are quoted.
+
+---
+
+## Q2973
+
+> We introduce a fast hierarchical language model along with a simple feature-based algorithm for automatic construction of word trees from the data.
+
+- **date**: 2008-12
+- **venue**: A Scalable Hierarchical Distributed Language Model — Mnih & Hinton (NIPS 2008, Advances in Neural Information Processing Systems 21, published 2009)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/andriytree.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: NIPS 2008 paper on a fast hierarchical neural language model with automatically constructed word trees; quoted from the author-hosted PDF text layer, in which sentence 3 has "nonhierarchical" without its line-break hyphen, so only clean sentences are quoted.
+
+---
+
+## Q2974
+
+> We then show that the resulting models can outperform non-hierarchical neural models as well as the best n-gram models.
+
+- **date**: 2008-12
+- **venue**: A Scalable Hierarchical Distributed Language Model — Mnih & Hinton (NIPS 2008, Advances in Neural Information Processing Systems 21, published 2009)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/andriytree.pdf
+- **locator**: Abstract, sentence 6
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: NIPS 2008 paper on a fast hierarchical neural language model with automatically constructed word trees; quoted from the author-hosted PDF text layer, in which sentence 3 has "nonhierarchical" without its line-break hyphen, so only clean sentences are quoted.
+
+---
+
+## Q2975
+
+> The Temporal Restricted Boltzmann Machine (TRBM) is a probabilistic model for sequences that is able to successfully model (i.e., generate nice-looking samples of) several very high dimensional sequences, such as motion capture data and the pixels of low resolution videos of balls bouncing in a box.
+
+- **date**: 2008-12
+- **venue**: The Recurrent Temporal Restricted Boltzmann Machine — Sutskever, Hinton & Taylor (NIPS 2008, Advances in Neural Information Processing Systems 21, published 2009)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/rtrbm.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Memory"]
+- **tier**: A
+- **note**: NIPS 2008 paper introducing the Recurrent Temporal Restricted Boltzmann Machine for sequence modeling; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q2976
+
+> The major disadvantage of the TRBM is that exact inference is extremely hard, since even computing a Gibbs update for a single variable of the posterior is exponentially expensive.
+
+- **date**: 2008-12
+- **venue**: The Recurrent Temporal Restricted Boltzmann Machine — Sutskever, Hinton & Taylor (NIPS 2008, Advances in Neural Information Processing Systems 21, published 2009)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/rtrbm.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: NIPS 2008 paper introducing the Recurrent Temporal Restricted Boltzmann Machine for sequence modeling; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q2977
+
+> In this paper we introduce the Recurrent TRBM, which is a very slight modification of the TRBM for which exact inference is very easy and exact gradient learning is almost tractable.
+
+- **date**: 2008-12
+- **venue**: The Recurrent Temporal Restricted Boltzmann Machine — Sutskever, Hinton & Taylor (NIPS 2008, Advances in Neural Information Processing Systems 21, published 2009)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/rtrbm.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: NIPS 2008 paper introducing the Recurrent Temporal Restricted Boltzmann Machine for sequence modeling; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q2978
+
+> We demonstrate that the RTRBM is better than an analogous TRBM at generating motion capture and videos of bouncing balls.
+
+- **date**: 2008-12
+- **venue**: The Recurrent Temporal Restricted Boltzmann Machine — Sutskever, Hinton & Taylor (NIPS 2008, Advances in Neural Information Processing Systems 21, published 2009)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/rtrbm.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","Memory"]
+- **tier**: A
+- **note**: NIPS 2008 paper introducing the Recurrent Temporal Restricted Boltzmann Machine for sequence modeling; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q2979
+
+> We introduce a new class of probabilistic latent variable model called the Implicit Mixture of Conditional Restricted Boltzmann Machines (imCRBM) for use in human pose tracking.
+
+- **date**: 2010-06
+- **venue**: Dynamical Binary Latent Variable Models for 3D Human Pose Tracking — Taylor, Sigal, Fleet & Hinton (CVPR 2010, IEEE Conference on Computer Vision and Pattern Recognition)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/gwtaylor_cvpr2010.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: CVPR 2010 paper introducing the implicit mixture of Conditional Restricted Boltzmann Machines for human pose tracking; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q2980
+
+> Key properties of the imCRBM are as follows: (1) learning is linear in the number of training exemplars so it can be learned from large datasets; (2) it learns coherent models of multiple activities; (3) it automatically discovers atomic "movemes"; and (4) it can infer transitions between activities, even when such transitions are not present in the training set.
+
+- **date**: 2010-06
+- **venue**: Dynamical Binary Latent Variable Models for 3D Human Pose Tracking — Taylor, Sigal, Fleet & Hinton (CVPR 2010, IEEE Conference on Computer Vision and Pattern Recognition)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/gwtaylor_cvpr2010.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: CVPR 2010 paper introducing the implicit mixture of Conditional Restricted Boltzmann Machines for human pose tracking; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q2981
+
+> The model handles difficult scenarios including multiple activities and transitions among activities.
+
+- **date**: 2010-06
+- **venue**: Dynamical Binary Latent Variable Models for 3D Human Pose Tracking — Taylor, Sigal, Fleet & Hinton (CVPR 2010, IEEE Conference on Computer Vision and Pattern Recognition)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/gwtaylor_cvpr2010.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: CVPR 2010 paper introducing the implicit mixture of Conditional Restricted Boltzmann Machines for human pose tracking; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q2982
+
+> This paper reports our recent exploration of the layer-by-layer learning strategy for training a multi-layer generative model of patches of speech spectrograms.
+
+- **date**: 2010-09
+- **venue**: Binary Coding of Speech Spectrograms Using a Deep Auto-encoder — Deng, Seltzer, Yu, Acero, Mohamed & Hinton (Interspeech 2010, 11th Annual Conference of the International Speech Communication Association, Makuhari, Chiba, Japan)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/speechauto.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Interspeech 2010 paper on layer-by-layer trained deep auto-encoders for binary coding of speech spectrograms; quoted from the author-hosted PDF text layer, in which sentences 4-6 lose line-break hyphens ("layer-bylayer", "overlapand-add", "logspectral"), so only clean sentences are quoted.
+
+---
+
+## Q2983
+
+> The top layer of the generative model learns binary codes that can be used for efficient compression of speech and could also be used for scalable speech recognition or rapid speech content retrieval.
+
+- **date**: 2010-09
+- **venue**: Binary Coding of Speech Spectrograms Using a Deep Auto-encoder — Deng, Seltzer, Yu, Acero, Mohamed & Hinton (Interspeech 2010, 11th Annual Conference of the International Speech Communication Association, Makuhari, Chiba, Japan)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/speechauto.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Interspeech 2010 paper on layer-by-layer trained deep auto-encoders for binary coding of speech spectrograms; quoted from the author-hosted PDF text layer, in which sentences 4-6 lose line-break hyphens ("layer-bylayer", "overlapand-add", "logspectral"), so only clean sentences are quoted.
+
+---
+
+## Q2984
+
+> Each layer of the generative model is fully connected to the layer below and the weights on these connections are pretrained efficiently by using the contrastive divergence approximation to the log likelihood gradient.
+
+- **date**: 2010-09
+- **venue**: Binary Coding of Speech Spectrograms Using a Deep Auto-encoder — Deng, Seltzer, Yu, Acero, Mohamed & Hinton (Interspeech 2010, 11th Annual Conference of the International Speech Communication Association, Makuhari, Chiba, Japan)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/speechauto.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Interspeech 2010 paper on layer-by-layer trained deep auto-encoders for binary coding of speech spectrograms; quoted from the author-hosted PDF text layer, in which sentences 4-6 lose line-break hyphens ("layer-bylayer", "overlapand-add", "logspectral"), so only clean sentences are quoted.
+
+---
+
+## Q2985
+
+> We describe a "log-bilinear" model that computes class probabilities by combining an input vector multiplicatively with a vector of binary latent variables.
+
+- **date**: 2010-12
+- **venue**: Gated Softmax Classification — Memisevic, Zach, Hinton & Pollefeys (NIPS 2010, Advances in Neural Information Processing Systems 23)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/gatedsoftmax.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: NIPS 2010 paper describing a log-bilinear classifier with binary latent variables; quoted from the author-hosted PDF text layer, whose abstract is clean (the closing quote in sentence 1 appears as a right double quotation mark in the PDF and is normalized to ASCII).
+
+---
+
+## Q2986
+
+> Even though the latent variables can take on exponentially many possible combinations of values, we can efficiently compute the exact probability of each class by marginalizing over the latent variables.
+
+- **date**: 2010-12
+- **venue**: Gated Softmax Classification — Memisevic, Zach, Hinton & Pollefeys (NIPS 2010, Advances in Neural Information Processing Systems 23)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/gatedsoftmax.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: NIPS 2010 paper describing a log-bilinear classifier with binary latent variables; quoted from the author-hosted PDF text layer, whose abstract is clean (the closing quote in sentence 1 appears as a right double quotation mark in the PDF and is normalized to ASCII).
+
+---
+
+## Q2987
+
+> The bilinear score-functions are defined using a three-dimensional weight tensor, and we show that factorizing this tensor allows the model to encode invariances inherent in a task by learning a dictionary of invariant basis functions.
+
+- **date**: 2010-12
+- **venue**: Gated Softmax Classification — Memisevic, Zach, Hinton & Pollefeys (NIPS 2010, Advances in Neural Information Processing Systems 23)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/gatedsoftmax.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: NIPS 2010 paper describing a log-bilinear classifier with binary latent variables; quoted from the author-hosted PDF text layer, whose abstract is clean (the closing quote in sentence 1 appears as a right double quotation mark in the PDF and is normalized to ASCII).
+
+---
+
+## Q2988
+
+> Experiments on a set of benchmark problems show that this fully probabilistic model can achieve classification performance that is competitive with (kernel) SVMs, backpropagation, and deep belief nets.
+
+- **date**: 2010-12
+- **venue**: Gated Softmax Classification — Memisevic, Zach, Hinton & Pollefeys (NIPS 2010, Advances in Neural Information Processing Systems 23)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/gatedsoftmax.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: NIPS 2010 paper describing a log-bilinear classifier with binary latent variables; quoted from the author-hosted PDF text layer, whose abstract is clean (the closing quote in sentence 1 appears as a right double quotation mark in the PDF and is normalized to ASCII).
+
+---
+
+## Q2989
+
+> Straightforward application of Deep Belief Nets (DBNs) to acoustic modeling produces a rich distributed representation of speech data that is useful for recognition and yields impressive results on the speaker-independent TIMIT phone recognition task.
+
+- **date**: 2010-12
+- **venue**: Phone Recognition with the Mean-Covariance Restricted Boltzmann Machine — Dahl, Ranzato, Mohamed & Hinton (NIPS 2010, Advances in Neural Information Processing Systems 23)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/mcphone.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: NIPS 2010 paper using the mean-covariance RBM to model speech covariance structure for TIMIT phone recognition; quoted from the author-hosted PDF text layer, in which sentence 2 loses a line-break hyphen ("diagonalcovariance"), so only clean sentences are quoted.
+
+---
+
+## Q2990
+
+> The mean-covariance restricted Boltzmann machine (mcRBM), first introduced for modeling natural images, is a much more representationally efficient and powerful way of modeling the covariance structure of speech data.
+
+- **date**: 2010-12
+- **venue**: Phone Recognition with the Mean-Covariance Restricted Boltzmann Machine — Dahl, Ranzato, Mohamed & Hinton (NIPS 2010, Advances in Neural Information Processing Systems 23)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/mcphone.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: NIPS 2010 paper using the mean-covariance RBM to model speech covariance structure for TIMIT phone recognition; quoted from the author-hosted PDF text layer, in which sentence 2 loses a line-break hyphen ("diagonalcovariance"), so only clean sentences are quoted.
+
+---
+
+## Q2991
+
+> The mcRBM features combined with DBNs allow us to achieve a phone error rate of 20.5%, which is superior to all published results on speaker-independent TIMIT to date.
+
+- **date**: 2010-12
+- **venue**: Phone Recognition with the Mean-Covariance Restricted Boltzmann Machine — Dahl, Ranzato, Mohamed & Hinton (NIPS 2010, Advances in Neural Information Processing Systems 23)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/mcphone.pdf
+- **locator**: Abstract, sentence 6
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: NIPS 2010 paper using the mean-covariance RBM to model speech covariance structure for TIMIT phone recognition; quoted from the author-hosted PDF text layer, in which sentence 2 loses a line-break hyphen ("diagonalcovariance"), so only clean sentences are quoted.
+
+---
+
+## Q2992
+
+> These limitations prevent multidimensional scaling from faithfully representing non-metric similarity data such as word associations or event co-occurrences.
+
+- **date**: 2012-01
+- **venue**: Visualizing non-metric similarities in multiple maps — van der Maaten & Hinton (Machine Learning 87(1), 33–55, 2012)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/multimaps.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Language Models & Understanding"]
+- **tier**: A
+- **note**: Journal paper extending t-SNE to multiple maps for visualizing non-metric similarities; quoted from the author-hosted Springer PDF text layer, in which the first abstract sentence loses one line-break hyphen ("lowdimensional"), so only clean sentences are quoted.
+
+---
+
+## Q2993
+
+> In particular, multidimensional scaling cannot faithfully represent intransitive pairwise similarities in a visualization, and it cannot faithfully visualize "central" objects.
+
+- **date**: 2012-01
+- **venue**: Visualizing non-metric similarities in multiple maps — van der Maaten & Hinton (Machine Learning 87(1), 33–55, 2012)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/multimaps.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Journal paper extending t-SNE to multiple maps for visualizing non-metric similarities; quoted from the author-hosted Springer PDF text layer, in which the first abstract sentence loses one line-break hyphen ("lowdimensional"), so only clean sentences are quoted.
+
+---
+
+## Q2994
+
+> The new technique, called multiple maps t-SNE, alleviates these problems by constructing a collection of maps that reveal complementary structure in the similarity data.
+
+- **date**: 2012-01
+- **venue**: Visualizing non-metric similarities in multiple maps — van der Maaten & Hinton (Machine Learning 87(1), 33–55, 2012)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/multimaps.pdf
+- **locator**: Abstract, sentence 7
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Journal paper extending t-SNE to multiple maps for visualizing non-metric similarities; quoted from the author-hosted Springer PDF text layer, in which the first abstract sentence loses one line-break hyphen ("lowdimensional"), so only clean sentences are quoted.
+
+---
+
+## Q2995
+
+> We apply multiple maps t-SNE to a large data set of word association data and to a data set of NIPS co-authorships, demonstrating its ability to successfully visualize non-metric similarities.
+
+- **date**: 2012-01
+- **venue**: Visualizing non-metric similarities in multiple maps — van der Maaten & Hinton (Machine Learning 87(1), 33–55, 2012)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/multimaps.pdf
+- **locator**: Abstract, sentence 8
+- **topics**: ["Learning Algorithms","Language Models & Understanding"]
+- **tier**: A
+- **note**: Journal paper extending t-SNE to multiple maps for visualizing non-metric similarities; quoted from the author-hosted Springer PDF text layer, in which the first abstract sentence loses one line-break hyphen ("lowdimensional"), so only clean sentences are quoted.
+
+---
+
+## Q2996
+
+> Gaussian mixture models are currently the dominant technique for modeling the emission distribution of hidden Markov models for speech recognition.
+
+- **date**: 2012-01
+- **venue**: Acoustic Modeling using Deep Belief Networks — Mohamed, Dahl & Hinton (IEEE Transactions on Audio, Speech, and Language Processing 20(1), 14–22, 2012)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/speechDBN_jrnl.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Journal paper showing that deep belief networks with generative pre-training and discriminative fine-tuning outperform Gaussian mixture models on TIMIT phone recognition; quoted from the author-hosted accepted-manuscript PDF text layer, whose abstract is clean.
+
+---
+
+## Q2997
+
+> We show that better phone recognition on the TIMIT dataset can be achieved by replacing Gaussian mixture models by deep neural networks that contain many layers of features and a very large number of parameters.
+
+- **date**: 2012-01
+- **venue**: Acoustic Modeling using Deep Belief Networks — Mohamed, Dahl & Hinton (IEEE Transactions on Audio, Speech, and Language Processing 20(1), 14–22, 2012)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/speechDBN_jrnl.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Journal paper showing that deep belief networks with generative pre-training and discriminative fine-tuning outperform Gaussian mixture models on TIMIT phone recognition; quoted from the author-hosted accepted-manuscript PDF text layer, whose abstract is clean.
+
+---
+
+## Q2998
+
+> Once the generative pre-training has designed the features, we perform discriminative fine-tuning using backpropagation to adjust the features slightly to make them better at predicting a probability distribution over the states of monophone hidden Markov models.
+
+- **date**: 2012-01
+- **venue**: Acoustic Modeling using Deep Belief Networks — Mohamed, Dahl & Hinton (IEEE Transactions on Audio, Speech, and Language Processing 20(1), 14–22, 2012)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/speechDBN_jrnl.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Journal paper showing that deep belief networks with generative pre-training and discriminative fine-tuning outperform Gaussian mixture models on TIMIT phone recognition; quoted from the author-hosted accepted-manuscript PDF text layer, whose abstract is clean.
+
+---
+
+## Q2999
+
+> Deep neural networks have recently become the gold standard for acoustic modeling in speech recognition systems.
+
+- **date**: 2013-05
+- **venue**: On Rectified Linear Units for Speech Processing — Zeiler, Ranzato, Monga, Mao, Yang, Le, Nguyen, Senior, Vanhoucke, Dean & Hinton (ICASSP 2013, IEEE International Conference on Acoustics, Speech and Signal Processing, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/googlerectified.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: A
+- **note**: ICASSP 2013 paper (Hinton is the final author) showing that rectified linear units improve deep-network acoustic modeling; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3000
+
+> In this work, we show that we can improve generalization and make training of deep networks faster and simpler by substituting the logistic units with rectified linear units.
+
+- **date**: 2013-05
+- **venue**: On Rectified Linear Units for Speech Processing — Zeiler, Ranzato, Monga, Mao, Yang, Le, Nguyen, Senior, Vanhoucke, Dean & Hinton (ICASSP 2013, IEEE International Conference on Acoustics, Speech and Signal Processing, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/googlerectified.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: ICASSP 2013 paper (Hinton is the final author) showing that rectified linear units improve deep-network acoustic modeling; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3001
+
+> These units are linear when their input is positive and zero otherwise.
+
+- **date**: 2013-05
+- **venue**: On Rectified Linear Units for Speech Processing — Zeiler, Ranzato, Monga, Mao, Yang, Le, Nguyen, Senior, Vanhoucke, Dean & Hinton (ICASSP 2013, IEEE International Conference on Acoustics, Speech and Signal Processing, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/googlerectified.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: ICASSP 2013 paper (Hinton is the final author) showing that rectified linear units improve deep-network acoustic modeling; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3002
+
+> In a supervised setting, we can successfully train very deep nets from random initialization on a large vocabulary speech recognition task achieving lower word error rates than using a logistic network with the same topology.
+
+- **date**: 2013-05
+- **venue**: On Rectified Linear Units for Speech Processing — Zeiler, Ranzato, Monga, Mao, Yang, Le, Nguyen, Senior, Vanhoucke, Dean & Hinton (ICASSP 2013, IEEE International Conference on Acoustics, Speech and Signal Processing, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/googlerectified.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: ICASSP 2013 paper (Hinton is the final author) showing that rectified linear units improve deep-network acoustic modeling; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3003
+
+> We also describe the historical context in which acoustic models based on deep neural networks have been developed.
+
+- **date**: 2013-05
+- **venue**: New Types of Deep Neural Network Learning for Speech Recognition and Related Applications: An Overview — Deng, Hinton & Kingsbury (ICASSP 2013, IEEE International Conference on Acoustics, Speech and Signal Processing, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/overview13.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: A
+- **note**: ICASSP 2013 special-session overview paper (with Deng as first author) reviewing the rise of deep neural networks for speech recognition; quoted from the author-hosted PDF text layer. The first abstract sentence run-together "ICASSP2013" was not quoted; the Introduction and Section 2 sentences quoted here are clean.
+
+---
+
+## Q3004
+
+> In recent years, the speech recognition community has seen a revival of interest in neural networks, which were popular during late 80's and early 90's but could not significantly outperform the very successful combination of HMMs with acoustic models based on Gaussian mixtures.
+
+- **date**: 2013-05
+- **venue**: New Types of Deep Neural Network Learning for Speech Recognition and Related Applications: An Overview — Deng, Hinton & Kingsbury (ICASSP 2013, IEEE International Conference on Acoustics, Speech and Signal Processing, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/overview13.pdf
+- **locator**: Section 1 (Introduction), paragraph 1, sentence 1
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: A
+- **note**: ICASSP 2013 special-session overview paper (with Deng as first author) reviewing the rise of deep neural networks for speech recognition; quoted from the author-hosted PDF text layer. The first abstract sentence run-together "ICASSP2013" was not quoted; the Introduction and Section 2 sentences quoted here are clean.
+
+---
+
+## Q3005
+
+> In addition to improved learning procedures, the main factors that have contributed to the recent successes of deep neural networks have been the availability of more computing power, the availability of more training data, and better software engineering.
+
+- **date**: 2013-05
+- **venue**: New Types of Deep Neural Network Learning for Speech Recognition and Related Applications: An Overview — Deng, Hinton & Kingsbury (ICASSP 2013, IEEE International Conference on Acoustics, Speech and Signal Processing, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/overview13.pdf
+- **locator**: Section 2 (Special Session Motivations), paragraph 1, sentence 3
+- **topics**: ["AI History","Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: ICASSP 2013 special-session overview paper (with Deng as first author) reviewing the rise of deep neural networks for speech recognition; quoted from the author-hosted PDF text layer. The first abstract sentence run-together "ICASSP2013" was not quoted; the Introduction and Section 2 sentences quoted here are clean.
+
+---
+
+## Q3006
+
+> Back-propagation can be started from random initial weights provided their scales are carefully determined to prevent the initial error derivatives from being very large or very small.
+
+- **date**: 2013-05
+- **venue**: New Types of Deep Neural Network Learning for Speech Recognition and Related Applications: An Overview — Deng, Hinton & Kingsbury (ICASSP 2013, IEEE International Conference on Acoustics, Speech and Signal Processing, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/overview13.pdf
+- **locator**: Section 2 (Special Session Motivations), paragraph 1, sentence 5
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: ICASSP 2013 special-session overview paper (with Deng as first author) reviewing the rise of deep neural networks for speech recognition; quoted from the author-hosted PDF text layer. The first abstract sentence run-together "ICASSP2013" was not quoted; the Introduction and Section 2 sentences quoted here are clean.
+
+---
+
+## Q3007
+
+> This paper describes a Markov Random Field for real-valued image modeling that has two sets of latent variables.
+
+- **date**: 2013-09
+- **venue**: Modeling Natural Images Using Gated MRFs — Ranzato, Mnih, Susskind & Hinton (IEEE Transactions on Pattern Analysis and Machine Intelligence 35(9), 2206–2222, 2013)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ranzato_pami13.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Journal version of the gated-MRF image-modeling work, describing how a gated MRF can be stacked into a Deep Belief Network; quoted from the author-hosted TPAMI PDF text layer, whose abstract is clean.
+
+---
+
+## Q3008
+
+> Thanks to the increased flexibility, this gated MRF can generate more realistic samples after training on an unconstrained distribution of high-resolution natural images.
+
+- **date**: 2013-09
+- **venue**: Modeling Natural Images Using Gated MRFs — Ranzato, Mnih, Susskind & Hinton (IEEE Transactions on Pattern Analysis and Machine Intelligence 35(9), 2206–2222, 2013)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ranzato_pami13.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Journal version of the gated-MRF image-modeling work, describing how a gated MRF can be stacked into a Deep Belief Network; quoted from the author-hosted TPAMI PDF text layer, whose abstract is clean.
+
+---
+
+## Q3009
+
+> Both generation and discrimination drastically improve as layers of binary latent variables are added to the model, yielding a hierarchical model called a Deep Belief Network.
+
+- **date**: 2013-09
+- **venue**: Modeling Natural Images Using Gated MRFs — Ranzato, Mnih, Susskind & Hinton (IEEE Transactions on Pattern Analysis and Machine Intelligence 35(9), 2206–2222, 2013)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/ranzato_pami13.pdf
+- **locator**: Abstract, sentence 6
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Journal version of the gated-MRF image-modeling work, describing how a gated MRF can be stacked into a Deep Belief Network; quoted from the author-hosted TPAMI PDF text layer, whose abstract is clean.
+
+---
+
+## Q3010
+
+> We present a framework for efficient inference in structured image models that explicitly reason about objects.
+
+- **date**: 2016-12
+- **venue**: Attend, Infer, Repeat: Fast Scene Understanding with Generative Models — Eslami, Heess, Weber, Tassa, Szepesvari, Kavukcuoglu & Hinton (NIPS 2016, Advances in Neural Information Processing Systems 29; arXiv:1603.08575)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/AttendInferRepeat.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: NIPS 2016 paper on sequential attention-based inference for object-centric scene understanding; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3011
+
+> We achieve this by performing probabilistic inference using a recurrent neural network that attends to scene elements and processes them one at a time.
+
+- **date**: 2016-12
+- **venue**: Attend, Infer, Repeat: Fast Scene Understanding with Generative Models — Eslami, Heess, Weber, Tassa, Szepesvari, Kavukcuoglu & Hinton (NIPS 2016, Advances in Neural Information Processing Systems 29; arXiv:1603.08575)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/AttendInferRepeat.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: NIPS 2016 paper on sequential attention-based inference for object-centric scene understanding; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3012
+
+> We show that such models learn to identify multiple objects – counting, locating and classifying the elements of a scene – without any supervision, e.g., decomposing 3D images with various numbers of objects in a single forward pass of a neural network at unprecedented speed.
+
+- **date**: 2016-12
+- **venue**: Attend, Infer, Repeat: Fast Scene Understanding with Generative Models — Eslami, Heess, Weber, Tassa, Szepesvari, Kavukcuoglu & Hinton (NIPS 2016, Advances in Neural Information Processing Systems 29; arXiv:1603.08575)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/AttendInferRepeat.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: NIPS 2016 paper on sequential attention-based inference for object-centric scene understanding; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3013
+
+> Data are often labeled by many different experts with each expert only labeling a small fraction of the data and each data point being labeled by several experts.
+
+- **date**: 2018-02
+- **venue**: Who Said What: Modeling Individual Labelers Improves Classification — Guan, Gulshan, Dai & Hinton (AAAI 2018, Proceedings of the Thirty-Second AAAI Conference on Artificial Intelligence)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/WhoSaidWhat.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: AAAI 2018 paper modeling individual expert labelers to improve classification, including diabetic-retinopathy diagnosis; quoted from the author-hosted PDF text layer, in which sentences 5 and 7 lose line-break hyphens ("samplespecific", "computeraided"), so only clean sentences are quoted.
+
+---
+
+## Q3014
+
+> When experts disagree, the standard approaches are to treat the majority opinion as the correct label and to model the correct label as a distribution.
+
+- **date**: 2018-02
+- **venue**: Who Said What: Modeling Individual Labelers Improves Classification — Guan, Gulshan, Dai & Hinton (AAAI 2018, Proceedings of the Thirty-Second AAAI Conference on Artificial Intelligence)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/WhoSaidWhat.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: AAAI 2018 paper modeling individual expert labelers to improve classification, including diabetic-retinopathy diagnosis; quoted from the author-hosted PDF text layer, in which sentences 5 and 7 lose line-break hyphens ("samplespecific", "computeraided"), so only clean sentences are quoted.
+
+---
+
+## Q3015
+
+> This allows us to give more weight to more reliable experts and take advantage of the unique strengths of individual experts at classifying certain types of data.
+
+- **date**: 2018-02
+- **venue**: Who Said What: Modeling Individual Labelers Improves Classification — Guan, Gulshan, Dai & Hinton (AAAI 2018, Proceedings of the Thirty-Second AAAI Conference on Artificial Intelligence)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/WhoSaidWhat.pdf
+- **locator**: Abstract, sentence 6
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: AAAI 2018 paper modeling individual expert labelers to improve classification, including diabetic-retinopathy diagnosis; quoted from the author-hosted PDF text layer, in which sentences 5 and 7 lose line-break hyphens ("samplespecific", "computeraided"), so only clean sentences are quoted.
+
+---
+
+## Q3016
+
+> Our work offers an innovative approach for dealing with the myriad real-world settings that use expert opinions to define labels for training.
+
+- **date**: 2018-02
+- **venue**: Who Said What: Modeling Individual Labelers Improves Classification — Guan, Gulshan, Dai & Hinton (AAAI 2018, Proceedings of the Thirty-Second AAAI Conference on Artificial Intelligence)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/WhoSaidWhat.pdf
+- **locator**: Abstract, sentence 9
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: AAAI 2018 paper modeling individual expert labelers to improve classification, including diabetic-retinopathy diagnosis; quoted from the author-hosted PDF text layer, in which sentences 5 and 7 lose line-break hyphens ("samplespecific", "computeraided"), so only clean sentences are quoted.
+
+---
+
+## Q3017
+
+> Techniques such as ensembling and distillation promise model quality improvements when paired with almost any base model.
+
+- **date**: 2018-04
+- **venue**: Large Scale Distributed Neural Network Training Through Online Distillation — Anil, Pereyra, Passos, Ormandi, Dahl & Hinton (ICLR 2018, Sixth International Conference on Learning Representations, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/OnlineDistillation.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Distillation","Learning Algorithms"]
+- **tier**: A
+- **note**: ICLR 2018 paper on online distillation for parallel training of deep networks; quoted from the author-hosted PDF text layer, in which sentence 2 loses a line-break hyphen ("testtime"), so only clean sentences are quoted.
+
+---
+
+## Q3018
+
+> Our first claim is that online distillation enables us to use extra parallelism to fit very large datasets about twice as fast.
+
+- **date**: 2018-04
+- **venue**: Large Scale Distributed Neural Network Training Through Online Distillation — Anil, Pereyra, Passos, Ormandi, Dahl & Hinton (ICLR 2018, Sixth International Conference on Learning Representations, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/OnlineDistillation.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Distillation","Learning Algorithms"]
+- **tier**: A
+- **note**: ICLR 2018 paper on online distillation for parallel training of deep networks; quoted from the author-hosted PDF text layer, in which sentence 2 loses a line-break hyphen ("testtime"), so only clean sentences are quoted.
+
+---
+
+## Q3019
+
+> Two neural networks trained on disjoint subsets of the data can share knowledge by encouraging each model to agree with the predictions the other model would have made.
+
+- **date**: 2018-04
+- **venue**: Large Scale Distributed Neural Network Training Through Online Distillation — Anil, Pereyra, Passos, Ormandi, Dahl & Hinton (ICLR 2018, Sixth International Conference on Learning Representations, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/OnlineDistillation.pdf
+- **locator**: Abstract, sentence 6
+- **topics**: ["Distillation","Learning Algorithms"]
+- **tier**: A
+- **note**: ICLR 2018 paper on online distillation for parallel training of deep networks; quoted from the author-hosted PDF text layer, in which sentence 2 loses a line-break hyphen ("testtime"), so only clean sentences are quoted.
+
+---
+
+## Q3020
+
+> Our second claim is that online distillation is a cost-effective way to make the exact predictions of a model dramatically more reproducible.
+
+- **date**: 2018-04
+- **venue**: Large Scale Distributed Neural Network Training Through Online Distillation — Anil, Pereyra, Passos, Ormandi, Dahl & Hinton (ICLR 2018, Sixth International Conference on Learning Representations, Vancouver)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/OnlineDistillation.pdf
+- **locator**: Abstract, sentence 8
+- **topics**: ["Distillation","Learning Algorithms"]
+- **tier**: A
+- **note**: ICLR 2018 paper on online distillation for parallel training of deep networks; quoted from the author-hosted PDF text layer, in which sentence 2 loses a line-break hyphen ("testtime"), so only clean sentences are quoted.
+
+---
+
+## Q3021
+
+> We introduce Picturebook, a large-scale lookup operation to ground language via 'snapshots' of our physical world accessed through image search.
+
+- **date**: 2018-07
+- **venue**: Illustrative Language Understanding: Large-Scale Visual Grounding with Image Search — Kiros, Chan & Hinton (ACL 2018, Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics, Melbourne)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/picturebook.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: ACL 2018 paper introducing Picturebook, a large-scale lookup operation grounding word embeddings in image-search results; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3022
+
+> For each word in a vocabulary, we extract the top-k images from Google image search and feed the images through a convolutional network to extract a word embedding.
+
+- **date**: 2018-07
+- **venue**: Illustrative Language Understanding: Large-Scale Visual Grounding with Image Search — Kiros, Chan & Hinton (ACL 2018, Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics, Melbourne)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/picturebook.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: A
+- **note**: ACL 2018 paper introducing Picturebook, a large-scale lookup operation grounding word embeddings in image-search results; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3023
+
+> We also show that gate activations corresponding to Picturebook embeddings are highly correlated to human judgments of concreteness ratings.
+
+- **date**: 2018-07
+- **venue**: Illustrative Language Understanding: Large-Scale Visual Grounding with Image Search — Kiros, Chan & Hinton (ACL 2018, Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics, Melbourne)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/picturebook.pdf
+- **locator**: Abstract, sentence 6
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: ACL 2018 paper introducing Picturebook, a large-scale lookup operation grounding word embeddings in image-search results; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3024
+
+> Recent work has sought to understand the behavior of neural networks by comparing representations between layers and between different trained models.
+
+- **date**: 2019-06
+- **venue**: Similarity of Neural Network Representations Revisited — Kornblith, Norouzi, Lee & Hinton (ICML 2019, Proceedings of the 36th International Conference on Machine Learning, PMLR 97, 3519–3529)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/similarity.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: ICML 2019 paper introducing centered kernel alignment (CKA) as a similarity index for comparing neural network representations; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3025
+
+> We show that CCA belongs to a family of statistics for measuring multivariate similarity, but that neither CCA nor any other statistic that is invariant to invertible linear transformation can measure meaningful similarities between representations of higher dimension than the number of data points.
+
+- **date**: 2019-06
+- **venue**: Similarity of Neural Network Representations Revisited — Kornblith, Norouzi, Lee & Hinton (ICML 2019, Proceedings of the 36th International Conference on Machine Learning, PMLR 97, 3519–3529)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/similarity.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: ICML 2019 paper introducing centered kernel alignment (CKA) as a similarity index for comparing neural network representations; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3026
+
+> We introduce a similarity index that measures the relationship between representational similarity matrices and does not suffer from this limitation.
+
+- **date**: 2019-06
+- **venue**: Similarity of Neural Network Representations Revisited — Kornblith, Norouzi, Lee & Hinton (ICML 2019, Proceedings of the 36th International Conference on Machine Learning, PMLR 97, 3519–3529)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/similarity.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: ICML 2019 paper introducing centered kernel alignment (CKA) as a similarity index for comparing neural network representations; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3027
+
+> Unlike CCA, CKA can reliably identify correspondences between representations in networks trained from different initializations.
+
+- **date**: 2019-06
+- **venue**: Similarity of Neural Network Representations Revisited — Kornblith, Norouzi, Lee & Hinton (ICML 2019, Proceedings of the 36th International Conference on Machine Learning, PMLR 97, 3519–3529)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/similarity.pdf
+- **locator**: Abstract, sentence 6
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: ICML 2019 paper introducing centered kernel alignment (CKA) as a similarity index for comparing neural network representations; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3028
+
+> Adversarial examples raise questions about whether neural network models are sensitive to the same visual features as humans.
+
+- **date**: 2020-04
+- **venue**: Detecting and Diagnosing Adversarial Images with Class-Conditional Capsule Reconstructions — Qin, Frosst, Sabour, Raffel, Cottrell & Hinton (ICLR 2020, Eighth International Conference on Learning Representations)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/adversarialrecons.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: ICLR 2020 paper detecting adversarial images via class-conditional capsule reconstruction errors; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3029
+
+> Most of the proposed methods for mitigating adversarial examples have subsequently been defeated by stronger attacks.
+
+- **date**: 2020-04
+- **venue**: Detecting and Diagnosing Adversarial Images with Class-Conditional Capsule Reconstructions — Qin, Frosst, Sabour, Raffel, Cottrell & Hinton (ICLR 2020, Eighth International Conference on Learning Representations)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/adversarialrecons.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["AI Risk & Alignment","Learning Algorithms"]
+- **tier**: A
+- **note**: ICLR 2020 paper detecting adversarial images via class-conditional capsule reconstruction errors; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3030
+
+> We find that adversarial or otherwise corrupted images result in much larger reconstruction errors than normal inputs, prompting a simple detection method by thresholding the reconstruction error.
+
+- **date**: 2020-04
+- **venue**: Detecting and Diagnosing Adversarial Images with Class-Conditional Capsule Reconstructions — Qin, Frosst, Sabour, Raffel, Cottrell & Hinton (ICLR 2020, Eighth International Conference on Learning Representations)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/adversarialrecons.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["AI Risk & Alignment","Learning Algorithms"]
+- **tier**: A
+- **note**: ICLR 2020 paper detecting adversarial images via class-conditional capsule reconstruction errors; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3031
+
+> This suggests that CapsNets utilize features that are more aligned with human perception and address the central issue raised by adversarial examples.
+
+- **date**: 2020-04
+- **venue**: Detecting and Diagnosing Adversarial Images with Class-Conditional Capsule Reconstructions — Qin, Frosst, Sabour, Raffel, Cottrell & Hinton (ICLR 2020, Eighth International Conference on Learning Representations)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/adversarialrecons.pdf
+- **locator**: Abstract, sentence 8
+- **topics**: ["Digital & Biological Intelligence","AI Risk & Alignment"]
+- **tier**: A
+- **note**: ICLR 2020 paper detecting adversarial images via class-conditional capsule reconstruction errors; quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3032
+
+> Capsule networks aim to parse images into a hierarchy of objects, parts and relations.
+
+- **date**: 2021-07
+- **venue**: Unsupervised Part Representation by Flow Capsules — Sabour, Tagliasacchi, Yazdani, Hinton & Fleet (ICML 2021, Proceedings of the 38th International Conference on Machine Learning, PMLR 139; arXiv:2011.13920)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/flowcaps.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: ICML 2021 paper on learning primary capsule encoders from motion cues (FlowCapsules); quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3033
+
+> While promising, they remain limited by an inability to learn effective low level part descriptions.
+
+- **date**: 2021-07
+- **venue**: Unsupervised Part Representation by Flow Capsules — Sabour, Tagliasacchi, Yazdani, Hinton & Fleet (ICML 2021, Proceedings of the 38th International Conference on Machine Learning, PMLR 139; arXiv:2011.13920)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/flowcaps.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: ICML 2021 paper on learning primary capsule encoders from motion cues (FlowCapsules); quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3034
+
+> To address this issue we propose a way to learn primary capsule encoders that detect atomic parts from a single image.
+
+- **date**: 2021-07
+- **venue**: Unsupervised Part Representation by Flow Capsules — Sabour, Tagliasacchi, Yazdani, Hinton & Fleet (ICML 2021, Proceedings of the 38th International Conference on Machine Learning, PMLR 139; arXiv:2011.13920)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/flowcaps.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: ICML 2021 paper on learning primary capsule encoders from motion cues (FlowCapsules); quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3035
+
+> During training we exploit motion as a powerful perceptual cue for part definition, with an expressive decoder for part generation within a layered image model with occlusion.
+
+- **date**: 2021-07
+- **venue**: Unsupervised Part Representation by Flow Capsules — Sabour, Tagliasacchi, Yazdani, Hinton & Fleet (ICML 2021, Proceedings of the 38th International Conference on Machine Learning, PMLR 139; arXiv:2011.13920)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/flowcaps.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: ICML 2021 paper on learning primary capsule encoders from motion cues (FlowCapsules); quoted from the author-hosted PDF text layer, whose abstract is clean.
+
+---
+
+## Q3036
+
+> We propose an unsupervised capsule architecture for 3D point clouds.
+
+- **date**: 2021-12
+- **venue**: Canonical Capsules: Unsupervised Capsules in Canonical Pose — Sun, Tagliasacchi, Deng, Sabour, Yazdani, Hinton & Yi (NeurIPS 2021, Advances in Neural Information Processing Systems 34; arXiv:2012.04718)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/canonicalcapsules.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: NeurIPS 2021 paper on unsupervised capsule decompositions of 3D point clouds; quoted from the author-hosted PDF text layer, in which sentences 2 and 6 lose line-break hyphens ("selfsupervise", "stateof-the-art"), so only clean sentences are quoted.
+
+---
+
+## Q3037
+
+> Our key idea is to aggregate the attention masks into semantic keypoints, and use these to supervise a decomposition that satisfies the capsule invariance/equivariance properties.
+
+- **date**: 2021-12
+- **venue**: Canonical Capsules: Unsupervised Capsules in Canonical Pose — Sun, Tagliasacchi, Deng, Sabour, Yazdani, Hinton & Yi (NeurIPS 2021, Advances in Neural Information Processing Systems 34; arXiv:2012.04718)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/canonicalcapsules.pdf
+- **locator**: Abstract, sentence 3
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: NeurIPS 2021 paper on unsupervised capsule decompositions of 3D point clouds; quoted from the author-hosted PDF text layer, in which sentences 2 and 6 lose line-break hyphens ("selfsupervise", "stateof-the-art"), so only clean sentences are quoted.
+
+---
+
+## Q3038
+
+> This not only enables the training of a semantically consistent decomposition, but also allows us to learn a canonicalization operation that enables object-centric reasoning.
+
+- **date**: 2021-12
+- **venue**: Canonical Capsules: Unsupervised Capsules in Canonical Pose — Sun, Tagliasacchi, Deng, Sabour, Yazdani, Hinton & Yi (NeurIPS 2021, Advances in Neural Information Processing Systems 34; arXiv:2012.04718)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/canonicalcapsules.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: NeurIPS 2021 paper on unsupervised capsule decompositions of 3D point clouds; quoted from the author-hosted PDF text layer, in which sentences 2 and 6 lose line-break hyphens ("selfsupervise", "stateof-the-art"), so only clean sentences are quoted.
+
+---
+
+## Q3039
+
+> We present Bit Diffusion: a simple and generic approach for generating discrete data with continuous diffusion models.
+
+- **date**: 2022-08-08
+- **venue**: Analog Bits: Generating Discrete Data using Diffusion Models with Self-Conditioning — Chen, Zhang & Hinton (arXiv:2208.04202, 2022; ICLR 2023)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/analog.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: arXiv preprint (submitted 2022-08-08, later ICLR 2023) presenting Bit Diffusion, which models discrete data as continuous "analog bits"; quoted from the author-hosted arXiv PDF text layer, whose abstract is clean.
+
+---
+
+## Q3040
+
+> The main idea behind our approach is to first represent the discrete data as binary bits, and then train a continuous diffusion model to model these bits as real numbers which we call analog bits.
+
+- **date**: 2022-08-08
+- **venue**: Analog Bits: Generating Discrete Data using Diffusion Models with Self-Conditioning — Chen, Zhang & Hinton (arXiv:2208.04202, 2022; ICLR 2023)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/analog.pdf
+- **locator**: Abstract, sentence 2
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: arXiv preprint (submitted 2022-08-08, later ICLR 2023) presenting Bit Diffusion, which models discrete data as continuous "analog bits"; quoted from the author-hosted arXiv PDF text layer, whose abstract is clean.
+
+---
+
+## Q3041
+
+> Despite its simplicity, the proposed approach can achieve strong performance in both discrete image generation and image captioning tasks.
+
+- **date**: 2022-08-08
+- **venue**: Analog Bits: Generating Discrete Data using Diffusion Models with Self-Conditioning — Chen, Zhang & Hinton (arXiv:2208.04202, 2022; ICLR 2023)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/analog.pdf
+- **locator**: Abstract, sentence 5
+- **topics**: ["Learning Algorithms","Language Models & Understanding"]
+- **tier**: A
+- **note**: arXiv preprint (submitted 2022-08-08, later ICLR 2023) presenting Bit Diffusion, which models discrete data as continuous "analog bits"; quoted from the author-hosted arXiv PDF text layer, whose abstract is clean.
+
+---
+
+## Q3042
+
+> Forward gradient learning computes a noisy directional gradient and is a biologically plausible alternative to backprop for learning deep neural networks.
+
+- **date**: 2022-10-07
+- **venue**: Scaling Forward Gradient With Local Losses — Ren, Kornblith, Liao & Hinton (arXiv:2210.03310, 2022; ICLR 2023)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/forwardgradient.pdf
+- **locator**: Abstract, sentence 1
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: arXiv preprint (submitted 2022-10-07, later ICLR 2023) proposing local losses and activation perturbations to make forward-gradient learning practical; quoted from the author-hosted arXiv PDF text layer, whose abstract is clean.
+
+---
+
+## Q3043
+
+> We show that it is possible to substantially reduce the variance of the forward gradient estimator by applying perturbations to activations rather than weights.
+
+- **date**: 2022-10-07
+- **venue**: Scaling Forward Gradient With Local Losses — Ren, Kornblith, Liao & Hinton (arXiv:2210.03310, 2022; ICLR 2023)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/forwardgradient.pdf
+- **locator**: Abstract, sentence 4
+- **topics**: ["Learning Algorithms","Uncertainty"]
+- **tier**: A
+- **note**: arXiv preprint (submitted 2022-10-07, later ICLR 2023) proposing local losses and activation perturbations to make forward-gradient learning practical; quoted from the author-hosted arXiv PDF text layer, whose abstract is clean.
+
+---
+
+## Q3044
+
+> Our approach matches backprop on MNIST and CIFAR-10 and significantly outperforms previously proposed backprop-free algorithms on ImageNet.
+
+- **date**: 2022-10-07
+- **venue**: Scaling Forward Gradient With Local Losses — Ren, Kornblith, Liao & Hinton (arXiv:2210.03310, 2022; ICLR 2023)
+- **medium**: paper
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/forwardgradient.pdf
+- **locator**: Abstract, sentence 6
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: arXiv preprint (submitted 2022-10-07, later ICLR 2023) proposing local losses and activation perturbations to make forward-gradient learning practical; quoted from the author-hosted arXiv PDF text layer, whose abstract is clean.
+
