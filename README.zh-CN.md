@@ -8,7 +8,7 @@
 
 这是一个以**英文原文**为核心的辛顿语录整理项目：每条语录都能回溯到一手文字稿、演讲/论文原文，或权威媒体的逐字实录，并带有日期、场合、定位、分级和主题标签。仓库同时提供 [`SKILL.md`](SKILL.md)，让 AI Agent 在回答“辛顿说过什么”之前先检索语料，命中就引原文与出处，没命中就明说没有。
 
-**当前版本：v1.19 语料（1305 条，A 级 189、B 级 1116，已逐条与来源正文核对）**，来自 104 个已核验来源，覆盖 13 个主题簇 + 9 个交叉标签（共 22 个标签），时间跨度 1986-10-09 → 2026-12-27；字段规范、校验脚本、主题/时间线视图和 Skill 调用规则均已跑通。
+**当前版本：v1.20 语料（1441 条，A 级 202、B 级 1239，已逐条与来源正文核对）**，来自 118 个已核验来源，覆盖 13 个主题簇 + 9 个交叉标签（共 22 个标签），时间跨度 1986-10-09 → 2026-12-27；字段规范、校验脚本、主题/时间线视图和 Skill 调用规则均已跑通。
 
 ## 语言约定
 
@@ -87,7 +87,7 @@ python3 scripts/validate.py     # 校验 quotes.md：结构、字段、枚举、
 python3 scripts/build_views.py  # 由 quotes.md 重新生成主题/时间线视图
 ```
 
-当前统计：1305 条（A 级 189、B 级 1116），104 个已核验来源，22 个主题标签（13 个主题簇 + 9 个交叉标签），1986-10-09 至 2026-12-27。各主题分布见 [`references/quotes-by-topic.md`](references/quotes-by-topic.md) 与 [`references/timeline.md`](references/timeline.md)，来源清单见 [`references/sources.md`](references/sources.md)。
+当前统计：1441 条（A 级 202、B 级 1239），118 个已核验来源，22 个主题标签（13 个主题簇 + 9 个交叉标签），1986-10-09 至 2026-12-27。各主题分布见 [`references/quotes-by-topic.md`](references/quotes-by-topic.md) 与 [`references/timeline.md`](references/timeline.md)，来源清单见 [`references/sources.md`](references/sources.md)。
 
 ## 作为 Agent Skill 使用
 
@@ -122,7 +122,8 @@ python3 scripts/build_views.py  # 由 quotes.md 重新生成主题/时间线视�
 - [x] v1.17 扩充：1097 条、95 个来源；新增 11 个 YouTube 访谈与演讲（Diary Of A CEO、TU Wien、RCIScience、U Manitoba、Hook Global、StarTalk Plus、NDTV、CNN-News18、Future of Life、LBC、ALDE）
 - [x] v1.18 扩充：1190 条、99 个来源；新增 4 个 YouTube 讲座与访谈（牛津 Romanes 讲座 2024、Valence 2024、City of Hobart 2026、WQLN PBS / Jefferson 2026）
 - [x] v1.19 扩充：1305 条、104 个来源；新增 5 个 YouTube 来源（Google Tech Talk 2007、Google I/O 2019、The Weekly Show 2025、StarTalk 2026、Financial Express 2026）
-- [ ] 继续向 1305 条以上扩充：YouTube 访谈、X 原帖、国会证词实录、更多讲座与更早年代
+- [x] v1.20 扩充：1441 条、118 个来源；新增 14 个英文文字来源（New Yorker、TIME、MIT Sloan、CBC、CP24、多伦多大学新闻网、CNN、IEEE Spectrum、Fortune 以及辛顿 X 帖文存档）
+- [ ] 继续向 1441 条以上扩充：YouTube 访谈、X 原帖、国会证词实录、更多讲座与更早年代
 - [ ] 每月巡检 X 与新访谈，新语录用新 `id` 追加并版本化
 - [ ] 如需中文译文，另立独立字段或文件，不混入英文原文条目
 

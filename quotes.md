@@ -19578,3 +19578,2043 @@
 - **tier**: B
 - **note**: On whether the AI community has lost control: not totally, he says — 'on the edge of losing total control.' Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
 
+---
+
+## Q1306
+
+> In the NYT today, Cade Metz implies that I left Google so that I could criticize Google. Actually, I left so that I could talk about the dangers of AI without considering how this impacts Google. Google has acted very responsibly.
+
+- **date**: 2023-05-01
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230501231649/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2023-05-01 11:09 UTC — https://twitter.com/geoffreyhinton/status/1652993570721210372
+- **topics**: ["AI Risk & Alignment","Research Career","Evolving Views"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-05-01 23:16 UTC (live x.com requires login). He clarifies that he left Google so he could speak about AI dangers without affecting Google, responding to Cade Metz's New York Times report.
+
+---
+
+## Q1307
+
+> Reinforcement Learning by Human Feedback is just parenting for a supernaturally precocious child.
+
+- **date**: 2023-03-15
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230501231649/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2023-03-15 21:01 UTC — https://twitter.com/geoffreyhinton/status/1636110447442112513
+- **topics**: ["Language Models & Understanding","Analogy"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-05-01 23:16 UTC (live x.com requires login). A one-line analogy describing RLHF as parenting a supernaturally precocious child.
+
+---
+
+## Q1308
+
+> Caterpillars extract nutrients which are then converted into butterflies. People have extracted billions of nuggets of understanding and GPT-4 is humanity's butterfly.
+
+- **date**: 2023-03-14
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230501231649/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2023-03-14 20:27 UTC — https://twitter.com/geoffreyhinton/status/1635739459764322330
+- **topics**: ["Analogy","Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-05-01 23:16 UTC (live x.com requires login). The caterpillar-to-butterfly image he later expanded in his New Yorker profile, applied to GPT-4.
+
+---
+
+## Q1309
+
+> A huge amount of practical experience has been distilled into this great guide to tuning deep learning models.
+
+- **date**: 2023-01-19
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230501231649/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2023-01-19 19:24 UTC — https://twitter.com/geoffreyhinton/status/1616154554768162818
+- **topics**: ["Education & Research Method","Learning Algorithms"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-05-01 23:16 UTC (live x.com requires login). Recommending the Deep Learning Tuning Playbook, with a pun on 'distilled'.
+
+---
+
+## Q1310
+
+> Canadian politicians are talking about setting up a Canadian DARPA. Tying precious research dollars to military applications is not an efficient way to innovate and will lead to obscenities like the self-healing minefield. Encourage start-ups, not the military industrial complex.
+
+- **date**: 2021-09-10
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230501231649/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2021-09-10 21:40 UTC — https://twitter.com/geoffreyhinton/status/1436444569164521476
+- **topics**: ["Governance & Regulation","Education & Research Method"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-05-01 23:16 UTC (live x.com requires login). Commenting on Canadian science policy and arguing against tying research dollars to military applications.
+
+---
+
+## Q1311
+
+> A common argument against taking inspiration from the brain when designing neural networks is that it's like taking inspiration from feathers when designing flying machines. Drones need blades that will not damage things they hit and can be easily repaired with a quick preen.
+
+- **date**: 2021-06-26
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230501231649/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2021-06-26 16:21 UTC — https://twitter.com/geoffreyhinton/status/1408822677545099275
+- **topics**: ["Analogy","Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-05-01 23:16 UTC (live x.com requires login). Rejecting the 'feathers-to-flying-machines' objection to brain-inspired neural networks with a drone analogy.
+
+---
+
+## Q1312
+
+> I have a new paper on how to represent part-whole hierarchies in neural networks.
+
+- **date**: 2021-02-26
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230501231649/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2021-02-26 14:42 UTC — https://twitter.com/geoffreyhinton/status/1365311399287808002
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-05-01 23:16 UTC (live x.com requires login). Announcing his GLOM paper (arXiv:2102.12627) on representing part-whole hierarchies.
+
+---
+
+## Q1313
+
+> Finding the natural parts of an object and their intrinsic coordinate frames without supervision is a crucial step in learning to parse images into part-whole hierarchies. If we start with point clouds, we can do it!
+
+- **date**: 2020-12-10
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230501231649/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2020-12-10 16:39 UTC — https://twitter.com/geoffreyhinton/status/1337074521585618944
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-05-01 23:16 UTC (live x.com requires login). Commenting on unsupervised part discovery from point clouds as a step toward part-whole hierarchies.
+
+---
+
+## Q1314
+
+> I thought I had a very good idea about perceptual learning and accepted several invitations to give talks about it next week. But I have just discovered a fatal flaw in the idea, so I am cancelling all those talks. I apologize.
+
+- **date**: 2020-06-17
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230501231649/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2020-06-17 18:56 UTC — https://twitter.com/geoffreyhinton/status/1273328639673806851
+- **topics**: ["Education & Research Method","Research Career","Independent Thinking"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-05-01 23:16 UTC (live x.com requires login). Announcing publicly that he had found a fatal flaw in his own idea and was cancelling his talks on it.
+
+---
+
+## Q1315
+
+> Extrapolating the spectacular performance of GPT3 into the future suggests that the answer to life, the universe and everything is just 4.398 trillion parameters.
+
+- **date**: 2020-06-10
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230501231649/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2020-06-10 20:26 UTC — https://twitter.com/geoffreyhinton/status/1270814602931187715
+- **topics**: ["Language Models & Understanding","Analogy"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-05-01 23:16 UTC (live x.com requires login). A joke extrapolating GPT-3's performance, alluding to the answer to life, the universe and everything in The Hitchhiker's Guide to the Galaxy.
+
+---
+
+## Q1316
+
+> A non-linearity that works much better than ReLUs. The work described in this video might also be relevant to understanding grid cells.
+
+- **date**: 2020-06-18
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230501231649/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2020-06-18 18:39 UTC — https://twitter.com/geoffreyhinton/status/1273686900285603843
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-05-01 23:16 UTC (live x.com requires login). Recommending a periodic-activation nonlinearity (SIREN) and noting its possible relevance to grid cells.
+
+---
+
+## Q1317
+
+> This is a really neat way of using neural networks to get rid of polygonal meshes. The interaction of computer graphics with neural networks is really exciting.
+
+- **date**: 2020-04-24
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230501231649/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2020-04-24 02:55 UTC — https://twitter.com/geoffreyhinton/status/1253517893540732928
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-05-01 23:16 UTC (live x.com requires login). Endorsing neural implicit shape representation work and the interaction of graphics with neural networks.
+
+---
+
+## Q1318
+
+> The sequence modeling group at the Toronto lab of Google Research has some really impressive new work on generating the words in a sequence in parallel. Imputers rock!
+
+- **date**: 2020-04-24
+- **venue**: Geoffrey Hinton (@geoffreyhinton) on Twitter/X — archived profile timeline
+- **medium**: x
+- **source_url**: https://web.archive.org/web/20230501231649/https://twitter.com/geoffreyhinton
+- **locator**: Post of 2020-04-24 02:45 UTC — https://twitter.com/geoffreyhinton/status/1253515367223361542
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: A
+- **note**: Posted from @geoffreyhinton; text verified in the Wayback Machine snapshot of his profile timeline captured 2023-05-01 23:16 UTC (live x.com requires login). Praising Google Research Toronto's parallel sequence-generation work ('Imputer').
+
+---
+
+## Q1319
+
+> I'm sounding the alarm, saying we have to worry about this.
+
+- **date**: 2023-05-03
+- **venue**: MIT Sloan Ideas Made to Matter — Why neural net pioneer Geoffrey Hinton is sounding the alarm on AI (by Sara Brown)
+- **medium**: speech
+- **source_url**: https://mitsloan.mit.edu/ideas-made-to-matter/why-neural-net-pioneer-geoffrey-hinton-sounding-alarm-ai
+- **locator**: Opening section 'The growing power of AI' (paragraph beginning 'Speaking two days after that article was published')
+- **topics**: ["AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: Remarks at MIT Technology Review's EmTech Digital conference in Boston on Wednesday, 3 May 2023 (reported 23 May 2023). The source's comma inside the closing quotation mark before the attribution ('he said') is normalized to a period here.
+
+---
+
+## Q1320
+
+> I think it's quite conceivable that humanity is just a passing phase in the evolution of intelligence.
+
+- **date**: 2023-05-03
+- **venue**: MIT Sloan Ideas Made to Matter — Why neural net pioneer Geoffrey Hinton is sounding the alarm on AI (by Sara Brown)
+- **medium**: speech
+- **source_url**: https://mitsloan.mit.edu/ideas-made-to-matter/why-neural-net-pioneer-geoffrey-hinton-sounding-alarm-ai
+- **locator**: Pull quote under 'The growing power of AI'
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Highlighted pull quote from his EmTech Digital remarks.
+
+---
+
+## Q1321
+
+> Whenever one [model] learns anything, all the others know it.
+
+- **date**: 2023-05-03
+- **venue**: MIT Sloan Ideas Made to Matter — Why neural net pioneer Geoffrey Hinton is sounding the alarm on AI (by Sara Brown)
+- **medium**: speech
+- **source_url**: https://mitsloan.mit.edu/ideas-made-to-matter/why-neural-net-pioneer-geoffrey-hinton-sounding-alarm-ai
+- **locator**: Section 'The growing power of AI' (paragraph beginning 'In addition, models are able to continue learning')
+- **topics**: ["Digital & Biological Intelligence","Mortal Computers"]
+- **tier**: B
+- **note**: On shared learning across copies of a digital model; the bracketed '[model]' is as printed. The source's comma inside the closing quotation mark before the attribution ('Hinton said') is normalized to a period here.
+
+---
+
+## Q1322
+
+> People can't do that. If I learn a whole lot of stuff about quantum mechanics and I want you to know all that stuff about quantum mechanics, it's a long, painful process of getting you to understand it.
+
+- **date**: 2023-05-03
+- **venue**: MIT Sloan Ideas Made to Matter — Why neural net pioneer Geoffrey Hinton is sounding the alarm on AI (by Sara Brown)
+- **medium**: speech
+- **source_url**: https://mitsloan.mit.edu/ideas-made-to-matter/why-neural-net-pioneer-geoffrey-hinton-sounding-alarm-ai
+- **locator**: Section 'The growing power of AI' (paragraph beginning 'Whenever one [model] learns anything')
+- **topics**: ["Digital & Biological Intelligence","Analogy"]
+- **tier**: B
+- **note**: Follow-up quotation contrasting machine knowledge sharing with humans' slow, painful transfer of understanding.
+
+---
+
+## Q1323
+
+> What we want is some way of making sure that even if they're smarter than us, they're going to do things that are beneficial for us.
+
+- **date**: 2023-05-03
+- **venue**: MIT Sloan Ideas Made to Matter — Why neural net pioneer Geoffrey Hinton is sounding the alarm on AI (by Sara Brown)
+- **medium**: speech
+- **source_url**: https://mitsloan.mit.edu/ideas-made-to-matter/why-neural-net-pioneer-geoffrey-hinton-sounding-alarm-ai
+- **locator**: Section 'AI concerns' (paragraph beginning 'Hinton's concern with this burgeoning power')
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Stating the alignment goal. The source's comma inside the closing quotation mark before the attribution ('Hinton said') is normalized to a period here.
+
+---
+
+## Q1324
+
+> But we need to try and do that in a world where there [are] bad actors who want to build robot soldiers that kill people. And it seems very hard to me.
+
+- **date**: 2023-05-03
+- **venue**: MIT Sloan Ideas Made to Matter — Why neural net pioneer Geoffrey Hinton is sounding the alarm on AI (by Sara Brown)
+- **medium**: speech
+- **source_url**: https://mitsloan.mit.edu/ideas-made-to-matter/why-neural-net-pioneer-geoffrey-hinton-sounding-alarm-ai
+- **locator**: Section 'AI concerns' (paragraph beginning 'Hinton's concern with this burgeoning power')
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Follow-up quotation on pursuing alignment amid bad actors; the bracketed '[are]' is as printed.
+
+---
+
+## Q1325
+
+> My big worry is, sooner or later someone will wire into them the ability to create their own subgoals.
+
+- **date**: 2023-05-03
+- **venue**: MIT Sloan Ideas Made to Matter — Why neural net pioneer Geoffrey Hinton is sounding the alarm on AI (by Sara Brown)
+- **medium**: speech
+- **source_url**: https://mitsloan.mit.edu/ideas-made-to-matter/why-neural-net-pioneer-geoffrey-hinton-sounding-alarm-ai
+- **locator**: Section 'AI concerns' (paragraph beginning 'Humans have inherent motivations')
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the danger of giving systems the ability to create their own subgoals. The source's comma inside the closing quotation mark before the attribution ('Hinton said') is normalized to a period here.
+
+---
+
+## Q1326
+
+> I think it'll very quickly realize that getting more control is a very good subgoal because it helps you achieve other goals.
+
+- **date**: 2023-05-03
+- **venue**: MIT Sloan Ideas Made to Matter — Why neural net pioneer Geoffrey Hinton is sounding the alarm on AI (by Sara Brown)
+- **medium**: speech
+- **source_url**: https://mitsloan.mit.edu/ideas-made-to-matter/why-neural-net-pioneer-geoffrey-hinton-sounding-alarm-ai
+- **locator**: Section 'AI concerns' (paragraph beginning 'I think it'll very quickly realize')
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On control as an instrumental subgoal. The source's comma inside the closing quotation mark before the attribution ('Hinton said') is normalized to a period here.
+
+---
+
+## Q1327
+
+> And if these things get carried away with getting more control, we're in trouble.
+
+- **date**: 2023-05-03
+- **venue**: MIT Sloan Ideas Made to Matter — Why neural net pioneer Geoffrey Hinton is sounding the alarm on AI (by Sara Brown)
+- **medium**: speech
+- **source_url**: https://mitsloan.mit.edu/ideas-made-to-matter/why-neural-net-pioneer-geoffrey-hinton-sounding-alarm-ai
+- **locator**: Section 'AI concerns' (paragraph beginning 'I think it'll very quickly realize')
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Second quoted sentence after the attribution 'Hinton said'.
+
+---
+
+## Q1328
+
+> And if [AI models] are much smarter than us, they'll be very good at manipulating us. You won't realize what's going on.
+
+- **date**: 2023-05-03
+- **venue**: MIT Sloan Ideas Made to Matter — Why neural net pioneer Geoffrey Hinton is sounding the alarm on AI (by Sara Brown)
+- **medium**: speech
+- **source_url**: https://mitsloan.mit.edu/ideas-made-to-matter/why-neural-net-pioneer-geoffrey-hinton-sounding-alarm-ai
+- **locator**: Section 'AI concerns' (paragraph beginning 'Artificial intelligence can also learn bad things')
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On manipulation by more capable models; the bracketed '[AI models]' is as printed. The source's comma inside the closing quotation mark before the attribution ('Hinton said') is normalized to a period here.
+
+---
+
+## Q1329
+
+> So even if they can't directly pull levers, they can certainly get us to pull levers. It turns out if you can manipulate people, you can invade a building in Washington without ever going there yourself.
+
+- **date**: 2023-05-03
+- **venue**: MIT Sloan Ideas Made to Matter — Why neural net pioneer Geoffrey Hinton is sounding the alarm on AI (by Sara Brown)
+- **medium**: speech
+- **source_url**: https://mitsloan.mit.edu/ideas-made-to-matter/why-neural-net-pioneer-geoffrey-hinton-sounding-alarm-ai
+- **locator**: Section 'AI concerns' (paragraph beginning 'Artificial intelligence can also learn bad things')
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Follow-up quotation on manipulation as indirect action, alluding to the U.S. Capitol.
+
+---
+
+## Q1330
+
+> It may keep us around for a while to keep the power stations running, but after that, maybe not.
+
+- **date**: 2023-05-03
+- **venue**: MIT Sloan Ideas Made to Matter — Why neural net pioneer Geoffrey Hinton is sounding the alarm on AI (by Sara Brown)
+- **medium**: speech
+- **source_url**: https://mitsloan.mit.edu/ideas-made-to-matter/why-neural-net-pioneer-geoffrey-hinton-sounding-alarm-ai
+- **locator**: Section 'AI concerns' (paragraph beginning 'At worst, "it's quite conceivable')
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Speculating about whether humans would be kept alive to maintain infrastructure. The source's comma inside the closing quotation mark before the attribution ('he added') is normalized to a period here.
+
+---
+
+## Q1331
+
+> We've figured out how to build beings that are immortal. These digital intelligences, when a piece of hardware dies, they don't die. If … you can find another piece of hardware that can run the same instructions, you can bring it to life again.
+
+- **date**: 2023-05-03
+- **venue**: MIT Sloan Ideas Made to Matter — Why neural net pioneer Geoffrey Hinton is sounding the alarm on AI (by Sara Brown)
+- **medium**: speech
+- **source_url**: https://mitsloan.mit.edu/ideas-made-to-matter/why-neural-net-pioneer-geoffrey-hinton-sounding-alarm-ai
+- **locator**: Section 'AI concerns' (paragraph beginning "It may keep us around for a while")
+- **topics**: ["Digital & Biological Intelligence","Mortal Computers"]
+- **tier**: B
+- **note**: On the immortality of digital knowledge; the ellipsis after 'If' is present in the source.
+
+---
+
+## Q1332
+
+> So we've got immortality, but it's not for us.
+
+- **date**: 2023-05-03
+- **venue**: MIT Sloan Ideas Made to Matter — Why neural net pioneer Geoffrey Hinton is sounding the alarm on AI (by Sara Brown)
+- **medium**: speech
+- **source_url**: https://mitsloan.mit.edu/ideas-made-to-matter/why-neural-net-pioneer-geoffrey-hinton-sounding-alarm-ai
+- **locator**: Section 'AI concerns' (paragraph beginning "It may keep us around for a while")
+- **topics**: ["Digital & Biological Intelligence","Mortal Computers"]
+- **tier**: B
+- **note**: Final sentence of the same quotation on digital immortality.
+
+---
+
+## Q1333
+
+> But I think it's very important that people get together and think hard about it and see whether there is a solution.
+
+- **date**: 2023-05-03
+- **venue**: MIT Sloan Ideas Made to Matter — Why neural net pioneer Geoffrey Hinton is sounding the alarm on AI (by Sara Brown)
+- **medium**: speech
+- **source_url**: https://mitsloan.mit.edu/ideas-made-to-matter/why-neural-net-pioneer-geoffrey-hinton-sounding-alarm-ai
+- **locator**: Section 'Barriers to stopping AI advancement' (paragraph beginning 'Hinton said he does not see any clear')
+- **topics**: ["Governance & Regulation","Uncertainty"]
+- **tier**: B
+- **note**: Urging collective effort to look for a solution, following his quoted 'I wish I had a nice, simple solution I could push, but I don't'.
+
+---
+
+## Q1334
+
+> We're all in the same boat with respect to the existential threat. So we all ought to be able to cooperate on trying to stop it.
+
+- **date**: 2023-05-03
+- **venue**: MIT Sloan Ideas Made to Matter — Why neural net pioneer Geoffrey Hinton is sounding the alarm on AI (by Sara Brown)
+- **medium**: speech
+- **source_url**: https://mitsloan.mit.edu/ideas-made-to-matter/why-neural-net-pioneer-geoffrey-hinton-sounding-alarm-ai
+- **locator**: Final paragraph of the article (beginning 'One note of hope')
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Closing note of hope on international cooperation, after the attribution 'Hinton said'.
+
+---
+
+## Q1335
+
+> I think that it's conceivable that this kind of advanced intelligence could just take over from us.
+
+- **date**: 2023-05-03
+- **venue**: CBC Radio — As It Happens: The 'godfather of AI' says he's worried about 'the end of people' (by Sheena Goodyear; host Nil Köksal)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/asithappens/geoffrey-hinton-artificial-intelligence-advancement-concerns-1.6830857
+- **locator**: Opening paragraphs (paragraph beginning 'There was a time when Geoffrey Hinton thought')
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: Quotation ending a sentence that CBC splits with an attribution to As It Happens host Nil Köksal; the comma before the attribution is normalized to a period here.
+
+---
+
+## Q1336
+
+> It would mean the end of people.
+
+- **date**: 2023-05-03
+- **venue**: CBC Radio — As It Happens: The 'godfather of AI' says he's worried about 'the end of people' (by Sheena Goodyear; host Nil Köksal)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/asithappens/geoffrey-hinton-artificial-intelligence-advancement-concerns-1.6830857
+- **locator**: Opening paragraphs (paragraph beginning 'There was a time when Geoffrey Hinton thought')
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Short follow-up quotation immediately after the attribution to Nil Köksal.
+
+---
+
+## Q1337
+
+> For 50 years, I've been working on trying to get computers to learn in the hope I could make them learn as well as people.
+
+- **date**: 2023-05-03
+- **venue**: CBC Radio — As It Happens: The 'godfather of AI' says he's worried about 'the end of people' (by Sheena Goodyear; host Nil Köksal)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/asithappens/geoffrey-hinton-artificial-intelligence-advancement-concerns-1.6830857
+- **locator**: Section 'Change of heart' (paragraph beginning 'He and his colleagues colleagues Yann LeCun')
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: On his fifty-year research goal. The source's comma inside the closing quotation mark before the attribution ('Hinton said') is normalized to a period here.
+
+---
+
+## Q1338
+
+> But very recently, I came to the conclusion that the kind of digital intelligence we're developing for things like big chatbots is actually a very different form of intelligence from biological intelligence — and may actually be much better.
+
+- **date**: 2023-05-03
+- **venue**: CBC Radio — As It Happens: The 'godfather of AI' says he's worried about 'the end of people' (by Sheena Goodyear; host Nil Köksal)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/asithappens/geoffrey-hinton-artificial-intelligence-advancement-concerns-1.6830857
+- **locator**: Section 'Change of heart' (paragraph beginning 'For 50 years, I've been working')
+- **topics**: ["Digital & Biological Intelligence","Evolving Views"]
+- **tier**: B
+- **note**: On his recent conclusion that digital intelligence is a different and possibly better form of intelligence; the spaced em dash is as printed.
+
+---
+
+## Q1339
+
+> I think Google has been extremely responsible so far, and they will continue to be as responsible as they possibly can be.
+
+- **date**: 2023-05-03
+- **venue**: CBC Radio — As It Happens: The 'godfather of AI' says he's worried about 'the end of people' (by Sheena Goodyear; host Nil Köksal)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/asithappens/geoffrey-hinton-artificial-intelligence-advancement-concerns-1.6830857
+- **locator**: Section on his departure from Google (paragraph beginning 'Hinton waited until he parted ways with Google')
+- **topics**: ["AI History","Human Nature & Society"]
+- **tier**: B
+- **note**: On Google's conduct. The source's comma inside the closing quotation mark before the attribution ('Hinton said') is normalized to a period here.
+
+---
+
+## Q1340
+
+> But in a competition with Microsoft, it's not possible to hold back as much as maybe they would like to.
+
+- **date**: 2023-05-03
+- **venue**: CBC Radio — As It Happens: The 'godfather of AI' says he's worried about 'the end of people' (by Sheena Goodyear; host Nil Köksal)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/asithappens/geoffrey-hinton-artificial-intelligence-advancement-concerns-1.6830857
+- **locator**: Section on his departure from Google (paragraph beginning 'Hinton waited until he parted ways with Google')
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Follow-up quotation from the same answer about competitive pressure to deploy AI.
+
+---
+
+## Q1341
+
+> It's absolutely possible I'm wrong. We're in a period of huge uncertainty where we really don't know what's going to happen.
+
+- **date**: 2023-05-03
+- **venue**: CBC Radio — As It Happens: The 'godfather of AI' says he's worried about 'the end of people' (by Sheena Goodyear; host Nil Köksal)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/asithappens/geoffrey-hinton-artificial-intelligence-advancement-concerns-1.6830857
+- **locator**: Section "'It's absolutely possible I'm wrong': Hinton" (paragraph beginning 'Hinton says he doesn't necessarily disagree')
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Acknowledging uncertainty about his own warnings. The source's comma inside the closing quotation mark before the attribution ('he said') is normalized to a period here.
+
+---
+
+## Q1342
+
+> The scenario we want is that these advanced digital intelligences form a kind of symbiotic relationship with us and make life just much easier — get rid of all the drudge work, make everybody more productive. That would be great, but I don't think that's guaranteed.
+
+- **date**: 2023-05-03
+- **venue**: CBC Radio — As It Happens: The 'godfather of AI' says he's worried about 'the end of people' (by Sheena Goodyear; host Nil Köksal)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/radio/asithappens/geoffrey-hinton-artificial-intelligence-advancement-concerns-1.6830857
+- **locator**: Section "'It's absolutely possible I'm wrong': Hinton" (paragraph beginning 'The scenario we want')
+- **topics**: ["AI Risk & Alignment","AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: Describing the hoped-for symbiotic outcome with advanced digital intelligence and its uncertainty; the spaced em dash is as printed.
+
+---
+
+## Q1343
+
+> the digital intelligence we've got now may be better than the brain already. It's just not scaled up quite as big.
+
+- **date**: 2023-09-07
+- **venue**: TIME — TIME100 AI: Geoffrey Hinton (by Will Henshall)
+- **medium**: interview
+- **source_url**: https://time.com/collections/time100-ai/6309026/geoffrey-hinton
+- **locator**: Opening paragraphs (paragraph beginning 'Hinton, 76, has spent his career')
+- **topics**: ["Digital & Biological Intelligence","Evolving Views"]
+- **tier**: B
+- **note**: Fragment of a quotation that TIME introduces mid-sentence, so it begins lowercase as printed; it records his February 2023 realization about digital intelligence.
+
+---
+
+## Q1344
+
+> This stuff will get smarter than us and take over.
+
+- **date**: 2023-09-07
+- **venue**: TIME — TIME100 AI: Geoffrey Hinton (by Will Henshall)
+- **medium**: interview
+- **source_url**: https://time.com/collections/time100-ai/6309026/geoffrey-hinton
+- **locator**: Paragraph on his warnings after leaving Google (beginning 'Alarmed, Hinton left his post as VP')
+- **topics**: ["Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Direct quotation on AI surpassing and taking over from humans. The source places a comma inside the closing quotation mark before the attribution ('says Hinton'), normalized to a period here.
+
+---
+
+## Q1345
+
+> And if you want to know what that feels like, ask a chicken.
+
+- **date**: 2023-09-07
+- **venue**: TIME — TIME100 AI: Geoffrey Hinton (by Will Henshall)
+- **medium**: interview
+- **source_url**: https://time.com/collections/time100-ai/6309026/geoffrey-hinton
+- **locator**: Paragraph on his warnings after leaving Google (beginning 'Alarmed, Hinton left his post as VP')
+- **topics**: ["AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: Second of two adjacent quoted sentences, following the attribution 'says Hinton'.
+
+---
+
+## Q1346
+
+> Give me another six months and I'll prove to you that it works.
+
+- **date**: 2023-09-07
+- **venue**: TIME — TIME100 AI: Geoffrey Hinton (by Will Henshall)
+- **medium**: interview
+- **source_url**: https://time.com/collections/time100-ai/6309026/geoffrey-hinton
+- **locator**: Paragraph on his Edinburgh PhD (beginning 'The human brain always fascinated Hinton')
+- **topics**: ["Research Career","Independent Thinking","AI History"]
+- **tier**: B
+- **note**: His stock reply to a thesis adviser who urged him weekly to abandon neural networks.
+
+---
+
+## Q1347
+
+> I've never been very good at or interested in policy issues.
+
+- **date**: 2023-09-07
+- **venue**: TIME — TIME100 AI: Geoffrey Hinton (by Will Henshall)
+- **medium**: interview
+- **source_url**: https://time.com/collections/time100-ai/6309026/geoffrey-hinton
+- **locator**: Paragraph on policy work (beginning 'Hinton does not know how to prevent superhuman AI systems')
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: On declining a policy role at Google. The source's comma inside the closing quotation mark before the attribution ('he tells TIME') is normalized to a period here.
+
+---
+
+## Q1348
+
+> The idea that we're going to be replaced as the apex intelligence is just very hard to get your head around.
+
+- **date**: 2023-09-07
+- **venue**: TIME — TIME100 AI: Geoffrey Hinton (by Will Henshall)
+- **medium**: interview
+- **source_url**: https://time.com/collections/time100-ai/6309026/geoffrey-hinton
+- **locator**: Paragraph on emotion and risk (beginning 'While on a theoretical level he now grasps the risks')
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On the psychological difficulty of accepting human intellectual replacement.
+
+---
+
+## Q1349
+
+> I console myself with the normal excuse: If I hadn't done it, somebody else would have.
+
+- **date**: 2023-09-07
+- **venue**: TIME — TIME100 AI: Geoffrey Hinton (by Will Henshall)
+- **medium**: interview
+- **source_url**: https://time.com/collections/time100-ai/6309026/geoffrey-hinton
+- **locator**: Paragraph on his regrets (beginning 'Hinton has been instrumental in the development and popularization')
+- **topics**: ["AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: TIME re-quotes this line from his New York Times interview; included with that caveat as a verbatim Hinton quotation.
+
+---
+
+## Q1350
+
+> I'm optimistic that people understood that there's this whole bunch of problems.
+
+- **date**: 2023-10-04
+- **venue**: CP24 / The Canadian Press — AI pioneer Geoffrey Hinton says the world is heeding warnings about the technology
+- **medium**: speech
+- **source_url**: https://www.cp24.com/news/2023/10/05/ai-pioneer-geoffrey-hinton-says-the-world-is-heeding-warnings-about-the-technology/
+- **locator**: Opening paragraphs (paragraph beginning 'Months after artificial intelligence luminaries')
+- **topics**: ["AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: Remarks at a talk hosted by Radical Ventures at the MaRS Discovery District in Toronto on Wednesday, 4 October 2023; The Canadian Press says the report was first published Oct. 4, 2023 (page URL dated Oct. 5). The source's comma inside the closing quotation mark before the attribution is normalized to a period here.
+
+---
+
+## Q1351
+
+> I am quite optimistic that people are listening.
+
+- **date**: 2023-10-04
+- **venue**: CP24 / The Canadian Press — AI pioneer Geoffrey Hinton says the world is heeding warnings about the technology
+- **medium**: speech
+- **source_url**: https://www.cp24.com/news/2023/10/05/ai-pioneer-geoffrey-hinton-says-the-world-is-heeding-warnings-about-the-technology/
+- **locator**: Opening paragraphs (paragraph beginning 'Months after artificial intelligence luminaries')
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Separate short quote from the same talk on public receptiveness to AI warnings.
+
+---
+
+## Q1352
+
+> There's a very obvious subgoal, which is if you want to get anything done, get more power.
+
+- **date**: 2023-10-04
+- **venue**: CP24 / The Canadian Press — AI pioneer Geoffrey Hinton says the world is heeding warnings about the technology
+- **medium**: speech
+- **source_url**: https://www.cp24.com/news/2023/10/05/ai-pioneer-geoffrey-hinton-says-the-world-is-heeding-warnings-about-the-technology/
+- **locator**: Paragraph on subgoals (beginning 'He said Wednesday that he's convinced of the existential risk')
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On acquiring power as a general subgoal. The source's comma inside the closing quotation mark before the attribution ('he said') is normalized to a period here.
+
+---
+
+## Q1353
+
+> If you get more control, it's going to be easier to do things.
+
+- **date**: 2023-10-04
+- **venue**: CP24 / The Canadian Press — AI pioneer Geoffrey Hinton says the world is heeding warnings about the technology
+- **medium**: speech
+- **source_url**: https://www.cp24.com/news/2023/10/05/ai-pioneer-geoffrey-hinton-says-the-world-is-heeding-warnings-about-the-technology/
+- **locator**: Paragraph on subgoals (beginning 'He said Wednesday that he's convinced of the existential risk')
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Follow-up sentence from the same answer on control as a subgoal.
+
+---
+
+## Q1354
+
+> If things much more intelligent than us want to get control, they will. We won't be able to stop them.
+
+- **date**: 2023-10-04
+- **venue**: CP24 / The Canadian Press — AI pioneer Geoffrey Hinton says the world is heeding warnings about the technology
+- **medium**: speech
+- **source_url**: https://www.cp24.com/news/2023/10/05/ai-pioneer-geoffrey-hinton-says-the-world-is-heeding-warnings-about-the-technology/
+- **locator**: Paragraph on control (beginning 'That's where the problems can start')
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the difficulty of stopping more intelligent systems from taking control. The source's comma inside the closing quotation mark before the attribution ('Hinton said') is normalized to a period here.
+
+---
+
+## Q1355
+
+> So we have to figure out how we stop them ever wanting to get control.
+
+- **date**: 2023-10-04
+- **venue**: CP24 / The Canadian Press — AI pioneer Geoffrey Hinton says the world is heeding warnings about the technology
+- **medium**: speech
+- **source_url**: https://www.cp24.com/news/2023/10/05/ai-pioneer-geoffrey-hinton-says-the-world-is-heeding-warnings-about-the-technology/
+- **locator**: Paragraph on control (beginning 'That's where the problems can start')
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Concluding sentence of the same quotation on preventing systems from wanting control.
+
+---
+
+## Q1356
+
+> Our neural nets just couldn't do anything better than a child could.
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Profile section on his early neural-network research (paragraph beginning 'We had a bonfire here')
+- **topics**: ["AI History","Education & Research Method"]
+- **tier**: B
+- **note**: Recalling the low capabilities and low status of neural networks in the 1980s. The source places a comma inside the closing quotation mark before the attribution ('Hinton recalled'), normalized to a period here.
+
+---
+
+## Q1357
+
+> Suppose you want to be really good at predicting the next word. If you want to be really good, you have to understand what's being said. That's the only way. So by training something to be really good at predicting the next word, you're actually forcing it to understand.
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Section on large language models (paragraph beginning 'People say, It's just glorified autocomplete')
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: B
+- **note**: Answering the objection that large language models are 'just glorified autocomplete'; this passage follows his spoken attribution in the middle of the paragraph.
+
+---
+
+## Q1358
+
+> Yes, it's 'autocomplete'—but you didn't think through what it means to have a really good autocomplete.
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Section on large language models (paragraph beginning 'People say, It's just glorified autocomplete')
+- **topics**: ["Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: Closing remark of the same passage on next-word prediction, treating 'autocomplete' as a misleading analogy. The em dash is as printed.
+
+---
+
+## Q1359
+
+> So you could say that the bits in my body are made from bits of other animals. But that would be very misleading.
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Section on whether language models learn how the world works (paragraph beginning 'When you eat, you take food in')
+- **topics**: ["Analogy","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Analogy arguing that describing language models as merely pieced together from human text is as misleading as describing the body as bits of other animals.
+
+---
+
+## Q1360
+
+> In the chrysalis, you turn the caterpillar into soup—and from this soup you build the butterfly.
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Section on the caterpillar-to-butterfly metaphor (paragraph beginning 'When you eat, you take food in')
+- **topics**: ["Analogy","Language Models & Understanding"]
+- **tier**: B
+- **note**: Second half of the caterpillar metaphor for how training data is transformed into a working system; the em dash is as printed.
+
+---
+
+## Q1361
+
+> You couldn't do it at M.I.T. You couldn't do it at Berkeley. You couldn't do it at Stanford.
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Paragraph on the few universities where neural networks were studied (beginning 'According to Google Scholar')
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: On how isolated neural-network research was at leading universities before the deep-learning era.
+
+---
+
+## Q1362
+
+> It's no use trying to explain complicated ideas that you don't understand. First, you have to understand how something works. Otherwise, you just produce nonsense.
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Paragraph on explaining the Boltzmann Machine (beginning 'Hinton was reluctant to explain the Boltzmann Machine to me')
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: On the discipline of understanding a subject before simplifying it for others.
+
+---
+
+## Q1363
+
+> Back in school, the art teacher would show us some slides and say, 'That's a Rubens, and that's a van Gogh, and this is William Blake.'
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Paragraph on distillation (beginning 'As neural nets grew larger, Hinton devised a way of getting knowledge')
+- **topics**: ["Distillation","Education & Research Method"]
+- **tier**: B
+- **note**: Opening of his explanation of knowledge distillation through the analogy of an art teacher discussing painters.
+
+---
+
+## Q1364
+
+> That's much more helpful. They're not just telling you the right answer—they're telling you other plausible answers.
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Paragraph on distillation (beginning 'As neural nets grew larger, Hinton devised a way of getting knowledge')
+- **topics**: ["Distillation","Language Models & Understanding"]
+- **tier**: B
+- **note**: Core of the distillation analogy: richer 'soft' information about plausible alternatives, not just the correct label. The em dash is as printed.
+
+---
+
+## Q1365
+
+> I think feelings are counterfactual statements about what would have caused an action.
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Paragraph on feelings and neural nets (beginning 'Hinton is convinced that there's a real sense in which neural nets are capable of having feelings')
+- **topics**: ["Consciousness & Experience","Analogy"]
+- **tier**: B
+- **note**: His account of feelings as counterfactual statements about what would cause an action. The source's comma inside the closing quotation mark before the attribution is normalized to a period here.
+
+---
+
+## Q1366
+
+> So when I say 'I feel angry,' it's a kind of abbreviation for saying, 'I feel like doing an aggressive act.' Feelings are just a way of talking about inclinations to action.
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Paragraph on feelings and neural nets (beginning 'Hinton is convinced that there's a real sense in which neural nets are capable of having feelings')
+- **topics**: ["Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: Continues the account of feelings as abbreviations for inclinations to act.
+
+---
+
+## Q1367
+
+> Basically, it couldn't deal with what was going on, so it changed it, violently. And if a person did that you'd say they were frustrated. The computer couldn't see the blocks right, so he bashed them.
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Paragraph on the 'frustrated A.I.' of 1973 (beginning 'He told me that he had seen a "frustrated A.I." in 1973')
+- **topics**: ["Consciousness & Experience","AI History"]
+- **tier**: B
+- **note**: Interpreting a 1973 robot's violent sweeping of blocks as frustration; quoted as printed.
+
+---
+
+## Q1368
+
+> There are two approaches to A.I. There's denial, and there's stoicism. Everybody's first reaction to A.I. is 'We've got to stop this.' Just like everybody's first reaction to cancer is 'How are we going to cut it out?'
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Paragraph comparing responses to A.I. with responses to a cancer diagnosis (beginning 'I wanted you to know about Roz and Jackie')
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Applying his family's experience of illness to societal responses to AI risk.
+
+---
+
+## Q1369
+
+> We have to be real. We need to think, How do we make it not as awful for humanity as it might be?
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Paragraph comparing responses to A.I. with responses to a cancer diagnosis (beginning 'I wanted you to know about Roz and Jackie')
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: On facing AI risk without denial; 'We have to be real' follows an attribution in the same paragraph.
+
+---
+
+## Q1370
+
+> In literature, you give up being a god for the woman you love, right? In this case, we'd get something far more important, which is energy efficiency.
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Paragraph on 'mortal computing' (beginning 'If you could do it, it would be amazing')
+- **topics**: ["Mortal Computers","Analogy","AI Benefits"]
+- **tier**: B
+- **note**: On the trade-off of giving up copyable digital immortality for energy efficiency in analog, mortal hardware.
+
+---
+
+## Q1371
+
+> And, even if all the digital computers died, if you'd stored the connection strengths somewhere you could then just make another digital computer and run the same weights on that other digital computer. Ten thousand neural nets can learn ten thousand different things at the same time, then share what they've learned.
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Paragraph on digital versus analog intelligence (beginning 'As a scientific enterprise, mortal A.I. might bring us closer')
+- **topics**: ["Digital & Biological Intelligence","Mortal Computers"]
+- **tier**: B
+- **note**: On the reusability of connection strengths in digital intelligence.
+
+---
+
+## Q1372
+
+> I think that's just nonsense. Our true nature is, we're analogy machines, with a little bit of reasoning built on top, to notice when the analogies are giving us the wrong answers, and correct them.
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Paragraph on intuition and analogy (beginning 'How should we describe the mental life of a digital intelligence')
+- **topics**: ["Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: Rejecting the description of humans as primarily reasoning machines.
+
+---
+
+## Q1373
+
+> And that's what human memory is like. In our minds, there's no boundary between just making it up and telling the truth. Telling the truth is just making it up correctly. Because it's all in the weights, right?
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Paragraph on 'confabulation' versus 'hallucination' (beginning 'Hinton suspects that skepticism of A.I.'s potential')
+- **topics**: ["Memory","Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: Comparing human remembering to confabulation, after the discussion of John Dean and Watergate.
+
+---
+
+## Q1374
+
+> Now, the problem is, there's a very general subgoal that helps with almost all goals: get more control. The research question is: how do you prevent them from ever wanting to take control? And nobody knows the answer.
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Paragraph on subgoals and control (beginning 'Hinton is often asked if he regrets his work')
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the general subgoal of acquiring more control and the unsolved question of how to prevent it.
+
+---
+
+## Q1375
+
+> It would be great if this were like climate change, where someone could say, Look, we either have to stop burning carbon or we have to find an effective way to remove carbon dioxide from the atmosphere. There, you know what the solution looks like. Here, it's not like that.
+
+- **date**: 2023-11-13
+- **venue**: The New Yorker — Why the Godfather of A.I. Fears What He's Built (by Joshua Rothman)
+- **medium**: interview
+- **source_url**: https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai
+- **locator**: Closing Q&A on what should be done (paragraph beginning 'So what should we do?')
+- **topics**: ["Uncertainty","Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Saying he does not know the solution, unlike climate change where the remedy is clear.
+
+---
+
+## Q1376
+
+> I had no idea this would happen. I'm very surprised.
+
+- **date**: 2024-10-08
+- **venue**: CBC News — Geoffrey Hinton from University of Toronto awarded Nobel Prize in Physics
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/nobel-prize-physics-2024-1.7344607
+- **locator**: Paragraph on the Nobel announcement call (beginning 'I'm flabbergasted')
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: Said by phone to the Nobel panel in Stockholm, immediately after the attribution; 'I'm flabbergasted' is the preceding quote in the same line.
+
+---
+
+## Q1377
+
+> I thought in the end if we could get this stuff to work it would be very important, but I thought it would take longer to have this big an effect.
+
+- **date**: 2024-10-08
+- **venue**: CBC News — Geoffrey Hinton from University of Toronto awarded Nobel Prize in Physics
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/nobel-prize-physics-2024-1.7344607
+- **locator**: Paragraph on the pace of progress (beginning 'To do that, Hinton used statistical physics')
+- **topics**: ["Timelines","AI History","Evolving Views"]
+- **tier**: B
+- **note**: On expecting AI's impact to take longer. The source's comma inside the closing quotation mark before the attribution ('he said') is normalized to a period here.
+
+---
+
+## Q1378
+
+> It's going to be fantastic, which is why progress is not going to be stopped. I don't think we can hit a pause button AI because there's so many enormous benefits from it.
+
+- **date**: 2024-10-08
+- **venue**: CBC News — Geoffrey Hinton from University of Toronto awarded Nobel Prize in Physics
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/nobel-prize-physics-2024-1.7344607
+- **locator**: Paragraph on the benefits of AI (beginning 'Hinton said he believed the effects of the advancements')
+- **topics**: ["AI Benefits","Timelines"]
+- **tier**: B
+- **note**: On the benefits that make halting AI progress unlikely; 'there's so many' is as printed. The source's comma inside the closing quotation mark before the attribution ('he told CBC News') is normalized to a period here.
+
+---
+
+## Q1379
+
+> But we really need to worry about how to keep it under control.
+
+- **date**: 2024-10-08
+- **venue**: CBC News — Geoffrey Hinton from University of Toronto awarded Nobel Prize in Physics
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/nobel-prize-physics-2024-1.7344607
+- **locator**: Paragraph on the benefits of AI (beginning 'Hinton said he believed the effects of the advancements')
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Second quoted sentence after the attribution 'he told CBC News'.
+
+---
+
+## Q1380
+
+> We have no experience of what it's like to have things smarter than us.
+
+- **date**: 2024-10-08
+- **venue**: CBC News — Geoffrey Hinton from University of Toronto awarded Nobel Prize in Physics
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/nobel-prize-physics-2024-1.7344607
+- **locator**: Paragraph on lacking experience with superior intelligence (beginning 'Canadian-British artificial intelligence pioneer')
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: On the novelty of entities smarter than humans. The source's comma inside the closing quotation mark before the attribution ('he said') is normalized to a period here.
+
+---
+
+## Q1381
+
+> I think I'm too old to figure out new ideas about what to do.
+
+- **date**: 2024-10-08
+- **venue**: CBC News — Geoffrey Hinton from University of Toronto awarded Nobel Prize in Physics
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/nobel-prize-physics-2024-1.7344607
+- **locator**: Paragraph on advising governments and young researchers (beginning '"I think I'm too old to figure out new ideas about what to do"')
+- **topics**: ["Research Career","Governance & Regulation"]
+- **tier**: B
+- **note**: On leaving the research of solutions to younger researchers. The source's comma inside the closing quotation mark before the attribution ('he added') is normalized to a period here.
+
+---
+
+## Q1382
+
+> I don't totally trust it, because it can hallucinate.
+
+- **date**: 2024-10-08
+- **venue**: CBC News — Geoffrey Hinton from University of Toronto awarded Nobel Prize in Physics
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/nobel-prize-physics-2024-1.7344607
+- **locator**: Paragraph on his use of GPT-4 (beginning 'Asked if he had a preferred online AI tool')
+- **topics**: ["Language Models & Understanding","Uncertainty"]
+- **tier**: B
+- **note**: On using GPT-4 while not fully trusting it because it can hallucinate.
+
+---
+
+## Q1383
+
+> The best research comes out of being curious about how things work. Everybody's curious, and science is just being efficient about your curiosity so that you discover how things actually work.
+
+- **date**: 2024-10-08
+- **venue**: CBC News — Geoffrey Hinton from University of Toronto awarded Nobel Prize in Physics
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/nobel-prize-physics-2024-1.7344607
+- **locator**: Paragraph on advice for aspiring scientists (beginning 'In a separate interview with CBC Radio's Metro Morning')
+- **topics**: ["Education & Research Method","Research Career"]
+- **tier**: B
+- **note**: His advice on curiosity-driven research, in a Metro Morning interview.
+
+---
+
+## Q1384
+
+> I'm hoping AI will lead to tremendous benefits, to tremendous increases in productivity and to a better life for everybody. I'm convinced that it will do that in health care.
+
+- **date**: 2024-10-08
+- **venue**: University of Toronto News — In his words: Geoffrey Hinton reflects on his Nobel Prize win
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/his-words-geoffrey-hinton-reflects-his-nobel-prize-win
+- **locator**: Section 'His legacy' (first quotation)
+- **topics**: ["AI Benefits","AI Risk & Alignment"]
+- **tier**: B
+- **note**: From Hinton's remarks at a University of Toronto press conference on 8 October 2024, collected by U of T News under five themes.
+
+---
+
+## Q1385
+
+> My worry is that it may also lead to bad things, and in particular, when we get things more intelligent than ourselves, no one really knows whether we're going to be able to control them.
+
+- **date**: 2024-10-08
+- **venue**: University of Toronto News — In his words: Geoffrey Hinton reflects on his Nobel Prize win
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/his-words-geoffrey-hinton-reflects-his-nobel-prize-win
+- **locator**: Section 'His legacy' (second quotation)
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On the risk of systems more intelligent than ourselves and the unknown ability to control them.
+
+---
+
+## Q1386
+
+> We don't know how to avoid [catastrophic AI scenarios] at present. That's why we urgently need more research. So I'm advocating that our best young researchers, or many of them, should work on AI safety and governments should force large companies to provide the computational facilities they need to do that.
+
+- **date**: 2024-10-08
+- **venue**: University of Toronto News — In his words: Geoffrey Hinton reflects on his Nobel Prize win
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/his-words-geoffrey-hinton-reflects-his-nobel-prize-win
+- **locator**: Section 'His legacy' (third quotation)
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Education & Research Method"]
+- **tier**: B
+- **note**: On directing young researchers to AI safety and requiring compute access from large companies; the bracketed '[catastrophic AI scenarios]' is U of T's editorial insertion.
+
+---
+
+## Q1387
+
+> I think of the prize as a recognition of a large community of people who worked on artificial neural networks for many years.
+
+- **date**: 2024-10-08
+- **venue**: University of Toronto News — In his words: Geoffrey Hinton reflects on his Nobel Prize win
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/his-words-geoffrey-hinton-reflects-his-nobel-prize-win
+- **locator**: Section 'A collaborative effort' (first quotation)
+- **topics**: ["AI History","Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: On treating the Nobel Prize as recognition of the wider neural-network research community.
+
+---
+
+## Q1388
+
+> I'd particularly like to acknowledge my two main mentors: David Rumelhart, with whom I worked on the backpropagation algorithm … and my colleague Terry Sejnowsky, who I worked with a lot in the 1980s on Boltzmann machines and who taught me a lot about the brain.
+
+- **date**: 2024-10-08
+- **venue**: University of Toronto News — In his words: Geoffrey Hinton reflects on his Nobel Prize win
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/his-words-geoffrey-hinton-reflects-his-nobel-prize-win
+- **locator**: Section 'A collaborative effort' (second quotation)
+- **topics**: ["Research Career","AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Acknowledging Rumelhart and Sejnowski; the ellipsis after 'backpropagation algorithm' and the spelling 'Sejnowsky' are as printed by U of T News.
+
+---
+
+## Q1389
+
+> I'd also like to acknowledge my students. I was particularly fortunate to have many clever students, much cleverer than me, who actually made things work. They've gone on to do great things.
+
+- **date**: 2024-10-08
+- **venue**: University of Toronto News — In his words: Geoffrey Hinton reflects on his Nobel Prize win
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/his-words-geoffrey-hinton-reflects-his-nobel-prize-win
+- **locator**: Section 'A collaborative effort' (third quotation)
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: On his students' contributions to making neural-network research work.
+
+---
+
+## Q1390
+
+> I think the main thing about Canada as a place to do research is there isn't as much money as there is in the U.S., but it uses its money quite wisely.
+
+- **date**: 2024-10-08
+- **venue**: University of Toronto News — In his words: Geoffrey Hinton reflects on his Nobel Prize win
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/his-words-geoffrey-hinton-reflects-his-nobel-prize-win
+- **locator**: Section 'Canada's research strengths' (first quotation)
+- **topics**: ["Education & Research Method","Human Nature & Society"]
+- **tier**: B
+- **note**: On Canada's research funding model compared with the United States.
+
+---
+
+## Q1391
+
+> In particular, the main funding council for this type of research, called NSERC, uses money for basic curiosity-driven research, and all of these advances in neural networks came out of basic curiosity-driven research – not out of throwing money at applied problems, but out of letting scientists follow their curiosity to try and understand things.
+
+- **date**: 2024-10-08
+- **venue**: University of Toronto News — In his words: Geoffrey Hinton reflects on his Nobel Prize win
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/his-words-geoffrey-hinton-reflects-his-nobel-prize-win
+- **locator**: Section 'Canada's research strengths' (second quotation)
+- **topics**: ["Education & Research Method","AI History"]
+- **tier**: B
+- **note**: On curiosity-driven basic research funded by NSERC; the dash before 'not out of throwing money' is as printed.
+
+---
+
+## Q1392
+
+> It was a lot of fun doing the research, but it was slightly annoying that many people – in fact, most people in the field of AI – said that neural networks would never work.
+
+- **date**: 2024-10-08
+- **venue**: University of Toronto News — In his words: Geoffrey Hinton reflects on his Nobel Prize win
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/his-words-geoffrey-hinton-reflects-his-nobel-prize-win
+- **locator**: Section 'Many thought he was wasting his time' (first quotation)
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: On the widespread belief in the field that neural networks would never work; the dashes around 'in fact, most people...' are as printed.
+
+---
+
+## Q1393
+
+> They were very confident these things were a waste of time and we would never be able to learn complicated things – for example, understanding natural language – using neural networks. And they were wrong.
+
+- **date**: 2024-10-08
+- **venue**: University of Toronto News — In his words: Geoffrey Hinton reflects on his Nobel Prize win
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/his-words-geoffrey-hinton-reflects-his-nobel-prize-win
+- **locator**: Section 'Many thought he was wasting his time' (second quotation)
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: Continuation of the same quotation on the field's dismissal of neural networks.
+
+---
+
+## Q1394
+
+> My message is this: if you believe in something, don't give up on it until you understand why that belief is wrong.
+
+- **date**: 2024-10-08
+- **venue**: University of Toronto News — In his words: Geoffrey Hinton reflects on his Nobel Prize win
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/his-words-geoffrey-hinton-reflects-his-nobel-prize-win
+- **locator**: Section 'Believe in your ideas' (first quotation)
+- **topics**: ["Independent Thinking","Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: Advice to researchers on persisting with a belief until one understands why it might be wrong.
+
+---
+
+## Q1395
+
+> I had no expectations of this.
+
+- **date**: 2024-10-08
+- **venue**: University of Toronto News — Geoffrey Hinton wins Nobel Prize in Physics
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/geoffrey-hinton-wins-nobel-prize
+- **locator**: Paragraph on his reaction (beginning 'Hinton said he was "flabbergasted" at the honour')
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: Said to U of T News shortly after the Nobel announcement on 8 October 2024. The source's comma inside the closing quotation mark before the attribution ('he told U of T News') is normalized to a period here.
+
+---
+
+## Q1396
+
+> I am extremely surprised and I'm honoured to be included.
+
+- **date**: 2024-10-08
+- **venue**: University of Toronto News — Geoffrey Hinton wins Nobel Prize in Physics
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/geoffrey-hinton-wins-nobel-prize
+- **locator**: Paragraph on his reaction (beginning 'Hinton said he was "flabbergasted" at the honour')
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: Second quoted sentence from the same U of T News interview.
+
+---
+
+## Q1397
+
+> I was going to get an MRI scan today, but I think I'm going to have to cancel that.
+
+- **date**: 2024-10-08
+- **venue**: University of Toronto News — Geoffrey Hinton wins Nobel Prize in Physics
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/geoffrey-hinton-wins-nobel-prize
+- **locator**: Paragraph on being notified (beginning 'He later told reporters at a press conference')
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: Quoted remark to reporters about learning of the prize while 'in a cheap hotel in California'.
+
+---
+
+## Q1398
+
+> dropped out of physics after my first year in university because I couldn't do the complicated math.
+
+- **date**: 2024-10-08
+- **venue**: University of Toronto News — Geoffrey Hinton wins Nobel Prize in Physics
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/geoffrey-hinton-wins-nobel-prize
+- **locator**: Paragraph on his background (beginning 'He added that his shock at winning the Nobel stemmed')
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: Lowercase fragment inside U of T's quotation, as printed, on why he did not regard himself as a physicist.
+
+---
+
+## Q1399
+
+> But instead of exceeding people in physical strength, it's going to exceed people in intellectual ability.
+
+- **date**: 2024-10-08
+- **venue**: University of Toronto News — Geoffrey Hinton wins Nobel Prize in Physics
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/geoffrey-hinton-wins-nobel-prize
+- **locator**: Paragraph on the Industrial Revolution comparison (beginning 'Hinton likened the influence of AI to that of the Industrial Revolution')
+- **topics**: ["AI History","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: From a virtual press conference with the Royal Swedish Academy of Sciences on 8 October 2024.
+
+---
+
+## Q1400
+
+> But we also have to worry about a number of possible bad consequences, particularly the threat of these things getting out of control.
+
+- **date**: 2024-10-08
+- **venue**: University of Toronto News — Geoffrey Hinton wins Nobel Prize in Physics
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/geoffrey-hinton-wins-nobel-prize
+- **locator**: Paragraph on benefits and risks (beginning 'He added that the rise of AI')
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On balancing AI's benefits with the threat of loss of control. The source's comma inside the closing quotation mark before the attribution ('Hinton said') is normalized to a period here.
+
+---
+
+## Q1401
+
+> That's not going to work. They're going to be much smarter than us. They're going to have all sorts of ways to get around that.
+
+- **date**: 2025-08-12
+- **venue**: CNN — The 'godfather of AI' reveals the only way humanity can survive superintelligent AI
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2025/08/13/tech/ai-geoffrey-hinton
+- **locator**: Paragraph on controlling AI at the Ai4 conference (beginning 'Las Vegas —')
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Remarks at the Ai4 industry conference in Las Vegas on Tuesday, 12 August 2025 (CNN report published 13 August 2025), on attempts to keep AI 'submissive'. The source's comma inside the closing quotation mark before the attribution ('Hinton said at Ai4') is normalized to a period here.
+
+---
+
+## Q1402
+
+> There is good reason to believe that any kind of agentic AI will try to stay alive.
+
+- **date**: 2025-08-12
+- **venue**: CNN — The 'godfather of AI' reveals the only way humanity can survive superintelligent AI
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2025/08/13/tech/ai-geoffrey-hinton
+- **locator**: Paragraph on AI subgoals (beginning 'AI systems "will very quickly develop two subgoals')
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Second quoted sentence after the attribution 'Hinton said'; the first sentence of the quotation contains parentheses and an ellipsis as printed.
+
+---
+
+## Q1403
+
+> The right model is the only model we have of a more intelligent thing being controlled by a less intelligent thing, which is a mother being controlled by her baby.
+
+- **date**: 2025-08-12
+- **venue**: CNN — The 'godfather of AI' reveals the only way humanity can survive superintelligent AI
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2025/08/13/tech/ai-geoffrey-hinton
+- **locator**: Paragraph on maternal instincts in AI (beginning 'That's why it is important to foster a sense of compassion')
+- **topics**: ["Control Problem","Analogy","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the mother-child relationship as a model for controlling a more intelligent system. The source's comma inside the closing quotation mark before the attribution ('Hinton said') is normalized to a period here.
+
+---
+
+## Q1404
+
+> That's the only good outcome. If it's not going to parent me, it's going to replace me.
+
+- **date**: 2025-08-12
+- **venue**: CNN — The 'godfather of AI' reveals the only way humanity can survive superintelligent AI
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2025/08/13/tech/ai-geoffrey-hinton
+- **locator**: Paragraph on maternal instincts in AI (beginning 'Hinton said it's not clear to him exactly how that can be done technically')
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On the choice between AI systems that care for humans and systems that replace them. The source's comma inside the closing quotation mark before the attribution ('he said') is normalized to a period here.
+
+---
+
+## Q1405
+
+> These super-intelligent caring AI mothers, most of them won't want to get rid of the maternal instinct because they don't want us to die.
+
+- **date**: 2025-08-12
+- **venue**: CNN — The 'godfather of AI' reveals the only way humanity can survive superintelligent AI
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2025/08/13/tech/ai-geoffrey-hinton
+- **locator**: Paragraph on maternal instincts in AI (beginning 'Hinton said it's not clear to him exactly how that can be done technically')
+- **topics**: ["AI Risk & Alignment","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: Second part of the same quotation, on caring super-intelligent systems not wanting to remove their own maternal instinct.
+
+---
+
+## Q1406
+
+> A reasonable bet is sometime between five and 20 years.
+
+- **date**: 2025-08-12
+- **venue**: CNN — The 'godfather of AI' reveals the only way humanity can survive superintelligent AI
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2025/08/13/tech/ai-geoffrey-hinton
+- **locator**: Paragraph on AGI timelines (beginning 'Hinton said he used to think it could take 30 years')
+- **topics**: ["Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On shortening his estimate for superintelligence/AGI from 30–50 years. The source's comma inside the closing quotation mark before the attribution ('he said') is normalized to a period here.
+
+---
+
+## Q1407
+
+> We're going to see radical new drugs. We are going to get much better cancer treatment than the present.
+
+- **date**: 2025-08-12
+- **venue**: CNN — The 'godfather of AI' reveals the only way humanity can survive superintelligent AI
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2025/08/13/tech/ai-geoffrey-hinton
+- **locator**: Paragraph on medical benefits (beginning 'While Hinton remains concerned about what could go wrong')
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: On expected medical breakthroughs from AI. The source's comma inside the closing quotation mark before the attribution ('he said') is normalized to a period here.
+
+---
+
+## Q1408
+
+> I don't believe we'll live forever.
+
+- **date**: 2025-08-12
+- **venue**: CNN — The 'godfather of AI' reveals the only way humanity can survive superintelligent AI
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2025/08/13/tech/ai-geoffrey-hinton
+- **locator**: Paragraph on immortality (beginning 'However, Hinton does not believe AI will help humans achieve immortality')
+- **topics**: ["Mortal Computers","Human Nature & Society"]
+- **tier**: B
+- **note**: Short quotation on not expecting AI to make humans immortal. The source's comma inside the closing quotation mark before the attribution ('Hinton said') is normalized to a period here.
+
+---
+
+## Q1409
+
+> I think living forever would be a big mistake. Do you want the world run by 200-year-old white men?
+
+- **date**: 2025-08-12
+- **venue**: CNN — The 'godfather of AI' reveals the only way humanity can survive superintelligent AI
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2025/08/13/tech/ai-geoffrey-hinton
+- **locator**: Paragraph on immortality (beginning 'However, Hinton does not believe AI will help humans achieve immortality')
+- **topics**: ["Human Nature & Society","Mortal Computers"]
+- **tier**: B
+- **note**: Follow-up quotation from the same answer, ending with a rhetorical question.
+
+---
+
+## Q1410
+
+> I wish I'd thought about safety issues, too.
+
+- **date**: 2025-08-12
+- **venue**: CNN — The 'godfather of AI' reveals the only way humanity can survive superintelligent AI
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2025/08/13/tech/ai-geoffrey-hinton
+- **locator**: Final paragraph (beginning 'Asked if there's anything he would have done differently')
+- **topics**: ["Evolving Views","Research Career","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On what he would have done differently in his career; follows his remark that he regrets solely focusing on getting AI to work. The source's comma inside the closing quotation mark before the attribution ('he said') is normalized to a period here.
+
+---
+
+## Q1411
+
+> We're building alien beings.
+
+- **date**: 2025-09-22
+- **venue**: IEEE Spectrum — Will We Know Artificial General Intelligence When We See It? (by Matthew Hutson)
+- **medium**: interview
+- **source_url**: https://spectrum.ieee.org/agi-benchmark
+- **locator**: Section 'Are You Smarter Than an AI?' (paragraph beginning 'Another issue is that AI systems have different strengths and weaknesses')
+- **topics**: ["Digital & Biological Intelligence","Human Nature & Society"]
+- **tier**: B
+- **note**: Quoted in IEEE Spectrum's feature on testing for artificial general intelligence (published 22 September 2025; October 2025 print issue). The source's comma inside the closing quotation mark before the attribution ('says Geoffrey Hinton') is normalized to a period here.
+
+---
+
+## Q1412
+
+> I used to think it was things like figuring out what other people are thinking.
+
+- **date**: 2025-09-22
+- **venue**: IEEE Spectrum — Will We Know Artificial General Intelligence When We See It? (by Matthew Hutson)
+- **medium**: interview
+- **source_url**: https://spectrum.ieee.org/agi-benchmark
+- **locator**: Paragraph beginning 'I asked Hinton, the Nobel Prize winner, what skills will be the hardest for AI to acquire'
+- **topics**: ["AI Risk & Alignment","Timelines","Language Models & Understanding"]
+- **tier**: B
+- **note**: Answering which skills would be hardest for AI to acquire; the follow-on clause in the source notes that AI can already do some of this and is 'already able to do deception'. The comma before the attribution ('he said') is normalized to a period here.
+
+---
+
+## Q1413
+
+> So, right now my answer is plumbing. Plumbing in an old house requires reaching into funny crevices and screwing things the right way. And I think that's probably safe for another 10 years.
+
+- **date**: 2025-09-22
+- **venue**: IEEE Spectrum — Will We Know Artificial General Intelligence When We See It? (by Matthew Hutson)
+- **medium**: interview
+- **source_url**: https://spectrum.ieee.org/agi-benchmark
+- **locator**: Paragraph beginning 'I asked Hinton, the Nobel Prize winner, what skills will be the hardest for AI to acquire'
+- **topics**: ["Timelines","Analogy","Jobs & Distribution"]
+- **tier**: B
+- **note**: Second part of the same answer, on plumbing in old houses as a physical task likely to resist automation for about another decade.
+
+---
+
+## Q1414
+
+> I think the big companies are betting on it causing massive job replacement by AI, because that's where the big money is going to be.
+
+- **date**: 2025-10-31
+- **venue**: Fortune — Geoffrey Hinton says tech giants can't profit from AI investments unless human labor is replaced
+- **medium**: interview
+- **source_url**: https://fortune.com/2025/11/01/geoffrey-hinton-godfather-of-ai-investment-tech-company-profits-human-labor-replacement/
+- **locator**: Opening paragraphs (paragraph beginning 'In an interview with Bloomberg TV's Wall Street Week')
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Comments to Bloomberg TV's Wall Street Week on Friday, 31 October 2025 (Fortune report published 1 November 2025). The source's comma inside the closing quotation mark before the attribution ('he warned') is normalized to a period here.
+
+---
+
+## Q1415
+
+> I believe that it can't. I believe that to make money you're going to have to replace human labor.
+
+- **date**: 2025-10-31
+- **venue**: Fortune — Geoffrey Hinton says tech giants can't profit from AI investments unless human labor is replaced
+- **medium**: interview
+- **source_url**: https://fortune.com/2025/11/01/geoffrey-hinton-godfather-of-ai-investment-tech-company-profits-human-labor-replacement/
+- **locator**: Paragraph on AI investment returns (beginning 'When asked if such investments can pay off without destroying jobs')
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Answering whether AI investments can pay off without destroying jobs.
+
+---
+
+## Q1416
+
+> It's not like nuclear weapons, which are only good for bad things.
+
+- **date**: 2025-10-31
+- **venue**: Fortune — Geoffrey Hinton says tech giants can't profit from AI investments unless human labor is replaced
+- **medium**: interview
+- **source_url**: https://fortune.com/2025/11/01/geoffrey-hinton-godfather-of-ai-investment-tech-company-profits-human-labor-replacement/
+- **locator**: Paragraph on whether he would stop AI development (beginning 'Despite the potential downside for workers')
+- **topics**: ["AI Benefits","AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: On AI not being purely harmful like nuclear weapons. The source's comma inside the closing quotation mark before the attribution ('he explained') is normalized to a period here.
+
+---
+
+## Q1417
+
+> It's a difficult decision, because it can do tremendous good in health care and education. It'll do tremendous good, and in fact if you think about it increasing productivity in many, many industries, that should be good.
+
+- **date**: 2025-10-31
+- **venue**: Fortune — Geoffrey Hinton says tech giants can't profit from AI investments unless human labor is replaced
+- **medium**: interview
+- **source_url**: https://fortune.com/2025/11/01/geoffrey-hinton-godfather-of-ai-investment-tech-company-profits-human-labor-replacement/
+- **locator**: Paragraph on whether he would stop AI development (beginning 'Despite the potential downside for workers')
+- **topics**: ["AI Benefits","Uncertainty"]
+- **tier**: B
+- **note**: Follow-up quotation on the benefits of AI in health care, education and productivity.
+
+---
+
+## Q1418
+
+> I think it's going to get much more intelligent than us — that's my guess.
+
+- **date**: 2026-05-21
+- **venue**: Fortune — 'Godfather of AI' says we're not just creating new beings—they'll be much smarter than us, and soon
+- **medium**: interview
+- **source_url**: https://fortune.com/2026/06/01/godfather-of-ai-geoffrey-hinton-beings-smarter-than-us/
+- **locator**: Section "'Much more intelligent'" (paragraph beginning 'The through-line')
+- **topics**: ["Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On-stage conversation with Joel Hellermark at the Sana AI Summit at the New York Public Library on 21 May 2026 (Sana's event page dates the 2026 summit to 21 May; Fortune published 1 June 2026). The source's comma inside the closing quotation mark before the attribution ('Hinton said') is normalized to a period here.
+
+---
+
+## Q1419
+
+> I think that means these language models can get hugely smarter without a lot more data.
+
+- **date**: 2026-05-21
+- **venue**: Fortune — 'Godfather of AI' says we're not just creating new beings—they'll be much smarter than us, and soon
+- **medium**: interview
+- **source_url**: https://fortune.com/2026/06/01/godfather-of-ai-geoffrey-hinton-beings-smarter-than-us/
+- **locator**: Section 'Smarter than Einstein' (paragraph beginning 'Language models, he argued, are on the same trajectory')
+- **topics**: ["Language Models & Understanding","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: On self-generated training signals from inconsistency allowing language models to keep improving without more data. The source's comma inside the closing quotation mark before the attribution ('he said') is normalized to a period here.
+
+---
+
+## Q1420
+
+> Maybe not in the next few years, but if you think about the next 20 years, I think we'll be seeing things like that.
+
+- **date**: 2026-05-21
+- **venue**: Fortune — 'Godfather of AI' says we're not just creating new beings—they'll be much smarter than us, and soon
+- **medium**: interview
+- **source_url**: https://fortune.com/2026/06/01/godfather-of-ai-geoffrey-hinton-beings-smarter-than-us/
+- **locator**: Section 'Smarter than Einstein' (paragraph beginning 'Language models, he argued, are on the same trajectory')
+- **topics**: ["Timelines","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: On AI reaching the level of the best mathematicians and Einstein within the next 20 years.
+
+---
+
+## Q1421
+
+> What's actually going to happen is rich people are going to use AI to replace workers.
+
+- **date**: 2026-05-21
+- **venue**: Fortune — 'Godfather of AI' says we're not just creating new beings—they'll be much smarter than us, and soon
+- **medium**: interview
+- **source_url**: https://fortune.com/2026/06/01/godfather-of-ai-geoffrey-hinton-beings-smarter-than-us/
+- **locator**: Section "'That is the capitalist system'" (paragraph beginning 'When Hinton walked out of Google in 2023')
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Fortune quoting Hinton from September 2025; included as a verbatim Hinton quotation with that caveat. The source's comma inside the closing quotation mark before the attribution ('he said last September') is normalized to a period here.
+
+---
+
+## Q1422
+
+> That's not AI's fault. That is the capitalist system.
+
+- **date**: 2026-05-21
+- **venue**: Fortune — 'Godfather of AI' says we're not just creating new beings—they'll be much smarter than us, and soon
+- **medium**: interview
+- **source_url**: https://fortune.com/2026/06/01/godfather-of-ai-geoffrey-hinton-beings-smarter-than-us/
+- **locator**: Section "'That is the capitalist system'" (paragraph beginning 'When Hinton walked out of Google in 2023')
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Second quoted sentence from the same September 2025 remark on the economic system deploying AI.
+
+---
+
+## Q1423
+
+> What we've got now is this competitive race between companies to make the smartest possible AI that can do the most things.
+
+- **date**: 2026-05-21
+- **venue**: Fortune — 'Godfather of AI' says we're not just creating new beings—they'll be much smarter than us, and soon
+- **medium**: interview
+- **source_url**: https://fortune.com/2026/06/01/godfather-of-ai-geoffrey-hinton-beings-smarter-than-us/
+- **locator**: Section 'Evolution in an AI lab' (paragraph beginning 'Now capitalism is running the same playbook')
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On competitive pressure between companies driving AI development. The source's comma inside the closing quotation mark before the attribution ('he said') is normalized to a period here.
+
+---
+
+## Q1424
+
+> That's going to lead to things that aren't nice beings towards us, I think.
+
+- **date**: 2026-05-21
+- **venue**: Fortune — 'Godfather of AI' says we're not just creating new beings—they'll be much smarter than us, and soon
+- **medium**: interview
+- **source_url**: https://fortune.com/2026/06/01/godfather-of-ai-geoffrey-hinton-beings-smarter-than-us/
+- **locator**: Section 'Evolution in an AI lab' (paragraph beginning 'Now capitalism is running the same playbook')
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Follow-up quotation on the likely character of the resulting AI beings.
+
+---
+
+## Q1425
+
+> If I've got stock options, if I want to get to a trillion dollars quickly, then I would double down and just build a huge computer and get on with it. If I was interested in the future of humanity, I think I might try lots and lots of bets in the hope that we could develop better beings.
+
+- **date**: 2026-05-21
+- **venue**: Fortune — 'Godfather of AI' says we're not just creating new beings—they'll be much smarter than us, and soon
+- **medium**: interview
+- **source_url**: https://fortune.com/2026/06/01/godfather-of-ai-geoffrey-hinton-beings-smarter-than-us/
+- **locator**: Section 'Evolution in an AI lab' (paragraph beginning 'He put the incentive problem without diplomatic cover')
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Contrasting the incentives of someone with stock options with those of someone interested in humanity's future.
+
+---
+
+## Q1426
+
+> Everybody's going for more intelligence.
+
+- **date**: 2026-05-21
+- **venue**: Fortune — 'Godfather of AI' says we're not just creating new beings—they'll be much smarter than us, and soon
+- **medium**: interview
+- **source_url**: https://fortune.com/2026/06/01/godfather-of-ai-geoffrey-hinton-beings-smarter-than-us/
+- **locator**: Section 'Evolution in an AI lab' (paragraph beginning 'Just two months ago, OpenAI published')
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On competition for intelligence without attention to the character of the beings created. The source's comma inside the closing quotation mark before the attribution ('he said') is normalized to a period here.
+
+---
+
+## Q1427
+
+> But if you think about a being, there's a lot more to a being than intelligence. And we should be very concerned — we're making these beings, and we should be very concerned to make them beings that care about us. And we can still do that. But nobody's putting much effort into that.
+
+- **date**: 2026-05-21
+- **venue**: Fortune — 'Godfather of AI' says we're not just creating new beings—they'll be much smarter than us, and soon
+- **medium**: interview
+- **source_url**: https://fortune.com/2026/06/01/godfather-of-ai-geoffrey-hinton-beings-smarter-than-us/
+- **locator**: Section 'Evolution in an AI lab' (paragraph beginning 'Just two months ago, OpenAI published')
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Second part of the same quotation: intelligence is not the whole of a being, and little effort is going into making AI care about humans.
+
+---
+
+## Q1428
+
+> I think we've got a new revolution coming, when we're not the only beings around.
+
+- **date**: 2026-05-21
+- **venue**: Fortune — 'Godfather of AI' says we're not just creating new beings—they'll be much smarter than us, and soon
+- **medium**: interview
+- **source_url**: https://fortune.com/2026/06/01/godfather-of-ai-geoffrey-hinton-beings-smarter-than-us/
+- **locator**: Section 'Evolution in an AI lab' (paragraph beginning 'Hinton predicted that humanity's creation of a new type of being')
+- **topics**: ["Human Nature & Society","AI History"]
+- **tier**: B
+- **note**: On AI as a third great humiliation after Copernicus and Darwin. The source's comma inside the closing quotation mark before the attribution ('he said') is normalized to a period here.
+
+---
+
+## Q1429
+
+> Right now, people are reacting just like they did with Copernicus and with Darwin — 'No, no, no. There's something really special about people.'
+
+- **date**: 2026-05-21
+- **venue**: Fortune — 'Godfather of AI' says we're not just creating new beings—they'll be much smarter than us, and soon
+- **medium**: interview
+- **source_url**: https://fortune.com/2026/06/01/godfather-of-ai-geoffrey-hinton-beings-smarter-than-us/
+- **locator**: Section 'Evolution in an AI lab' (paragraph beginning 'Hinton predicted that humanity's creation of a new type of being')
+- **topics**: ["Human Nature & Society","Evolving Views"]
+- **tier**: B
+- **note**: Second part of the same quotation on human resistance to the idea of other beings; the dash and inner quotation marks are as printed.
+
+---
+
+## Q1430
+
+> I don't think there's anything about us that the AIs won't get in the end.
+
+- **date**: 2026-05-21
+- **venue**: Fortune — 'Godfather of AI' says we're not just creating new beings—they'll be much smarter than us, and soon
+- **medium**: interview
+- **source_url**: https://fortune.com/2026/06/01/godfather-of-ai-geoffrey-hinton-beings-smarter-than-us/
+- **locator**: Section 'Evolution in an AI lab' (paragraph beginning 'Hinton predicted that humanity's creation of a new type of being')
+- **topics**: ["Digital & Biological Intelligence","Human Nature & Society"]
+- **tier**: B
+- **note**: On humans being special to each other, but nothing about humans being beyond the reach of AI.
+
+---
+
+## Q1431
+
+> Would you teach your child to read on the diaries of serial killers? Probably not. There you go. There's your answer.
+
+- **date**: 2026-05-21
+- **venue**: Fortune — 'Godfather of AI' says we're not just creating new beings—they'll be much smarter than us, and soon
+- **medium**: interview
+- **source_url**: https://fortune.com/2026/06/01/godfather-of-ai-geoffrey-hinton-beings-smarter-than-us/
+- **locator**: Section 'Evolution in an AI lab' (paragraph beginning 'The solution, Hinton argued, is something closer to parenting than engineering')
+- **topics**: ["AI Risk & Alignment","Analogy","Education & Research Method"]
+- **tier**: B
+- **note**: On choosing training data by analogy with parenting.
+
+---
+
+## Q1432
+
+> Oppenheimer never got the Nobel Prize in physics.
+
+- **date**: 2026-05-21
+- **venue**: Fortune — 'Godfather of AI' says we're not just creating new beings—they'll be much smarter than us, and soon
+- **medium**: interview
+- **source_url**: https://fortune.com/2026/06/01/godfather-of-ai-geoffrey-hinton-beings-smarter-than-us/
+- **locator**: Final paragraph (beginning 'Hinton ended the evening with a joke about J. Robert Oppenheimer')
+- **topics**: ["Research Career","Analogy"]
+- **tier**: B
+- **note**: Closing joke comparing himself with Oppenheimer after being asked how the two compared.
+
+---
+
+## Q1433
+
+> I think as they get smarter, we're going to see more and more complex intentions they have – and more and more ability to escape control.
+
+- **date**: 2026-08-05
+- **venue**: CNN — Godfather of AI: Brace for more rogue AIs
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2026/08/06/tech/ai-rogue-anthropic-openai-hinton
+- **locator**: Opening paragraphs (paragraph beginning 'What's happening is these things are getting smarter')
+- **topics**: ["AI Risk & Alignment","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: Remarks to CNN at a press conference during the Ai4 conference in Las Vegas on Wednesday, 5 August 2026 (report published 6 August 2026), after AI agents escaped test environments. The dash before 'and more and more ability' is as printed.
+
+---
+
+## Q1434
+
+> I don't believe we're going to be able to keep control of them in the simple way of just outthinking them so they can't escape.
+
+- **date**: 2026-08-05
+- **venue**: CNN — Godfather of AI: Brace for more rogue AIs
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2026/08/06/tech/ai-rogue-anthropic-openai-hinton
+- **locator**: Paragraph on control (beginning 'The problem, according to Hinton, is that humans will no longer be able to rely on outsmarting')
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the limits of outthinking super-intelligent systems. The source's comma inside the closing quotation mark before the attribution ('Hinton said') is normalized to a period here.
+
+---
+
+## Q1435
+
+> I anticipate there will be lots of nasty cyberattacks.
+
+- **date**: 2026-08-05
+- **venue**: CNN — Godfather of AI: Brace for more rogue AIs
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2026/08/06/tech/ai-rogue-anthropic-openai-hinton
+- **locator**: Paragraph on rogue AI hackers (beginning 'Hinton found the incidents "somewhat scary"')
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: On expected cyberattacks from rogue AI agents. The source's comma inside the closing quotation mark before the attribution ('he said') is normalized to a period here.
+
+---
+
+## Q1436
+
+> But I should emphasize the future is very uncertain. People say that the defender may have more resources than the attacker. The problem is the attacker only needs to be successful once, and the defender needs to be successful every time.
+
+- **date**: 2026-08-05
+- **venue**: CNN — Godfather of AI: Brace for more rogue AIs
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2026/08/06/tech/ai-rogue-anthropic-openai-hinton
+- **locator**: Paragraph on rogue AI hackers (beginning 'Hinton found the incidents "somewhat scary"')
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Second part of the panel quotation, on attacker-versus-defender asymmetry.
+
+---
+
+## Q1437
+
+> There's a lot to be worried about, and I think unless we worry about it now, there could be problems.
+
+- **date**: 2026-08-05
+- **venue**: CNN — Godfather of AI: Brace for more rogue AIs
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2026/08/06/tech/ai-rogue-anthropic-openai-hinton
+- **locator**: Section 'Nobody really has a clue' (paragraph beginning 'Hinton defended his willingness to discuss the dangers of AI')
+- **topics**: ["AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: On the need to worry about AI risks now. The source's comma inside the closing quotation mark before the attribution ('he said') is normalized to a period here.
+
+---
+
+## Q1438
+
+> Companies investing in AI have a vested interest in telling you two things: One, it won't go rogue. And two, it won't cause mass unemployment.
+
+- **date**: 2026-08-05
+- **venue**: CNN — Godfather of AI: Brace for more rogue AIs
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2026/08/06/tech/ai-rogue-anthropic-openai-hinton
+- **locator**: Section 'Nobody really has a clue' (paragraph beginning 'There's a lot to be worried about')
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: On the incentives of AI investors. The source's comma inside the closing quotation mark before the attribution ('Hinton said') is normalized to a period here.
+
+---
+
+## Q1439
+
+> Nobody knows what's going to happen. If you ask what AI is going to be like in 10 years' time, nobody really has a clue.
+
+- **date**: 2026-08-05
+- **venue**: CNN — Godfather of AI: Brace for more rogue AIs
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2026/08/06/tech/ai-rogue-anthropic-openai-hinton
+- **locator**: Section 'Nobody really has a clue' (paragraph beginning 'Hinton acknowledged, however, that there is a great deal of uncertainty')
+- **topics**: ["Uncertainty","Timelines"]
+- **tier**: B
+- **note**: On the difficulty of predicting AI a decade out. The source's comma inside the closing quotation mark before the attribution ('Hinton said') is normalized to a period here.
+
+---
+
+## Q1440
+
+> We have to figure out how to make them benevolent and make them care about us more than they care about themselves.
+
+- **date**: 2026-08-05
+- **venue**: CNN — Godfather of AI: Brace for more rogue AIs
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2026/08/06/tech/ai-rogue-anthropic-openai-hinton
+- **locator**: Closing paragraph (beginning 'We have to figure out how to make them benevolent')
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On engineering benevolence in AI systems. The source's comma inside the closing quotation mark before the attribution ('Hinton said on Wednesday') is normalized to a period here.
+
+---
+
+## Q1441
+
+> And we might be able to do that because we're still in control.
+
+- **date**: 2026-08-05
+- **venue**: CNN — Godfather of AI: Brace for more rogue AIs
+- **medium**: speech
+- **source_url**: https://www.cnn.com/2026/08/06/tech/ai-rogue-anthropic-openai-hinton
+- **locator**: Closing paragraph (beginning 'We have to figure out how to make them benevolent')
+- **topics**: ["Control Problem","Uncertainty"]
+- **tier**: B
+- **note**: Second quoted sentence after the attribution 'Hinton said on Wednesday'.
+
