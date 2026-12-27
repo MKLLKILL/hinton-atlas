@@ -37713,3 +37713,1698 @@
 - **tier**: B
 - **note**: Final Q&A answer, on incorporating causality into deep learning. SpeechLib third-party transcript of the keynote recording.
 
+---
+
+## Q2515
+
+> Everybody thought they were crazy.
+
+- **date**: 2016-09-28
+- **venue**: Fortune — Why Deep Learning Is Suddenly Changing Your Life (by Roger Parloff)
+- **medium**: interview
+- **source_url**: https://fortune.com/longform/ai-artificial-intelligence-deep-machine-learning/
+- **locator**: Paragraph 84 — section on Hinton's Edinburgh years
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: On how neural networks were regarded when he began graduate work at Edinburgh in 1972. Long feature on deep learning in Fortune's September 2016 issue; quotes are as printed in the web version (dateModified 2021-06-07). The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2516
+
+> Most of AI was inspired by logic back then.
+
+- **date**: 2016-09-28
+- **venue**: Fortune — Why Deep Learning Is Suddenly Changing Your Life (by Roger Parloff)
+- **medium**: interview
+- **source_url**: https://fortune.com/longform/ai-artificial-intelligence-deep-machine-learning/
+- **locator**: Paragraph 85 — section on Hinton's Edinburgh years
+- **topics**: ["AI History","Independent Thinking"]
+- **tier**: B
+- **note**: Recalling the logic-dominated AI field of the 1970s. Long feature on deep learning in Fortune's September 2016 issue; quotes are as printed in the web version (dateModified 2021-06-07). The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2517
+
+> But logic is something people do very late in life. Kids of 2 and 3 aren't doing logic. So it seemed to me that neural nets were a much better paradigm for how intelligence would work than logic was.
+
+- **date**: 2016-09-28
+- **venue**: Fortune — Why Deep Learning Is Suddenly Changing Your Life (by Roger Parloff)
+- **medium**: interview
+- **source_url**: https://fortune.com/longform/ai-artificial-intelligence-deep-machine-learning/
+- **locator**: Paragraph 85 — section on Hinton's Edinburgh years
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence","Independent Thinking"]
+- **tier**: B
+- **note**: Explaining why he favored neural nets over logic-based AI. Long feature on deep learning in Fortune's September 2016 issue; quotes are as printed in the web version (dateModified 2021-06-07).
+
+---
+
+## Q2518
+
+> So the input would come in, say, pixels, and then the first layer of units would detect little edges. Dark one side, bright the other side.
+
+- **date**: 2016-09-28
+- **venue**: Fortune — Why Deep Learning Is Suddenly Changing Your Life (by Roger Parloff)
+- **medium**: interview
+- **source_url**: https://fortune.com/longform/ai-artificial-intelligence-deep-machine-learning/
+- **locator**: Paragraph 88 — section explaining neurons and layers
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: His plain-language explanation of how a deep neural net processes an image, layer by layer. Long feature on deep learning in Fortune's September 2016 issue; quotes are as printed in the web version (dateModified 2021-06-07).
+
+---
+
+## Q2519
+
+> And that's a pretty good cue that it might be the head of a bird.
+
+- **date**: 2016-09-28
+- **venue**: Fortune — Why Deep Learning Is Suddenly Changing Your Life (by Roger Parloff)
+- **medium**: interview
+- **source_url**: https://fortune.com/longform/ai-artificial-intelligence-deep-machine-learning/
+- **locator**: Paragraph 89 — section explaining neurons and layers
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Ending his description of how higher layers of a neural net build up feature detectors. Long feature on deep learning in Fortune's September 2016 issue; quotes are as printed in the web version (dateModified 2021-06-07). The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2520
+
+> I want to understand how the brain computes.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 265 — introduction, Hinton's stated desire
+- **topics**: ["Research Career","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: His stated aim, quoted in the article's introduction to the Q&A. Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2521
+
+> Deep-neural networks already work very well for important tasks such as speech recognition, image interpretation and machine translation.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 269 — Q&A, answer on what excites him now
+- **topics**: ["AI History","AI Benefits"]
+- **tier**: B
+- **note**: Answer to 'What is the thing you're most excited about right now in your research?' Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2522
+
+> As we get faster computers and bigger data sets, the rapid progress is sure to continue.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 269 — Q&A, answer on what excites him now
+- **topics**: ["Timelines","Learning Algorithms"]
+- **tier**: B
+- **note**: Same answer, on the expected pace of progress. Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2523
+
+> But I suspect the types of artificial neural network we have developed so far are not the best.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 270 — Q&A, answer on what excites him now
+- **topics**: ["Learning Algorithms","Independent Thinking"]
+- **tier**: B
+- **note**: Continues the same answer; he expects better kinds of neural network. Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2524
+
+> There may be much better types that can learn from far less data and can give us more insight into how real brains learn.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 270 — Q&A, answer on what excites him now
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Same answer, on networks that could learn from less data. Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2525
+
+> Searching for radically new types of neural network is what I am most excited about.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 270 — Q&A, answer on what excites him now
+- **topics**: ["Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: Closing sentence of his answer on what excites him. Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2526
+
+> I think computers will eventually surpass the abilities of the human brain, but different abilities will be surpassed at different times.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 274 — Q&A, answer on machines surpassing the brain
+- **topics**: ["Timelines","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Answer to whether machines will compete with and surpass the human brain. Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2527
+
+> It may be a very long time before computers can understand poetry or jokes or satire, as well as people.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 274 — Q&A, answer on machines surpassing the brain
+- **topics**: ["Language Models & Understanding","Timelines"]
+- **tier**: B
+- **note**: Same answer, on abilities that will take longer to match. Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2528
+
+> At present, it's hard to train neural networks with more than about a billion weights. That's about the same number of adaptive weights as a cubic millimetre of mouse cortex.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 280 — Q&A, answer on how powerful neural networks are
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Answer to 'How powerful are they compared with the human brain right now?'; British spelling 'millimetre' as printed. Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2529
+
+> In five years, we will be able to train a trillion weights which is about 1 cc of cortex.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 281 — Q&A, answer on how powerful neural networks are
+- **topics**: ["Timelines","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: His 2016 forecast in the same answer. Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2530
+
+> I think it will probably be quite a long time before we need to worry about the machines taking over.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 287 — Q&A, answer on the risks of AI
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: Answer to 'Do we need to be worried about the rise of the machines?' Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2531
+
+> A far more urgent problem is autonomous weapons such as swarms of small drones carrying explosives. These can be made now.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 288 — Q&A, answer on the risks of AI
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Same answer; he calls autonomous weapons a more urgent problem than machine takeover. Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2532
+
+> They are as terrifying and unacceptable as biological or chemical weapons, and we urgently need international conventions to prevent their use.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 288 — Q&A, answer on the risks of AI
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Continues on autonomous weapons. Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2533
+
+> Another thing we need to worry about is the use of machine learning on surveillance data to undermine political dissidents.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 289 — Q&A, answer on the risks of AI
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Same answer, on surveillance and political dissent. Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2534
+
+> Relying on the moral scruples of our leaders could be a mistake.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 289 — Q&A, answer on the risks of AI
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Closing sentence of the same answer on machine learning and surveillance. Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2535
+
+> These funds proved to be far more useful for revolutionizing AI than funding which was aimed at short-term industrial relevance to keep the politicians happy.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 292 — Q&A, answer on CIFAR and U of T funding
+- **topics**: ["Education & Research Method","AI History"]
+- **tier**: B
+- **note**: Answer on what CIFAR and U of T funding meant for his research. Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2536
+
+> When I was a postdoctoral fellow in California, I used to have arguments with Francis Crick about how the brain worked.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 294 — Q&A, answer on collaborators and students
+- **topics**: ["Research Career","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Answer on the most interesting and unexpected people he has worked with. Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2537
+
+> I also learned a lot from David Rumelhart who was an exceptionally insightful psychologist and deserves a lot of the credit for deep learning.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 294 — Q&A, answer on collaborators and students
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Same answer, crediting his backpropagation co-author. Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2538
+
+> The University of Toronto needs to recruit a lot more faculty members in machine learning to stay at the forefront.
+
+- **date**: 2016-12-05
+- **venue**: University of Toronto News — U of T's Geoffrey Hinton: AI will eventually surpass the human brain but getting jokes ... that could take time (Q&A by Jennifer Robinson)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/u-t-geoffrey-hinton-ai-will-eventually-surpass-human-brain-getting-jokes-could-take-time
+- **locator**: Paragraph 303 — Q&A, answer on U of T's next steps
+- **topics**: ["Education & Research Method","AI History"]
+- **tier**: B
+- **note**: Answer to what U of T should do next to remain a leader in the field. Email Q&A with U of T News writer Jennifer Robinson, published 2016-12-05 (page metadata), when Hinton was named to the Wired 100 list.
+
+---
+
+## Q2539
+
+> The best learning machine we know is the human brain.
+
+- **date**: 2017-01-18
+- **venue**: University of Toronto News — U of T computer scientist takes international prize for groundbreaking work in AI (BBVA Foundation)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/u-t-computer-scientist-takes-international-prize-groundbreaking-work-ai
+- **locator**: Paragraph 269 — section 'Hinton's approach draws on the way the human brain is thought to function'
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: On the brain as the model for machine learning. U of T News piece on Hinton's BBVA Foundation Frontiers of Knowledge Award, marked 'Condensed from BBVA release' and credited to the BBVA Foundation; statements gathered by the foundation. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2540
+
+> And the way the brain works is that it has billions of neurons and learns by changing the strengths of connections between them.
+
+- **date**: 2017-01-18
+- **venue**: University of Toronto News — U of T computer scientist takes international prize for groundbreaking work in AI (BBVA Foundation)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/u-t-computer-scientist-takes-international-prize-groundbreaking-work-ai
+- **locator**: Paragraph 269 — section on the human brain as model
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Continues on how biological learning works. U of T News piece on Hinton's BBVA Foundation Frontiers of Knowledge Award, marked 'Condensed from BBVA release' and credited to the BBVA Foundation; statements gathered by the foundation.
+
+---
+
+## Q2541
+
+> So one way to make a computer learn is to get the computer to pretend to be a whole bunch of neurons, and try to find a rule for changing the connection strengths between neurons, so it will learn things in a way similar to the brain.
+
+- **date**: 2017-01-18
+- **venue**: University of Toronto News — U of T computer scientist takes international prize for groundbreaking work in AI (BBVA Foundation)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/u-t-computer-scientist-takes-international-prize-groundbreaking-work-ai
+- **locator**: Paragraph 270 — section on the human brain as model
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Explaining the basic idea of artificial neural networks. U of T News piece on Hinton's BBVA Foundation Frontiers of Knowledge Award, marked 'Condensed from BBVA release' and credited to the BBVA Foundation; statements gathered by the foundation.
+
+---
+
+## Q2542
+
+> Then you change the connection strengths in that artificial neural network so that when you show it an input it gets the answer right.
+
+- **date**: 2017-01-18
+- **venue**: University of Toronto News — U of T computer scientist takes international prize for groundbreaking work in AI (BBVA Foundation)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/u-t-computer-scientist-takes-international-prize-groundbreaking-work-ai
+- **locator**: Paragraph 271 — section on the human brain as model
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On training by presenting examples of inputs and desired outputs. U of T News piece on Hinton's BBVA Foundation Frontiers of Knowledge Award, marked 'Condensed from BBVA release' and credited to the BBVA Foundation; statements gathered by the foundation.
+
+---
+
+## Q2543
+
+> I have always been convinced that the only way to get artificial intelligence to work is to do the computation in a way similar to the human brain.
+
+- **date**: 2017-01-18
+- **venue**: University of Toronto News — U of T computer scientist takes international prize for groundbreaking work in AI (BBVA Foundation)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/u-t-computer-scientist-takes-international-prize-groundbreaking-work-ai
+- **locator**: Paragraph 277 — section on neural networks not being new
+- **topics**: ["Digital & Biological Intelligence","Research Career"]
+- **tier**: B
+- **note**: On his long-standing belief in brain-like computation. U of T News piece on Hinton's BBVA Foundation Frontiers of Knowledge Award, marked 'Condensed from BBVA release' and credited to the BBVA Foundation; statements gathered by the foundation. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2544
+
+> That is the goal I have been pursuing. We are making progress, though we still have lots to learn about how the brain actually works.
+
+- **date**: 2017-01-18
+- **venue**: University of Toronto News — U of T computer scientist takes international prize for groundbreaking work in AI (BBVA Foundation)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/u-t-computer-scientist-takes-international-prize-groundbreaking-work-ai
+- **locator**: Paragraph 277 — section on neural networks not being new
+- **topics**: ["Research Career","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Continues on his pursuit of brain-like computation. U of T News piece on Hinton's BBVA Foundation Frontiers of Knowledge Award, marked 'Condensed from BBVA release' and credited to the BBVA Foundation; statements gathered by the foundation.
+
+---
+
+## Q2545
+
+> Years ago I put my faith in a potential approach, and I feel fortunate because it has eventually been shown to work.
+
+- **date**: 2017-01-18
+- **venue**: University of Toronto News — U of T computer scientist takes international prize for groundbreaking work in AI (BBVA Foundation)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/u-t-computer-scientist-takes-international-prize-groundbreaking-work-ai
+- **locator**: Paragraph 278 — section on neural networks not being new
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: On having his long bet on neural networks vindicated. U of T News piece on Hinton's BBVA Foundation Frontiers of Knowledge Award, marked 'Condensed from BBVA release' and credited to the BBVA Foundation; statements gathered by the foundation.
+
+---
+
+## Q2546
+
+> I think it's very clear now that we will have self-driving cars. In five to 10 years, when you go to buy a family car, it will be an autonomous model. That is my bet.
+
+- **date**: 2017-01-18
+- **venue**: University of Toronto News — U of T computer scientist takes international prize for groundbreaking work in AI (BBVA Foundation)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/u-t-computer-scientist-takes-international-prize-groundbreaking-work-ai
+- **locator**: Paragraph 280 — section 'Eventual triumph of personal assistants and driverless vehicles'
+- **topics**: ["Timelines","AI Benefits"]
+- **tier**: B
+- **note**: Asked which deep-learning applications impress him; a 2017 prediction about self-driving cars. U of T News piece on Hinton's BBVA Foundation Frontiers of Knowledge Award, marked 'Condensed from BBVA release' and credited to the BBVA Foundation; statements gathered by the foundation.
+
+---
+
+## Q2547
+
+> That is a present danger which we must take very seriously.
+
+- **date**: 2017-01-18
+- **venue**: University of Toronto News — U of T computer scientist takes international prize for groundbreaking work in AI (BBVA Foundation)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/u-t-computer-scientist-takes-international-prize-groundbreaking-work-ai
+- **locator**: Paragraph 282 — section on risks of AI
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On possible military uses of intelligent machines, such as 'squadrons of killer drones'. U of T News piece on Hinton's BBVA Foundation Frontiers of Knowledge Award, marked 'Condensed from BBVA release' and credited to the BBVA Foundation; statements gathered by the foundation. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2548
+
+> We need a Geneva Convention to regulate the use of such autonomous weapons.
+
+- **date**: 2017-01-18
+- **venue**: University of Toronto News — U of T computer scientist takes international prize for groundbreaking work in AI (BBVA Foundation)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/u-t-computer-scientist-takes-international-prize-groundbreaking-work-ai
+- **locator**: Paragraph 282 — section on risks of AI
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Closing call in the same passage on autonomous weapons; he adds that a robot rebellion is 'very far away'. U of T News piece on Hinton's BBVA Foundation Frontiers of Knowledge Award, marked 'Condensed from BBVA release' and credited to the BBVA Foundation; statements gathered by the foundation.
+
+---
+
+## Q2549
+
+> My main interest is in trying to find radically different kinds of neural nets.
+
+- **date**: 2017-03-31
+- **venue**: CBC News — Groundbreaking AI researcher hopes for 'radically different' ideas from Toronto lab (by Matthew Braga)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/vector-institute-ai-toronto-geoffrey-hinton-deep-learning-1.4049858
+- **locator**: Paragraph 50 — section on big ideas for the Vector Institute
+- **topics**: ["Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: Told to CBC News about what he wants from the Vector Institute. CBC News interview around the launch of Toronto's Vector Institute, where Hinton is chief scientific adviser. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2550
+
+> Everybody right now, they look at the current technology, and they think, 'OK, that's what artificial neural nets are,'
+
+- **date**: 2017-03-31
+- **venue**: CBC News — Groundbreaking AI researcher hopes for 'radically different' ideas from Toronto lab (by Matthew Braga)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/vector-institute-ai-toronto-geoffrey-hinton-deep-learning-1.4049858
+- **locator**: Paragraph 52 — section on big ideas for the Vector Institute
+- **topics**: ["Learning Algorithms","Independent Thinking"]
+- **tier**: B
+- **note**: Arguing that today's artificial neural nets are only one arbitrary design; the comma inside the nested closing quotation mark is as printed. CBC News interview around the launch of Toronto's Vector Institute, where Hinton is chief scientific adviser.
+
+---
+
+## Q2551
+
+> And they don't realize how arbitrary it is. We just made it up! And there's no reason why we shouldn't make up something else.
+
+- **date**: 2017-03-31
+- **venue**: CBC News — Groundbreaking AI researcher hopes for 'radically different' ideas from Toronto lab (by Matthew Braga)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/vector-institute-ai-toronto-geoffrey-hinton-deep-learning-1.4049858
+- **locator**: Paragraph 52 — section on big ideas for the Vector Institute
+- **topics**: ["Learning Algorithms","Independent Thinking"]
+- **tier**: B
+- **note**: Continues on the contingency of current neural-net designs. CBC News interview around the launch of Toronto's Vector Institute, where Hinton is chief scientific adviser.
+
+---
+
+## Q2552
+
+> The question is, can we make neural networks that are 1,000 times bigger? And how can we do that with existing computation?
+
+- **date**: 2017-03-31
+- **venue**: CBC News — Groundbreaking AI researcher hopes for 'radically different' ideas from Toronto lab (by Matthew Braga)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/vector-institute-ai-toronto-geoffrey-hinton-deep-learning-1.4049858
+- **locator**: Paragraph 57 — section on 'Outrageously large neural networks'
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On scaling neural networks towards the brain's sparse connectivity. CBC News interview around the launch of Toronto's Vector Institute, where Hinton is chief scientific adviser.
+
+---
+
+## Q2553
+
+> My view is we should be doing everything we can to come up with ways of exploiting the current technology effectively.
+
+- **date**: 2017-03-31
+- **venue**: CBC News — Groundbreaking AI researcher hopes for 'radically different' ideas from Toronto lab (by Matthew Braga)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/vector-institute-ai-toronto-geoffrey-hinton-deep-learning-1.4049858
+- **locator**: Paragraph 66 — section on curiosity-driven research
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: B
+- **note**: On curiosity-driven research and practical exploitation of current technology. CBC News interview around the launch of Toronto's Vector Institute, where Hinton is chief scientific adviser. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2554
+
+> But we should keep looking for big ideas that will make the current technology rather different.
+
+- **date**: 2017-03-31
+- **venue**: CBC News — Groundbreaking AI researcher hopes for 'radically different' ideas from Toronto lab (by Matthew Braga)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/vector-institute-ai-toronto-geoffrey-hinton-deep-learning-1.4049858
+- **locator**: Paragraph 67 — section on curiosity-driven research
+- **topics**: ["Learning Algorithms","Independent Thinking"]
+- **tier**: B
+- **note**: Closing sentence of the CBC interview (also used as a pull quote). CBC News interview around the launch of Toronto's Vector Institute, where Hinton is chief scientific adviser.
+
+---
+
+## Q2555
+
+> Now that neural nets work, industry and government have started calling neural nets AI. And the people in AI who spent all their life mocking neural nets and saying they'd never do anything are now happy to call them AI and try and get some of the money.
+
+- **date**: 2017-04-07
+- **venue**: The Globe and Mail — U of T professor Geoffrey Hinton hailed as guru of new computing era (by Jeff Gray)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/news/toronto/u-of-t-professor-geoffrey-hinton-hailed-as-guru-of-new-era-of-computing/article34639148/
+- **locator**: Paragraph 39 — section on the AI label and funding
+- **topics**: ["AI History","Human Nature & Society"]
+- **tier**: B
+- **note**: On how the 'AI' label and funding shifted once neural nets started working. Interview in Hinton's Google office, published 2017-04-07. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2556
+
+> Nobody ever told it this thing about actives and passives. Just like your little kid, you don't say: 'Look, Johnny, there's actives and there's passives.' … No, after a while, they just get it.
+
+- **date**: 2017-04-07
+- **venue**: The Globe and Mail — U of T professor Geoffrey Hinton hailed as guru of new computing era (by Jeff Gray)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/news/toronto/u-of-t-professor-geoffrey-hinton-hailed-as-guru-of-new-era-of-computing/article34639148/
+- **locator**: Paragraph 44 — section explaining how neural nets work
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: Using a translation network's grasp of active and passive voice as an analogy for how children learn language; the ellipsis is as printed. Interview in Hinton's Google office, published 2017-04-07. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2557
+
+> And the point about these neural nets is they just get it.
+
+- **date**: 2017-04-07
+- **venue**: The Globe and Mail — U of T professor Geoffrey Hinton hailed as guru of new computing era (by Jeff Gray)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/news/toronto/u-of-t-professor-geoffrey-hinton-hailed-as-guru-of-new-era-of-computing/article34639148/
+- **locator**: Paragraph 44 — section explaining how neural nets work
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: Closing thought of his translation-network example. Interview in Hinton's Google office, published 2017-04-07.
+
+---
+
+## Q2558
+
+> I didn't want to take money from the U.S. military. And most of the AI funding in the States came from the military.
+
+- **date**: 2017-04-07
+- **venue**: The Globe and Mail — U of T professor Geoffrey Hinton hailed as guru of new computing era (by Jeff Gray)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/news/toronto/u-of-t-professor-geoffrey-hinton-hailed-as-guru-of-new-era-of-computing/article34639148/
+- **locator**: Paragraph 45 — section on moving to Toronto
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: On why he moved to the University of Toronto in 1987. Interview in Hinton's Google office, published 2017-04-07.
+
+---
+
+## Q2559
+
+> I wasn't particularly good at math at school. I liked physics. And soccer.
+
+- **date**: 2017-04-07
+- **venue**: The Globe and Mail — U of T professor Geoffrey Hinton hailed as guru of new computing era (by Jeff Gray)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/news/toronto/u-of-t-professor-geoffrey-hinton-hailed-as-guru-of-new-era-of-computing/article34639148/
+- **locator**: Paragraph 46 — section on his Cambridge years
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: On his school years; spoken-style short sentences as printed. Interview in Hinton's Google office, published 2017-04-07.
+
+---
+
+## Q2560
+
+> That was a very useful year, because I developed very strong antibodies against philosophy.
+
+- **date**: 2017-04-07
+- **venue**: The Globe and Mail — U of T professor Geoffrey Hinton hailed as guru of new computing era (by Jeff Gray)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/news/toronto/u-of-t-professor-geoffrey-hinton-hailed-as-guru-of-new-era-of-computing/article34639148/
+- **locator**: Paragraph 48 — section on his Cambridge years
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: On the year he spent cramming two years of philosophy into one. Interview in Hinton's Google office, published 2017-04-07. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2561
+
+> I had a stormy graduate career, where every week we would have a shouting match.
+
+- **date**: 2017-04-07
+- **venue**: The Globe and Mail — U of T professor Geoffrey Hinton hailed as guru of new computing era (by Jeff Gray)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/news/toronto/u-of-t-professor-geoffrey-hinton-hailed-as-guru-of-new-era-of-computing/article34639148/
+- **locator**: Paragraph 51 — section on his Edinburgh PhD
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: On his doctoral years at Edinburgh with a supervisor who favored traditional AI. Interview in Hinton's Google office, published 2017-04-07. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2562
+
+> I kept doing deals where I would say, 'Okay let me do neural nets for another six months and I will prove to you they work.'
+
+- **date**: 2017-04-07
+- **venue**: The Globe and Mail — U of T professor Geoffrey Hinton hailed as guru of new computing era (by Jeff Gray)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/news/toronto/u-of-t-professor-geoffrey-hinton-hailed-as-guru-of-new-era-of-computing/article34639148/
+- **locator**: Paragraph 51 — section on his Edinburgh PhD
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: Continues on the deals he struck with his skeptical supervisor. Interview in Hinton's Google office, published 2017-04-07.
+
+---
+
+## Q2563
+
+> At the end of the six months, I would say, 'Yeah, but I am almost there, give me another six months.'
+
+- **date**: 2017-04-07
+- **venue**: The Globe and Mail — U of T professor Geoffrey Hinton hailed as guru of new computing era (by Jeff Gray)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/news/toronto/u-of-t-professor-geoffrey-hinton-hailed-as-guru-of-new-era-of-computing/article34639148/
+- **locator**: Paragraph 51 — section on his Edinburgh PhD
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: Same passage on his graduate-school negotiations. Interview in Hinton's Google office, published 2017-04-07.
+
+---
+
+## Q2564
+
+> And since then I have been saying, 'Give me another five years,' and people have been saying, 'You have been doing it these five years, this never worked.' And finally, it worked.
+
+- **date**: 2017-04-07
+- **venue**: The Globe and Mail — U of T professor Geoffrey Hinton hailed as guru of new computing era (by Jeff Gray)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/news/toronto/u-of-t-professor-geoffrey-hinton-hailed-as-guru-of-new-era-of-computing/article34639148/
+- **locator**: Paragraph 51 — section on his Edinburgh PhD
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: Ending the same passage on how long neural nets took to deliver. Interview in Hinton's Google office, published 2017-04-07.
+
+---
+
+## Q2565
+
+> I never had doubts, because the brain's got to work somehow. The brain sure as hell doesn't work by somebody programming in rules.
+
+- **date**: 2017-04-07
+- **venue**: The Globe and Mail — U of T professor Geoffrey Hinton hailed as guru of new computing era (by Jeff Gray)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/news/toronto/u-of-t-professor-geoffrey-hinton-hailed-as-guru-of-new-era-of-computing/article34639148/
+- **locator**: Paragraph 52 — section on his early convictions
+- **topics**: ["Digital & Biological Intelligence","Independent Thinking"]
+- **tier**: B
+- **note**: Denying that he ever doubted neural nets would prove superior. Interview in Hinton's Google office, published 2017-04-07.
+
+---
+
+## Q2566
+
+> I think that's the scariest bit. And that's not the distant future … That's now.
+
+- **date**: 2017-04-07
+- **venue**: The Globe and Mail — U of T professor Geoffrey Hinton hailed as guru of new computing era (by Jeff Gray)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/news/toronto/u-of-t-professor-geoffrey-hinton-hailed-as-guru-of-new-era-of-computing/article34639148/
+- **locator**: Paragraph 53 — section on killer robots
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: On lethal autonomous weapons, which he had recently urged the UN to ban; the ellipsis is as printed. Interview in Hinton's Google office, published 2017-04-07.
+
+---
+
+## Q2567
+
+> People just thought I was crazy.
+
+- **date**: 2017-06-23
+- **venue**: The New York Times — The Man Who Helped Turn Toronto Into a High-Tech Hotbed (by Craig S. Smith)
+- **medium**: interview
+- **source_url**: https://www.nytimes.com/2017/06/23/world/canada/the-man-who-helped-turn-toronto-into-a-high-tech-hotbed.html
+- **locator**: Paragraph 44 — opening passage on his Cambridge years
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: On his undergraduate years at Cambridge, where no field of study seemed to answer how the brain worked. Verified against the Wayback Machine snapshot of 2018-01-06 (web.archive.org/web/20180106012437id_/...); direct nytimes.com fetch returned HTTP 403. The Saturday Profile; a version ran in print on 2017-06-24, Page A5. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2568
+
+> I got fed up with academia and decided I would rather be a carpenter.
+
+- **date**: 2017-06-23
+- **venue**: The New York Times — The Man Who Helped Turn Toronto Into a High-Tech Hotbed (by Craig S. Smith)
+- **medium**: interview
+- **source_url**: https://www.nytimes.com/2017/06/23/world/canada/the-man-who-helped-turn-toronto-into-a-high-tech-hotbed.html
+- **locator**: Paragraph 62 — passage on leaving academia
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: On leaving academia for a year of carpentry at 22. Verified against the Wayback Machine snapshot of 2018-01-06 (web.archive.org/web/20180106012437id_/...); direct nytimes.com fetch returned HTTP 403. The Saturday Profile; a version ran in print on 2017-06-24, Page A5. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2569
+
+> In A.I., the holy grail was how do you generate internal representations.
+
+- **date**: 2017-06-23
+- **venue**: The New York Times — The Man Who Helped Turn Toronto Into a High-Tech Hotbed (by Craig S. Smith)
+- **medium**: interview
+- **source_url**: https://www.nytimes.com/2017/06/23/world/canada/the-man-who-helped-turn-toronto-into-a-high-tech-hotbed.html
+- **locator**: Paragraph 87 — passage on internal representations
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On the central problem of AI as he saw it at Carnegie Mellon. Verified against the Wayback Machine snapshot of 2018-01-06 (web.archive.org/web/20180106012437id_/...); direct nytimes.com fetch returned HTTP 403. The Saturday Profile; a version ran in print on 2017-06-24, Page A5. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2570
+
+> I sat down in 2005.
+
+- **date**: 2017-06-23
+- **venue**: The New York Times — The Man Who Helped Turn Toronto Into a High-Tech Hotbed (by Craig S. Smith)
+- **medium**: interview
+- **source_url**: https://www.nytimes.com/2017/06/23/world/canada/the-man-who-helped-turn-toronto-into-a-high-tech-hotbed.html
+- **locator**: Paragraph 56 — passage on his standing desk
+- **topics**: ["Research Career","Human Nature & Society"]
+- **tier**: B
+- **note**: Answer to why he stood throughout the interview: a damaged disc in his back. Verified against the Wayback Machine snapshot of 2018-01-06 (web.archive.org/web/20180106012437id_/...); direct nytimes.com fetch returned HTTP 403. The Saturday Profile; a version ran in print on 2017-06-24, Page A5. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2571
+
+> If you want to know what a thought is.
+
+- **date**: 2017-09-29
+- **venue**: MIT Technology Review — Is AI Riding a One-Trick Pony? (by James Somers)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2017/09/29/67852/is-ai-riding-a-one-trick-pony/
+- **locator**: Paragraph 55 — passage on thought as a pattern of neural activity
+- **topics**: ["Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: Opening of his answer about what a thought is; the sentence continues after an attribution. From MIT Technology Review's November/December 2017 AI issue; profile reporting and direct quotes. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2572
+
+> I can express it for you in a string of words.
+
+- **date**: 2017-09-29
+- **venue**: MIT Technology Review — Is AI Riding a One-Trick Pony? (by James Somers)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2017/09/29/67852/is-ai-riding-a-one-trick-pony/
+- **locator**: Paragraph 55 — passage on thought as a pattern of neural activity
+- **topics**: ["Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: Continues his point that a thought can be expressed in words but is not verbal in the head. From MIT Technology Review's November/December 2017 AI issue; profile reporting and direct quotes.
+
+---
+
+## Q2573
+
+> But if you ask, 'What is the thought? What does it mean for John to have that thought?' It's not that inside his head there's an opening quote, and a 'Whoops,' and a closing quote, or even a cleaned-up version of that. Inside his head there's some big pattern of neural activity.
+
+- **date**: 2017-09-29
+- **venue**: MIT Technology Review — Is AI Riding a One-Trick Pony? (by James Somers)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2017/09/29/67852/is-ai-riding-a-one-trick-pony/
+- **locator**: Paragraph 55 — passage on thought as a pattern of neural activity
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Arguing that thoughts are patterns of neural activity rather than sentences in the head; nested quotation marks normalized to ASCII. From MIT Technology Review's November/December 2017 AI issue; profile reporting and direct quotes.
+
+---
+
+## Q2574
+
+> Most conferences consist of making minor variations … as opposed to thinking hard and saying, 'What is it about what we're doing now that's really deficient? What does it have difficulty with? Let's focus on that.'
+
+- **date**: 2017-09-29
+- **venue**: MIT Technology Review — Is AI Riding a One-Trick Pony? (by James Somers)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2017/09/29/67852/is-ai-riding-a-one-trick-pony/
+- **locator**: Paragraph 64 — passage on how conferences should challenge the status quo
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: On the research culture of the field; the ellipsis is as printed. From MIT Technology Review's November/December 2017 AI issue; profile reporting and direct quotes.
+
+---
+
+## Q2575
+
+> This thing just has to be right.
+
+- **date**: 2017-09-29
+- **venue**: MIT Technology Review — Is AI Riding a One-Trick Pony? (by James Somers)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2017/09/29/67852/is-ai-riding-a-one-trick-pony/
+- **locator**: Paragraph 85 — closing passage on capsule networks
+- **topics**: ["Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: On his capsule-network theory; he adds that the fact it does not work yet is 'just a temporary annoyance'. From MIT Technology Review's November/December 2017 AI issue; profile reporting and direct quotes. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2576
+
+> And the fact that it doesn't work is just a temporary annoyance.
+
+- **date**: 2017-09-29
+- **venue**: MIT Technology Review — Is AI Riding a One-Trick Pony? (by James Somers)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2017/09/29/67852/is-ai-riding-a-one-trick-pony/
+- **locator**: Paragraph 85 — closing passage on capsule networks
+- **topics**: ["Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: Follows 'This thing just has to be right' about the capsule theory, delivered while laughing at his own boldness. From MIT Technology Review's November/December 2017 AI issue; profile reporting and direct quotes.
+
+---
+
+## Q2577
+
+> a bridge between computer science and biology.
+
+- **date**: 2017-09-29
+- **venue**: MIT Technology Review — Is AI Riding a One-Trick Pony? (by James Somers)
+- **medium**: interview
+- **source_url**: https://www.technologyreview.com/2017/09/29/67852/is-ai-riding-a-one-trick-pony/
+- **locator**: Paragraph 83 — passage on Hinton's next big idea
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Lowercase phrase kept verbatim: the article says he is convinced overcoming AI's limitations involves building 'a bridge between computer science and biology.' From MIT Technology Review's November/December 2017 AI issue; profile reporting and direct quotes.
+
+---
+
+## Q2578
+
+> I think the way we're doing computer vision is just wrong.
+
+- **date**: 2017-11-01
+- **venue**: WIRED — Google's AI Wizard Unveils a New Twist on Neural Networks (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-wizard-unveils-a-new-twist-on-neural-networks/
+- **locator**: Paragraph 47 — opening passage on computer vision
+- **topics**: ["Learning Algorithms","Independent Thinking"]
+- **tier**: B
+- **note**: On convolutional nets, on the eve of releasing his capsule-network papers. WIRED story on Hinton's capsule-network papers, published 2017-11-01 and updated 2017-11-02 to add co-author names (page metadata datePublished 2017-11-01). The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2579
+
+> It works better than anything else at present but that doesn't mean it's right.
+
+- **date**: 2017-11-01
+- **venue**: WIRED — Google's AI Wizard Unveils a New Twist on Neural Networks (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-wizard-unveils-a-new-twist-on-neural-networks/
+- **locator**: Paragraph 47 — opening passage on computer vision
+- **topics**: ["Learning Algorithms","Independent Thinking"]
+- **tier**: B
+- **note**: Follows 'I think the way we're doing computer vision is just wrong.' WIRED story on Hinton's capsule-network papers, published 2017-11-01 and updated 2017-11-02 to add co-author names (page metadata datePublished 2017-11-01).
+
+---
+
+## Q2580
+
+> It's made a lot of intuitive sense to me for a very long time, it just hasn't worked well.
+
+- **date**: 2017-11-01
+- **venue**: WIRED — Google's AI Wizard Unveils a New Twist on Neural Networks (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-wizard-unveils-a-new-twist-on-neural-networks/
+- **locator**: Paragraph 49 — passage on the two new papers
+- **topics**: ["Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: On the capsule idea, which he had mulled for almost 40 years. WIRED story on Hinton's capsule-network papers, published 2017-11-01 and updated 2017-11-02 to add co-author names (page metadata datePublished 2017-11-01). The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2581
+
+> We've finally got something that works well.
+
+- **date**: 2017-11-01
+- **venue**: WIRED — Google's AI Wizard Unveils a New Twist on Neural Networks (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-wizard-unveils-a-new-twist-on-neural-networks/
+- **locator**: Paragraph 49 — passage on the two new papers
+- **topics**: ["Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: Continues on the capsule networks working. WIRED story on Hinton's capsule-network papers, published 2017-11-01 and updated 2017-11-02 to add co-author names (page metadata datePublished 2017-11-01).
+
+---
+
+## Q2582
+
+> I've always been worried about potential misuses in lethal autonomous weapons. I think there should be something like a Geneva Convention banning them, like there is for chemical weapons.
+
+- **date**: 2018-12-12
+- **venue**: WIRED — Google's AI Guru Wants Computers to Think More Like Brains (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-guru-computers-think-more-like-brains/
+- **locator**: Paragraph 54 — Q&A, opening answer on ethical challenges raised by AI
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Opening answer on the ethical challenges raised at the G7 conference. WIRED says it caught up with Hinton 'last week' at the first G7 conference on AI (Montreal, December 2018); an edited transcript of the interview.
+
+---
+
+## Q2583
+
+> Even if not everyone signs on to it, the fact it's there will act as a sort of moral flag post. You'll notice who doesn't sign it.
+
+- **date**: 2018-12-12
+- **venue**: WIRED — Google's AI Guru Wants Computers to Think More Like Brains (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-guru-computers-think-more-like-brains/
+- **locator**: Paragraph 54 — Q&A, opening answer on ethical challenges raised by AI
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Continues his call for a Geneva-Convention-style ban on lethal autonomous weapons; 'flag post' is as printed. WIRED says it caught up with Hinton 'last week' at the first G7 conference on AI (Montreal, December 2018); an edited transcript of the interview.
+
+---
+
+## Q2584
+
+> As a Google executive, I didn't think it was my place to complain in public about it, so I complained in private about it. Rather than signing the letter I talked to [Google cofounder] Sergey Brin.
+
+- **date**: 2018-12-12
+- **venue**: WIRED — Google's AI Guru Wants Computers to Think More Like Brains (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-guru-computers-think-more-like-brains/
+- **locator**: Paragraph 56 — Q&A, answer on the Google/Pentagon contract letter
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On the Google employee letter protesting a Pentagon contract applying machine learning to drone imagery; the bracketed insertion [Google cofounder] is preserved. WIRED says it caught up with Hinton 'last week' at the first G7 conference on AI (Montreal, December 2018); an edited transcript of the interview.
+
+---
+
+## Q2585
+
+> I think Google's made the right decision. There are going to be all sorts of things that need cloud computation, and it's very hard to know where to draw a line, and in a sense it's going to be arbitrary.
+
+- **date**: 2018-12-12
+- **venue**: WIRED — Google's AI Guru Wants Computers to Think More Like Brains (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-guru-computers-think-more-like-brains/
+- **locator**: Paragraph 58 — Q&A, answer on Google's AI principles
+- **topics**: ["Governance & Regulation","Uncertainty"]
+- **tier**: B
+- **note**: On Google's decision to complete but not renew the Pentagon contract and publish AI principles. WIRED says it caught up with Hinton 'last week' at the first G7 conference on AI (Montreal, December 2018); an edited transcript of the interview.
+
+---
+
+## Q2586
+
+> I'm an expert on trying to get the technology to work, not an expert on social policy.
+
+- **date**: 2018-12-12
+- **venue**: WIRED — Google's AI Guru Wants Computers to Think More Like Brains (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-guru-computers-think-more-like-brains/
+- **locator**: Paragraph 60 — Q&A, answer on everyday AI ethics
+- **topics**: ["Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: Opening answer to a question about everyday ethical questions raised by AI in social services and health care. WIRED says it caught up with Hinton 'last week' at the first G7 conference on AI (Montreal, December 2018); an edited transcript of the interview.
+
+---
+
+## Q2587
+
+> One place where I do have technical expertise that's relevant is [whether] regulators should insist that you can explain how your AI system works. I think that would be a complete disaster.
+
+- **date**: 2018-12-12
+- **venue**: WIRED — Google's AI Guru Wants Computers to Think More Like Brains (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-guru-computers-think-more-like-brains/
+- **locator**: Paragraph 60 — Q&A, answer on explainable AI
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On demands that AI systems be explainable; the bracketed [whether] is preserved from the edited transcript. WIRED says it caught up with Hinton 'last week' at the first G7 conference on AI (Montreal, December 2018); an edited transcript of the interview.
+
+---
+
+## Q2588
+
+> If you ask them to explain their decision, you are forcing them to make up a story.
+
+- **date**: 2018-12-12
+- **venue**: WIRED — Google's AI Guru Wants Computers to Think More Like Brains (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-guru-computers-think-more-like-brains/
+- **locator**: Paragraph 61 — Q&A, answer on explainable AI
+- **topics**: ["Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: On people's inability to explain most of their own decisions; it follows 'People can't explain how they work, for most of the things they do.' WIRED says it caught up with Hinton 'last week' at the first G7 conference on AI (Montreal, December 2018); an edited transcript of the interview.
+
+---
+
+## Q2589
+
+> You should regulate them based on how they perform. You run the experiments to see if the thing's biased, or if it is likely to kill fewer people than a person.
+
+- **date**: 2018-12-12
+- **venue**: WIRED — Google's AI Guru Wants Computers to Think More Like Brains (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-guru-computers-think-more-like-brains/
+- **locator**: Paragraph 64 — Q&A, answer on how to know when to trust AI systems
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On how AI systems should be regulated. WIRED repeats the same sentences in a pull quote with '[AI systems]' inserted; this text is from the Q&A body. WIRED says it caught up with Hinton 'last week' at the first G7 conference on AI (Montreal, December 2018); an edited transcript of the interview.
+
+---
+
+## Q2590
+
+> The brain is solving a very different problem from most of our neural nets. You've got roughly 100 trillion synapses. Artificial neural networks are typically at least 10,000 times smaller in terms of the number of weights they have.
+
+- **date**: 2018-12-12
+- **venue**: WIRED — Google's AI Guru Wants Computers to Think More Like Brains (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-guru-computers-think-more-like-brains/
+- **locator**: Paragraph 66 — Q&A, answer on learning algorithms in the brain
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: On why biological brains and artificial neural networks may learn differently, after a co-authored paper arguing for more work on brain learning algorithms. WIRED says it caught up with Hinton 'last week' at the first G7 conference on AI (Montreal, December 2018); an edited transcript of the interview.
+
+---
+
+## Q2591
+
+> I think the brain isn't concerned with squeezing a lot of knowledge into a few connections, it's concerned with extracting knowledge quickly using lots of connections.
+
+- **date**: 2018-12-12
+- **venue**: WIRED — Google's AI Guru Wants Computers to Think More Like Brains (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-guru-computers-think-more-like-brains/
+- **locator**: Paragraph 66 — Q&A, answer on learning algorithms in the brain
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Closing sentence of his answer comparing the brain's many synapses with the fewer weights of artificial networks. WIRED says it caught up with Hinton 'last week' at the first G7 conference on AI (Montreal, December 2018); an edited transcript of the interview.
+
+---
+
+## Q2592
+
+> Almost all of the computer systems we run neural nets on, even Google's special hardware, use RAM [to store the program in use]. It costs an incredible amount of energy to fetch the weights of your neural network out of RAM so the processor can use it.
+
+- **date**: 2018-12-12
+- **venue**: WIRED — Google's AI Guru Wants Computers to Think More Like Brains (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-guru-computers-think-more-like-brains/
+- **locator**: Paragraph 72 — Q&A, answer on the Graphcore chip
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Explaining what the Graphcore chip in his wallet does differently; the bracketed insertion [to store the program in use] is preserved. WIRED says it caught up with Hinton 'last week' at the first G7 conference on AI (Montreal, December 2018); an edited transcript of the interview.
+
+---
+
+## Q2593
+
+> Then maybe we'll get systems that have, say, a trillion weights but only touch a billion of them on each example. That's more like the scale of the brain.
+
+- **date**: 2018-12-12
+- **venue**: WIRED — Google's AI Guru Wants Computers to Think More Like Brains (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-guru-computers-think-more-like-brains/
+- **locator**: Paragraph 73 — Q&A, answer on the Graphcore chip
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On processors that keep neural-network weights in cache instead of RAM. WIRED says it caught up with Hinton 'last week' at the first G7 conference on AI (Montreal, December 2018); an edited transcript of the interview.
+
+---
+
+## Q2594
+
+> One big challenge the community faces is that if you want to get a paper published in machine learning now it's got to have a table in it, with all these different data sets across the top, and all these different methods along the side, and your method has to look like the best one.
+
+- **date**: 2018-12-12
+- **venue**: WIRED — Google's AI Guru Wants Computers to Think More Like Brains (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-guru-computers-think-more-like-brains/
+- **locator**: Paragraph 75 — Q&A, answer on challenges from the field's rapid growth
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: On publication incentives in machine learning, answering a question about new challenges from the field's rapid growth. WIRED says it caught up with Hinton 'last week' at the first G7 conference on AI (Montreal, December 2018); an edited transcript of the interview.
+
+---
+
+## Q2595
+
+> Now if you send in a paper that has a radically new idea, there's no chance in hell it will get accepted, because it's going to get some junior reviewer who doesn't understand it.
+
+- **date**: 2018-12-12
+- **venue**: WIRED — Google's AI Guru Wants Computers to Think More Like Brains (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-guru-computers-think-more-like-brains/
+- **locator**: Paragraph 76 — Q&A, answer on challenges from the field's rapid growth
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: Continues his complaint that current reviewing punishes radically new ideas. WIRED says it caught up with Hinton 'last week' at the first G7 conference on AI (Montreal, December 2018); an edited transcript of the interview.
+
+---
+
+## Q2596
+
+> Because we know a radically new idea in the long run is going to be much more influential than a tiny improvement.
+
+- **date**: 2018-12-12
+- **venue**: WIRED — Google's AI Guru Wants Computers to Think More Like Brains (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-guru-computers-think-more-like-brains/
+- **locator**: Paragraph 79 — Q&A, answer on challenges from the field's rapid growth
+- **topics**: ["Education & Research Method","Independent Thinking"]
+- **tier**: B
+- **note**: On what basic-science conferences should reward. WIRED says it caught up with Hinton 'last week' at the first G7 conference on AI (Montreal, December 2018); an edited transcript of the interview.
+
+---
+
+## Q2597
+
+> No, there's not going to be an AI winter, because it drives your cellphone. In the old AI winters, AI wasn't actually part of your everyday life. Now it is.
+
+- **date**: 2018-12-12
+- **venue**: WIRED — Google's AI Guru Wants Computers to Think More Like Brains (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/googles-ai-guru-computers-think-more-like-brains/
+- **locator**: Paragraph 83 — Q&A, answer on the prospect of an AI winter
+- **topics**: ["AI History","AI Benefits"]
+- **tier**: B
+- **note**: Answer to a question about whether current AI hype could tip into an 'AI winter' like the 1980s. WIRED says it caught up with Hinton 'last week' at the first G7 conference on AI (Montreal, December 2018); an edited transcript of the interview.
+
+---
+
+## Q2598
+
+> The three of us have been the people who most believed in this approach.
+
+- **date**: 2019-03-27
+- **venue**: BBC News — British-Canadian AI expert Geoffrey Hinton wins Turing Award (by Chris Baraniuk)
+- **medium**: interview
+- **source_url**: https://www.bbc.com/news/technology-47721129
+- **locator**: Paragraph 40 — Hinton's reaction to the award
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Told to BBC News about the Turing Award shared with Bengio and LeCun. BBC News report by Chris Baraniuk on the 2018 ACM Turing Award, 2019-03-27; Hinton spoke to BBC News. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2599
+
+> It's very nice to be recognised now that it is fashionable.
+
+- **date**: 2019-03-27
+- **venue**: BBC News — British-Canadian AI expert Geoffrey Hinton wins Turing Award (by Chris Baraniuk)
+- **medium**: interview
+- **source_url**: https://www.bbc.com/news/technology-47721129
+- **locator**: Paragraph 41 — Hinton's reaction to the award
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: British spelling 'recognised' as printed. BBC News report by Chris Baraniuk on the 2018 ACM Turing Award, 2019-03-27; Hinton spoke to BBC News.
+
+---
+
+## Q2600
+
+> I think it's great that the computer science community has recognised that this stuff is not flaky.
+
+- **date**: 2019-03-27
+- **venue**: BBC News — British-Canadian AI expert Geoffrey Hinton wins Turing Award (by Chris Baraniuk)
+- **medium**: interview
+- **source_url**: https://www.bbc.com/news/technology-47721129
+- **locator**: Paragraph 48 — Hinton's reaction to the award
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: Continues on the computer science community's recognition. BBC News report by Chris Baraniuk on the 2018 ACM Turing Award, 2019-03-27; Hinton spoke to BBC News. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2601
+
+> For many years, they thought that neural nets were not respectable.
+
+- **date**: 2019-03-27
+- **venue**: BBC News — British-Canadian AI expert Geoffrey Hinton wins Turing Award (by Chris Baraniuk)
+- **medium**: interview
+- **source_url**: https://www.bbc.com/news/technology-47721129
+- **locator**: Paragraph 49 — Hinton's reaction to the award
+- **topics**: ["AI History","Human Nature & Society"]
+- **tier**: B
+- **note**: Continues on how neural nets were long viewed in the field. BBC News report by Chris Baraniuk on the 2018 ACM Turing Award, 2019-03-27; Hinton spoke to BBC News.
+
+---
+
+## Q2602
+
+> I think we're just at the beginning of a big revolution.
+
+- **date**: 2019-03-27
+- **venue**: BBC News — British-Canadian AI expert Geoffrey Hinton wins Turing Award (by Chris Baraniuk)
+- **medium**: interview
+- **source_url**: https://www.bbc.com/news/technology-47721129
+- **locator**: Paragraph 50 — Hinton's reaction to the award
+- **topics**: ["Timelines","AI History"]
+- **tier**: B
+- **note**: Closing line of his reaction to the award. BBC News report by Chris Baraniuk on the 2018 ACM Turing Award, 2019-03-27; Hinton spoke to BBC News.
+
+---
+
+## Q2603
+
+> If you get something that increases productivity, it should be good, whether or not it actually is good [and] helps people in general is a question for the political system.
+
+- **date**: 2019-03-27
+- **venue**: BBC News — British-Canadian AI expert Geoffrey Hinton wins Turing Award (by Chris Baraniuk)
+- **medium**: interview
+- **source_url**: https://www.bbc.com/news/technology-47721129
+- **locator**: Paragraph 63 — closing section, answer on AI ethics
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Answer given after his award win to a question about ethical questions around AI misuse; bracketed [and] preserved. BBC News report by Chris Baraniuk on the 2018 ACM Turing Award, 2019-03-27; Hinton spoke to BBC News.
+
+---
+
+## Q2604
+
+> This was an acceptance that it's not actually flaky.
+
+- **date**: 2019-03-27
+- **venue**: CBC News — Canadian researchers who taught AI to learn like humans win 1M Turing Award (by Emily Chung)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/turing-award-ai-deep-learning-1.5070415
+- **locator**: Paragraph 60 — section on Hinton's reaction
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: On what the Turing Award meant after years when neural networks were regarded as 'flaky' in computer science; the sentence is quoted inside a longer sentence in the article. CBC News report by Emily Chung on the 2018 ACM Turing Award, 2019-03-27.
+
+---
+
+## Q2605
+
+> It was so much better than other systems that initially people who were evaluating our system thought must have made a mistake.
+
+- **date**: 2019-03-27
+- **venue**: CBC News — Canadian researchers who taught AI to learn like humans win 1M Turing Award (by Emily Chung)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/turing-award-ai-deep-learning-1.5070415
+- **locator**: Paragraph 68 — section 'Training vs. programming'
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Recalling the 2012 ImageNet result. CBC News report by Emily Chung on the 2018 ACM Turing Award, 2019-03-27. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2606
+
+> The trick with our system was everything was learned.
+
+- **date**: 2019-03-27
+- **venue**: CBC News — Canadian researchers who taught AI to learn like humans win 1M Turing Award (by Emily Chung)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/turing-award-ai-deep-learning-1.5070415
+- **locator**: Paragraph 68 — section 'Training vs. programming'
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Continues on why their 2012 system was different. CBC News report by Emily Chung on the 2018 ACM Turing Award, 2019-03-27.
+
+---
+
+## Q2607
+
+> And they just sort of get it after awhile. You can tell them the rules, but it tends to work better to just show them examples.
+
+- **date**: 2019-03-27
+- **venue**: CBC News — Canadian researchers who taught AI to learn like humans win 1M Turing Award (by Emily Chung)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/turing-award-ai-deep-learning-1.5070415
+- **locator**: Paragraph 71 — section 'Training vs. programming'
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On training computers with examples rather than rules; 'awhile' is as printed. CBC News report by Emily Chung on the 2018 ACM Turing Award, 2019-03-27. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2608
+
+> Now if you want a computer to do something complicated, such as telling whether some blob in an x-ray might be cancer, you're much better to train it to do it than to program it to do it.
+
+- **date**: 2019-03-27
+- **venue**: CBC News — Canadian researchers who taught AI to learn like humans win 1M Turing Award (by Emily Chung)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/turing-award-ai-deep-learning-1.5070415
+- **locator**: Paragraph 71 — section 'Training vs. programming'
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: B
+- **note**: Continues on training rather than programming computers. CBC News report by Emily Chung on the 2018 ACM Turing Award, 2019-03-27.
+
+---
+
+## Q2609
+
+> What we're learning is far more like massive analogy making.
+
+- **date**: 2019-03-27
+- **venue**: CBC News — Canadian researchers who taught AI to learn like humans win 1M Turing Award (by Emily Chung)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/science/turing-award-ai-deep-learning-1.5070415
+- **locator**: Paragraph 72 — section 'Training vs. programming'
+- **topics**: ["Analogy","Learning Algorithms"]
+- **tier**: B
+- **note**: On what machine-learning research suggests about human learning. CBC News report by Emily Chung on the 2018 ACM Turing Award, 2019-03-27.
+
+---
+
+## Q2610
+
+> For a long time, people thought what the three of us were doing was nonsense.
+
+- **date**: 2019-03-27
+- **venue**: Global News — 'Godfathers of AI' trio, including 2 Canadians, win top computing prize (The Canadian Press / Associated Press, by Michael Liedtke)
+- **medium**: interview
+- **source_url**: https://globalnews.ca/news/5101336/
+- **locator**: Paragraph 242 — passage quoting Hinton's AP interview
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Told to The Associated Press on the Turing Award. Associated Press story by Michael Liedtke carried by Global News, 2019-03-27; Hinton spoke in an interview with The Associated Press. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2611
+
+> They thought we were very misguided and what we were doing was a very surprising thing for apparently intelligent people to waste their time on.
+
+- **date**: 2019-03-27
+- **venue**: Global News — 'Godfathers of AI' trio, including 2 Canadians, win top computing prize (The Canadian Press / Associated Press, by Michael Liedtke)
+- **medium**: interview
+- **source_url**: https://globalnews.ca/news/5101336/
+- **locator**: Paragraph 242 — passage quoting Hinton's AP interview
+- **topics**: ["AI History","Human Nature & Society"]
+- **tier**: B
+- **note**: Continues on how peers once viewed neural-network research. Associated Press story by Michael Liedtke carried by Global News, 2019-03-27; Hinton spoke in an interview with The Associated Press.
+
+---
+
+## Q2612
+
+> My message to young researchers is, don't be put off if everyone tells you what are doing is silly.
+
+- **date**: 2019-03-27
+- **venue**: Global News — 'Godfathers of AI' trio, including 2 Canadians, win top computing prize (The Canadian Press / Associated Press, by Michael Liedtke)
+- **medium**: interview
+- **source_url**: https://globalnews.ca/news/5101336/
+- **locator**: Paragraph 242 — passage quoting Hinton's AP interview
+- **topics**: ["Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: 'what are doing' (missing 'you') is as printed. Associated Press story by Michael Liedtke carried by Global News, 2019-03-27; Hinton spoke in an interview with The Associated Press.
+
+---
+
+## Q2613
+
+> One thing is very clear, the techniques that we developed can be used for an enormous amount of good affecting hundreds of millions of people.
+
+- **date**: 2019-03-27
+- **venue**: Global News — 'Godfathers of AI' trio, including 2 Canadians, win top computing prize (The Canadian Press / Associated Press, by Michael Liedtke)
+- **medium**: interview
+- **source_url**: https://globalnews.ca/news/5101336/
+- **locator**: Paragraph 271 — closing passage on the prospects of AI
+- **topics**: ["AI Benefits","AI History"]
+- **tier**: B
+- **note**: On the beneficial uses of the techniques he helped develop. Associated Press story by Michael Liedtke carried by Global News, 2019-03-27; Hinton spoke in an interview with The Associated Press. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2614
+
+> It's very nice that the group of us have been recognized as having a big impact.
+
+- **date**: 2019-03-27
+- **venue**: University of Toronto News — A.M. Turing Award, the 'Nobel Prize of computing,' given to Hinton and two other AI pioneers (by Chris Sorensen)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/am-turing-award-nobel-prize-computing-given-hinton-and-two-other-ai-pioneers
+- **locator**: Paragraph 256 — section on the award announcement
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: On the Turing Award shared with Yann LeCun and Yoshua Bengio (also used in the article's photo caption). U of T News report on the 2018 ACM A.M. Turing Award announced 2019-03-27, quoting Hinton's remarks on the award and his collaborators. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2615
+
+> It's sort of an acceptance by the computer science community that this stuff isn't crazy.
+
+- **date**: 2019-03-27
+- **venue**: University of Toronto News — A.M. Turing Award, the 'Nobel Prize of computing,' given to Hinton and two other AI pioneers (by Chris Sorensen)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/am-turing-award-nobel-prize-computing-given-hinton-and-two-other-ai-pioneers
+- **locator**: Paragraph 264 — section on the award announcement
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: Continues on what the award means for neural-network research. U of T News report on the 2018 ACM A.M. Turing Award announced 2019-03-27, quoting Hinton's remarks on the award and his collaborators.
+
+---
+
+## Q2616
+
+> We stuck to that when almost everyone else in artificial intelligence and computer science didn't.
+
+- **date**: 2019-03-27
+- **venue**: University of Toronto News — A.M. Turing Award, the 'Nobel Prize of computing,' given to Hinton and two other AI pioneers (by Chris Sorensen)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/am-turing-award-nobel-prize-computing-given-hinton-and-two-other-ai-pioneers
+- **locator**: Paragraph 272 — section on the trio's early years
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: On persisting with the brain-inspired approach while most of the field rejected it. U of T News report on the 2018 ACM A.M. Turing Award announced 2019-03-27, quoting Hinton's remarks on the award and his collaborators. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2617
+
+> It wasn't quite the same in psychology, where a lot of people believed in neural networks. But if you looked at the people doing computer science and machine learning, they became thoroughly disenchanted with them.
+
+- **date**: 2019-03-27
+- **venue**: University of Toronto News — A.M. Turing Award, the 'Nobel Prize of computing,' given to Hinton and two other AI pioneers (by Chris Sorensen)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/am-turing-award-nobel-prize-computing-given-hinton-and-two-other-ai-pioneers
+- **locator**: Paragraph 273 — section on the trio's early years
+- **topics**: ["AI History","Human Nature & Society"]
+- **tier**: B
+- **note**: Continues on the split between psychology and computer science. U of T News report on the 2018 ACM A.M. Turing Award announced 2019-03-27, quoting Hinton's remarks on the award and his collaborators.
+
+---
+
+## Q2618
+
+> The exam was in French and I didn't speak French, so the only thing I understood in his thesis was the equations.
+
+- **date**: 2019-03-27
+- **venue**: University of Toronto News — A.M. Turing Award, the 'Nobel Prize of computing,' given to Hinton and two other AI pioneers (by Chris Sorensen)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/am-turing-award-nobel-prize-computing-given-hinton-and-two-other-ai-pioneers
+- **locator**: Paragraph 275 — section on meeting LeCun
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: On becoming Yann LeCun's external thesis adviser in Paris in 1985. U of T News report on the 2018 ACM A.M. Turing Award announced 2019-03-27, quoting Hinton's remarks on the award and his collaborators. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2619
+
+> But that was the important part.
+
+- **date**: 2019-03-27
+- **venue**: University of Toronto News — A.M. Turing Award, the 'Nobel Prize of computing,' given to Hinton and two other AI pioneers (by Chris Sorensen)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/am-turing-award-nobel-prize-computing-given-hinton-and-two-other-ai-pioneers
+- **locator**: Paragraph 275 — section on meeting LeCun
+- **topics**: ["Research Career","Learning Algorithms"]
+- **tier**: B
+- **note**: Follows his remark that the equations were the only part of LeCun's French-language thesis he could understand. U of T News report on the 2018 ACM A.M. Turing Award announced 2019-03-27, quoting Hinton's remarks on the award and his collaborators.
+
+---
+
+## Q2620
+
+> We would discuss all sorts of unpublished ideas and it was relatively small group of people, so you didn't need to waste time describing basic things.
+
+- **date**: 2019-03-27
+- **venue**: University of Toronto News — A.M. Turing Award, the 'Nobel Prize of computing,' given to Hinton and two other AI pioneers (by Chris Sorensen)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/am-turing-award-nobel-prize-computing-given-hinton-and-two-other-ai-pioneers
+- **locator**: Paragraph 281 — section on CIFAR meetings
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: On the informal CIFAR meetings held before an annual Vancouver conference; 'it was relatively small group' is as printed. U of T News report on the 2018 ACM A.M. Turing Award announced 2019-03-27, quoting Hinton's remarks on the award and his collaborators.
+
+---
+
+## Q2621
+
+> The funding allowed us to work together again.
+
+- **date**: 2019-03-27
+- **venue**: University of Toronto News — A.M. Turing Award, the 'Nobel Prize of computing,' given to Hinton and two other AI pioneers (by Chris Sorensen)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/am-turing-award-nobel-prize-computing-given-hinton-and-two-other-ai-pioneers
+- **locator**: Paragraph 284 — section on CIFAR funding
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: On CIFAR's funding bringing the three researchers together. U of T News report on the 2018 ACM A.M. Turing Award announced 2019-03-27, quoting Hinton's remarks on the award and his collaborators.
+
+---
+
+## Q2622
+
+> We showed that the computer vision community was completely wrong and that Yann's convolutional nets, with a few extra tricks, could do much better than they could at recognizing things in photographs.
+
+- **date**: 2019-03-27
+- **venue**: University of Toronto News — A.M. Turing Award, the 'Nobel Prize of computing,' given to Hinton and two other AI pioneers (by Chris Sorensen)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/am-turing-award-nobel-prize-computing-given-hinton-and-two-other-ai-pioneers
+- **locator**: Paragraph 286 — section on the 2012 ImageNet breakthrough
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: On the 2012 ImageNet competition. U of T News report on the 2018 ACM A.M. Turing Award announced 2019-03-27, quoting Hinton's remarks on the award and his collaborators. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2623
+
+> We all had very similar basic beliefs about how neural networks were the right things to do.
+
+- **date**: 2019-03-27
+- **venue**: University of Toronto News — A.M. Turing Award, the 'Nobel Prize of computing,' given to Hinton and two other AI pioneers (by Chris Sorensen)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/am-turing-award-nobel-prize-computing-given-hinton-and-two-other-ai-pioneers
+- **locator**: Paragraph 288 — closing section on their shared beliefs
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: On the shared convictions of Hinton, LeCun and Bengio. U of T News report on the 2018 ACM A.M. Turing Award announced 2019-03-27, quoting Hinton's remarks on the award and his collaborators. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2624
+
+> Those were very important meetings.
+
+- **date**: 2019-03-27
+- **venue**: University of Toronto News — A.M. Turing Award, the 'Nobel Prize of computing,' given to Hinton and two other AI pioneers (by Chris Sorensen)
+- **medium**: statement
+- **source_url**: https://www.utoronto.ca/news/am-turing-award-nobel-prize-computing-given-hinton-and-two-other-ai-pioneers
+- **locator**: Paragraph 281 — section on CIFAR meetings
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: On the CIFAR group meetings. U of T News report on the 2018 ACM A.M. Turing Award announced 2019-03-27, quoting Hinton's remarks on the award and his collaborators. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2625
+
+> I guess neural networks are now respectable computer science.
+
+- **date**: 2019-03-27
+- **venue**: WIRED — The Godfathers of the AI Boom Win Computing's Highest Honor (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/godfathers-ai-boom-win-computings-highest-honor/
+- **locator**: Paragraph 47 — passage on the award's meaning
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: Quip on winning the Turing Award; the article says Hinton 'expresses mock surprise' before it. WIRED report by Tom Simonite on the 2018 ACM Turing Award, 2019-03-27. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2626
+
+> You can look back on what happened and think science worked the way it's meant to work.
+
+- **date**: 2019-03-27
+- **venue**: WIRED — The Godfathers of the AI Boom Win Computing's Highest Honor (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/godfathers-ai-boom-win-computings-highest-honor/
+- **locator**: Paragraph 58 — passage on the 2012 ImageNet result
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: On how neural networks went from skepticism to acceptance. WIRED report by Tom Simonite on the 2018 ACM Turing Award, 2019-03-27. The attribution comma inside the closing quotation mark was normalized to a period (schema v1.1).
+
+---
+
+## Q2627
+
+> until we could produce results that were clearly better than the current state of the art, people were very skeptical.
+
+- **date**: 2019-03-27
+- **venue**: WIRED — The Godfathers of the AI Boom Win Computing's Highest Honor (by Tom Simonite)
+- **medium**: interview
+- **source_url**: https://www.wired.com/story/godfathers-ai-boom-win-computings-highest-honor/
+- **locator**: Paragraph 58 — passage on the 2012 ImageNet result
+- **topics**: ["AI History","Human Nature & Society"]
+- **tier**: B
+- **note**: Lowercase fragment kept verbatim; it follows 'That is,' in the article and continues his thought on how the field judged neural networks. WIRED report by Tom Simonite on the 2018 ACM Turing Award, 2019-03-27.
+
