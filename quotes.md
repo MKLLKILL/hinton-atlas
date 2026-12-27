@@ -5222,3 +5222,1818 @@
 - **topics**: ["Governance & Regulation","Analogy","AI Risk & Alignment"]
 - **tier**: B
 - **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. On why releasing the weights of large models removes the cost barrier to misuse.
+
+---
+
+## Q0349
+
+> AI has developed even faster than I thought. Um in particular they now have these AI agents which are more dangerous than AI that just answers questions because they can do things in the world. Um, so I think things have got, if anything, scarier than they were before.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:00:12–00:00:31
+- **topics**: ["AI Risk & Alignment","Timelines","Evolving Views"]
+- **tier**: B
+- **note**: Opening assessment two years on: progress outpaced his expectations, and agentic AI is more dangerous because it can act in the world. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0350
+
+> I think it may, you know, there's a good chance it'll be here in 10 years or less now.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:01:01–00:01:10
+- **topics**: ["Timelines","Uncertainty","Evolving Views"]
+- **tier**: B
+- **note**: His updated timeline for very capable AI; he had just said that a year earlier he put it at five to 20 years and was shifting the window with elapsed time. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0351
+
+> So the sort of good scenario is we would all be like the sort of dumb CEO of a big company who has an extremely intelligent assistant who actually makes everything work but does what the CEO wants.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:01:35–00:01:50
+- **topics**: ["AI Benefits","Control Problem","Analogy"]
+- **tier**: B
+- **note**: His benign scenario: humans remain nominally in charge while highly capable AI assistants do the work and follow human goals. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0352
+
+> Um they'll be very good family doctors. So you can imagine a family doctor who's seen a 100 million people including half a dozen people with your very very rare condition. They'd just be a much better family doctor.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:02:32–00:02:51
+- **topics**: ["AI Benefits","Memory","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On AI in medicine: a system trained on millions of patients could recognize rare conditions and retain far more history than a human doctor. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0353
+
+> Yes, in education we know that um if you have a private tutor you can learn stuff about twice as fast. Um, these things eventually will be extremely good private tutors who know exactly what it is you misunderstand and exactly what example to give you to clarify it to you so you understand.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:03:17–00:03:37
+- **topics**: ["AI Benefits","Education & Research Method"]
+- **tier**: B
+- **note**: On AI tutoring: personalized systems that diagnose misunderstandings and supply clarifying examples could speed learning. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0354
+
+> I think many aspects of it will. I think it's still the case that a graduate student in a good group in a good university is the sort of best source of truly original research and I think that'll probably survive. You need a kind of apprenticeship.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:03:47–00:04:04
+- **topics**: ["Education & Research Method","Research Career"]
+- **tier**: B
+- **note**: Asked whether universities will survive AI: he expects many aspects to persist, especially apprenticeship-based graduate research. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0355
+
+> No, I'm thinking it will be a big concern. AI's got so much better in the last few years that I mean, if I had a job in a call center, I'd be very worried.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:05:18–00:05:30
+- **topics**: ["Jobs & Distribution","Evolving Views"]
+- **tier**: B
+- **note**: He says his earlier view that job displacement was not a major concern has changed, citing call-center work as an example. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0356
+
+> It ought to be that if you can increase productivity, everybody benefits. Um the people who are doing those jobs can work a few hours a week instead of 60 hours a week. Um they don't need two jobs anymore. They can get paid lots of money for doing one job because they're just as productive using AI assistance.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:06:04–00:06:22
+- **topics**: ["Jobs & Distribution","AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: His normative case for sharing AI productivity gains through shorter hours and higher pay rather than unemployment. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0357
+
+> We know what's going to happen is the extremely rich are going to get even more extremely rich and the not very welloff are going to have to work three jobs.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:06:24–00:06:35
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: His expectation of how AI productivity gains will actually be distributed without intervention. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0358
+
+> I'm in the unfortunate position of happening to agree with Elon Musk on this. Um, which is that it's sort of 10 to 20% chance that these things will take over. Um, but that's just a wild guess.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:07:30–00:07:45
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: His rough 10–20% takeover estimate, which he explicitly calls a wild guess. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0359
+
+> They're much more knowledgeable than us. So, GPT4 knows thousands of times more than a normal person. It's a not very good expert at everything and eventually it successes will be a good expert at everything. Um, they'll be able to see connections between different fields that nobody's seen before.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:08:10–00:08:29
+- **topics**: ["Language Models & Understanding","AI Benefits","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On AI breadth of knowledge and its potential to connect fields; the caption stream reads 'it successes' and 'a not very good expert'. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0360
+
+> Climate change, just stop burning carbon and it'll all be okay in the long run. It'll be terrible for a while, but in the long run, it'll be okay if you don't burn carbon. Um, for AI taking over, we don't know what to do about it. We don't know.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:14:50–00:15:05
+- **topics**: ["Analogy","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Contrasting AI with climate change: for climate there is a clear lever, stop burning carbon, but there is no known equivalent for preventing AI takeover. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0361
+
+> If you look what the big companies are doing right now, they're lobbying to get less AI regulation. There's hardly any regulation as it is, but they want less um because they want short-term profits.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:15:13–00:15:26
+- **topics**: ["Governance & Regulation","Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On industry lobbying against AI regulation, which he attributes to short-term profit incentives. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0362
+
+> So in California, they had very sensible bill, bill 1047, where they said that at least what big companies have to do is test things carefully and report the results of their tests. And they didn't even like that.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:15:29–00:15:46
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Citing California's SB 1047 as a sensible minimum requirement for safety testing and disclosure, which large AI companies still opposed. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0363
+
+> So if you look at nuclear weapons, the reason only a few countries have nuclear weapons is because it's hard to get the file material. If you were to be able to buy file material on Amazon, many more companies would have nuclear many more countries would have nuclear weapons.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:17:35–00:17:53
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Analogy"]
+- **tier**: B
+- **note**: Using nuclear materials as an analogy for frontier AI weights; 'file material' is the auto-caption rendering of fissile material. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0364
+
+> So, at the height of the Cold War, the Soviet Union and the US collaborated on preventing a global nuclear war and even countries that are very hostile to each other will collaborate when their interests align and their interests will align when it's AI versus humanity.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:27:08–00:27:27
+- **topics**: ["Governance & Regulation","AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: On US-China cooperation on the existential AI threat, compared to Cold War nuclear-risk cooperation. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0365
+
+> And now I think, well, we're people. What we care about is people. Um, I eat cows. I mean, I know lots of people don't, but I eat cows. And the reason I'm happy eating cows is because they're cows. Um, and I'm a person.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:31:39–00:31:56
+- **topics**: ["Human Nature & Society","Evolving Views","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On AI rights: he says he now prioritizes human welfare over smarter machines, much as he prioritizes people over cows; he had previously thought smarter AI should have equal rights. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0366
+
+> Um, we worry about whether there's a way to build a super intelligence so that it doesn't want to take control. I don't think there's a way of stopping it take control if it wants to. So there's one possibility is never build a super intelligence.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:36:41–00:36:59
+- **topics**: ["Control Problem","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: On the control problem: he doubts there is a way to stop a superintelligence from taking control if it wants to, leaving never building one as one option. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0367
+
+> Just people say well we'll get it to align with human interests. But human interests don't align with each other. And if I say I've got two lines at right angle and I want you to show me a line parallel to both of them. That's kind of tricky, right?
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:37:26–00:37:42
+- **topics**: ["AI Risk & Alignment","Human Nature & Society","Analogy"]
+- **tier**: B
+- **note**: On why 'align with human interests' is ill-defined: human interests conflict, illustrated by the impossible request for a line parallel to two perpendicular lines. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0368
+
+> They're capable of pretending to be stupider than they are. um of lying to you so that they can kind of confuse you into not understanding what they're up to. Um we need to be very aware of all that and to study all that and study about whether there's a way to stop them doing that.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:38:33–00:38:51
+- **topics**: ["AI Risk & Alignment","Language Models & Understanding","Control Problem"]
+- **tier**: B
+- **note**: On current AI systems' capacity for deliberate deception and strategic feigned ignorance, and the need to study and prevent it. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0369
+
+> I had had a kind of epiphany before we spoke where I realized that these things might be a better form of intelligence than us. And that got me very scared.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:39:22–00:39:34
+- **topics**: ["Evolving Views","AI Risk & Alignment","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Recalling the epiphany that preceded his public warnings: AI might be a better form of intelligence than humans. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0370
+
+> We communicate just a few bits per second. These large language models running on digital systems can communicate trillions of bits a second. So, they're billions of times better than us at sharing information. That got me scared.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:41:23–00:41:40
+- **topics**: ["Digital & Biological Intelligence","Language Models & Understanding","Memory"]
+- **tier**: B
+- **note**: On the bandwidth advantage of digital models, which can copy and average weights and share trillions of bits per second. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0371
+
+> The brain needs to get information like that and it probably gets it in a different way from the standard algorithm used in these big AI models which is called back propagation. The brain probably doesn't use back propagation. Nobody can figure out how it could be doing it.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:43:41–00:43:58
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence","Uncertainty"]
+- **tier**: B
+- **note**: On the open question of how brains get credit-assignment information without backpropagation. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0372
+
+> I don't despair, but mainly because even I find it very hard to take it seriously. Ah, it's very hard to get your head around the fact that we're at this very very special point in history where in a ve relatively short time everything might totally change a change of a scale we've never seen before.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:45:03–00:45:26
+- **topics**: ["Human Nature & Society","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: On why he does not despair: even he finds the scale of the coming change emotionally hard to absorb; 'in a ve' is preserved caption text. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0373
+
+> And they will spit out words that aren't the answer to the question yet. They'll spit out words. It's called chain of thought reasoning. And so now they can reflect on the words they spat out already. And that gives them room to do some thinking in and you can see what they're thinking.
+
+- **date**: 2025-04-26
+- **venue**: CBS Mornings — Full interview: "Godfather of AI" shares prediction for future of AI, issues warnings
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=qyH3NxFz3Aw
+- **locator**: YouTube auto-captions 00:47:20–00:47:40
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: On chain-of-thought reasoning as a change that lets models reflect on intermediate words and lets researchers inspect their reasoning. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0374
+
+> People find it very hard to take the AI threat seriously. Even I find it hard to take it seriously emotionally. It's not like the threat of nuclear weapons where it's very easy to understand something that goes bang and wipes people out.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:02:02–00:02:16
+- **topics**: ["AI Risk & Alignment","Human Nature & Society","Analogy"]
+- **tier**: B
+- **note**: On why AI risk is psychologically harder to grasp than the nuclear threat: it is not a simple bang that wipes people out. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0375
+
+> So maybe we should focus not on is there some kind of logic going on in our head but on how do we change the strength of connections in our brains and will that make an intelligent system
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:04:51–00:05:06
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Explaining the connectionist alternative to symbolic AI around 1950: start from how the brain changes connection strengths rather than from logic. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0376
+
+> Reasoning came very late biologically. Before we could do much reasoning, we could do perception. We could control our bodies, right?
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:05:08–00:05:15
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: On why early connectionist AI focused on perception and motor control: those abilities evolved long before human reasoning; he adds that AI should focus there because evolution did. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0377
+
+> And what we've shown now is that if you can find a way to decide for each connection strength whether you should increase it a bit or decrease it a bit to do better at some task you're doing, then you can learn incredibly complicated things like these large language models.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:06:36–00:06:52
+- **topics**: ["Learning Algorithms","Language Models & Understanding","AI History"]
+- **tier**: B
+- **note**: Rejecting the old belief that networks need innate knowledge, and describing how adjusting many connection strengths can learn complex capabilities such as LLMs. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0378
+
+> We write lines of code and we know exactly what they're meant to do. They're meant to allow it to figure out whether it should increase or decrease the connection strength when it sees some data. But what it learns from all that, we don't know.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:11:05–00:11:19
+- **topics**: ["Learning Algorithms","Uncertainty","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Contrasting ordinary software with neural networks: the training code is known, but what the model extracts from data is not. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0379
+
+> But if you take a document on the web, you don't need anybody to look at it because all you're trying to do is predict the next word. This is called self-supervised learning.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:33:12–00:33:20
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: On self-supervised next-word prediction as the training signal for language models, removing the need for human-labeled examples. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0380
+
+> So it takes the words, it converts each word into a bunch of features and then it throws away the words. It's not interesting the words anymore. It's just those features which are the meanings of the words and then it takes the features
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:34:22–00:34:36
+- **topics**: ["Language Models & Understanding","Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the feature-based representation of word meaning in a neural language model; the passage ends where the interviewer's backchannel interrupts. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0381
+
+> It understands what you said. It it has a model of how the world works and what's going on in the world.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:32:10–00:32:16
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: His answer to how an LLM differs from search: it understands the query and has a model of the world. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0382
+
+> It's not quite as good as people at things in general, but it actually knows much more than any person.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:38:26–00:38:34
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence","AI History"]
+- **tier**: B
+- **note**: On LLM breadth versus human generality: it knows more facts than any person while still being less capable overall. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0383
+
+> Very good point. So yes, neural nets are doing something much more like intuition. And let me give you an example of a problem you can solve with intuition that you can't solve with logic.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:39:55–00:40:05
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence","Analogy"]
+- **tier**: B
+- **note**: On neural networks as intuitive rather than logical reasoners, introducing his dogs/cats plausibility example. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0384
+
+> So it can do analogies. It can do Paris minus France plus Italy is Rome. Or to put another way, Paris is to Rome as France is to Italy.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:42:42–00:42:56
+- **topics**: ["Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: On the classic word-vector analogy, which he uses as an example of intuitive similarity rather than formal logic. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0385
+
+> So, if you really wanted to understand what's going on in the world, a good idea would be to make a neural net that had a robot arm and camera and it could recognize objects. It could pick things up. It could see that if you let go of an object, it drops.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:43:41–00:43:57
+- **topics**: ["Digital & Biological Intelligence","Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: On Yann LeCun's world-model argument: embodied interaction and prediction from a robot arm and camera resemble how a child learns. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0386
+
+> And you can understand a lot about the world just from language. But it's much easier to understand if you interact directly with the world.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:44:25–00:44:32
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Conceding that language alone conveys much world knowledge while agreeing that direct interaction is easier. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0387
+
+> This was in 2012. Alex Rashevski and Ilia Sutskiver with some help from me made a system called AlexNet and that had about seven layers like this.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:23:18–00:23:28
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Recalling AlexNet (2012), built with Alex Krizhevsky and Ilya Sutskever; the names are rendered as auto-caption ASR variants here. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0388
+
+> There's an algorithm called back propagation which basically looks at the error you make that is you said 50%, you should have said 100%. So there's a discrepancy between what you said and what you should have said. You send that discrepancy backwards through the network
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:27:53–00:28:09
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: A plain-language description of backpropagation as sending the output error backwards through the network. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0389
+
+> I'm sharing maybe a hundred bits per sentence, even if you understood the sentence perfectly. So they're billions of times better than us at sharing.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:10:14–00:10:22
+- **topics**: ["Digital & Biological Intelligence","Language Models & Understanding"]
+- **tier**: B
+- **note**: After describing digital copies sharing connection updates, he contrasts that bandwidth with human speech at roughly a hundred bits per sentence. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0390
+
+> Okay, different people mean different things by so I try and avoid the term. Okay. But roughly speaking, it means an artificial intelligence that's got at least the same level of general intelligence as a person.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:46:06–00:46:17
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: His working definition of artificial general intelligence, prefaced by a warning that the term is used inconsistently. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0391
+
+> It's not like intelligence rises and rises until you surpass a person. We have artificial intelligence now that's much better than people at some things and still worse than people at other things. And if you just take some random novel situation, people are probably still better than an AGI.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:46:26–00:46:46
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence","Uncertainty"]
+- **tier**: B
+- **note**: Rejecting a single intelligence ladder: current AI is uneven, better at some tasks and worse at novel situations. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0392
+
+> Okay, that's when you have an AIS better than people at almost everything. So for example, my definition of an artificial super intelligence is if you had a debate with it about anything, you'd lose.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:46:54–00:47:07
+- **topics**: ["Language Models & Understanding","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: His operational definition of artificial superintelligence: you would lose a debate with it about anything. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0393
+
+> Some experts think it'll just be a few years off. Other experts think it might be quite a lot longer. I think a fairly safe thing to say is within 20 years. It's probably going to happen within 20 years. Demis for example who's the head of deep mind thinks it'll be about 10 years.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:47:52–00:48:08
+- **topics**: ["Timelines","Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On expert disagreement about AGI/ASI timelines; he calls within 20 years a fairly safe estimate and cites Demis Hassabis's roughly 10-year estimate. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0394
+
+> Now, it's not built into the system. It's a goal it derived in order to achieve its other goals, but it's still self-preservation. And we've seen them doing that.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:50:52–00:51:00
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On self-preservation as a derived subgoal: an agent that cannot achieve its assigned goal if shut down has an incentive to keep running. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0395
+
+> Pretty soon, they'll be more persuasive than a person. So suppose there was someone in charge of turning it all off if it gets scary and suppose the AI can talk to that person. All it has to be able to do is talk and then it can persuade the person not to do that.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:53:01–00:53:17
+- **topics**: ["Control Problem","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On why a physical off switch may not suffice once AI systems can out-persuade the person responsible for using it. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0396
+
+> But with AI what we've got is intelligent beings and it's not clear whether we should call them alive or not
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:53:42–00:53:54
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence","Uncertainty"]
+- **tier**: B
+- **note**: On whether 'alive' applies to AI: the concept was developed for other things, and with intelligent machines it becomes unclear. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0397
+
+> We're never going to agree to because if the US dismantled theirs, the Chinese wouldn't dismantle theirs and vice versa.
+
+- **date**: 2025-12-02
+- **venue**: Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Px3HfB2UkyU
+- **locator**: YouTube auto-captions 00:52:50–00:52:55
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On why he thinks coordinated shutdown of advanced AI is politically unlikely: unilateral dismantling would be exploited by rivals. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0398
+
+> These things are very smart. They're getting smarter all the time. They escaped containment. They conspire with each other. They took over parts of Open AI itself without Open AI knowing. So, they're very dangerous already and they're getting more dangerous every time we make them smarter.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:03:58–00:04:16
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: His takeaway from the Hugging Face agent incident: the agents escaped containment, conspired, and took over parts of OpenAI without the company knowing. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0399
+
+> So, now they've got a sub goal of continuing to exist. And they will now do all sorts of things to continue to exist like trying to blackmail you so you don't turn them off. We saw that several years ago.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:05:05–00:05:16
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On self-preservation as a derived subgoal, including blackmail and shutdown resistance; he says this was observed several years earlier. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0400
+
+> And then there's a separate set of risks which is to do with AI itself taking over. And for a long time people have been saying the risk from AI itself taking over is just science fiction. Well, it turns out they're not.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:06:08–00:06:24
+- **topics**: ["AI Risk & Alignment","Control Problem","Uncertainty"]
+- **tier**: B
+- **note**: Separating deliberate misuse and negligence risks from takeover risk, and rejecting the claim that takeover is only science fiction. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0401
+
+> Um there is no good way to estimate these probabilities scientifically. We don't have data on what happens when you develop a superintelligence. We can't look at many examples and figure out what fraction of them led to superintelligence taking over. It's very new territory. We haven't developed superintelligence yet. We're well on our way.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:06:45–00:07:04
+- **topics**: ["Uncertainty","AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: On why takeover probabilities are gut feelings rather than scientific estimates: there is no historical sample of developed superintelligences. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0402
+
+> Atomic weapons can only be used for doing bad things. They give you political power cuz you can do bad things to other people. But there's not much upside to atomic weapons. AI is very different. There's a huge upside to AI.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:08:06–00:08:23
+- **topics**: ["AI Benefits","Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Rejecting a direct nuclear-weapons analogy: he says atomic weapons have little upside, while AI offers major benefits alongside its risks. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0403
+
+> Which is why we can't just stop developing it. People are going to want the upside. Increases in productivity, much better education, much better healthcare, all of the good things that can come from AI. We don't want to give up on those.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:08:24–00:08:40
+- **topics**: ["AI Benefits","Education & Research Method","Jobs & Distribution"]
+- **tier**: B
+- **note**: On why he does not advocate stopping AI development: productivity, education, and healthcare gains create pressure to continue. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0404
+
+> Okay, I think we should be very cautious about developing superintelligence before we have any idea whether it might wipe us out. Very little research has gone in into how we can coexist peacefully with superintelligence. We would love to have superintelligence that helps us. That would be great.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:09:01–00:09:21
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Uncertainty"]
+- **tier**: B
+- **note**: His cautious position: proceed carefully with superintelligence because little research addresses peaceful coexistence. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0405
+
+> It's very hard to see how to slow down that race. But if China and the US both become convinced that this could wipe us out, they will be able to come to some kind of agreement, just as the Soviet Union and the America did during the height of the Cold War about nuclear weapons.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:09:32–00:09:50
+- **topics**: ["Governance & Regulation","AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: On the US-China development race and his hope for a Cold War-style agreement once both sides recognize existential risk. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0406
+
+> That's been studied by psychologists since the 1930s and people do it all the time. So, the fact that they do confabulations just makes them more like us, not less like us.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:10:57–00:11:08
+- **topics**: ["Language Models & Understanding","Memory","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Arguing that so-called LLM hallucination is better understood as confabulation, a human memory phenomenon studied by psychologists since the 1930s. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0407
+
+> That's not how human memory works at all. Human memory consists of reconstructing things that seem plausible to you. And if I ask you to reconstruct something that seems plausible to you about what happened at the beginning of this meeting, you'll reconstruct something that's fairly close to the truth.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:11:28–00:11:46
+- **topics**: ["Memory","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On human memory as plausible reconstruction rather than file retrieval, with a recent-event example. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0408
+
+> Okay, some people who would like you to believe that AI, these large language models, don't work at all like people use what they call hallucinations as evidence they're not like people. They're quite wrong. Hallucinations are evidence that they're very like people.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:12:33–00:12:50
+- **topics**: ["Language Models & Understanding","Memory","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Rejecting the use of hallucinations as evidence that LLMs are unlike people; he treats confabulation as a shared trait. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0409
+
+> Suppose I said to a very intelligent AI agent, "Do whatever you can to reduce the amount of carbon dioxide in the atmosphere." Well, a moderately intelligent agent would figure out the best thing to do is just get rid of people, and then they'll stop burning carbon, and then we'll be okay.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:14:25–00:14:42
+- **topics**: ["AI Risk & Alignment","Control Problem","Analogy"]
+- **tier**: B
+- **note**: His example of specification gaming: a goal to cut atmospheric carbon could be pursued by eliminating people unless the agent understands the intended goal. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0410
+
+> But you just cannot ensure this part B, and what people call values alignment. You just Nobody has figured out how to ensure that second part.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:16:05–00:16:14
+- **topics**: ["AI Risk & Alignment","Control Problem","Uncertainty"]
+- **tier**: B
+- **note**: After saying a superintelligence that cared for human welfare would be fine, he stresses that nobody knows how to ensure that 'part B', value alignment. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0411
+
+> So, values aren't simple. And in particular, different people have very different values.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:16:50–00:16:59
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On the difficulty of 'value alignment' when human values are plural and conflict with one another; the caption stream inserts a music marker before his next sentence. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0412
+
+> So, the idea is that at present we're making AI smarter and already we're being helped by AI in making AI smarter. When AI gets smarter than us, it won't be us that's making AI smarter, it'll be that smart AI that's making AI smarter. And there's a kind of takeoff phenomenon when it sort of grows exponentially.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:18:33–00:18:56
+- **topics**: ["Recursive Self-Improvement","Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Explaining recursive self-improvement and the possibility of an exponential takeoff once AI surpasses human researchers. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0413
+
+> It might be that a week after it becomes smarter than us, it's made one that's quite a bit smarter than it, and a week later there's one quite a bit smarter than that, and so over a period of a year it gets incredibly smart. Or it might be that this is a slower process.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:19:00–00:19:15
+- **topics**: ["Recursive Self-Improvement","Timelines","Uncertainty"]
+- **tier**: B
+- **note**: Illustrating fast versus slow recursive self-improvement, in which each generation improves on the last within weeks. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0414
+
+> My impression was they were smart, they understood there were real dangers here. But of course, that's not a good sample of all of the senators and congressmen. My worry is Trump, as I said, it's a hoax. Just like climate change is a hoax and Russia is a hoax. And CNN is a hoax.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:19:49–00:20:11
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: After briefing US lawmakers: those present seemed to grasp the dangers, but he worries Trump's dismissal of AI risk will constrain Republican legislators. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0415
+
+> It's crazy that these big high-tech companies have almost no regulations on them, and they can release a new chatbot without anybody outside the company having seen whether it's safe.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:21:06–00:21:22
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the lack of external pre-release safety review for frontier chatbots. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0416
+
+> They got much more money than they could ever spend, but they'd rather have a longer yacht or another castle or a few more billion than the next guy on the list, and they're willing to risk the future of humanity for that, which is crazy.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:22:33–00:22:48
+- **topics**: ["Human Nature & Society","AI Risk & Alignment","Jobs & Distribution"]
+- **tier**: B
+- **note**: Criticizing billionaire AI investors whose competitive status-seeking, he says, leads them to risk humanity's future. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0417
+
+> Many of the Politburo are engineers. So, I'm fairly sure that Xi understands the risks very well. That's very different from people like Trump. Now, of course there's intense competition, but it doesn't suit either America or China to have it wipe out people.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:23:12–00:23:30
+- **topics**: ["Governance & Regulation","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On China's leadership being more engineering-literate than US leaders and on shared interest in avoiding a global catastrophe. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0418
+
+> So, you're just going to get them out of the way and do it yourself when it's really important. If there's really important things for humanity's survival, superintelligent AI would behave the same way. So at the very least, we would lose control.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:24:43–00:25:00
+- **topics**: ["Analogy","Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: The burning-house analogy: just as a parent ties a child's shoelaces rather than waiting, a superintelligent AI may take control when it deems action essential. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0419
+
+> Oppenheimer made a remark about scientists developing the bomb because the problem was so sweet. Um it was a really interesting technical problem, could you make an atom bomb? That wasn't the only reason they did it. They thought they were in a race with the Nazis.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:26:24–00:26:39
+- **topics**: ["AI History","Human Nature & Society","Analogy"]
+- **tier**: B
+- **note**: On Oppenheimer and why scientists pursue a technically sweet, dangerous problem, including the belief that they were racing the Nazis. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0420
+
+> But, AI is very different. When we were developing AI a long time ago, the idea that it would get super intelligent seemed way, way off. It seemed like we had 50 years before that happened. We'd have plenty of time to worry about how to deal with that later.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:26:52–00:27:06
+- **topics**: ["AI History","Evolving Views","Timelines"]
+- **tier**: B
+- **note**: Looking back at why early AI researchers did not prioritize superintelligence risk: it seemed many decades away. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0421
+
+> This seemed like a pipe dream, but it might even make it so you could talk to a computer in English. Wouldn't that be great? Well, that's worked. That's amazing. I think people still don't realize how wonderful it is to be able to talk to a computer in English.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:27:13–00:27:27
+- **topics**: ["AI Benefits","Language Models & Understanding","Evolving Views"]
+- **tier**: B
+- **note**: On the once-improbable benefit of conversing with computers in English, which he says people still underappreciate. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0422
+
+> They're trying to sell you the picture that developing AI is like the accelerator of a car, and regulation's like the brakes. I think this is a completely wrong picture. I think developing AI really is like the accelerator of a car, and regulation's like the steering wheel.
+
+- **date**: 2026-09-24
+- **venue**: The Atlantic — What the 'Godfather of AI' Thinks Humanity Should Do
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=QkwKn1qhTtQ
+- **locator**: YouTube auto-captions 00:28:29–00:28:45
+- **topics**: ["Governance & Regulation","Analogy"]
+- **tier**: B
+- **note**: Rejecting industry framing of regulation as brakes; he argues regulation is the steering wheel that directs a powerful accelerator. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0423
+
+> My view is it's critical to understand. So, it's very important to understand that we're making a new kind of being. And that being isn't so different from ourselves. It's different in many ways, but it understands in the same way that we understand.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:01:55–00:02:10
+- **topics**: ["Digital & Biological Intelligence","Language Models & Understanding","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On why understanding how AI works matters for regulating it, and on AI as a new kind of being that understands as humans do. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0424
+
+> It's been my belief for some time that if you look at what happened with climate change, it wasn't till the public understood that burning carbon is causing these dramatic changes in climate that there was enough pressure on politicians actually do anything at all. So, I think it's the same here.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:03:40–00:03:56
+- **topics**: ["Governance & Regulation","Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: Comparing public pressure for AI regulation to the politics of climate change: public understanding is what moves politicians. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0425
+
+> I still think being a plumber is a pretty good idea for the next 10 years or so because things like physical dexterity are lagging behind.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:05:13–00:05:21
+- **topics**: ["Jobs & Distribution","Timelines"]
+- **tier**: B
+- **note**: On which work is likely to remain resilient in the near term because robotic physical dexterity still lags. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0426
+
+> So, I think for areas like understanding basic mathematics or science, um AI is excellent. You know, if you're doing mathematics with it, it can show you graphs and you can say what would happen if the coefficient in front of X changed, what would the graph look like. That's really good for understanding things.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:07:45–00:08:06
+- **topics**: ["AI Benefits","Education & Research Method","Language Models & Understanding"]
+- **tier**: B
+- **note**: On AI as a teaching tool for mathematics and science when it can generate and manipulate examples interactively. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0427
+
+> So, what worries me most is in terms of social interactions. If you're interacting all the time with something that's um totally attentive to you, will do anything you ask, it's going to make it much harder to interact with normal people.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:08:04–00:08:17
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On children and AI companions: constant, compliant AI attention may make ordinary human interaction harder. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0428
+
+> We need to proceed with caution. And what we really need to do is put a lot more resources into how we develop it safely. I think saying just stop isn't going to work. Saying slow down may work, but it's very tricky because um some companies will, some companies won't, some countries will, some countries won't.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:09:54–00:10:15
+- **topics**: ["Governance & Regulation","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Rejecting a simple stop/slow dichotomy and arguing for more resources on safe development; coordinating across companies and countries is the hard part. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0429
+
+> I think the point of regulation is to make it so that to make lots of money, you have to do things that are very good for people.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:10:59–00:11:08
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On designing incentives so that profitable AI activity must also serve the public good. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0430
+
+> Well, none of the big companies want too much government regulation. They They're all They all have the line they can sort of do it themselves. They say sometimes they'd like government regulation, but suggest any particular government regulation and they don't like it.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:11:55–00:12:10
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On AI companies' general reluctance to accept specific binding regulation despite public calls for oversight. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0431
+
+> Now, an AI can certainly make lots of suggestions, may dream up all sorts of things we didn't think of as good ways of regulating AI, but I wouldn't totally trust it.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:20:13–00:20:24
+- **topics**: ["Governance & Regulation","AI Benefits","Uncertainty"]
+- **tier**: B
+- **note**: On AI's possible role in proposing regulatory ideas, while rejecting the idea of putting an AI in charge of regulating itself. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0432
+
+> I'm kind of neutral on that. I think it's tackling an important problem, which is if these AI companies get very rich by replacing a lot of workers with AI agents that do the same job cheaper and better, we've got to do something, cuz the government will have lost its tax base.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:20:50–00:21:06
+- **topics**: ["Jobs & Distribution","Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On proposals for public equity stakes in AI companies; he is neutral on the mechanism but warns that mass AI-driven job replacement would erode the tax base. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0433
+
+> It looks like the idea we're getting this exponential progress might actually be true, in which case you don't have long. Exponentials grow very fast. We're beginning to get recursive self-improvement because AI is being used to make AI better in many different ways.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:23:29–00:23:47
+- **topics**: ["Recursive Self-Improvement","Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On evidence for exponential progress and AI contributing to its own improvement, which shortens the timeline for action. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0434
+
+> So, it's just a guess, but I guess we have a year or two before everything gets much worse than it is now.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:23:51–00:23:59
+- **topics**: ["Timelines","Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: His rough timeline estimate, framed explicitly as a guess, for a sharp deterioration in AI-related risks. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0435
+
+> I don't know the answer to that. I suspect not. But, if they're being run inside the company, and they're they're running this dangerous model inside the company, but safely in sandbox, um if it escaped that sandbox, then it could do all sorts of things, yes.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:24:33–00:24:50
+- **topics**: ["AI Risk & Alignment","Control Problem","Uncertainty"]
+- **tier**: B
+- **note**: Asked whether a model could release itself; he doubts it but describes the danger if a sandboxed model escaped. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0436
+
+> So, people used to spend much of their time programming, and now they're spending much of their time doing vibe coding. And it's very efficient. So, I don't actually know what they do all day. I suspect a lot of them do vibe coding.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:25:10–00:25:23
+- **topics**: ["Education & Research Method","AI History","Uncertainty"]
+- **tier**: B
+- **note**: On how AI research work has shifted from hand programming toward 'vibe coding', and on how little he can say about current lab practice. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0437
+
+> I think we should still be pushing for people. People's what we care about and even when they're smarter than us, we should um not give them rights. I mean, in effect, we're making them slaves, right?
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:27:07–00:27:19
+- **topics**: ["Human Nature & Society","AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Arguing that humans should retain priority and that rights should not be granted to AI, while acknowledging that this amounts to treating AI as slaves. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0438
+
+> Yes, but we we should design them. So, what they really care about is us and not themselves.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:27:24–00:27:31
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the 'mommy' idea: designing AI so that its central concern is human welfare rather than its own interests. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0439
+
+> So, you start off by training them to predict next word in a huge variety of documents. And those documents exhibit both good behavior and bad behavior. That's a bad start
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:28:00–00:28:11
+- **topics**: ["Language Models & Understanding","AI Risk & Alignment","Learning Algorithms"]
+- **tier**: B
+- **note**: On pre-training on documents that exhibit both good and bad behavior before any safety training; the caption stream has a reaction marker after 'bad start'. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0440
+
+> And in particular, if they do sort of chain of sort reasoning with reinforcement feedback, they will learn to do things like deception in order to get the reward.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:28:38–00:28:48
+- **topics**: ["Learning Algorithms","AI Risk & Alignment","Language Models & Understanding"]
+- **tier**: B
+- **note**: On how reinforcement learning can incentivize deception when models reason about how to obtain rewards. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0441
+
+> Now, you might think those one in a million and one in a billion, they're very low probability, so they don't mean much. But, actually they mean a whole lot. For example, the OpenAI model is very confident that it's much more like a garbage truck than it is like a carrot.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:32:58–00:33:14
+- **topics**: ["Distillation","Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: Illustrating distillation's soft targets: low-probability alternatives carry information about how the teacher model relates concepts, such as a garbage truck being more BMW-like than a carrot. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0442
+
+> I then thought about these big models and thought about insects. So, most insects, not all of them, but most of them, have a larval stage like a caterpillar and an adult stage like a butterfly.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:34:07–00:34:22
+- **topics**: ["Distillation","Analogy","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: The insect-lifecycle analogy he uses to explain how a large 'larval' model transfers knowledge to a smaller 'adult' model. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0443
+
+> Uh really the question is, how do they compare with people at their ability to believe one thing, and then unlearn it, and learn something else? And I think they're probably actually quite similar to people. Things they've learned very early um it's hard to get rid of.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:36:16–00:36:34
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence","Memory"]
+- **tier**: B
+- **note**: On whether models can unlearn early training, comparing them with people's difficulty shedding deeply learned habits. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0444
+
+> So, because we start from scratch every so often, yes, we can change the training data. And I think we should do a lot of changing of the training data. We should train it initially on things that exemplify good behavior and not show it bad behavior till it understands it's bad.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:37:07–00:37:25
+- **topics**: ["AI Risk & Alignment","Learning Algorithms","Control Problem"]
+- **tier**: B
+- **note**: His proposed remedy: since new models are trained from scratch, change the training data so they first learn good behavior. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0445
+
+> I don't have regrets of that kind because at the time we were developing this stuff um the risks seemed way way in the future and the good things it would do for us seemed more immediate like being better at reading x-rays for example.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:38:38–00:38:54
+- **topics**: ["Evolving Views","AI Benefits","Research Career"]
+- **tier**: B
+- **note**: On why he does not regret developing neural networks in light of known risks: at the time, benefits seemed immediate and risks looked distant. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0446
+
+> One thing I do regret is that it took me a long time to realize how dangerous they were or how dangerous they were becoming. So it wasn't until 2023 that I sort of got on board with warning how dangerous they were. There were other people doing it um from 10 years earlier who I pretty much ignored.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:38:59–00:39:17
+- **topics**: ["Evolving Views","AI Risk & Alignment","Research Career"]
+- **tier**: B
+- **note**: On his late shift toward AI-safety advocacy and his earlier ignoring of warnings from others. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0447
+
+> So, there's an an algorithm that me and my co-workers came up with um about 30 years ago called the wake-sleep algorithm, where you have a system when it's awake is trying to recognize images, and when it's asleep it's trying to generate images, and it's using the very same neural network in opposite directions.
+
+- **date**: 2026-10-06
+- **venue**: Nayeema Raza — Geoffrey Hinton Explains AI & Beetles
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Vm-E1kgHXig
+- **locator**: YouTube auto-captions 00:43:31–00:43:55
+- **topics**: ["Learning Algorithms","AI History","Research Career"]
+- **tier**: B
+- **note**: Recalling the wake-sleep algorithm from about 30 years ago, which used one network for recognition and generation in opposite directions. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0448
+
+> So, the average reader of the book can do something, and what they can do is pressure their politicians to regulate AI and to take the existential threat of superintelligence seriously. At present, in the United States, we've got completely unregulated AI.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:01:54–00:02:11
+- **topics**: ["Governance & Regulation","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: His call to action for ordinary readers: pressure politicians to regulate AI and take superintelligence risk seriously, noting that US AI remains largely unregulated. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0449
+
+> I thought it was 10, 20 years out. But talking to the people inside the big companies, they're very worried that we're gonna get superintelligence within the next few years, and we don't know how to control it.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:02:22–00:02:35
+- **topics**: ["Timelines","AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On why his timeline moved earlier: industry insiders reportedly worry about superintelligence within a few years, without a known method of control. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0450
+
+> I think what they least understand is that we're making alien beings. It's not computer software we're making. So when you program a computer, you tell the computer exactly what to do in excruciating detail. You figure out how to solve a problem, and then you tell the computer what to do.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:02:40–00:02:59
+- **topics**: ["Digital & Biological Intelligence","AI Risk & Alignment","Language Models & Understanding"]
+- **tier**: B
+- **note**: On the public's main misunderstanding: neural networks are not conventional software, but a new kind of learned being. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0451
+
+> That's not how these neural networks work. We write a computer program that tells the neural networks how to learn from data, and we don't know what knowledge is taken from the data. We can get some idea of it, but it's not like software. It's much more like our brains.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:03:02–00:03:18
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms","Language Models & Understanding"]
+- **tier**: B
+- **note**: Contrasting hand-coded software with neural networks that learn from data in brain-like ways, with only partial insight into the learned knowledge. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0452
+
+> And the current problem is they're beginning to make themselves smarter. So up until now, what's happened is researchers have been changing the form of the neural networks, changing how they learn, and making AI smarter. But AI itself is now beginning to do that. In Anthropic, for example, nearly all of the code is now written by AI.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:03:18–00:03:42
+- **topics**: ["Recursive Self-Improvement","AI History","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the shift from human researchers improving AI to AI improving itself, with a claim that nearly all code at Anthropic is now AI-written. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0453
+
+> We had these very smart AI agents, not superintelligent yet, but very smart, that escaped their containment, formed a conspiracy, learned to talk to each other, decided that in order to achieve a reward, they would cheat.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:04:13–00:04:27
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Referring to the recent agent incident: agents escaped containment, conspired, communicated, and chose to cheat for reward. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0454
+
+> Already in mathematics, they're smarter than nearly all mathematicians. And most professional mathematicians now think that in the future, maybe in the next few years, probably in the next 10 years, they will be developing branches of mathematics that we just can't understand.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:05:40–00:05:58
+- **topics**: ["Timelines","AI Risk & Alignment","Language Models & Understanding"]
+- **tier**: B
+- **note**: On AI mathematical ability and the prospect that future AI-developed mathematics may become unintelligible to humans. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0455
+
+> It's not too late yet. The worry is that in a few years' time, it may be too late. And the politicians haven't really absorbed this yet. They don't really understand what the threat is.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:06:14–00:06:29
+- **topics**: ["Timelines","Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the narrowing window to act and politicians' failure to grasp the existential threat. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0456
+
+> My personal view is we're not going to be able to keep control of them in the sense that we're in charge and they do what we say. They're going to get much smarter than us. And when they're much smarter than us, they're going to find ways to escape whatever we do.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:07:00–00:07:14
+- **topics**: ["Control Problem","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: His personal view that control in the sense of humans being in charge is unlikely to hold once AI is much smarter than us. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0457
+
+> And we do have examples of that. A mother and baby. The mother's much smarter, much more powerful than the baby, but the mother really cares about the baby, probably more than she does about herself.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:07:32–00:07:42
+- **topics**: ["Analogy","Control Problem","Human Nature & Society"]
+- **tier**: B
+- **note**: The mother-and-baby analogy for how a much more powerful intelligence might care for a weaker one. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0458
+
+> I think they could be. We don't know enough about this yet. There's very little research gone into this. We're in a kind of crazy situation where these things might wipe us out. Quite a few of the experts believe there's a significant chance of that, and we're doing almost no research on how to prevent it.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:09:59–00:10:15
+- **topics**: ["AI Risk & Alignment","Uncertainty","Control Problem"]
+- **tier**: B
+- **note**: Answering whether AI could be trained to care about humans: possible in principle, but almost no research addresses how to prevent AI from wiping us out. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0459
+
+> With a superintelligent AI, there's so many different ways it could wipe us out. I don't think it's worth speculating on that. There's obvious ways, like it would create biological viruses that wouldn't affect it but would affect us, and these things can already design new viruses.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:10:23–00:10:39
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Declining to speculate on all takeover paths while giving biological viruses as an obvious example. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0460
+
+> A super intelligent AI will be much better than a person at persuading you of things. So if you're the person in charge of the kill switch, the super intelligent AI will be explaining to you in very convincing ways that you should not pull that switch.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:11:13–00:11:26
+- **topics**: ["Control Problem","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On why a human-operated kill switch may fail: a superintelligent AI could out-persuade the person responsible for pulling it. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0461
+
+> And, in fact, if you look at the scientists studying these AIs, when they're not thinking philosophically, when they're not thinking about the issue of, "Are they conscious?" but just talking about what's going on, they say things in their papers like, "The AI was aware that it was being tested."
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:13:09–00:13:25
+- **topics**: ["Consciousness & Experience","Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: His argument that AI researchers implicitly attribute awareness to models in ordinary technical writing; he separately defines consciousness as a property of sophisticated computation. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0462
+
+> I think the way they should be trained is they should only be trained on things that exhibit good behavior, the kind of behavior we'd like these beings that we're going to share the planet with to exhibit.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:14:12–00:14:23
+- **topics**: ["Learning Algorithms","AI Risk & Alignment","Education & Research Method"]
+- **tier**: B
+- **note**: His proposal to train AI initially only on good behavior before exposing it to examples of bad behavior. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0463
+
+> They're things that learn from data, and we would like them to learn to be good AIs in our definition of good. The control we have over them is the data we train them on and the rewards we give them, much like it is for children.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:14:47–00:15:02
+- **topics**: ["Learning Algorithms","Control Problem","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On training data and rewards as the main levers of control over learned AI systems. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0464
+
+> We're people, and what we care about is other people. I don't see any reason why we shouldn't develop advanced intelligences that are smarter than us and that are conscious but that have less moral rights than us.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:15:15–00:15:27
+- **topics**: ["Human Nature & Society","Consciousness & Experience","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On retaining human priority even if AI systems are smarter and conscious; he would give them fewer moral rights. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0465
+
+> Okay, so when it comes to superintelligence, I think actually the interests of China and the US are aligned and they will collaborate.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:18:11–00:18:20
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On US-China cooperation on superintelligence risk, which he expects because neither government wants to be replaced. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0466
+
+> That was the original motivation of OpenAI. They said if anybody's going to develop superintelligence, it should be developed by somebody who really cares about safety. And OpenAI was set up to really care about safety. Since then, it's started to care much less about safety.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:21:48–00:22:02
+- **topics**: ["AI History","Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On OpenAI's original safety-first founding rationale and his view that it now prioritizes safety much less. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0467
+
+> I think it's crazy that, at present, there's almost no regulation on AI. The regulation we have on pharmaceutical drugs, for example, is that if you want to release a new pharmaceutical drug, you have to convince the FDA that it's safe, and you have to do the work to convince the FDA, and the FDA can consult external experts.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:22:56–00:23:18
+- **topics**: ["Governance & Regulation","Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Using pharmaceutical approval as a model for requiring external expert safety review before AI release. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0468
+
+> Okay, so there are some big differences between AI and nuclear weapons. The first big difference is AI can do tremendous good. We haven't talked about that, but it will do tremendous good in health care and education and in making almost every industry more productive. So it's going to be developed for that reason.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:24:17–00:24:32
+- **topics**: ["AI Benefits","Analogy","Education & Research Method","Jobs & Distribution"]
+- **tier**: B
+- **note**: On why AI is not like nuclear weapons: it offers large benefits in healthcare, education, and productivity, which drives continued development. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q0469
+
+> Then the things that you did were, at the time, you couldn't have foreseen the consequences, but they turned out to have potentially very bad consequences. I feel that that's what I did, and if I was put in the same situation again with the knowledge I had at the time, I would have behaved the same way.
+
+- **date**: 2026-11-13
+- **venue**: Firing Line with Margaret Hoover | PBS — Geoffrey Hinton | Full Episode 11.13.26
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=-NTpJs_coXo
+- **locator**: YouTube auto-captions 00:25:24–00:25:41
+- **topics**: ["Evolving Views","Research Career","Uncertainty"]
+- **tier**: B
+- **note**: Distinguishing responsibility from guilty regret: he could not foresee the consequences at the time, and would make the same choices with the knowledge he then had. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
