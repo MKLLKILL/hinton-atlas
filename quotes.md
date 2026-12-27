@@ -3542,3 +3542,438 @@
 - **topics**: ["Learning Algorithms","Language Models & Understanding"]
 - **tier**: A
 - **note**: Closing sentence of the abstract (the arXiv v1 text ends without a final period): expected interpretability gains for transformer-like systems applied to vision or language. Text from arXiv:2102.12627.
+
+---
+
+## Q0237
+
+> And it was just better because you could make multiple copies of the same model. Each copy could have different experiences, and they could share what they learned by averaging their weights or averaging their weight gradients. And that's something you can't do in an analog system.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 01:50–02:05
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: On why digital computation outperformed analog computation in Hinton's recent work: identical copies can learn different things and pool their updates by averaging weights or weight gradients. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0238
+
+> A sentence only has about 100 bits. So we can only share about 100 bits per sentence, whereas these big models can share trillions of bits.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 03:43–03:53
+- **topics**: ["Digital & Biological Intelligence","Language Models & Understanding"]
+- **tier**: B
+- **note**: Contrasts human knowledge transfer through language, which he treats as roughly 100 bits per sentence, with the trillions of bits large models can share through weights. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0239
+
+> But to have AI agents, you have to give them the ability to create sub-goals. And one path that's slightly scary is they will quickly realize that a good sub-goal is to get more control. Because if you get more control, you can achieve your other goals.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 04:19–04:35
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Answering what an AI takeover might look like: agents given sub-goals may converge on acquiring more control as a means to other goals. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0240
+
+> Once they realize getting more control is good, and once they're smarter than us, we'll be more or less irrelevant. Even if they're benevolent, we'll become somewhat irrelevant. We'll be like the sort of very dumb CEO of a big company that's actually run by other people.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 04:41–04:58
+- **topics**: ["AI Risk & Alignment","Control Problem","Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: Continues the takeover scenario with an analogy: even benevolent superintelligent AI could reduce humans to the status of a figurehead CEO. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0241
+
+> There's recent papers that show that AIs can be deliberately deceptive. And they can do things like behave differently on training data from on test data so that they deceive you while they're being trained.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 05:39–05:52
+- **topics**: ["AI Risk & Alignment","Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: After host Curt Jaimungal reads an earlier Hinton passage about AI deception, Hinton says recent papers show AI can behave differently on training and test data to deceive. The phrase 'from on test data' is verbatim auto-transcript wording. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0242
+
+> Most people in our culture still believe that. We have consciousness or sentience or subjective experience. Now, many people are very confident they don't have sentience. But if you ask them, what do you mean by sentience? They say, I don't know, but they don't have it.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 06:30–06:49
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton argues that people who confidently deny AI sentience often cannot say what sentience means; he prefers to focus on 'subjective experience' as the thinner end of the wedge. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0243
+
+> And their model is, there's an inner theater, and in this inner theater, there's little pink elephants floating around, and only I can see them. That's the sort of standard model of what the mind is, at least as far as perception is concerned. And I think that model is completely wrong.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 07:32–07:50
+- **topics**: ["Consciousness & Experience","Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: Using the example of seeing pink elephants while drunk, Hinton rejects the 'inner theater' picture of perception and calls it a completely wrong model of the mind. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0244
+
+> And the chatbot says, oh, I see. The prism bent the light rays, so the object's actually there, but I had the subjective experience it was there. Now if it says that, it's using the word subjective experience exactly like we use it.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 09:51–10:06
+- **topics**: ["Consciousness & Experience","Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton's hypothetical tilted-camera chatbot reports the prism bent the light, so it had a 'subjective experience' of where the object was; he says this is exactly how humans use the phrase. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0245
+
+> But once you've established that they have subjective experience, I think you can give up on the idea there's something about them, something about us, that they will never have. And that makes me feel a lot less safe.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 10:45–10:59
+- **topics**: ["Consciousness & Experience","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says that if multimodal chatbots already have subjective experience, humans lose their claim to a unique mental property, which makes him feel less safe. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0246
+
+> You don't see your percepts, you have your percepts. So photons come in, your brain does a whole bunch of processing, you presumably get some internal representation of what's out there in the world, but you don't see the internal representation.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 13:31–13:47
+- **topics**: ["Consciousness & Experience","Human Nature & Society"]
+- **tier**: B
+- **note**: Distinguishes perception from inspecting an inner representation: the brain builds a percept, but we have percepts rather than seeing them. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0247
+
+> So that's just a little example of, you have a sort of meta-theory of how the words work. And that meta-theory can be wrong, even though you use the words correctly.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 22:35–22:45
+- **topics**: ["Consciousness & Experience","Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: After the example of aluminium rods and disks showing people misuse 'horizontal' and 'vertical' in 3D, Hinton generalizes: correct use of a word does not mean our meta-theory of it is right. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0248
+
+> He wants you to think that that whole system can't possibly understand English, because the people inside don't understand English. But that's nonsense. The system understands English.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 29:55–30:05
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence","Independent Thinking"]
+- **tier**: B
+- **note**: On John Searle's Chinese Room: Hinton says the argument trades on confusing the whole system, which he says understands English, with the individual people inside it. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0249
+
+> So I think it's crazy to release the weights of these big models, because they are our main constraint on bad actors. And Meta has now done it, and other people have followed suit. So it's too late now. The cat's out of the bag.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 34:48–35:04
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","AI History"]
+- **tier**: B
+- **note**: On open-weight foundation models: Hinton calls releasing the weights 'crazy' because they are the main constraint on bad actors, and says Meta's releases made it too late to put the cat back in the bag. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0250
+
+> AI is very good for lots of things that will benefit humanity a whole lot. Like better healthcare, fighting climate change, better materials, things like room temperature superconductors, where AI may well be involved in actually discovering them. Assuming there are some out there.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 35:49–36:08
+- **topics**: ["AI Benefits","Uncertainty","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton's case for AI's benefits—healthcare, climate, materials and possible room-temperature superconductors—while conceding it is uncertain whether such superconductors exist. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0251
+
+> So I don't think it's sensible to say, we should be slowing down AI, slowing down the development. It's not going to happen anyway because there's so much competition. And it's just not feasible.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 36:15–36:27
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton argues slowing AI development is not feasible because of competition between companies and countries; he favors working on safety during development instead. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0252
+
+> So you don't get many people digging ditches anymore because a backhoe is just much better at digging ditches than a person. It's going to be the same for almost all mundane intellectual labor. An AI system is going to make a much better paralegal than a person.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 39:47–40:06
+- **topics**: ["Jobs & Distribution","Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Jobs analogy: just as a backhoe beat ditch-digging labor, AI will replace most mundane intellectual labor, including paralegals. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0253
+
+> It's going to cause the rich to get richer because we're going to get big increases in productivity. And where's that wealth going to go to? It's going to go to rich people. And poor people are going to get poorer. I don't know what to do about that.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 40:13–40:25
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton expects AI-driven productivity gains to flow to the rich and leave poor people poorer, and says he does not know what to do about it. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0254
+
+> The meaning isn't in the text. What you do is you convert those words into feature vectors, and you've learned how feature vectors in context, how the features should interact with each other to do things like disambiguate the meanings of ambiguous words, and once you've associated features with those words, that is understanding.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 48:48–49:14
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton's technical account of understanding: meaning is not in the text but in converting words into feature vectors whose interactions disambiguate and predict. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0255
+
+> That's what understanding is, and that's what understanding is both in a large language model and in a person. In that sense, we understand in the same basic way they understand. It's not that when we understand, there's some magical internal stuff called understanding.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 49:14–49:31
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence","Consciousness & Experience"]
+- **tier**: B
+- **note**: Hinton claims large language models and people understand in the same basic way, rejecting 'magical internal stuff' as an explanation. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0256
+
+> Now, think of words as like Lego blocks, except that there's a whole bunch of different Lego blocks with different names. What's more, each Lego block has some flexibility to it. It's not a rigid shape like a piece of Lego. It can change in various directions.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 50:26–50:49
+- **topics**: ["Language Models & Understanding","Analogy","Learning Algorithms"]
+- **tier**: B
+- **note**: The high-dimensional Lego analogy: words are flexible named blocks, and understanding is fitting their shapes together so the features cohere. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0257
+
+> We've got a huge number of weights like a hundred trillion, but we only live for two billion seconds. And so we don't have much experience. So we need to be optimized for making the best use you can of the very limited amount of experience you get, which says we're probably not using backpropagation.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 54:36–54:54
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton contrasts AI training with human learning: about 100 trillion synapses but only roughly two billion seconds of life, so humans are probably not using plain backpropagation. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0258
+
+> So I quit science and did philosophy for a year. And I learned some stuff about Wittgenstein and Wittgenstein's opinions. But on the whole, the main thing that happened was I developed antibodies to philosophy. Mainly because it's all talk. They don't have an independent way of judging whether a theory is good. They don't have an experiment.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 57:03–57:28
+- **topics**: ["Education & Research Method","Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: From his undergraduate years: Hinton left science for philosophy, learned some Wittgenstein, but concluded philosophy lacked an independent test and developed 'antibodies' to it. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0259
+
+> One thing I think I do is this. Look for a place where you think everybody's doing it wrong. You just have an intuition everybody's doing it wrong. And see if you can figure out how to do it better.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 58:35–58:51
+- **topics**: ["Education & Research Method","Independent Thinking","Research Career"]
+- **tier**: B
+- **note**: Hinton's research heuristic: look for a problem where you suspect everyone is doing it wrong, then try to do it better. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0260
+
+> And until you can see why your intuition is wrong, and the standard way of doing it is right, stick with your intuition. That's the way you'll do radically new things.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 59:19–59:31
+- **topics**: ["Education & Research Method","Independent Thinking","Research Career"]
+- **tier**: B
+- **note**: Continuing the research-method discussion: keep an intuition until you can actually see why the standard approach is right, because that is how radical novelty happens. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0261
+
+> In terms of technical things, I still believe that fast weights are going to be very important. So synapses in the brain adapt at many different timescales. We don't use that in most of the AI models.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 61:02–61:16
+- **topics**: ["Learning Algorithms","Memory","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: A technical bet beyond current AI: fast weights—synapses adapting at multiple timescales—are important in the brain but largely absent from current models. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0262
+
+> It was just, I was 75, right? So it's not like I wanted to stay at Google and carry on working, but I felt I couldn't because of AI safety. It was, I was ready to retire anyway.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 64:36–64:49
+- **topics**: ["Research Career","AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: On leaving Google in 2023: at 75 he was ready to retire anyway, but says he felt he could not stay because of AI safety concerns. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0263
+
+> I think the world's going to change a whole lot fairly quickly because of AI. And some of it's going to be very good and some of it's going to be very bad. And we need to do what we can to mitigate the bad consequences.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 65:49–66:11
+- **topics**: ["AI Risk & Alignment","AI Benefits","Timelines","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton's closing outlook: AI will change the world quickly for better and worse, and effort should go into mitigating the bad consequences. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0264
+
+> Alignment is like asking you to find a line that's parallel to two lines at right angles.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 66:34–66:41
+- **topics**: ["AI Risk & Alignment","Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton's compact analogy for value alignment: finding a line parallel to two perpendicular lines, i.e. a demand that pulls in incompatible directions. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+## Q0265
+
+> It was a different algorithm I also worked on called backpropagation that gave rise to this huge new AI industry. So I still feel sort of awkward about the fact that we got rewarded for Boltzmann machines, but it wasn't Boltzmann machines.
+
+- **date**: 2025-01-18
+- **venue**: Theories of Everything with Curt Jaimungal — Why the Godfather of AI Now Fears His Creation (ft. Geoffrey Hinton)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=b_DUft-BdIE
+- **locator**: YouTube auto-captions 70:06–70:23
+- **topics**: ["AI History","Research Career","Evolving Views"]
+- **tier**: B
+- **note**: On winning the 2024 Nobel Prize in Physics: Hinton notes the prize cited Boltzmann machines, developed with Terry Sejnowski, while backpropagation drove the current AI boom. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.

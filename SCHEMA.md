@@ -1,4 +1,4 @@
-# Data Specification (Schema v1.4)
+# Data Specification (Schema v1.5)
 
 This file describes the structure, fields, values, and validation rules of `quotes.md`. The validator is `scripts/validate.py`.
 
@@ -146,3 +146,4 @@ Validation must pass before committing. A change to fields or the vocabulary is 
 - **v1.2 (2026-12-28)**: Added four clusters — `Learning Algorithms`, `AI History`, `AI Benefits`, `Human Nature & Society` (13 clusters + 9 cross-cutting tags = 22 tags); added two arXiv papers (2015, 2022) as tier-A sources; corpus expanded from 65 to 134 quotes across 14 verified sources; repository documentation moved to English as the primary language, with `README.zh-CN.md` as the only Simplified Chinese document and script messages switched to English.
 - **v1.3 (2026-12-28)**: Corpus expanded from 134 to 215 quotes across 17 verified sources; added the 2024 Nobel lecture, the 2024 AI for Good keynote interview, the 2025 TVO Today interview and body-text quotes from the 2015 and 2022 arXiv papers. No schema fields or vocabulary changed.
 - **v1.4 (2026-12-28)**: Corpus expanded from 215 to 236 quotes across 25 verified sources; added abstract quotes from eight classic papers (1986–2021). No schema fields or vocabulary changed.
+- **v1.5 (2026-12-28)**: Corpus expanded from 236 to 265 quotes across 26 verified sources; added the 2025 Theories of Everything interview. No schema fields or vocabulary changed.
