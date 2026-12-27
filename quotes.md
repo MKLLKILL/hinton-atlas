@@ -23268,3 +23268,273 @@
 - **tier**: B
 - **note**: Hinton argues we must design AI to value people above AI while we are still in charge. Auto-generated YouTube captions; LBC interview with Andrew Marr, so the host's questions and interjections were excluded and Hinton's answers inferred from context; caption errors preserved.
 
+---
+
+## Q1552
+
+> The new stuff consists of a better learning module. It allows you to learn better in all sorts of different things, like, learning how images transform, learning how people walk, and learning object recognition.
+
+- **date**: 2010-03-22
+- **venue**: Google TechTalks — Recent Developments in Deep Learning
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=VdIURAu1-aU
+- **locator**: YouTube English captions 00:00:45–00:01:07
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence","AI History"]
+- **tier**: B
+- **note**: Hinton introduces the new learning module and its applications to transformations, motion and object recognition. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1553
+
+> And you can guarantee that if you do that right, every time you go up a level, you get a better model of the data.
+
+- **date**: 2010-03-22
+- **venue**: Google TechTalks — Recent Developments in Deep Learning
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=VdIURAu1-aU
+- **locator**: YouTube English captions 00:05:23–00:05:31
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton explains the guarantee for stacking RBMs into deeper models. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1554
+
+> So the first module is trying to model what's going on in the pixels by using these feature detectors. And the feature detectors would tend to be highly correlated. The second model is trying to model a correlation among feature detectors.
+
+- **date**: 2010-03-22
+- **venue**: Google TechTalks — Recent Developments in Deep Learning
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=VdIURAu1-aU
+- **locator**: YouTube English captions 00:05:08–00:05:27
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton describes what each stacked module of the deep model is modelling. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1555
+
+> That overcomes the limit of backpropagation which is there's not much information in the label and it can only learn on label data. These things can learn on large amounts of unlabeled data.
+
+- **date**: 2010-03-22
+- **venue**: Google TechTalks — Recent Developments in Deep Learning
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=VdIURAu1-aU
+- **locator**: YouTube English captions 00:06:27–00:06:42
+- **topics**: ["Learning Algorithms","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton contrasts greedy unsupervised pre-training with the limits of backpropagation from labels. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1556
+
+> The idea here is design your feature detectors to be good at modeling whatever is going on in the data.
+
+- **date**: 2010-03-22
+- **venue**: Google TechTalks — Recent Developments in Deep Learning
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=VdIURAu1-aU
+- **locator**: YouTube English captions 00:07:02–00:07:14
+- **topics**: ["Learning Algorithms","AI History","Research Career"]
+- **tier**: B
+- **note**: Hinton states the principle of learning feature detectors that model the data rather than the labels. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1557
+
+> Now, if I just say cow to you, you don't know whether the cow is brown or black, or upright or dead, or far way. If I show an image of the cow, you know all those things. So this is a very high bandwidth path, this is a very low bandwidth path.
+
+- **date**: 2010-03-22
+- **venue**: Google TechTalks — Recent Developments in Deep Learning
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=VdIURAu1-aU
+- **locator**: YouTube English captions 00:08:18–00:08:35
+- **topics**: ["Digital & Biological Intelligence","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton contrasts the low-bandwidth label word "cow" with the high-bandwidth image. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1558
+
+> Basically, you get it right nearly all the time. And so we can invert that pathway. Having learned to do that, we can then learn what things are called. But you get the concept of a cow not from the name, but from seeing what's going on in the world.
+
+- **date**: 2010-03-22
+- **venue**: Google TechTalks — Recent Developments in Deep Learning
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=VdIURAu1-aU
+- **locator**: YouTube English captions 00:08:47–00:09:10
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton argues concepts come from modelling images and the world, not from names/labels. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1559
+
+> It can't model multiplicative interactions very well. It can model anything with enough training data, but its not happy modeling multiplies. It multiplies all over the place. I'll show you a bunch of place where you need multiplies.
+
+- **date**: 2010-03-22
+- **venue**: Google TechTalks — Recent Developments in Deep Learning
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=VdIURAu1-aU
+- **locator**: YouTube English captions 00:14:42–00:15:06
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton explains why the standard RBM struggles with multiplicative interactions. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1560
+
+> When people do time series models, you would nearly always like to have a distributed non-linear representation, but that's hard to learn. So people tend to do dumb things like Hidden Mark up Models or Linear Dynamical Systems which either give up on the distributed or on the non-linear, but are easy to doing inference.
+
+- **date**: 2010-03-22
+- **venue**: Google TechTalks — Recent Developments in Deep Learning
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=VdIURAu1-aU
+- **locator**: YouTube English captions 00:26:46–00:27:15
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Hinton criticises HMMs and linear dynamical systems for giving up either distributed or non-linear representations. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1561
+
+> What we're going to come up with is something that has the distributed and the non-linear and is easy to do inference, but the linear algorithm isn't quite right but it's good enough.
+
+- **date**: 2010-03-22
+- **venue**: Google TechTalks — Recent Developments in Deep Learning
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=VdIURAu1-aU
+- **locator**: YouTube English captions 00:27:10–00:27:24
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton describes the goal for time-series models: distributed, non-linear and tractable. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1562
+
+> What this is saying is, "Nope. Just the structure of images is, and the idea of forming a topographic map, is enough to get this." That doesn't mean it's not innate, it just means it doesn't need to be.
+
+- **date**: 2010-03-22
+- **venue**: Google TechTalks — Recent Developments in Deep Learning
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=VdIURAu1-aU
+- **locator**: YouTube English captions 00:44:54–00:45:15
+- **topics**: ["Digital & Biological Intelligence","Human Nature & Society","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton says the model suggests cortical maps need not be innate; image structure alone can produce them. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1563
+
+> And all of computer visions are completely crazy, almost all of it. Because they take a uniform resolution image, and quite a big one like a thousand by thousand, and they try and deal with it all at once with filters all over the image.
+
+- **date**: 2010-03-22
+- **venue**: Google TechTalks — Recent Developments in Deep Learning
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=VdIURAu1-aU
+- **locator**: YouTube English captions 00:56:48–00:57:00
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton criticises computer vision for processing uniform-resolution images all at once. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1564
+
+> Then on the basis of what our retina gives us, with these big pixels around the edges and small pixels in the middle, we sort of decide what we seeing and where to look next and by the second or third fixation we've fixating very intelligently and the essence of it is that vision is sampling, it's not processing everything
+
+- **date**: 2010-03-22
+- **venue**: Google TechTalks — Recent Developments in Deep Learning
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=VdIURAu1-aU
+- **locator**: YouTube English captions 00:57:11–00:57:34
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton argues the essence of vision is sampling via fixations, not processing everything at once. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1565
+
+> I'm actually the referee for this paper but I don't mind him knowing. I think it's a very important work. But he should emphasize that they have to have labeled data to do that, and they have to put work into distortions.
+
+- **date**: 2010-03-22
+- **venue**: Google TechTalks — Recent Developments in Deep Learning
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=VdIURAu1-aU
+- **locator**: YouTube English captions 00:54:41–00:54:58
+- **topics**: ["AI History","Learning Algorithms","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton, who refereed the big supervised GPU result, stresses its reliance on labelled data and distortions. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1566
+
+> So for me the lesson of that paper is when we small computers, you should put your effort into things like weight constraints so you don't have too many parameters because you only got a small computer.
+
+- **date**: 2010-03-22
+- **venue**: Google TechTalks — Recent Developments in Deep Learning
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=VdIURAu1-aU
+- **locator**: YouTube English captions 00:54:52–00:55:08
+- **topics**: ["Learning Algorithms","AI History","Research Career"]
+- **tier**: B
+- **note**: Hinton draws the lesson of the big GPU result for small computers: constrain weights. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1567
+
+> As computer gets bigger and faster, you can transfer your effort from, instead of tying the weights together, like Yann was doing in the early days, put your effort into generating more distortions so you can inject your prior knowledge in the form of distortions
+
+- **date**: 2010-03-22
+- **venue**: Google TechTalks — Recent Developments in Deep Learning
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=VdIURAu1-aU
+- **locator**: YouTube English captions 00:55:04–00:55:24
+- **topics**: ["Learning Algorithms","AI History","Research Career"]
+- **tier**: B
+- **note**: Hinton says on bigger machines effort shifts from weight tying to data distortions as the way to inject prior knowledge. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1568
+
+> I would love to do that. I have not got a clue how to do it.
+
+- **date**: 2010-03-22
+- **venue**: Google TechTalks — Recent Developments in Deep Learning
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=VdIURAu1-aU
+- **locator**: YouTube English captions 00:59:00–00:59:04
+- **topics**: ["AI History","Uncertainty","Independent Thinking"]
+- **tier**: B
+- **note**: Asked about logical quantifiers, Hinton says he would love to model them but has no idea how. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
+
+---
+
+## Q1569
+
+> So basically, as soon people become sequential we're not modeling that at all. We're modeling what you can do in hundred milliseconds. And so that's what's missing.
+
+- **date**: 2010-03-22
+- **venue**: Google TechTalks — Recent Developments in Deep Learning
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=VdIURAu1-aU
+- **locator**: YouTube English captions 00:57:59–00:58:15
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton notes the model covers only fast, feed-forward processing, not sequential reasoning. Manual English YouTube captions (not auto-generated), with Hinton tagged as the speaker in Q&A; a brief host introduction at the start was excluded; caption errors and transcription gaps preserved.
+
