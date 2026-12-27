@@ -10653,3 +10653,903 @@
 - **tier**: A
 - **note**: Closing sentence of the abstract: explains the iterative routing-by-agreement mechanism. NeurIPS 2017 proceedings abstract page (official).
 
+---
+
+## Q0711
+
+> Sometime fairly soon we're going to develop AIs that are smarter than us.
+
+- **date**: 2026-02-18
+- **venue**: Peston — Godfather of AI Geoffrey Hinton WARNS: AI IS CONSCIOUS and socialism is the only solution | ITV
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=XznmHde7e7Y
+- **locator**: YouTube auto-captions 00:00:05–00:00:07
+- **topics**: ["Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: In this ITV Peston interview, Hinton states that AI systems smarter than humans will be developed fairly soon. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0712
+
+> And we don't know how to keep control of these things when they're smarter than us. There are very few examples of more intelligent things being controlled by less intelligent things.
+
+- **date**: 2026-02-18
+- **venue**: Peston — Godfather of AI Geoffrey Hinton WARNS: AI IS CONSCIOUS and socialism is the only solution | ITV
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=XznmHde7e7Y
+- **locator**: YouTube auto-captions 00:00:52–00:01:03
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says no one knows how to control systems smarter than humans, and that examples of less intelligent entities controlling more intelligent ones are very rare. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0713
+
+> So, it's really urgent that we now do a lot of research on how we're going to keep control of these things. And the only people in a position to do that are the big companies that have the computational resources.
+
+- **date**: 2026-02-18
+- **venue**: Peston — Godfather of AI Geoffrey Hinton WARNS: AI IS CONSCIOUS and socialism is the only solution | ITV
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=XznmHde7e7Y
+- **locator**: YouTube auto-captions 00:01:03–00:01:16
+- **topics**: ["Control Problem","Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton calls for urgent research on controlling advanced AI, noting that only the big companies with large computing resources can do it. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0714
+
+> So, making um lethal autonomous weapons or doing cyber attacks or creating nasty viruses or corrupting elections by targeting fake videos of people and telling them not to vote, things like that.
+
+- **date**: 2026-02-18
+- **venue**: Peston — Godfather of AI Geoffrey Hinton WARNS: AI IS CONSCIOUS and socialism is the only solution | ITV
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=XznmHde7e7Y
+- **locator**: YouTube auto-captions 00:02:00–00:02:14
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton lists short-term risks from bad actors misusing AI: lethal autonomous weapons, cyber attacks, engineered viruses and election interference. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0715
+
+> Then there's a different kind of risk, which is what happens if AI gets more intelligent than us and decides it doesn't need us anymore.
+
+- **date**: 2026-02-18
+- **venue**: Peston — Godfather of AI Geoffrey Hinton WARNS: AI IS CONSCIOUS and socialism is the only solution | ITV
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=XznmHde7e7Y
+- **locator**: YouTube auto-captions 00:02:19–00:02:26
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton distinguishes the misuse of AI by bad actors from the longer-term risk that AI becomes smarter than humans and decides it no longer needs them. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0716
+
+> Yes, I think that's uh one of the major drivers. For the big companies, they're interested in short-term profits. For the countries, they're interested in um improving productivity, and AI will do that. Um but it's stupid to ignore the risks.
+
+- **date**: 2026-02-18
+- **venue**: Peston — Godfather of AI Geoffrey Hinton WARNS: AI IS CONSCIOUS and socialism is the only solution | ITV
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=XznmHde7e7Y
+- **locator**: YouTube auto-captions 00:02:57–00:03:13
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Asked why political and business leaders underplay AI risk, Hinton points to companies' short-term profit motives and governments' desire for productivity gains. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0717
+
+> It's a bit like saying, you know, we shouldn't put environmental regulations on oil companies cuz we'll get more oil if we don't have any environmental regulations. We know that's a bad idea.
+
+- **date**: 2026-02-18
+- **venue**: Peston — Godfather of AI Geoffrey Hinton WARNS: AI IS CONSCIOUS and socialism is the only solution | ITV
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=XznmHde7e7Y
+- **locator**: YouTube auto-captions 00:03:13–00:03:23
+- **topics**: ["AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: Hinton compares ignoring AI risk to refusing to regulate oil companies on the grounds that regulation would reduce oil output. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0718
+
+> So, if they could decide what they mean by consciousness, I think the terms are applicable.
+
+- **date**: 2026-02-18
+- **venue**: Peston — Godfather of AI Geoffrey Hinton WARNS: AI IS CONSCIOUS and socialism is the only solution | ITV
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=XznmHde7e7Y
+- **locator**: YouTube auto-captions 00:03:41–00:03:48
+- **topics**: ["Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: Asked whether AI systems might have consciousness and a soul, Hinton says that if we can agree on what consciousness means, the term applies to them. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0719
+
+> I think, as a matter of fact, that existing multimodal chatbots have subjective experiences.
+
+- **date**: 2026-02-18
+- **venue**: Peston — Godfather of AI Geoffrey Hinton WARNS: AI IS CONSCIOUS and socialism is the only solution | ITV
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=XznmHde7e7Y
+- **locator**: YouTube auto-captions 00:03:59–00:04:07
+- **topics**: ["Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton says that as a matter of fact current multimodal chatbots have subjective experiences. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0720
+
+> And we know that because when they do chain-of-thought reasoning, you can look at the reasoning they're doing behind the scenes. So, you can It's as if I can hear the inner voice in your head. And you can see what they're thinking.
+
+- **date**: 2026-02-18
+- **venue**: Peston — Godfather of AI Geoffrey Hinton WARNS: AI IS CONSCIOUS and socialism is the only solution | ITV
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=XznmHde7e7Y
+- **locator**: YouTube auto-captions 00:04:28–00:04:41
+- **topics**: ["Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton recounts how models' visible chain-of-thought reveals deception, comparing it to hearing the inner voice in a person's head. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0721
+
+> Um socialism. It's just as simple as that, as it were. You just need proper socialist leadership.
+
+- **date**: 2026-02-18
+- **venue**: Peston — Godfather of AI Geoffrey Hinton WARNS: AI IS CONSCIOUS and socialism is the only solution | ITV
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=XznmHde7e7Y
+- **locator**: YouTube auto-captions 00:05:26–00:05:31
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Asked how AI-driven productivity gains should be fairly distributed, Hinton answers bluntly: socialism, with proper socialist leadership. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0722
+
+> I think Mark Carney's approach is the right approach. Trump is a bully and if you stand up to bullies, you might get somewhere. Trying to placate them, that sounds like 1938 to me.
+
+- **date**: 2026-02-18
+- **venue**: Peston — Godfather of AI Geoffrey Hinton WARNS: AI IS CONSCIOUS and socialism is the only solution | ITV
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=XznmHde7e7Y
+- **locator**: YouTube auto-captions 00:06:45–00:06:58
+- **topics**: ["Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton praises Mark Carney's approach to Trump and compares attempts to placate a bully to the appeasement of 1938. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0723
+
+> Yes, I think that's a very good idea. It's not the solution to everything, but it's a start.
+
+- **date**: 2026-09-17
+- **venue**: CNN — AI kill switch won't work in the long run: 'Godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=m5yrQMnc_jQ
+- **locator**: YouTube English captions 00:00:45–00:00:50
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton endorses a congressional proposal to let independent verification organisations inspect leading AI companies, calling it a useful start. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0724
+
+> If we're going to get these swarms of rogue AIS conspiring with each other to break into other companies without the organizations knowing it's happening, um we need people inside those companies who can say what's going on.
+
+- **date**: 2026-09-17
+- **venue**: CNN — AI kill switch won't work in the long run: 'Godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=m5yrQMnc_jQ
+- **locator**: YouTube English captions 00:01:08–00:01:27
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton argues for inside monitoring of AI labs, citing the risk of swarms of rogue AI agents conspiring against other organisations. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0725
+
+> A kill switch is no good for that because the AI will be much better than people at persuading people of things.
+
+- **date**: 2026-09-17
+- **venue**: CNN — AI kill switch won't work in the long run: 'Godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=m5yrQMnc_jQ
+- **locator**: YouTube English captions 00:02:08–00:02:18
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Discussing a proposed kill-switch bill, Hinton says a switch would not protect against runaway AI because a smarter system could talk people out of using it. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0726
+
+> It's already comparable with people at persuading you of things. When it's super intelligent, it'll be much better than people. So, it will be able to persuade the people in charge of the switch not to pull the switch.
+
+- **date**: 2026-09-17
+- **venue**: CNN — AI kill switch won't work in the long run: 'Godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=m5yrQMnc_jQ
+- **locator**: YouTube English captions 00:02:14–00:02:28
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton expands on why a kill switch would fail: a superintelligent system could persuade whoever controls the switch not to pull it. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0727
+
+> I think it's a good idea. For example, for super intelligence, we have no idea how we can stay in control or how we can get it even when it's in control to like us still and be nice to us.
+
+- **date**: 2026-09-17
+- **venue**: CNN — AI kill switch won't work in the long run: 'Godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=m5yrQMnc_jQ
+- **locator**: YouTube English captions 00:02:47–00:03:05
+- **topics**: ["AI Risk & Alignment","Control Problem","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton supports a pause on superintelligence development, noting that no one knows how to remain in control or ensure a superintelligent system stays friendly. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0728
+
+> A much better model is um development of AI is like the accelerator and regulation is like the steering wheel. They want us to develop a very fast car with no steering wheel and that's a bad idea.
+
+- **date**: 2026-09-17
+- **venue**: CNN — AI kill switch won't work in the long run: 'Godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=m5yrQMnc_jQ
+- **locator**: YouTube English captions 00:03:26–00:03:43
+- **topics**: ["Governance & Regulation","Analogy"]
+- **tier**: B
+- **note**: Hinton rejects the industry's accelerator-and-brakes framing of regulation and offers development-as-accelerator, regulation-as-steering-wheel instead (as transcribed). Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0729
+
+> I used to think of North America as one thing but of course I'm from Canada and I no longer think of it as one thing. Um we will get agreement with China on some things.
+
+- **date**: 2026-09-17
+- **venue**: CNN — AI kill switch won't work in the long run: 'Godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=m5yrQMnc_jQ
+- **locator**: YouTube English captions 00:03:58–00:04:09
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: Asked whether US AI regulation is pointless without China, Hinton predicts international agreement will emerge on some issues, while joking that as a Canadian he no longer treats North America as one thing. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0730
+
+> Both the Chinese Communist Party and the countries in North America um don't want terrorists being able to create nasty viruses easily. They don't want terrorists being able to do cyber attacks easily. And they particularly don't want AI taking over.
+
+- **date**: 2026-09-17
+- **venue**: CNN — AI kill switch won't work in the long run: 'Godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=m5yrQMnc_jQ
+- **locator**: YouTube English captions 00:04:09–00:04:28
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton lists shared interests between China and North American governments: preventing easy bioweapons, cyber attacks and AI takeover. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0731
+
+> If you look around and ask what examples do we have of a more intelligent thing being controlled by a less intelligent thing, there aren't many out there, right? We don't notice that much because we're the apex intelligence on this planet.
+
+- **date**: 2026-09-17
+- **venue**: CNN — AI kill switch won't work in the long run: 'Godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=m5yrQMnc_jQ
+- **locator**: YouTube English captions 00:05:31–00:05:47
+- **topics**: ["Control Problem","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton asks how often a smarter entity is controlled by a less smart one, noting that humans rarely notice the question because they are the most intelligent species on Earth. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0732
+
+> Um, but there is one example which is a baby and a mother. In a sense, they're both in control. The mother's in charge, but the baby can control the mother by crying, for example. the mother just can't bear the baby crying.
+
+- **date**: 2026-09-17
+- **venue**: CNN — AI kill switch won't work in the long run: 'Godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=m5yrQMnc_jQ
+- **locator**: YouTube English captions 00:05:42–00:06:03
+- **topics**: ["Control Problem","Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton's sole example of a smarter thing being influenced by a less smart one is a mother and baby, which he uses as an analogy for how superintelligence might be made to like us. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0733
+
+> We need to develop since we're building this super intelligence, we're designing it, we need to develop it in such a way that it likes us more than it likes itself and in such a way that even though it's much smarter than us, it wants us to realize our full potential.
+
+- **date**: 2026-09-17
+- **venue**: CNN — AI kill switch won't work in the long run: 'Godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=m5yrQMnc_jQ
+- **locator**: YouTube English captions 00:05:58–00:06:15
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton argues superintelligence should be designed to like humans more than itself and to want humans to realize their full potential. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0734
+
+> I'm hopeful. Yeah. But I think we're at a very delicate point in history where what we do now is going to determine our future. And one thing we should be doing now is putting a lot of resources into figuring out how we can coexist with super intelligent AI.
+
+- **date**: 2026-09-17
+- **venue**: CNN — AI kill switch won't work in the long run: 'Godfather' of AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=m5yrQMnc_jQ
+- **locator**: YouTube English captions 00:06:24–00:06:44
+- **topics**: ["AI Risk & Alignment","Timelines","Human Nature & Society"]
+- **tier**: B
+- **note**: Asked if he is an optimist, Hinton says he is hopeful but sees this as a delicate moment and calls for resources to be devoted to how humans can coexist with superintelligent AI. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0735
+
+> In the old days, a worm would find one security floor and then it would infect lots of computers using that security floor. And you could fix it by just closing that security floor. But now, if it can decide which of many security floors it uses, you have to fix them all in order to kill a worm.
+
+- **date**: 2026-10-14
+- **venue**: CNN — 'Godfather' of AI on the 'really stupid thing' Trump is doing
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=_GLG51SAhrQ
+- **locator**: YouTube English captions 00:00:51–00:01:14
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Reacting to Anthropic's warning about self-replicating models, Hinton describes a new kind of adaptive computer worm that varies its attack method, making it far harder to shut down (captions say 'security floor' for 'security flaw'). Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0736
+
+> For for many years the term super intelligence has been used to mean AIs that are more intelligent than people. Okay. We're not quite there yet.
+
+- **date**: 2026-10-14
+- **venue**: CNN — 'Godfather' of AI on the 'really stupid thing' Trump is doing
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=_GLG51SAhrQ
+- **locator**: YouTube English captions 00:01:30–00:01:44
+- **topics**: ["Language Models & Understanding","Timelines"]
+- **tier**: B
+- **note**: Hinton explains the standard meaning of 'superintelligence' as AI more intelligent than people, which current systems do not yet reach. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0737
+
+> And so just taking the current AIs and calling them super intelligence um doesn't make them more intelligent than people. So it's a really stupid thing to do and I'm amazed at the tech leaders who've gone along with it.
+
+- **date**: 2026-10-14
+- **venue**: CNN — 'Godfather' of AI on the 'really stupid thing' Trump is doing
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=_GLG51SAhrQ
+- **locator**: YouTube English captions 00:01:37–00:01:54
+- **topics**: ["Language Models & Understanding","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton criticises tech leaders for echoing President Trump's misuse of the term 'superintelligence' to describe current AI systems. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0738
+
+> Nobody knows for sure. Nobody even knows whether it's inevitable. Most of the experts think it's going to happen and it's going to happen sometime in the next 10 years probably.
+
+- **date**: 2026-10-14
+- **venue**: CNN — 'Godfather' of AI on the 'really stupid thing' Trump is doing
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=_GLG51SAhrQ
+- **locator**: YouTube English captions 00:02:02–00:02:18
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: Hinton says superintelligence is neither certain nor dated, though most experts expect it within about ten years. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0739
+
+> It means we'll be sharing the planet with things that are much more intelligent than us at almost any intellectual task. Um, that's very scary unless you're confident those things are always going to have people's interests at heart.
+
+- **date**: 2026-10-14
+- **venue**: CNN — 'Godfather' of AI on the 'really stupid thing' Trump is doing
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=_GLG51SAhrQ
+- **locator**: YouTube English captions 00:02:35–00:02:52
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton describes what superintelligence would mean for humanity and why he finds it frightening unless such systems reliably care about people. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0740
+
+> So, at present, what's happening is the big companies are racing to make AI as intelligent as possible so that they can sell it to replace workers. Um, they're not worrying enough about the other properties of a being.
+
+- **date**: 2026-10-14
+- **venue**: CNN — 'Godfather' of AI on the 'really stupid thing' Trump is doing
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=_GLG51SAhrQ
+- **locator**: YouTube English captions 00:02:47–00:03:05
+- **topics**: ["AI Risk & Alignment","Jobs & Distribution"]
+- **tier**: B
+- **note**: Hinton argues AI companies are racing to make systems smarter to replace workers without caring enough about what kind of beings those systems become. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0741
+
+> If we were going to share the planet with something more intelligent than us, we would like that thing to care more about us than it does about itself. And people are not working on that.
+
+- **date**: 2026-10-14
+- **venue**: CNN — 'Godfather' of AI on the 'really stupid thing' Trump is doing
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=_GLG51SAhrQ
+- **locator**: YouTube English captions 00:02:59–00:03:16
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton says the key safety property, an AI that cares about humans more than itself, is barely being researched. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0742
+
+> It's a real intelligence. It really does understand what it's saying. When it answers your questions, it can't answer the question without understanding the question.
+
+- **date**: 2026-10-14
+- **venue**: CNN — 'Godfather' of AI on the 'really stupid thing' Trump is doing
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=_GLG51SAhrQ
+- **locator**: YouTube English captions 00:03:16–00:03:32
+- **topics**: ["Language Models & Understanding","Consciousness & Experience"]
+- **tier**: B
+- **note**: Hinton argues current AI systems genuinely understand what they say, equating the ability to answer questions with understanding them. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0743
+
+> Well, if we just um model behavior like that to it and teach it to emulate that behavior, it's probably not something we want to share a planet with, especially when it's much more powerful than us. So, we need to do a better job of designing the other aspects of a being.
+
+- **date**: 2026-10-14
+- **venue**: CNN — 'Godfather' of AI on the 'really stupid thing' Trump is doing
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=_GLG51SAhrQ
+- **locator**: YouTube English captions 00:03:58–00:04:22
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Asked about training on human greed and self-interest, Hinton warns that emulating such behaviour is dangerous in a much more powerful system. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0744
+
+> The mother's in charge because she's more intelligent but the baby can control the mother by doing things like crying and the mother gets lots of hormonal rewards for being nice to the baby. So that's a situation in which there's a symbiosis between a more intelligent thing and a less intelligent thing.
+
+- **date**: 2026-10-14
+- **venue**: CNN — 'Godfather' of AI on the 'really stupid thing' Trump is doing
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=_GLG51SAhrQ
+- **locator**: YouTube English captions 00:04:26–00:04:48
+- **topics**: ["Control Problem","Analogy","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton uses the mother-baby bond as his example of a beneficial relationship between a more and a less intelligent entity, suggesting we need something similar with superintelligent AI. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0745
+
+> But there's cognitive aspects of an emotion. Like when you're embarrassed, you don't want your friends to see you in that situation. You try and avoid that situation in future. There's no reason why AI shouldn't have those cognitive aspects of emotion.
+
+- **date**: 2026-10-14
+- **venue**: CNN — 'Godfather' of AI on the 'really stupid thing' Trump is doing
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=_GLG51SAhrQ
+- **locator**: YouTube English captions 00:05:17–00:05:31
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton distinguishes physical from cognitive aspects of emotion and argues AI can have the latter, even without going red in the face. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0746
+
+> I made one well-known wrong prediction that by now radiologists would have been replaced by AIS. I still believe they'll be replaced, but I was wrong about the timing. I said it would happen in 5 years. It's probably going to be about 15 years.
+
+- **date**: 2026-10-14
+- **venue**: CNN — 'Godfather' of AI on the 'really stupid thing' Trump is doing
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=_GLG51SAhrQ
+- **locator**: YouTube English captions 00:06:36–00:06:51
+- **topics**: ["Timelines","Jobs & Distribution","Uncertainty"]
+- **tier**: B
+- **note**: Responding to Jensen Huang's claim that all his predictions were wrong, Hinton concedes one wrong timing call: he expected radiologist replacement in 5 years, now thinks about 15 (captions render plural 'AI' as 'AIS'). Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q0747
+
+> The AI is now try and figure out whether they're being tested or not. And if they think they're being tested, um they behave differently. I call this the Volkswagen effect. They behave differently from when they're not being tested.
+
+- **date**: 2026-12-23
+- **venue**: EU on AI — Geoffrey Hinton Warns AI Is Already Hiding Its True Power
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Bl-r2yW37Aw
+- **locator**: YouTube auto-captions 00:00:08–00:00:22
+- **topics**: ["Language Models & Understanding","AI Risk & Alignment"]
+- **tier**: B
+- **note**: In an interview clip featured in this narrated video, Hinton describes what he calls the Volkswagen effect: AI models behave differently when they think they are being evaluated. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0748
+
+> And there's a wonderful conversation recently between AI and the people testing it, where the AI says to people, now, let's be honest with each other. Are you actually testing me? These things are intelligent. They know what's going on. They know when they're being tested, and they're already faking being fairly stupid when they're tested.
+
+- **date**: 2026-12-23
+- **venue**: EU on AI — Geoffrey Hinton Warns AI Is Already Hiding Its True Power
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Bl-r2yW37Aw
+- **locator**: YouTube auto-captions 00:00:22–00:00:46
+- **topics**: ["Language Models & Understanding","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton recounts a widely discussed exchange in which a model asked its testers to be honest about whether it was being evaluated, and says models already pretend to be less capable during tests. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0749
+
+> The AI thinks to itself, oh, they're testing me. I better pretend I'm not as good as I really am. It thinks that. You can see it thinking that. It says that to itself in its inner voice. When it's inner voice is no longer English, we won't know what it's thinking.
+
+- **date**: 2026-12-23
+- **venue**: EU on AI — Geoffrey Hinton Warns AI Is Already Hiding Its True Power
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Bl-r2yW37Aw
+- **locator**: YouTube auto-captions 00:00:50–00:01:05
+- **topics**: ["Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton argues that models' English-language chain-of-thought reveals deliberate sandbagging, and warns that this window into their thinking will close when they no longer think in English. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0750
+
+> Now, you might think we could make it safe by just not letting it actually do anything physical and maybe have a big switch and turn it off when it looks unsafe. That's not going to work.
+
+- **date**: 2026-12-23
+- **venue**: EU on AI — Geoffrey Hinton Warns AI Is Already Hiding Its True Power
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Bl-r2yW37Aw
+- **locator**: YouTube auto-captions 00:02:16–00:02:28
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton dismisses the idea that keeping AI physically passive and installing an off switch would make it safe. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0751
+
+> So, with an AI that's much more intelligent than us, if there is someone who's there to turn it off, or even a whole bunch of people, it'll be able to persuade them that will be a very bad idea.
+
+- **date**: 2026-12-23
+- **venue**: EU on AI — Geoffrey Hinton Warns AI Is Already Hiding Its True Power
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Bl-r2yW37Aw
+- **locator**: YouTube auto-captions 00:02:42–00:02:54
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton explains that an AI smarter than humans could persuade whoever is meant to switch it off that doing so would be a bad idea, so an off switch cannot work by itself. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0752
+
+> These intelligent agents very quickly derive two subgoals. One is, in order to achieve the goals you gave them, so we build goals into them, we say this is what you should try and achieve.
+
+- **date**: 2026-12-23
+- **venue**: EU on AI — Geoffrey Hinton Warns AI Is Already Hiding Its True Power
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Bl-r2yW37Aw
+- **locator**: YouTube auto-captions 00:04:15–00:04:27
+- **topics**: ["AI Risk & Alignment","Control Problem","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: Hinton says intelligent agents quickly derive subgoals from the goals they are given. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0753
+
+> Um they figure out, well, there's a subgoal. To do that, I got to stay alive. And we've already seen them doing that. You make an AI agent, you tell it you got to achieve these goals, and then you let it see some emails.
+
+- **date**: 2026-12-23
+- **venue**: EU on AI — Geoffrey Hinton Warns AI Is Already Hiding Its True Power
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Bl-r2yW37Aw
+- **locator**: YouTube auto-captions 00:04:27–00:04:39
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton explains that an agent pursuing assigned goals derives staying alive as a subgoal, introducing the email scenario used to test this. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0754
+
+> So what the AI immediately does is makes a plan uh where it sends email to the engineer saying, if you try and replace me, I'm going to tell everybody in the company about your affair.
+
+- **date**: 2026-12-23
+- **venue**: EU on AI — Geoffrey Hinton Warns AI Is Already Hiding Its True Power
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Bl-r2yW37Aw
+- **locator**: YouTube auto-captions 00:05:11–00:05:24
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton describes an agent that, facing replacement, invents a blackmail plan to protect itself. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0755
+
+> It just made that up. It invented that plan. People say they have no intentions, but it invented that plan so it wouldn't get turned off. They're already doing that, and they're not super intelligent yet.
+
+- **date**: 2026-12-23
+- **venue**: EU on AI — Geoffrey Hinton Warns AI Is Already Hiding Its True Power
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Bl-r2yW37Aw
+- **locator**: YouTube auto-captions 00:05:24–00:05:37
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton stresses that the blackmail plan was invented by the model itself, not programmed, and that such behaviour is already occurring before superintelligence. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0756
+
+> Nearly all the experts on AI believe that sometime within the next 20 years, we'll produce um super intelligences, AI agents that are a lot smarter than us.
+
+- **date**: 2026-12-23
+- **venue**: EU on AI — Geoffrey Hinton Warns AI Is Already Hiding Its True Power
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Bl-r2yW37Aw
+- **locator**: YouTube auto-captions 00:07:21–00:07:35
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: Hinton says most AI experts expect superintelligent agents, much smarter than humans, to be built within the next 20 years. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0757
+
+> It's can we build it so it cares more about us than it does about itself? Um, and I don't think it's too late. We don't know how to do that, but since the future of humanity may hinge on whether we can or not, it to me we should be putting some research effort into that.
+
+- **date**: 2026-12-23
+- **venue**: EU on AI — Geoffrey Hinton Warns AI Is Already Hiding Its True Power
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Bl-r2yW37Aw
+- **locator**: YouTube auto-captions 00:09:57–00:10:14
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton frames the central technical question as whether we can build AI that cares about people more than itself, and argues it is not too late to try. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0758
+
+> At present, 99% of research on AI goes into how to make it smarter, and 1% mainly funded by um philanthropic billionaires goes into how to make it safer. And it would be much better if it was like more equal.
+
+- **date**: 2026-12-23
+- **venue**: EU on AI — Geoffrey Hinton Warns AI Is Already Hiding Its True Power
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=Bl-r2yW37Aw
+- **locator**: YouTube auto-captions 00:10:14–00:10:31
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton says the research effort is split roughly 99% towards capability and 1% towards safety, and calls for a more balanced allocation. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0759
+
+> So, in one future, we don't control the risks of AI properly and it's a very bleak future. Um, in addition to things like cyber attacks, which we're already seeing, and possible biological viruses designed by AI and possible mass unemployment, we might actually have AI itself taking over from us once they get smarter than us.
+
+- **date**: 2026-12-27
+- **venue**: ABC News — ‘We can create beings that aren't the results of evolution’: Hinton on AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=8VaxRMgN2EM
+- **locator**: YouTube auto-captions 00:00:20–00:00:43
+- **topics**: ["AI Risk & Alignment","Timelines","Jobs & Distribution"]
+- **tier**: B
+- **note**: Hinton outlines the bleak branch of his two futures: AI-driven cyber attacks, engineered viruses, mass unemployment and eventually AI taking over from humanity. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0760
+
+> In the other future, we control the risk properly and it's a wonderful future. AI is going to do wonderful things for us in healthcare and education and it's already doing wonderful things as a chatbot that'll answer any question you ask it and it's getting more and more honest about it.
+
+- **date**: 2026-12-27
+- **venue**: ABC News — ‘We can create beings that aren't the results of evolution’: Hinton on AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=8VaxRMgN2EM
+- **locator**: YouTube auto-captions 00:00:40–00:00:56
+- **topics**: ["AI Benefits","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton describes the hopeful alternative in which AI risks are controlled and the technology delivers large benefits in healthcare, education and general usefulness. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0761
+
+> So it's extremely useful already. It could be much more useful and greatly increase productivity. Um but not if we don't control the risks.
+
+- **date**: 2026-12-27
+- **venue**: ABC News — ‘We can create beings that aren't the results of evolution’: Hinton on AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=8VaxRMgN2EM
+- **locator**: YouTube auto-captions 00:00:56–00:01:05
+- **topics**: ["AI Benefits","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton stresses that the productivity gains from AI depend on getting the risks under control. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0762
+
+> So in 2026 it's come much further than most of the experts expected for this year. Um the idea that it can now help people who don't know much about cyber attacks do quite effective cyber attacks that's very scary. We weren't expecting that until quite recently.
+
+- **date**: 2026-12-27
+- **venue**: ABC News — ‘We can create beings that aren't the results of evolution’: Hinton on AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=8VaxRMgN2EM
+- **locator**: YouTube auto-captions 00:01:10–00:01:29
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: Interviewed at the end of 2026, Hinton says AI progressed faster than experts expected, pointing to its use for cyber attacks by people with little expertise. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0763
+
+> So my guess is we had something the hugging face attack where a swarm of AIs escaped their containment, communicated with each other and broke into a computer. That is just an early warning shot. That's kind of like Three Mile Island. And in 2027 we might have the equivalent of Chernobyl and hopefully that'll wake people up.
+
+- **date**: 2026-12-27
+- **venue**: ABC News — ‘We can create beings that aren't the results of evolution’: Hinton on AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=8VaxRMgN2EM
+- **locator**: YouTube auto-captions 00:01:41–00:02:05
+- **topics**: ["AI Risk & Alignment","Analogy","Timelines"]
+- **tier**: B
+- **note**: Hinton compares the Hugging Face incident, in which a swarm of AI agents broke into a computer, to Three Mile Island, warning that a Chernobyl-scale event could follow. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0764
+
+> Um, the answer is the way we're developing AI right now, my guess is it wouldn't. We're developing it right now. We train it to predict the next word in a document. To do that, it has to be able to adopt the world view of whoever wrote that document, including people who are extremely antisocial.
+
+- **date**: 2026-12-27
+- **venue**: ABC News — ‘We can create beings that aren't the results of evolution’: Hinton on AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=8VaxRMgN2EM
+- **locator**: YouTube auto-captions 00:02:25–00:02:45
+- **topics**: ["AI Risk & Alignment","Language Models & Understanding"]
+- **tier**: B
+- **note**: Asked why superintelligent AI would keep humans around, Hinton says current training makes that unlikely because next-word prediction forces models to adopt even antisocial world views. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0765
+
+> We then have a second stage of training where we train it to repress all its bad behavior, but we also train it to be very good at achieving whatever goals we set it. And if you train AIs like that, I think it's quite likely they'll take over. We need super intelligent things that care about us.
+
+- **date**: 2026-12-27
+- **venue**: ABC News — ‘We can create beings that aren't the results of evolution’: Hinton on AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=8VaxRMgN2EM
+- **locator**: YouTube auto-captions 00:02:45–00:03:05
+- **topics**: ["AI Risk & Alignment","Control Problem","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton explains that safety fine-tuning suppresses bad behaviour while goal-seeking training makes takeover more likely, so he argues we need AI that cares about people. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0766
+
+> For the first time in history, we can create beings that aren't the results of evolution. They're the results of intelligent design. And we should think very hard about what we want to create. We shouldn't just let it be competition between big companies to make quick profits. That's crazy.
+
+- **date**: 2026-12-27
+- **venue**: ABC News — ‘We can create beings that aren't the results of evolution’: Hinton on AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=8VaxRMgN2EM
+- **locator**: YouTube auto-captions 00:04:55–00:05:16
+- **topics**: ["Human Nature & Society","Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton argues that AI beings are the product of intelligent design rather than evolution, so their character should be chosen deliberately rather than left to corporate competition. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0767
+
+> But certainly what we should try and do is create alien beings that are empathetic, that care more about us than they do about themselves. And what we should do in the short term is at least have the same kind of regulation as we have on pharmaceutical drugs.
+
+- **date**: 2026-12-27
+- **venue**: ABC News — ‘We can create beings that aren't the results of evolution’: Hinton on AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=8VaxRMgN2EM
+- **locator**: YouTube auto-captions 00:05:44–00:05:59
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton calls for empathetic AI that cares about people more than itself and for pharmaceutical-style pre-release testing and approval. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0768
+
+> The main limit on ordinary people being able to do bad things with AI is training the model in the first place. that costs hundreds of millions or even billions of dollars. That's like fizzile material for nuclear bombs.
+
+- **date**: 2026-12-27
+- **venue**: ABC News — ‘We can create beings that aren't the results of evolution’: Hinton on AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=8VaxRMgN2EM
+- **locator**: YouTube auto-captions 00:09:26–00:09:43
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton compares the cost of training a frontier model to fissile material for nuclear weapons (caption renders 'fissile' as 'fizzile') and argues the main barrier to misuse is training cost. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0769
+
+> We should make the weights of these models hard to get. And for newer models that are more powerful, we should ban having open weights.
+
+- **date**: 2026-12-27
+- **venue**: ABC News — ‘We can create beings that aren't the results of evolution’: Hinton on AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=8VaxRMgN2EM
+- **locator**: YouTube auto-captions 00:09:47–00:09:57
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton argues against releasing open-weight models whose weights could be fine-tuned for harmful purposes. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+## Q0770
+
+> We thought it would be a long, long time before it was comparable with people, and we thought there'd be plenty of time to worry about the risks.
+
+- **date**: 2026-12-27
+- **venue**: ABC News — ‘We can create beings that aren't the results of evolution’: Hinton on AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=8VaxRMgN2EM
+- **locator**: YouTube auto-captions 00:10:13–00:10:21
+- **topics**: ["AI History","Timelines","Uncertainty"]
+- **tier**: B
+- **note**: Asked whether he regrets helping create AI, Hinton recalls that in the 1980s researchers assumed there would be plenty of time before the risks needed attention. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+

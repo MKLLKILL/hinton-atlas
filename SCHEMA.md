@@ -1,4 +1,4 @@
-# Data Specification (Schema v1.11)
+# Data Specification (Schema v1.12)
 
 This file describes the structure, fields, values, and validation rules of `quotes.md`. The validator is `scripts/validate.py`.
 
@@ -153,3 +153,4 @@ Validation must pass before committing. A change to fields or the vocabulary is 
 - **v1.9 (2026-12-28)**: Corpus expanded from 494 to 644 quotes across 43 verified sources; added six official YouTube talks/lectures (Martin Lecture, IASEAI 2025, Royal Institution, Ewan Lecture, IASEAI 2026, TED). No schema fields or vocabulary changed.
 - **v1.10 (2026-12-28)**: Corpus expanded from 644 to 669 quotes across 44 verified sources; added the 2026 Alex Kantrowitz interview. No schema fields or vocabulary changed.
 - **v1.11 (2026-12-28)**: Corpus expanded from 669 to 710 quotes across 55 verified sources; added abstract quotes from eleven co-authored papers (1995–2017). No schema fields or vocabulary changed.
+- **v1.12 (2026-12-28)**: Corpus expanded from 710 to 770 quotes across 60 verified sources; added five short video interviews (ABC News, two CNN clips, ITV Peston, EU on AI). No schema fields or vocabulary changed.

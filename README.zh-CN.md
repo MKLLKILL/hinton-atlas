@@ -8,7 +8,7 @@
 
 这是一个以**英文原文**为核心的辛顿语录整理项目：每条语录都能回溯到一手文字稿、演讲/论文原文，或权威媒体的逐字实录，并带有日期、场合、定位、分级和主题标签。仓库同时提供 [`SKILL.md`](SKILL.md)，让 AI Agent 在回答“辛顿说过什么”之前先检索语料，命中就引原文与出处，没命中就明说没有。
 
-**当前版本：v1.11 语料（710 条，A 级 140、B 级 570，已逐条与来源正文核对）**，来自 55 个已核验来源，覆盖 13 个主题簇 + 9 个交叉标签（共 22 个标签），时间跨度 1986-10-09 → 2026-12-18；字段规范、校验脚本、主题/时间线视图和 Skill 调用规则均已跑通。
+**当前版本：v1.12 语料（770 条，A 级 140、B 级 630，已逐条与来源正文核对）**，来自 60 个已核验来源，覆盖 13 个主题簇 + 9 个交叉标签（共 22 个标签），时间跨度 1986-10-09 → 2026-12-27；字段规范、校验脚本、主题/时间线视图和 Skill 调用规则均已跑通。
 
 ## 语言约定
 
@@ -87,7 +87,7 @@ python3 scripts/validate.py     # 校验 quotes.md：结构、字段、枚举、
 python3 scripts/build_views.py  # 由 quotes.md 重新生成主题/时间线视图
 ```
 
-当前统计：710 条（A 级 140、B 级 570），55 个已核验来源，22 个主题标签（13 个主题簇 + 9 个交叉标签），1986-10-09 至 2026-12-18。各主题分布见 [`references/quotes-by-topic.md`](references/quotes-by-topic.md) 与 [`references/timeline.md`](references/timeline.md)，来源清单见 [`references/sources.md`](references/sources.md)。
+当前统计：770 条（A 级 140、B 级 630），60 个已核验来源，22 个主题标签（13 个主题簇 + 9 个交叉标签），1986-10-09 至 2026-12-27。各主题分布见 [`references/quotes-by-topic.md`](references/quotes-by-topic.md) 与 [`references/timeline.md`](references/timeline.md)，来源清单见 [`references/sources.md`](references/sources.md)。
 
 ## 作为 Agent Skill 使用
 
@@ -114,7 +114,8 @@ python3 scripts/build_views.py  # 由 quotes.md 重新生成主题/时间线视�
 - [x] v1.9 扩充：644 条、43 个来源；新增六场官方 YouTube 演讲/讲座（Martin Lecture、IASEAI 2025、Royal Institution、Ewan Lecture、IASEAI 2026、TED）
 - [x] v1.10 扩充：669 条、44 个来源；新增 Alex Kantrowitz 访谈（2026-06-04）
 - [x] v1.11 扩充：710 条、55 个来源；新增 11 篇辛顿论文（1995–2017）摘要引文
-- [ ] 继续向 710 条以上扩充：YouTube 访谈、X 原帖、国会证词实录、更多讲座与更早年代
+- [x] v1.12 扩充：770 条、60 个来源；新增 ABC News、CNN（两段）、ITV Peston 与 EU on AI 视频访谈
+- [ ] 继续向 770 条以上扩充：YouTube 访谈、X 原帖、国会证词实录、更多讲座与更早年代
 - [ ] 每月巡检 X 与新访谈，新语录用新 `id` 追加并版本化
 - [ ] 如需中文译文，另立独立字段或文件，不混入英文原文条目
 
