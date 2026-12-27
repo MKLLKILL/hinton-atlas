@@ -21963,3 +21963,108 @@
 - **tier**: B
 - **note**: Comparing the brain (limited training data, a hundred trillion connections) with large chatbots (huge data, about a trillion connections). Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
 
+---
+
+## Q1465
+
+> So I went to Cambridge. It was the first time I'd lived away from home. It was the first time I've been a place where I wasn't one of the more intelligent ones. Everybody was smart there and I found it very difficult and I left after a month.
+
+- **date**: 2025-04-21
+- **venue**: University of Toronto — Meet a Nobel laureate: A conversation with University Professor Emeritus Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=vpUXI9wmKLc
+- **locator**: YouTube English captions 00:05:46–00:05:59
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: On starting at Cambridge: away from home for the first time and no longer the smartest person in the room, which led him to leave after a month. Manual English YouTube captions (not auto-generated); on-stage conversation and student Q&A, so the host's questions were excluded and speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1466
+
+> And I went and did odd jobs in London and I reapplied to do architecture. I got in to do architecture and then after a day I changed my mind and went back to doing science.
+
+- **date**: 2025-04-21
+- **venue**: University of Toronto — Meet a Nobel laureate: A conversation with University Professor Emeritus Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=vpUXI9wmKLc
+- **locator**: YouTube English captions 00:05:59–00:06:09
+- **topics**: ["Research Career","Evolving Views"]
+- **tier**: B
+- **note**: On his chaotic start at university: odd jobs in London, a day in architecture, then back to science. Manual English YouTube captions (not auto-generated); on-stage conversation and student Q&A, so the host's questions were excluded and speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1467
+
+> So in my first year I did physics and physiology and chemistry i did very well in physics but I couldn't deal with the math the math was too complicated i could do intuitive physics but I just find math very difficult and so I decided I'd never be a physicist
+
+- **date**: 2025-04-21
+- **venue**: University of Toronto — Meet a Nobel laureate: A conversation with University Professor Emeritus Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=vpUXI9wmKLc
+- **locator**: YouTube English captions 00:06:34–00:06:54
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: On his first year: he could do intuitive physics but couldn't handle the mathematics. Manual English YouTube captions (not auto-generated); on-stage conversation and student Q&A, so the host's questions were excluded and speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1468
+
+> I wanted to understand how the mind worked um but I was very disappointed in the summer term when they were going to explain the central nervous system and they explained how impulses traveled along nerve fibers but not how it worked
+
+- **date**: 2025-04-21
+- **venue**: University of Toronto — Meet a Nobel laureate: A conversation with University Professor Emeritus Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=vpUXI9wmKLc
+- **locator**: YouTube English captions 00:07:00–00:07:18
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: On studying physiology: he wanted to understand how the mind worked, not just how impulses travel along nerve fibers. Manual English YouTube captions (not auto-generated); on-stage conversation and student Q&A, so the host's questions were excluded and speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1469
+
+> And I always believed that we had to understand how the brain worked to understand how the mind works and psychology didn't teach me that so then I became a carpenter.
+
+- **date**: 2025-04-21
+- **venue**: University of Toronto — Meet a Nobel laureate: A conversation with University Professor Emeritus Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=vpUXI9wmKLc
+- **locator**: YouTube English captions 00:07:30–00:07:44
+- **topics**: ["Research Career","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the conviction that led him from psychology to carpentry: understanding the mind required understanding the brain. Manual English YouTube captions (not auto-generated); on-stage conversation and student Q&A, so the host's questions were excluded and speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1470
+
+> And a couple of years later I decided I was going to go back and do graduate work and maybe AI would be the place I would understand how the mind worked because they could actually build things. We could simulate things on computers. So we could actually build little minds
+
+- **date**: 2025-04-21
+- **venue**: University of Toronto — Meet a Nobel laureate: A conversation with University Professor Emeritus Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=vpUXI9wmKLc
+- **locator**: YouTube English captions 00:07:35–00:07:59
+- **topics**: ["Research Career","Digital & Biological Intelligence","Education & Research Method"]
+- **tier**: B
+- **note**: On returning to graduate work and choosing AI because there you could build and simulate little minds. Manual English YouTube captions (not auto-generated); on-stage conversation and student Q&A, so the host's questions were excluded and speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+## Q1471
+
+> I'm a bit worried about giving a time scale my guess is in 10 years time there'll be quite a lot of robots doing surgery but it might be 20
+
+- **date**: 2025-04-21
+- **venue**: University of Toronto — Meet a Nobel laureate: A conversation with University Professor Emeritus Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=vpUXI9wmKLc
+- **locator**: YouTube English captions 00:47:44–00:47:55
+- **topics**: ["Timelines","Uncertainty","AI Benefits"]
+- **tier**: B
+- **note**: On surgical robots: his guess is 'quite a lot' in 10 years, but it might be 20. Manual English YouTube captions (not auto-generated); on-stage conversation and student Q&A, so the host's questions were excluded and speaker attribution inferred from the captions and context; caption errors preserved.
+
