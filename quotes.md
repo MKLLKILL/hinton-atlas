@@ -10038,3 +10038,618 @@
 - **tier**: B
 - **note**: Hinton says he is more hopeful than a year or two earlier, outlining two safety strategies: making AI care about humans, or restricting it to non-acting 'oracle' predictors. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
 
+---
+
+## Q0670
+
+> An unsupervised learning algorithm for a multilayer network of stochastic neurons is described.
+
+- **date**: 1995-05
+- **venue**: The "wake-sleep" algorithm for unsupervised neural networks — Hinton, Dayan, Frey & Neal (Science 268(5214), 1158–1161, 1995)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1126/science.7761831
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract. Abstract as indexed in PubMed/Europe PMC for the publisher version (Science).
+
+---
+
+## Q0671
+
+> In the "wake" phase, neurons are driven by recognition connections, and generative connections are adapted to increase the probability that they would reconstruct the correct activity vector in the layer below.
+
+- **date**: 1995-05
+- **venue**: The "wake-sleep" algorithm for unsupervised neural networks — Hinton, Dayan, Frey & Neal (Science 268(5214), 1158–1161, 1995)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1126/science.7761831
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract describing the wake phase. Abstract as indexed in PubMed/Europe PMC for the publisher version (Science).
+
+---
+
+## Q0672
+
+> In the "sleep" phase, neurons are driven by generative connections, and recognition connections are adapted to increase the probability that they would produce the correct activity vector in the layer above.
+
+- **date**: 1995-05
+- **venue**: The "wake-sleep" algorithm for unsupervised neural networks — Hinton, Dayan, Frey & Neal (Science 268(5214), 1158–1161, 1995)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1126/science.7761831
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Closing sentence of the abstract describing the sleep phase. Abstract as indexed in PubMed/Europe PMC for the publisher version (Science).
+
+---
+
+## Q0673
+
+> Discovering the structure inherent in a set of patterns is a fundamental aim of statistical inference or learning.
+
+- **date**: 1995-09
+- **venue**: The Helmholtz machine — Dayan, Hinton, Neal & Zemel (Neural Computation 7(5), 889–904, 1995)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1162/neco.1995.7.5.889
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Opening sentence of the abstract. Abstract as indexed in PubMed/Europe PMC for the publisher version (MIT Press).
+
+---
+
+## Q0674
+
+> One fruitful approach is to build a parameterized stochastic generative model, independent draws from which are likely to produce the patterns.
+
+- **date**: 1995-09
+- **venue**: The Helmholtz machine — Dayan, Hinton, Neal & Zemel (Neural Computation 7(5), 889–904, 1995)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1162/neco.1995.7.5.889
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract describing the generative-model approach. Abstract as indexed in PubMed/Europe PMC for the publisher version (MIT Press).
+
+---
+
+## Q0675
+
+> Our method can be viewed as a form of hierarchical self-supervised learning that may relate to the function of bottom-up and top-down cortical processing pathways.
+
+- **date**: 1995-09
+- **venue**: The Helmholtz machine — Dayan, Hinton, Neal & Zemel (Neural Computation 7(5), 889–904, 1995)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1162/neco.1995.7.5.889
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Closing sentence of the abstract relating the method to cortical processing. Abstract as indexed in PubMed/Europe PMC for the publisher version (MIT Press).
+
+---
+
+## Q0676
+
+> It is possible to combine multiple latent-variable models of the same data by multiplying their probability distributions together and then renormalizing.
+
+- **date**: 2002-08
+- **venue**: Training products of experts by minimizing contrastive divergence — Geoffrey Hinton (Neural Computation 14(8), 1771–1800, 2002)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1162/089976602760128018
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract: combining models by multiplying distributions and renormalizing. Abstract as indexed in PubMed/Europe PMC for the publisher version (MIT Press).
+
+---
+
+## Q0677
+
+> A product of experts (PoE) is therefore an interesting candidate for a perceptual system in which rapid inference is vital and generation is unnecessary.
+
+- **date**: 2002-08
+- **venue**: Training products of experts by minimizing contrastive divergence — Geoffrey Hinton (Neural Computation 14(8), 1771–1800, 2002)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1162/089976602760128018
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract linking products of experts to perception. Abstract as indexed in PubMed/Europe PMC for the publisher version (MIT Press).
+
+---
+
+## Q0678
+
+> Fortunately, a PoE can be trained using a different objective function called "contrastive divergence" whose derivatives with regard to the parameters can be approximated accurately and efficiently.
+
+- **date**: 2002-08
+- **venue**: Training products of experts by minimizing contrastive divergence — Geoffrey Hinton (Neural Computation 14(8), 1771–1800, 2002)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1162/089976602760128018
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract introducing the contrastive divergence objective. Abstract as indexed in PubMed/Europe PMC for the publisher version (MIT Press).
+
+---
+
+## Q0679
+
+> Examples are presented of contrastive divergence learning using several types of expert on several types of data.
+
+- **date**: 2002-08
+- **venue**: Training products of experts by minimizing contrastive divergence — Geoffrey Hinton (Neural Computation 14(8), 1771–1800, 2002)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1162/089976602760128018
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Closing sentence of the abstract. Abstract as indexed in PubMed/Europe PMC for the publisher version (MIT Press).
+
+---
+
+## Q0680
+
+> Unlike other dimensionality reduction methods, this probabilistic framework makes it easy to represent each object by a mixture of widely separated low-dimensional images.
+
+- **date**: 2002-12
+- **venue**: Stochastic Neighbor Embedding — Hinton & Roweis (NIPS 2002, Advances in Neural Information Processing Systems 15, 2002)
+- **medium**: paper
+- **source_url**: https://proceedings.neurips.cc/paper_files/paper/2002/hash/6150ccc6069bea6b5716254057a194ef-Abstract.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract on representing an object by a mixture of widely separated low-dimensional images. NeurIPS 2002 proceedings abstract page (official).
+
+---
+
+## Q0681
+
+> This allows ambiguous objects, like the document count vector for the word "bank", to have versions close to the images of both "river" and "finance" without forcing the images of outdoor concepts to be located close to those of corporate concepts.
+
+- **date**: 2002-12
+- **venue**: Stochastic Neighbor Embedding — Hinton & Roweis (NIPS 2002, Advances in Neural Information Processing Systems 15, 2002)
+- **medium**: paper
+- **source_url**: https://proceedings.neurips.cc/paper_files/paper/2002/hash/6150ccc6069bea6b5716254057a194ef-Abstract.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Language Models & Understanding"]
+- **tier**: A
+- **note**: Closing sentence of the abstract; the PDF's fi-ligature in "finance" is normalized to plain ASCII and the sentence's curly quotes are normalized. NeurIPS 2002 proceedings abstract page (official).
+
+---
+
+## Q0682
+
+> In this paper we propose a novel method for learning a Mahalanobis distance measure to be used in the KNN classification algorithm.
+
+- **date**: 2004-12
+- **venue**: Neighbourhood Components Analysis — Goldberger, Hinton, Roweis & Salakhutdinov (NIPS 2004, Advances in Neural Information Processing Systems 17, 2004)
+- **medium**: paper
+- **source_url**: https://proceedings.neurips.cc/paper_files/paper/2004/hash/42fe880812925e520249e808937738d2-Abstract.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract. NeurIPS 2004 proceedings abstract page (official).
+
+---
+
+## Q0683
+
+> The algorithm directly maximizes a stochastic variant of the leave-one-out KNN score on the training set.
+
+- **date**: 2004-12
+- **venue**: Neighbourhood Components Analysis — Goldberger, Hinton, Roweis & Salakhutdinov (NIPS 2004, Advances in Neural Information Processing Systems 17, 2004)
+- **medium**: paper
+- **source_url**: https://proceedings.neurips.cc/paper_files/paper/2004/hash/42fe880812925e520249e808937738d2-Abstract.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract describing the training objective. NeurIPS 2004 proceedings abstract page (official).
+
+---
+
+## Q0684
+
+> Unlike other methods, our classification model is non-parametric, making no assumptions about the shape of the class distributions or the boundaries between them.
+
+- **date**: 2004-12
+- **venue**: Neighbourhood Components Analysis — Goldberger, Hinton, Roweis & Salakhutdinov (NIPS 2004, Advances in Neural Information Processing Systems 17, 2004)
+- **medium**: paper
+- **source_url**: https://proceedings.neurips.cc/paper_files/paper/2004/hash/42fe880812925e520249e808937738d2-Abstract.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract on the non-parametric nature of the model. NeurIPS 2004 proceedings abstract page (official).
+
+---
+
+## Q0685
+
+> The performance of the method is demonstrated on several data sets, both for metric learning and linear dimensionality reduction.
+
+- **date**: 2004-12
+- **venue**: Neighbourhood Components Analysis — Goldberger, Hinton, Roweis & Salakhutdinov (NIPS 2004, Advances in Neural Information Processing Systems 17, 2004)
+- **medium**: paper
+- **source_url**: https://proceedings.neurips.cc/paper_files/paper/2004/hash/42fe880812925e520249e808937738d2-Abstract.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Closing sentence of the abstract. NeurIPS 2004 proceedings abstract page (official).
+
+---
+
+## Q0686
+
+> To achieve its impressive performance in tasks such as speech perception or object recognition, the brain extracts multiple levels of representation from the sensory input.
+
+- **date**: 2007-10
+- **venue**: Learning multiple layers of representation — Geoffrey Hinton (Trends in Cognitive Sciences 11(10), 428–434, 2007)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1016/j.tics.2007.09.004
+- **locator**: Abstract
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: A
+- **note**: Opening sentence of the abstract. Abstract as indexed in PubMed/Europe PMC for the publisher version (Elsevier).
+
+---
+
+## Q0687
+
+> Backpropagation was the first computationally efficient model of how neural networks could learn multiple layers of representation, but it required labeled training data and it did not work well in deep networks.
+
+- **date**: 2007-10
+- **venue**: Learning multiple layers of representation — Geoffrey Hinton (Trends in Cognitive Sciences 11(10), 428–434, 2007)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1016/j.tics.2007.09.004
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract on backpropagation's historical role and limitations. Abstract as indexed in PubMed/Europe PMC for the publisher version (Elsevier).
+
+---
+
+## Q0688
+
+> The limitations of backpropagation learning can now be overcome by using multilayer neural networks that contain top-down connections and training them to generate sensory data rather than to classify it.
+
+- **date**: 2007-10
+- **venue**: Learning multiple layers of representation — Geoffrey Hinton (Trends in Cognitive Sciences 11(10), 428–434, 2007)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1016/j.tics.2007.09.004
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Sentence from the abstract on generative training with top-down connections. Abstract as indexed in PubMed/Europe PMC for the publisher version (Elsevier).
+
+---
+
+## Q0689
+
+> Learning multilayer generative models might seem difficult, but a recent discovery makes it easy to learn nonlinear distributed representations one layer at a time.
+
+- **date**: 2007-10
+- **venue**: Learning multiple layers of representation — Geoffrey Hinton (Trends in Cognitive Sciences 11(10), 428–434, 2007)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1016/j.tics.2007.09.004
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Evolving Views"]
+- **tier**: A
+- **note**: Closing sentence of the abstract on layer-by-layer learning. Abstract as indexed in PubMed/Europe PMC for the publisher version (Elsevier).
+
+---
+
+## Q0690
+
+> We present a new learning algorithm for Boltzmann machines that contain many layers of hidden variables.
+
+- **date**: 2009-04
+- **venue**: Deep Boltzmann Machines — Salakhutdinov & Hinton (AISTATS 2009, PMLR 5, 448–455)
+- **medium**: paper
+- **source_url**: https://proceedings.mlr.press/v5/salakhutdinov09a.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract: introduces a learning algorithm for multilayer Boltzmann machines. PMLR proceedings abstract page (official).
+
+---
+
+## Q0691
+
+> The use of two quite different techniques for estimating the two types of expectation that enter into the gradient of the log-likelihood makes it practical to learn Boltzmann machines with multiple hidden layers and millions of parameters.
+
+- **date**: 2009-04
+- **venue**: Deep Boltzmann Machines — Salakhutdinov & Hinton (AISTATS 2009, PMLR 5, 448–455)
+- **medium**: paper
+- **source_url**: https://proceedings.mlr.press/v5/salakhutdinov09a.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Sentence from the abstract explaining why combining variational approximation and persistent Markov chains makes large multilayer Boltzmann machines practical. PMLR proceedings abstract page (official).
+
+---
+
+## Q0692
+
+> We present results on the MNIST and NORB datasets showing that deep Boltzmann machines learn good generative models and perform well on handwritten digit and visual object recognition tasks.
+
+- **date**: 2009-04
+- **venue**: Deep Boltzmann Machines — Salakhutdinov & Hinton (AISTATS 2009, PMLR 5, 448–455)
+- **medium**: paper
+- **source_url**: https://proceedings.mlr.press/v5/salakhutdinov09a.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Results sentence from the abstract on MNIST and NORB. PMLR proceedings abstract page (official).
+
+---
+
+## Q0693
+
+> Recurrent neural networks (RNNs) are a powerful model for sequential data.
+
+- **date**: 2013-03-22
+- **venue**: Speech Recognition with Deep Recurrent Neural Networks — Graves, Mohamed & Hinton (arXiv:1303.5778, ICASSP 2013)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1303.5778
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract. arXiv abstract page (author preprint, ICASSP 2013).
+
+---
+
+## Q0694
+
+> The combination of these methods with the Long Short-term Memory RNN architecture has proved particularly fruitful, delivering state-of-the-art results in cursive handwriting recognition.
+
+- **date**: 2013-03-22
+- **venue**: Speech Recognition with Deep Recurrent Neural Networks — Graves, Mohamed & Hinton (arXiv:1303.5778, ICASSP 2013)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1303.5778
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract on combining end-to-end training with LSTM architectures. arXiv abstract page (author preprint, ICASSP 2013).
+
+---
+
+## Q0695
+
+> However RNN performance in speech recognition has so far been disappointing, with better results returned by deep feedforward networks.
+
+- **date**: 2013-03-22
+- **venue**: Speech Recognition with Deep Recurrent Neural Networks — Graves, Mohamed & Hinton (arXiv:1303.5778, ICASSP 2013)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1303.5778
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Evolving Views"]
+- **tier**: A
+- **note**: Sentence from the abstract stating the state of speech recognition with RNNs at the time. arXiv abstract page (author preprint, ICASSP 2013).
+
+---
+
+## Q0696
+
+> When trained end-to-end with suitable regularisation, we find that deep Long Short-term Memory RNNs achieve a test set error of 17.7% on the TIMIT phoneme recognition benchmark, which to our knowledge is the best recorded score.
+
+- **date**: 2013-03-22
+- **venue**: Speech Recognition with Deep Recurrent Neural Networks — Graves, Mohamed & Hinton (arXiv:1303.5778, ICASSP 2013)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/1303.5778
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Results sentence from the abstract reporting the TIMIT phoneme recognition score. arXiv abstract page (author preprint, ICASSP 2013).
+
+---
+
+## Q0697
+
+> Deep and recurrent neural networks (DNNs and RNNs respectively) are powerful models that were considered to be almost impossible to train using stochastic gradient descent with momentum.
+
+- **date**: 2013-06
+- **venue**: On the importance of initialization and momentum in deep learning — Sutskever, Martens, Dahl & Hinton (ICML 2013, PMLR 28(3), 1139–1147)
+- **medium**: paper
+- **source_url**: https://proceedings.mlr.press/v28/sutskever13.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Opening sentence of the abstract: recalls the view that deep and recurrent networks were nearly untrainable with SGD with momentum. PMLR proceedings abstract page (official).
+
+---
+
+## Q0698
+
+> We find that both the initialization and the momentum are crucial since poorly initialized networks cannot be trained with momentum and well-initialized networks perform markedly worse when the momentum is absent or poorly tuned.
+
+- **date**: 2013-06
+- **venue**: On the importance of initialization and momentum in deep learning — Sutskever, Martens, Dahl & Hinton (ICML 2013, PMLR 28(3), 1139–1147)
+- **medium**: paper
+- **source_url**: https://proceedings.mlr.press/v28/sutskever13.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Key empirical finding of the abstract: both initialization and momentum matter. PMLR proceedings abstract page (official).
+
+---
+
+## Q0699
+
+> Our success training these models suggests that previous attempts to train deep and recurrent neural networks from random initializations have likely failed due to poor initialization schemes.
+
+- **date**: 2013-06
+- **venue**: On the importance of initialization and momentum in deep learning — Sutskever, Martens, Dahl & Hinton (ICML 2013, PMLR 28(3), 1139–1147)
+- **medium**: paper
+- **source_url**: https://proceedings.mlr.press/v28/sutskever13.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Evolving Views"]
+- **tier**: A
+- **note**: Sentence from the abstract reinterpreting earlier failures as a consequence of poor initialization schemes. PMLR proceedings abstract page (official).
+
+---
+
+## Q0700
+
+> Furthermore, carefully tuned momentum methods suffice for dealing with the curvature issues in deep and recurrent network training objectives without the need for sophisticated second-order methods.
+
+- **date**: 2013-06
+- **venue**: On the importance of initialization and momentum in deep learning — Sutskever, Martens, Dahl & Hinton (ICML 2013, PMLR 28(3), 1139–1147)
+- **medium**: paper
+- **source_url**: https://proceedings.mlr.press/v28/sutskever13.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Closing sentence of the abstract: tuned momentum can handle curvature without second-order methods. PMLR proceedings abstract page (official).
+
+---
+
+## Q0701
+
+> The key idea is to randomly drop units (along with their connections) from the neural network during training.
+
+- **date**: 2014-06
+- **venue**: Dropout: A Simple Way to Prevent Neural Networks from Overfitting — Srivastava, Hinton, Krizhevsky, Sutskever & Salakhutdinov (JMLR 15(56), 1929–1958, 2014)
+- **medium**: paper
+- **source_url**: https://www.jmlr.org/papers/v15/srivastava14a.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract stating the core mechanism of dropout. JMLR abstract page (official); PDF first page states Submitted 11/13; Published 6/14.
+
+---
+
+## Q0702
+
+> This prevents units from co-adapting too much.
+
+- **date**: 2014-06
+- **venue**: Dropout: A Simple Way to Prevent Neural Networks from Overfitting — Srivastava, Hinton, Krizhevsky, Sutskever & Salakhutdinov (JMLR 15(56), 1929–1958, 2014)
+- **medium**: paper
+- **source_url**: https://www.jmlr.org/papers/v15/srivastava14a.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Short sentence from the abstract on why dropping units helps. JMLR abstract page (official); PDF first page states Submitted 11/13; Published 6/14.
+
+---
+
+## Q0703
+
+> During training, dropout samples from an exponential number of different thinned networks.
+
+- **date**: 2014-06
+- **venue**: Dropout: A Simple Way to Prevent Neural Networks from Overfitting — Srivastava, Hinton, Krizhevsky, Sutskever & Salakhutdinov (JMLR 15(56), 1929–1958, 2014)
+- **medium**: paper
+- **source_url**: https://www.jmlr.org/papers/v15/srivastava14a.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: A
+- **note**: Sentence from the abstract on the interpretation of dropout as sampling thinned subnetworks. JMLR abstract page (official); PDF first page states Submitted 11/13; Published 6/14.
+
+---
+
+## Q0704
+
+> This significantly reduces overfitting and gives major improvements over other regularization methods.
+
+- **date**: 2014-06
+- **venue**: Dropout: A Simple Way to Prevent Neural Networks from Overfitting — Srivastava, Hinton, Krizhevsky, Sutskever & Salakhutdinov (JMLR 15(56), 1929–1958, 2014)
+- **medium**: paper
+- **source_url**: https://www.jmlr.org/papers/v15/srivastava14a.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Sentence from the abstract summarizing the regularization gain. JMLR abstract page (official); PDF first page states Submitted 11/13; Published 6/14.
+
+---
+
+## Q0705
+
+> We show that dropout improves the performance of neural networks on supervised learning tasks in vision, speech recognition, document classification and computational biology, obtaining state-of-the-art results on many benchmark data sets.
+
+- **date**: 2014-06
+- **venue**: Dropout: A Simple Way to Prevent Neural Networks from Overfitting — Srivastava, Hinton, Krizhevsky, Sutskever & Salakhutdinov (JMLR 15(56), 1929–1958, 2014)
+- **medium**: paper
+- **source_url**: https://www.jmlr.org/papers/v15/srivastava14a.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Closing results sentence of the abstract listing application areas. JMLR abstract page (official); PDF first page states Submitted 11/13; Published 6/14.
+
+---
+
+## Q0706
+
+> A capsule is a group of neurons whose activity vector represents the instantiation parameters of a specific type of entity such as an object or object part.
+
+- **date**: 2017-12
+- **venue**: Dynamic Routing Between Capsules — Sabour, Frosst & Hinton (NeurIPS 2017, Advances in Neural Information Processing Systems 30)
+- **medium**: paper
+- **source_url**: https://proceedings.neurips.cc/paper_files/paper/2017/hash/2cad8fa47bbef282badbb8de5374b894-Abstract.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Opening sentence of the abstract: defines a capsule in terms of a group of neurons and an activity vector. NeurIPS 2017 proceedings abstract page (official).
+
+---
+
+## Q0707
+
+> We use the length of the activity vector to represent the probability that the entity exists and its orientation to represent the instantiation parameters.
+
+- **date**: 2017-12
+- **venue**: Dynamic Routing Between Capsules — Sabour, Frosst & Hinton (NeurIPS 2017, Advances in Neural Information Processing Systems 30)
+- **medium**: paper
+- **source_url**: https://proceedings.neurips.cc/paper_files/paper/2017/hash/2cad8fa47bbef282badbb8de5374b894-Abstract.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Second sentence of the abstract: the vector's length encodes existence probability and its orientation encodes instantiation parameters. NeurIPS 2017 proceedings abstract page (official).
+
+---
+
+## Q0708
+
+> When multiple predictions agree, a higher level capsule becomes active.
+
+- **date**: 2017-12
+- **venue**: Dynamic Routing Between Capsules — Sabour, Frosst & Hinton (NeurIPS 2017, Advances in Neural Information Processing Systems 30)
+- **medium**: paper
+- **source_url**: https://proceedings.neurips.cc/paper_files/paper/2017/hash/2cad8fa47bbef282badbb8de5374b894-Abstract.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Short sentence from the abstract describing the agreement rule between capsule levels. NeurIPS 2017 proceedings abstract page (official).
+
+---
+
+## Q0709
+
+> We show that a discrimininatively trained, multi-layer capsule system achieves state-of-the-art performance on MNIST and is considerably better than a convolutional net at recognizing highly overlapping digits.
+
+- **date**: 2017-12
+- **venue**: Dynamic Routing Between Capsules — Sabour, Frosst & Hinton (NeurIPS 2017, Advances in Neural Information Processing Systems 30)
+- **medium**: paper
+- **source_url**: https://proceedings.neurips.cc/paper_files/paper/2017/hash/2cad8fa47bbef282badbb8de5374b894-Abstract.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","AI Benefits"]
+- **tier**: A
+- **note**: Results sentence from the abstract; the typo "discrimininatively" is printed as-is on the official NeurIPS page and is preserved. NeurIPS 2017 proceedings abstract page (official).
+
+---
+
+## Q0710
+
+> To achieve these results we use an iterative routing-by-agreement mechanism: A lower-level capsule prefers to send its output to higher level capsules whose activity vectors have a big scalar product with the prediction coming from the lower-level capsule.
+
+- **date**: 2017-12
+- **venue**: Dynamic Routing Between Capsules — Sabour, Frosst & Hinton (NeurIPS 2017, Advances in Neural Information Processing Systems 30)
+- **medium**: paper
+- **source_url**: https://proceedings.neurips.cc/paper_files/paper/2017/hash/2cad8fa47bbef282badbb8de5374b894-Abstract.html
+- **locator**: Abstract
+- **topics**: ["Learning Algorithms","Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: Closing sentence of the abstract: explains the iterative routing-by-agreement mechanism. NeurIPS 2017 proceedings abstract page (official).
+

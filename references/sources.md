@@ -1,4 +1,4 @@
-# Verified Sources (v1.10: 669 quotes)
+# Verified Sources (v1.11: 710 quotes)
 
 > Verification date: 2026-12-28. This table lists only the sources actually cited in `quotes.md`. Every quote was compared verbatim against the fetched page, transcript or paper text; the full quote text is stored only in `quotes.md` (whitespace and curly quotes/apostrophes normalized; individual attribution-comma normalizations are noted in the corresponding `note`). Other sources from the research draft were not added until verified.
 
@@ -6,12 +6,23 @@
 |---|---|---|---|---|---|
 | *Learning representations by back-propagating errors* (Rumelhart, Hinton & Williams; Nature 323, 533–536) | 1986-10-09 | Paper (abstract) | A | <https://www.nature.com/articles/323533a0> | Q0216–Q0218 |
 | *Autoencoders, Minimum Description Length and Helmholtz Free Energy* (Hinton & Zemel; NIPS 6) | 1993-11-29 | Paper (abstract) | A | <https://papers.nips.cc/paper_files/paper/1993/hash/9e3cfc48eccf81a0d57663e129aef3cb-Abstract.html> | Q0219–Q0220 |
+| *The "wake-sleep" algorithm for unsupervised neural networks* (Hinton, Dayan, Frey & Neal; Science 268(5214), 1158–1161) | 1995-05 | Paper (abstract) | A | <https://doi.org/10.1126/science.7761831> | Q0670–Q0672 |
+| *The Helmholtz machine* (Dayan, Hinton, Neal & Zemel; Neural Computation 7(5), 889–904) | 1995-09 | Paper (abstract) | A | <https://doi.org/10.1162/neco.1995.7.5.889> | Q0673–Q0678 |
+| *Training products of experts by minimizing contrastive divergence* (Hinton; Neural Computation 14(8), 1771–1800) | 2002-08 | Paper (abstract) | A | <https://doi.org/10.1162/089976602760128018> | Q0679–Q0688 |
+| *Stochastic Neighbor Embedding* (Hinton & Roweis; NIPS 2002) | 2002-12 | Paper (abstract) | A | <https://proceedings.neurips.cc/paper_files/paper/2002/hash/6150ccc6069bea6b5716254057a194ef-Abstract.html> | Q0689–Q0700 |
+| *Neighbourhood Components Analysis* (Goldberger, Hinton, Roweis & Salakhutdinov; NIPS 2004) | 2004-12 | Paper (abstract) | A | <https://proceedings.neurips.cc/paper_files/paper/2004/hash/42fe880812925e520249e808937738d2-Abstract.html> | Q0701–Q0716 |
 | *A Fast Learning Algorithm for Deep Belief Nets* (Hinton, Osindero & Teh; Neural Computation 18(7), 1527–1554) | 2006-07 | Paper (abstract) | A | <https://doi.org/10.1162/neco.2006.18.7.1527> | Q0221–Q0223 |
 | *Reducing the Dimensionality of Data with Neural Networks* (Hinton & Salakhutdinov; Science 313(5786), 504–507) | 2006-07-28 | Paper (abstract) | A | <https://www.science.org/doi/10.1126/science.1127647> | Q0224–Q0225 |
+| *Learning multiple layers of representation* (Hinton; Trends in Cognitive Sciences 11(10), 428–434) | 2007-10 | Paper (abstract) | A | <https://doi.org/10.1016/j.tics.2007.09.004> | Q0717–Q0736 |
+| *Deep Boltzmann Machines* (Salakhutdinov & Hinton; AISTATS 2009, PMLR 5, 448–455) | 2009-04 | Paper (abstract) | A | <https://proceedings.mlr.press/v5/salakhutdinov09a.html> | Q0737–Q0759 |
 | *Improving neural networks by preventing co-adaptation of feature detectors* (Hinton, Srivastava, Krizhevsky, Sutskever & Salakhutdinov; arXiv:1207.0580) | 2012-07-03 | Paper (abstract) | A | <https://arxiv.org/abs/1207.0580> | Q0226–Q0228 |
 | *Deep Neural Networks for Acoustic Modeling in Speech Recognition: The Shared Views of Four Research Groups* (Hinton et al.; IEEE Signal Processing Magazine 29(6), 82–97) | 2012-11 | Paper (abstract) | A | <https://doi.org/10.1109/MSP.2012.2205597> | Q0229–Q0230 |
 | *ImageNet Classification with Deep Convolutional Neural Networks* (Krizhevsky, Sutskever & Hinton; NIPS 2012) | 2012-12 | Paper (abstract) | A | <https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf> | Q0231–Q0233 |
+| *Speech Recognition with Deep Recurrent Neural Networks* (Graves, Mohamed & Hinton; arXiv:1303.5778, ICASSP 2013) | 2013-03-22 | Paper (abstract) | A | <https://arxiv.org/abs/1303.5778> | Q0760–Q0786 |
+| *On the importance of initialization and momentum in deep learning* (Sutskever, Martens, Dahl & Hinton; ICML 2013, PMLR 28(3), 1139–1147) | 2013-06 | Paper (abstract) | A | <https://proceedings.mlr.press/v28/sutskever13.html> | Q0787–Q0817 |
+| *Dropout: A Simple Way to Prevent Neural Networks from Overfitting* (Srivastava, Hinton, Krizhevsky, Sutskever & Salakhutdinov; JMLR 15(56), 1929–1958) | 2014-06 | Paper (abstract) | A | <https://www.jmlr.org/papers/v15/srivastava14a.html> | Q0818–Q0853 |
 | *Distilling the Knowledge in a Neural Network* (Hinton, Vinyals & Dean; arXiv:1503.02531) | 2015-03-09 | Paper (arXiv abstract + body) | A | <https://arxiv.org/abs/1503.02531> | Q0066–Q0067, Q0142–Q0144 |
+| *Dynamic Routing Between Capsules* (Sabour, Frosst & Hinton; NeurIPS 2017) | 2017-12 | Paper (abstract) | A | <https://proceedings.neurips.cc/paper_files/paper/2017/hash/2cad8fa47bbef282badbb8de5374b894-Abstract.html> | Q0854–Q0894 |
 | ACM A.M. Turing Award Lecture — *"The Deep Learning Revolution"* (ACM FCRC 2019, Phoenix; SpeechLib transcript) | 2019-06-23 | Third-party lecture transcript | B | <https://www.speechlib.org/en/speeches/geoffrey-hinton-turing-award-lecture-the-deep-learning-revolution-2019> | Q0266–Q0281 |
 | *How to represent part-whole hierarchies in a neural network* (Geoffrey Hinton; arXiv:2102.12627) | 2021-02-25 | Paper (abstract) | A | <https://arxiv.org/abs/2102.12627> | Q0234–Q0236 |
 | Theory and Practice Podcast (GV) — *Geoffrey Hinton on the Exploration of Thought* | 2022-04-12 | Podcast transcript | A | <https://podcast.gv.com/what-is-a-thought/> | Q0001, Q0043–Q0047, Q0068–Q0074 |
@@ -89,3 +100,4 @@
 11. **Classic paper abstracts (v1.4)**: abstracts were added for eight co-authored papers from 1986–2021. The NeurIPS 2012 webpage abstract and the official paper PDF disagree on ImageNet numbers; the PDF version of record is quoted. `nature.com` and several publisher pages blocked automated access, so text was checked against author-hosted scans/proofs or PubMed/Europe PMC/Semantic Scholar records, with the substitutions documented in the entries.
 
 > These corrections cover only verified, included entries. The remaining links and dates in the draft (e.g. StarTalk, X posts) still lack a reliable transcript and will be handled one by one in later expansions.
+- **Additional papers (1995–2017)**: the entries Q0670–Q0710 quote the abstracts of eleven more Hinton co-authored papers. The 1995–2007 abstracts were checked against PubMed/Europe PMC records for the publisher versions because the publisher pages blocked automated access; the conference, journal and arXiv abstracts were checked against the official NeurIPS/PMLR/JMLR/arXiv pages. For Stochastic Neighbor Embedding the PDF's fi-ligature in "finance" was normalized to ASCII and the sentence's curly quotes normalized, as noted; the Capsules abstract's printed typo "discrimininatively" is preserved. All are tier-A records of published scientific text.
