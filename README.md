@@ -6,7 +6,7 @@
 
 This repository is built around **verbatim English quotes**. Every quote can be traced back to a primary transcript, a lecture or paper, or a word-for-word media record, and comes with a date, venue, locator, source tier, and topic tags. The repo also ships [`SKILL.md`](SKILL.md) so that an AI agent searches the corpus before answering "what did Hinton say": if there is a match, it quotes the English text with its source; if not, it says so.
 
-**Current release: v1.17 corpus — 1097 quotes (189 tier A, 908 tier B; each checked against the source text)**, drawn from 95 verified sources, covering 13 thematic clusters plus 9 cross-cutting tags (22 tags in total) and spanning 1986-10-09 → 2026-12-27. The field spec, validator, topic/timeline views, and Skill rules are all in place.
+**Current release: v1.18 corpus — 1190 quotes (189 tier A, 1001 tier B; each checked against the source text)**, drawn from 99 verified sources, covering 13 thematic clusters plus 9 cross-cutting tags (22 tags in total) and spanning 1986-10-09 → 2026-12-27. The field spec, validator, topic/timeline views, and Skill rules are all in place.
 
 ## Language policy
 
@@ -85,7 +85,7 @@ python3 scripts/validate.py     # structure, fields, enums, word limit, duplicat
 python3 scripts/build_views.py  # regenerate the topic and timeline views from quotes.md
 ```
 
-Current statistics: 1097 quotes (189 tier A, 908 tier B), 95 verified sources, 22 topics (13 clusters + 9 cross-cutting tags), 1986-10-09 to 2026-12-27. See [`references/quotes-by-topic.md`](references/quotes-by-topic.md), [`references/timeline.md`](references/timeline.md), and [`references/sources.md`](references/sources.md).
+Current statistics: 1190 quotes (189 tier A, 1001 tier B), 99 verified sources, 22 topics (13 clusters + 9 cross-cutting tags), 1986-10-09 to 2026-12-27. See [`references/quotes-by-topic.md`](references/quotes-by-topic.md), [`references/timeline.md`](references/timeline.md), and [`references/sources.md`](references/sources.md).
 
 ## Use as an Agent Skill
 
@@ -118,7 +118,8 @@ Use this repository directory as a skill directory (or copy `SKILL.md`, `quotes.
 - [x] v1.15 expansion: 874 quotes from 73 sources; added four more classic papers (Connectionist Learning Procedures, RBMs for Collaborative Filtering, Efficient DBM, Fast Weights)
 - [x] v1.16 expansion: 900 quotes from 84 sources; added eleven more papers from Hinton's publication page (2000–2012)
 - [x] v1.17 expansion: 1097 quotes from 95 sources; added eleven YouTube interviews and talks (Diary Of A CEO, TU Wien, RCIScience, U Manitoba, Hook Global, StarTalk Plus, NDTV, CNN-News18, Future of Life, LBC, ALDE)
-- [ ] Keep expanding beyond 1097 quotes: YouTube interviews, X posts, congressional testimony transcripts, more lectures, and earlier decades
+- [x] v1.18 expansion: 1190 quotes from 99 sources; added four YouTube lectures and interviews (Oxford Romanes Lecture 2024, Valence 2024, City of Hobart 2026, WQLN PBS / Jefferson 2026)
+- [ ] Keep expanding beyond 1190 quotes: YouTube interviews, X posts, congressional testimony transcripts, more lectures, and earlier decades
 - [ ] Audit X and new interviews monthly; append new quotes with new IDs and version them
 - [ ] If Chinese translations are wanted later, add them in a separate field or file, never mixed into the English quote entry
 

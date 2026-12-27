@@ -16458,3 +16458,1398 @@
 - **tier**: B
 - **note**: On OpenAI's mission drifting from safety to making money for data centers. Interview for the Future of Life Institute (video uploaded 2026-12-11). Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
 
+---
+
+## Q1098
+
+> So since the 1950s, there have been two paradigms for intelligence. The logic inspired approach thinks the essence of intelligence is reasoning, and that's done by using symbolic rules to manipulate symbolic expressions.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:00:35–00:00:49
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Describes the logic-inspired paradigm. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1099
+
+> The biologically inspired approach is very different. It thinks the essence of intelligence is learning the strengths of connections in a neural network and reasoning can wait and don't worry about reasoning for now.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:00:57–00:01:08
+- **topics**: ["AI History","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Describes the biologically inspired paradigm. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1100
+
+> That's the back propagation algorithm. You do it with calculus in the cain rule, and that is more efficient than the mutation method by a factor of the number of weights in the network.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:03:50–00:04:01
+- **topics**: ["Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: On why backpropagation beats random mutation. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1101
+
+> If you can convince people to say something is obviously false, then you've got them in your cult. I think Chomsky did amazing things, but his time is over.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:06:11–00:06:24
+- **topics**: ["Independent Thinking","Language Models & Understanding","Evolving Views"]
+- **tier**: B
+- **note**: Bluntly criticizes Chomsky's influence on linguistics. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1102
+
+> I had statisticians explain to me a big model has 100 parameters. The idea of learning a million parameters is just stupid. Well, we're doing a trillion now.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:06:39–00:06:51
+- **topics**: ["AI History","Language Models & Understanding","Evolving Views"]
+- **tier**: B
+- **note**: Recalls statisticians dismissing large models. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1103
+
+> So the large language models we have today, I think of as descendants of this tiny language model, they have many more words as input, like a million, a million word fragments.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:12:31–00:12:43
+- **topics**: ["AI History","Language Models & Understanding"]
+- **tier**: B
+- **note**: Links modern LLMs to his 1985 model. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1104
+
+> Many people, particularly people from the Chomsky School, argue they're not really intelligent, they're just a form of glorified auto complete that uses statistical regularities to pastiche together pieces of text that were created by people. And that's a quote from somebody.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:13:20–00:13:40
+- **topics**: ["Language Models & Understanding","Evolving Views"]
+- **tier**: B
+- **note**: Quotes the 'glorified autocomplete' objection before rebutting it. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1105
+
+> They turn words into features, they make these features interact, and from those feature interactions they predict the features of the next word. And what I want to claim is that these millions of features and billions of interactions between features that they learn, are understanding.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:14:18–00:14:39
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: States his claim that feature interactions amount to understanding. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1106
+
+> Now, another argument people use is that, well, people GPT4 just hallucinate stuff, it should actually be called confabulation when it's done by a language model. and they just make stuff up.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:15:44–00:15:56
+- **topics**: ["Language Models & Understanding","Memory"]
+- **tier**: B
+- **note**: Addresses the hallucination objection. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1107
+
+> If something happened recently and it sort of fits in with the things you understand, you'll probably remember it roughly correctly. If something happened a long time ago, or it's weird, you'll remember it wrong, and often you'll be very confident that you remembered it right, and you're just wrong.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:16:19–00:16:36
+- **topics**: ["Memory","Uncertainty"]
+- **tier**: B
+- **note**: On the fallibility and confidence of human memory. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1108
+
+> There's fake images, voices and video which are going to be used in the next election. There's many elections this year and they're going to help to undermine democracy. I'm very worried about that.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:18:56–00:19:08
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On deepfakes and elections. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1109
+
+> So the equivalent of manual labor jobs are going to disappear in the intellectual realm, and we get things that are much smarter than us. So I think there's going to be a lot of unemployment.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:19:34–00:19:43
+- **topics**: ["Jobs & Distribution","Timelines"]
+- **tier**: B
+- **note**: On intellectual labor as the next automated domain. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1110
+
+> There's going to be lethal autonomous weapons which are going to be very nasty, and they're really going to be autonomous.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:20:17–00:20:23
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Warns about genuinely autonomous weapons. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1111
+
+> Other people are saying the big companies are saying things like that to distract from all the other bad things. And that was one of the reasons I had to leave Google before I could say this. So I couldn't be accused of being a Google stooge.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:22:17–00:22:31
+- **topics**: ["AI Risk & Alignment","Research Career","Independent Thinking"]
+- **tier**: B
+- **note**: Explains why he left Google before warning publicly. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1112
+
+> The thing that probably worries me most, is that if you want an intelligent agent that can get stuff done, you need to give it the ability to create sub goals.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:23:03–00:23:16
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Identifies subgoal creation as the root of the control problem. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1113
+
+> And once they are allowed to do that, they'll very quickly realise there's an almost universal sub goal which helps with almost everything. Which is get more control.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:23:31–00:23:44
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On the instrumental subgoal of gaining control. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1114
+
+> And these superintelligences as long as they can talk to people when they're much smarter than us, they'll be able to persuade us to do all sorts of things. And so I don't think there's any hope of a big switch that turns them off.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:24:19–00:24:30
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Dismisses the idea of a kill switch for superintelligence. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1115
+
+> I had always thought that we were a long, long way away from superintelligence. I used to tell people 50 to 100 years, maybe 3o to 100 years. It's a long way away. We don't need to worry about it now.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:25:23–00:25:41
+- **topics**: ["Timelines","Evolving Views"]
+- **tier**: B
+- **note**: Recalls his earlier long timelines before 2023. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1116
+
+> So digital computation is great. You can run the same program on different computers, different piece of hardware or the same neural net on different pieces of hardware. All you have to do is save the weights, and that means it's immortal once you've got some weights that are immortal.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:26:49–00:27:04
+- **topics**: ["Mortal Computers","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On immortality of digital weights. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1117
+
+> Another big problem with mortal computation is that if the software is inseparable from the hardware, once a system is learned or if the hardware dies, you lose, all the knowledge, it's mortal in that sense.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:32:38–00:32:50
+- **topics**: ["Mortal Computers","Distillation"]
+- **tier**: B
+- **note**: On the mortality of analog computation. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1118
+
+> Well, you get the old one to give a lecture and the new ones to figure out how to change the weights in their brains. So they would have said that. That's called distillation.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:32:55–00:33:07
+- **topics**: ["Distillation","Mortal Computers","Education & Research Method"]
+- **tier**: B
+- **note**: Uses lecturing as the human version of distillation. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1119
+
+> And so I think it's fairly clear that maybe in the next 20 years, I'd say with a probability of .5, in the next 20 years, it will get smarter than us and very probably in the next hundred years it will be much smarter than us.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:35:32–00:35:47
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: Gives a rough probability for superhuman AI. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1120
+
+> And there are very few examples of more intelligent things being controlled by less intelligent things. And one good example is a mother being controlled by baby.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:35:52–00:36:03
+- **topics**: ["Control Problem","Analogy"]
+- **tier**: B
+- **note**: Introduces the mother-and-baby model of control. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1121
+
+> Some people think that we can make these things be benevolent, but if they get into a competition with each other, I think they'll start behaving like chimpanzees. And I'm not convinced you can keep them benevolent.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:36:14–00:36:30
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On competition eroding any engineered benevolence. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1122
+
+> If they get very smart and they get any notion of self-preservation they may decide they're more important than us.
+
+- **date**: 2024-02-29
+- **venue**: University of Oxford — Prof. Geoffrey Hinton - "Will digital intelligence replace biological intelligence?" Romanes Lecture
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=N1TEjTeQeg0
+- **locator**: YouTube English captions 00:36:30–00:36:38
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On self-preservation leading to humans being devalued. Manual English YouTube captions (not auto-generated); Hinton delivers the whole Romanes Lecture, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1123
+
+> So I think if you had asked people, even fairly enthusiastic people who believed in neural nets in 2010, where we will be now, they wouldn't have believed we'd have something like GPT4.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:00:41–00:00:55
+- **topics**: ["Timelines","Evolving Views"]
+- **tier**: B
+- **note**: On how far neural network progress outstripped even believers' expectations. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1124
+
+> You're not going to be able to have a system where you can just ask any question you like, some obscure question about British tax law, or some weird question about how you solve equations, and it's going to be able to give you a pretty good answer, an answer that's better than 99% of the population could give you.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:01:08–00:01:23
+- **topics**: ["AI Benefits","Language Models & Understanding"]
+- **tier**: B
+- **note**: Illustrates the breadth of GPT-4's expertise. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1125
+
+> It's amazing, because back in the '80s, when Rumelhart reinvented back propagation, he rediscovered it. And he and I worked together to use it for things. And we thought, to begin with, we thought, this is going to solve everything.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:01:40–00:01:55
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Recalls early optimism after backpropagation was rediscovered. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1126
+
+> But it was mainly scale. And we just didn't understand that this whole idea would only really come into its own when you had a lot of connections, and a lot of training data, and a huge amount of compute. So we couldn't have done it back then.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:02:15–00:02:31
+- **topics**: ["Learning Algorithms","AI History","Timelines"]
+- **tier**: B
+- **note**: On scale being the missing ingredient. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1127
+
+> And if we'd said back then, "Yeah, but if we made one a million times bigger and had a million times more data, it would really work." That would have just sounded like a pathetic excuse. But it turned out that was the truth.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:02:31–00:02:41
+- **topics**: ["AI History","Evolving Views","Learning Algorithms"]
+- **tier**: B
+- **note**: On the scale hypothesis that once sounded like an excuse. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1128
+
+> So there's many people who say these things are just using statistical tricks. They don't really understand what they're saying. They're just using correlations. But if you ask those people, well, what's your model of how people understand?
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:03:00–00:03:13
+- **topics**: ["Language Models & Understanding","Evolving Views"]
+- **tier**: B
+- **note**: Challenges the 'just correlations' objection. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1129
+
+> If you ask cognitive scientists, they'll come up with a variety of explanations, but my initial tiny language model wasn't designed to do NLP, natural language processing. It was designed to show how people could learn the meanings of words. So it's a model of people.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:03:24–00:03:40
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: B
+- **note**: On his tiny language model being a model of people, not a product. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1130
+
+> The only good model of how people work that we have is like this. So I think they really do understand, and they understand in the same way as we do.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:03:54–00:04:02
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Concludes that large language models genuinely understand like people do. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1131
+
+> Well, if you take a standard test of creativity, I think the large language models now do better than 90 percent of people. So the idea they're not creative is crazy.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:04:13–00:04:25
+- **topics**: ["Language Models & Understanding","Evolving Views"]
+- **tier**: B
+- **note**: On LLM performance on standard creativity tests. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1132
+
+> But it's the same with a person. Whenever a person produces new music in a genre, they are stealing the works of previous people in just the same way the AI system is. So the AI system is not stealing them any more than another musician does.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:04:45–00:04:59
+- **topics**: ["Language Models & Understanding","Human Nature & Society"]
+- **tier**: B
+- **note**: On the 'AI is stealing artists' work' debate. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1133
+
+> But it's hard to say that it's stealing, because what it's not doing is pastiching together bits of other things. It's understanding the underlying structure the same way a person does and then generating new stuff with the same kind of underlying structure. So it's just very like a person creating something.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:05:33–00:05:51
+- **topics**: ["Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: Distinguishes understanding structure from pastiche. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1134
+
+> And one of the reasons it can do that is you can have many different copies of exactly the same neural net running on different hardware. So you can get one copy to look at this bit of the internet, another copy to look at that bit of the internet.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:06:53–00:07:06
+- **topics**: ["Digital & Biological Intelligence","Distillation"]
+- **tier**: B
+- **note**: On many copies of a model learning from different data in parallel. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1135
+
+> They can both figure out how they'd like to change their own weights. And if you just average those changes, then both copies have learned from the experience that each of them had.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:07:06–00:07:15
+- **topics**: ["Distillation","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Explains how copies share learning by averaging weight updates. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1136
+
+> So now you take a thousand of those. Imagine if we could take a thousand people. They could all go off and do a different course. And at the end, everyone knew what everyone had learned, had experienced.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:07:16–00:07:27
+- **topics**: ["Distillation","Analogy","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: A thought experiment about humans sharing weight updates. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1137
+
+> So the question is, where is that stored? And it's not stored in neural activities. You can't afford to do that, you'll use up too many neurons. And it's not stored in the long-term weights, because in a few days' time it'll be gone. It's stored in short-term changes to the synapse strengths.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:09:09–00:09:24
+- **topics**: ["Memory","Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: On short-term memory as fast-decaying weight changes. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1138
+
+> So I asked GPT4 some time ago, when it wasn't hooked up to the web, why is a compost heap like an atom bomb?
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:10:32–00:10:41
+- **topics**: ["Analogy","Language Models & Understanding"]
+- **tier**: B
+- **note**: Sets up his favorite example of an analogy GPT-4 understood. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1139
+
+> So it said the time scales are very different and the energy scales are very different. And then it went on about chain reactions. It went on about how, in a compost heap, the hotter it gets, the faster it generates heat. In an atom bomb, the more neutrons it's producing, the faster it generates neutrons.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:10:45–00:11:02
+- **topics**: ["Analogy","Language Models & Understanding"]
+- **tier**: B
+- **note**: Recounts GPT-4's compost-heap/atom-bomb analogy. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1140
+
+> And so in order to store huge amounts of information, they have to see analogies between different facts that they're learning. And they will have seen many analogies that no person's ever seen.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:11:35–00:11:44
+- **topics**: ["Analogy","Learning Algorithms"]
+- **tier**: B
+- **note**: On compression forcing models to exploit analogies. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1141
+
+> Yeah, we're not used to exponential growth. So, a good analogy is, if you're driving at night, on a windy road that you don't know, you often drive on the taillights of the car in front of you.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:19:11–00:19:21
+- **topics**: ["Timelines","Analogy","Uncertainty"]
+- **tier**: B
+- **note**: Introduces his nighttime-driving analogy for forecasting. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1142
+
+> Obviously, we can't see very far in the future. If you take the fog analogy, I think the wall comes down at three to five years. We're fairly confident we've got some idea what's going to happen in the next few years. In 10 years time, we have no idea what's going to happen.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:22:24–00:22:39
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: On the fog-like horizon of AI forecasting. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1143
+
+> And what'll happen is one person with an AI assistant will be doing the jobs that 10 people used to do, and the other 9 people will be unemployed. And the problem with that is, you've got an increase in productivity. That should help people. But you get 9 people unemployed, and one rich person who gets a bit richer.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:22:01–00:22:21
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: On how AI assistants could concentrate income. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1144
+
+> And there's a lot of research that shows, take a school kid and put them in a classroom, they'll learn at a certain rate. Give them a private tutor, they'll learn twice as fast.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:14:46–00:14:54
+- **topics**: ["Education & Research Method","AI Benefits"]
+- **tier**: B
+- **note**: Cites tutoring research as an argument for AI tutors. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1145
+
+> Oh, the reason I mentioned 2016 is because I made a prediction in 2016 that was wrong in the opposite direction. I predicted that in five years' time we wouldn't need radiologists anymore. This upset some radiologists. And it turned out it was wrong. I was off by about a factor of two, possibly even a factor of three.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:12:58–00:13:16
+- **topics**: ["Timelines","Evolving Views","Uncertainty"]
+- **tier**: B
+- **note**: Admits his radiologist prediction was over-optimistic. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1146
+
+> Well, there's one experiment where you have AI doctors and real doctors, and they interact with patients, and then you ask the patients, "How would you rate empathy?" The AI ones do much better. The AI ones actually listen to the patients.
+
+- **date**: 2024-12-17
+- **venue**: Valence — AI Unpacked with Nobel Laureate Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=9JlKg57GPgM
+- **locator**: YouTube English captions 00:16:41–00:16:56
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: On AI doctors scoring higher on perceived empathy. Manual English YouTube captions (not auto-generated), unlabelled speakers; questions from the Valence host were excluded and Hinton's answers inferred from the Q&A context; caption errors preserved.
+
+---
+
+## Q1147
+
+> So for the last 60 years or so, maybe 70, there were two paradigms for intelligence. One paradigm was inspired by logic. People thought the essence of intelligence is reasoning.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:03:18–00:03:31
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Sets up the two competing paradigms of intelligence in the history of AI. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1148
+
+> Now in 1985, which was 40 years ago, um it occurred to me you can actually unify those two theories. They look completely different, but actually they're two two sides of the same coin.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:06:16–00:06:27
+- **topics**: ["AI History","Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: On his 1985 tiny language model as a way to reconcile structuralist and feature-based theories of meaning. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1149
+
+> So the big neural nets you use nowadays, the large language models, don't actually store any strings of words. They don't store any sentences. All their knowledge is in how to convert words into features and how features should interact.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:07:48–00:08:01
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On how knowledge is stored in large language models as feature interactions rather than stored sentences. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1150
+
+> And so this question that people often raise of do do these LLMs really understand what they're saying? The answer is yes, they understand what they're saying and they understand what they're generating and they understand it pretty much the same way we do.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:11:07–00:11:20
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Answers the 'do they really understand' objection directly. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1151
+
+> So here's how you do it. You imagine a three-dimensional thing and you say thousand very loudly to yourself. Okay. That's pretty much the best you can do.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:13:40–00:13:51
+- **topics**: ["Analogy","Language Models & Understanding"]
+- **tier**: B
+- **note**: His running joke about how to imagine the thousands of dimensions of a word's meaning. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1152
+
+> Nobody knows what the individual connection strengths are doing. It's a mystery. It's largely a mystery. Um It's the same with our brain. Okay, we don't know what the individual neurons are up to typically. So, the language models work like us, not like computer software.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:21:43–00:22:01
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the opacity of learned weights, which he compares to our ignorance of individual neurons. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1153
+
+> And so, when you remember something, it's not like on in a computer file where you go fetch the file or a filing cabinet. You fetch the file, you get the file back, you read it. That's not what memory is at all.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:23:09–00:23:20
+- **topics**: ["Memory","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Rejects the filing-cabinet picture of memory. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1154
+
+> So, we have actually solved the problem of resurrection. The the Catholic Church isn't too pleased about this, but we can really do it.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:24:57–00:25:06
+- **topics**: ["Mortal Computers","Human Nature & Society"]
+- **tier**: B
+- **note**: Jokes that digital weights make intelligences resurrectable, unlike biological brains. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1155
+
+> So, we do what I call mortal computation. And there's a big advantage to doing mortal computation. Um you're not immortal.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:26:13–00:26:22
+- **topics**: ["Mortal Computers","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Names 'mortal computation', where knowledge dies with analog hardware. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1156
+
+> The way I have to transfer knowledge to you is I produce a string of words. And if you trust me, you change the connection strengths in your brain, so you might have produced the same string of words.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:27:22–00:27:35
+- **topics**: ["Distillation","Language Models & Understanding"]
+- **tier**: B
+- **note**: On human teaching as a slow, low-bandwidth form of distillation. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1157
+
+> The number of bits of information in a typical sentence is about 100 bits. So, even if you understood me perfectly, when I produce a sentence, we can only transfer 100 bits.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:27:43–00:27:52
+- **topics**: ["Distillation","Language Models & Understanding"]
+- **tier**: B
+- **note**: Quantifies the bandwidth gap between speech and direct weight sharing. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1158
+
+> That's called distillation. It gets the knowledge from one neural net to another, but not by transferring the weights, but by transferring how they predict the next word.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:30:09–00:30:21
+- **topics**: ["Distillation","Learning Algorithms"]
+- **tier**: B
+- **note**: Defines distillation by contrast with copying weights. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1159
+
+> So, they can communicate millions of times faster than us. That's how things like GPT-5 know thousands of times more than any one person.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:30:35–00:30:43
+- **topics**: ["Distillation","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On parallel copies of a model sharing gradients as a superhuman knowledge advantage. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1160
+
+> And GPT-5 only has about 1% as many connection strengths as your brain, but it knows thousands of times more than your brain.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:31:05–00:31:13
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Compares model scale with the human brain's connection count. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1161
+
+> So, our current situation is this. We're like someone who has a very cute little tiger cub as a pet. And they make really cute pets, tiger cubs.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:35:03–00:35:10
+- **topics**: ["AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: Introduces his tiger-cub analogy for powerful AI. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1162
+
+> So, the only option really is can we figure out how to make it not want to kill us?
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:36:29–00:36:34
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Frames the control problem as a question of shaping what the AI wants. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1163
+
+> So, a sort of policy suggestion is we could have an international network of AI safety institutes that collaborate with each other and that focus on how to prevent AIs from taking over.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:39:11–00:39:26
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Proposes international collaboration among AI safety institutes. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1164
+
+> In a sense, we're ceding control to them, but we're ceding control to them given that they really care about us and that their main aim in life is for us to realize our full potential.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:41:40–00:41:51
+- **topics**: ["AI Risk & Alignment","Control Problem","Analogy"]
+- **tier**: B
+- **note**: On ceding control to a 'maternal' AI that genuinely cares about people. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1165
+
+> As they start interacting with each other, they're going to start inventing their own languages that are more efficient for them to communicate in, and we won't be able to see what they're thinking.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:43:49–00:43:59
+- **topics**: ["AI Risk & Alignment","Language Models & Understanding"]
+- **tier**: B
+- **note**: Warns that AI agents may develop their own opaque languages. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1166
+
+> I'm too old to do new research, but my aim is to make the public aware of what's coming and understand the dangers so that they pressure politicians to regulate this stuff and to worry about the dangers more seriously.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:47:21–00:47:37
+- **topics**: ["Research Career","Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On his current role as a public educator after leaving research. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1167
+
+> As far as I can see, the only place you're going to make a trillion dollars is by replacing a whole lot of jobs.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:48:21–00:48:26
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On where the big companies expect their returns to come from. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1168
+
+> At present, 99% of the research on AI goes into how to make it smarter and 1% mainly funded by um philanthropic billionaires goes into how to make it safer. And it would be much better if it was like more equal.
+
+- **date**: 2026-01-08
+- **venue**: City of Hobart — Professor Geoffrey Hinton - AI and Our Future
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=UccvsYEp9yc
+- **locator**: YouTube auto-captions 00:56:14–00:56:31
+- **topics**: ["Governance & Regulation","AI Risk & Alignment","Education & Research Method"]
+- **tier**: B
+- **note**: Deplores the imbalance between capability and safety research. Auto-generated YouTube captions; speaker attribution inferred from the lecture and Q&A context (Lord Mayor's introduction and audience questions excluded); caption errors preserved.
+
+---
+
+## Q1169
+
+> One theory was we should base it on logic. Intelligence is all about reasoning. That's what people can do. And we should make a machine that can reason. And the way to do reasoning is through logic.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:00:22–00:00:33
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Recaps the logic-inspired view of intelligence. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1170
+
+> There's a different approach which is to try and model it on the brain. Try and build a machine that works the same way as the brain.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:00:56–00:01:02
+- **topics**: ["AI History","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Contrasts the brain-inspired approach. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1171
+
+> Now the people who believed in that second approach, the two main proponents of that were John von Neumann and Alan Turing. And unfortunately they both died young.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:01:02–00:01:12
+- **topics**: ["AI History","Research Career"]
+- **tier**: B
+- **note**: Credits von Neumann and Turing as early brain-inspired pioneers. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1172
+
+> But recently we've seen that that approach is the one that was successful. In that approach what you do is you say reasoning isn't the central thing. Reasoning is something we do much later. Most animals don't do reasoning.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:01:18–00:01:31
+- **topics**: ["AI History","Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: On why the biologically inspired approach eventually won. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1173
+
+> And the thing that's remarkable about our brain is that it learns. It learns all these things. So the question is, how does it learn?
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:01:56–00:02:04
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Poses the learning question at the heart of his research. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1174
+
+> So the symbolic AI people, going back to a linguist called Ferdinand de Saussure from more than a century ago, um said that, well the meaning of a word is implicit in how it occurs with other words in sentences.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:03:20–00:03:34
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: B
+- **note**: Describes the structuralist theory of meaning. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1175
+
+> And the neural net people said, no no, the meaning of a word, or psychologists said the meaning of a word is actually a big bunch of features.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:03:34–00:03:44
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Describes the feature-based theory of meaning. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1176
+
+> And then we discovered that you could convert between these two theories of meaning. You take a neural network and you get it to try and predict the next word.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:04:15–00:04:25
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: B
+- **note**: On how next-word prediction unifies the two theories of meaning. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1177
+
+> We're not going to tell it how to do that. It's going to learn what features to use.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:04:34–00:04:38
+- **topics**: ["Learning Algorithms","Language Models & Understanding"]
+- **tier**: B
+- **note**: On features being learned rather than hand-specified. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1178
+
+> That's how these large language models work. They start off knowing nothing. Um, they learn to convert words into features and how the features should interact to be good at predicting the features of the next word.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:05:15–00:05:27
+- **topics**: ["Language Models & Understanding","Learning Algorithms"]
+- **tier**: B
+- **note**: Summarizes how large language models learn. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1179
+
+> And in order to predict the next word well, you have to figure out the meaning of what's being said.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:05:50–00:05:58
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Argues that good next-word prediction requires understanding. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1180
+
+> Now, the point of saying all this is that this idea that you convert words into features, the features interact, they predict the features of the next word, that wasn't developed in order to have chatbots. That was developed as a theory of how people work.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:06:09–00:06:26
+- **topics**: ["Language Models & Understanding","AI History"]
+- **tier**: B
+- **note**: Stresses that the 1985 model was a theory of human language, not a product. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1181
+
+> And it turns out it's very good for this technology of chatbots. And that implies that chatbots and us work in very similar ways. The best model we have of how we work when we understand language is these chatbots. They're much more like us than you might think.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:06:32–00:06:51
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Concludes that chatbots and humans understand language in similar ways. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1182
+
+> Many people will tell you they're not like us at all. For example, they have hallucinations, which should actually be called confabulations when it's a language model. Um, it turns out people have confabulations all the time.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:06:56–00:07:08
+- **topics**: ["Language Models & Understanding","Memory"]
+- **tier**: B
+- **note**: Reframes 'hallucination' as confabulation, shared with humans. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1183
+
+> That's what memory is. Memory isn't pulling a file from somewhere where the file's been sitting there faithfully. It's just making up a good story that fits with your connection strengths.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:07:54–00:08:03
+- **topics**: ["Memory","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On memory as reconstruction rather than retrieval. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1184
+
+> If you have to make up a good story about what happened 10 years ago, you'll make a story with all sorts of imagined plausible things that aren't actually true. That's what AI does and that's what people do too.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:08:08–00:08:21
+- **topics**: ["Memory","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Compares human false memories to model confabulation. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1185
+
+> Hallucinations show that they're very like us. And when we talk about risks, the fact that they're very like us is going to be very important.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:08:19–00:08:29
+- **topics**: ["AI Risk & Alignment","Language Models & Understanding"]
+- **tier**: B
+- **note**: Uses similarity to humans as the bridge to his risk argument. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1186
+
+> Words, you probably use about 30,000 different words. Um so there's a lot of types of them. Each one has its own name. And they're not three-dimensional. They have thousands of dimensions. Those are all the feature activations that represent the meaning.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:09:22–00:09:39
+- **topics**: ["Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: Explains word embeddings through the LEGO-block analogy. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1187
+
+> Now we can talk about AI risk because now you understand these things are actually quite like us, and they're not at all like standard computer software.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:13:18–00:13:27
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Transitions to risk after explaining the nature of language models. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1188
+
+> All the prejudices in the data get learned into the neural network. And at present we train these neural networks in a crazy way, which is we just show them all the data we can get our hands on. This is crazy.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:13:42–00:13:55
+- **topics**: ["AI Risk & Alignment","Learning Algorithms"]
+- **tier**: B
+- **note**: Criticizes indiscriminate web-scale training. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1189
+
+> If you were teaching your kid to read, hopefully you wouldn't teach them to read by using say the diary of a serial killer. That wouldn't be a good thing to start your kid reading on. But that's what we do with these chatbots.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:13:53–00:14:08
+- **topics**: ["AI Risk & Alignment","Education & Research Method"]
+- **tier**: B
+- **note**: Uses child-rearing as an analogy for training data. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
+---
+
+## Q1190
+
+> That's a crazy way to build a system, particularly if you're going to have to live with it. Um, we should be training them in much better ways, but I'll leave that for the discussion about AI risks.
+
+- **date**: 2026-11-11
+- **venue**: WQLN PBS NPR and Jefferson Educational Society Of Erie — Geoffrey Hinton: AI is learning more like Humans than we realize
+- **medium**: lecture
+- **source_url**: https://www.youtube.com/watch?v=vX_tP4-No-U
+- **locator**: YouTube auto-captions 00:14:26–00:14:36
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Closes his introduction with a warning about how systems are built. Auto-generated YouTube captions; Hinton delivers the whole segment, so speaker attribution is direct; caption errors preserved.
+
