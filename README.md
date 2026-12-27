@@ -6,7 +6,7 @@
 
 This repository is built around **verbatim English quotes**. Every quote can be traced back to a primary transcript, a lecture or paper, or a word-for-word media record, and comes with a date, venue, locator, source tier, and topic tags. The repo also ships [`SKILL.md`](SKILL.md) so that an AI agent searches the corpus before answering "what did Hinton say": if there is a match, it quotes the English text with its source; if not, it says so.
 
-**Current release: v1.42 corpus — 3044 quotes (493 tier A, 2551 tier B; each checked against the source text)**, drawn from 278 verified sources, covering 13 thematic clusters plus 9 cross-cutting tags (22 tags in total) and spanning 1986-10-09 → 2026-12-27. The field spec, validator, topic/timeline views, and Skill rules are all in place.
+**Current release: v1.43 corpus — 3168 quotes (499 tier A, 2669 tier B; each checked against the source text)**, drawn from 292 verified sources, covering 13 thematic clusters plus 9 cross-cutting tags (22 tags in total) and spanning 1986-10-09 → 2026-12-27. The field spec, validator, topic/timeline views, and Skill rules are all in place.
 
 ## Language policy
 
@@ -85,7 +85,7 @@ python3 scripts/validate.py     # structure, fields, enums, word limit, duplicat
 python3 scripts/build_views.py  # regenerate the topic and timeline views from quotes.md
 ```
 
-Current statistics: 3044 quotes (493 tier A, 2551 tier B), 278 verified sources, 22 topics (13 clusters + 9 cross-cutting tags), 1986-10-09 to 2026-12-27. See [`references/quotes-by-topic.md`](references/quotes-by-topic.md), [`references/timeline.md`](references/timeline.md), and [`references/sources.md`](references/sources.md).
+Current statistics: 3168 quotes (499 tier A, 2669 tier B), 292 verified sources, 22 topics (13 clusters + 9 cross-cutting tags), 1986-10-09 to 2026-12-27. See [`references/quotes-by-topic.md`](references/quotes-by-topic.md), [`references/timeline.md`](references/timeline.md), and [`references/sources.md`](references/sources.md).
 
 ## Use as an Agent Skill
 
@@ -143,7 +143,8 @@ Use this repository directory as a skill directory (or copy `SKILL.md`, `quotes.
 - [x] v1.40 expansion: 2708 quotes from 236 sources; added 25 more Hinton co-authored papers (1987–2022) quoted from author-hosted PDF abstracts
 - [x] v1.41 expansion: 2932 quotes from 246 sources; added ten official YouTube uploads (2022–2026): Stanford CS25 GLOM lecture, King's College Cambridge, University of Toronto conversations and Nobel press conference, Valence, The Globe and Mail, On with Kara Swisher, CIC Graham Lecture, Sana AI Summit and Existential Risk Observatory
 - [x] v1.42 expansion: 3044 quotes from 278 sources; added 32 more Hinton co-authored papers (1998–2022) quoted from author-hosted PDF abstracts
-- [ ] Keep expanding beyond 3044 quotes: YouTube interviews, X posts, congressional testimony transcripts, more lectures, and earlier decades
+- [x] v1.43 expansion: 3168 quotes from 292 sources; added 14 text sources (2023–2026) including a 2026 arXiv paper abstract, Variety Q&A, Computerworld Q&A and international/campus reports
+- [ ] Keep expanding beyond 3168 quotes: YouTube interviews, X posts, congressional testimony transcripts, more lectures, and earlier decades
 - [ ] Audit X and new interviews monthly; append new quotes with new IDs and version them
 - [ ] If Chinese translations are wanted later, add them in a separate field or file, never mixed into the English quote entry
 

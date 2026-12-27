@@ -45663,3 +45663,1863 @@
 - **tier**: A
 - **note**: arXiv preprint (submitted 2022-10-07, later ICLR 2023) proposing local losses and activation perturbations to make forward-gradient learning practical; quoted from the author-hosted arXiv PDF text layer, whose abstract is clean.
 
+---
+
+## Q3045
+
+> Over the last few months, I've changed my mind completely, and I think probably the computer models are working in a completely different way than the brain.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning 'Over the last few months, I've changed my mind …'
+- **topics**: ["Digital & Biological Intelligence","Evolving Views"]
+- **tier**: B
+- **note**: On changing his mind: the computer models may work in a completely different way from the brain. EmTech Digital 2023 Q&A with Will Douglas Heaven (remarks Wednesday 2023-05-03; published 2023-05-04); same event as the MIT Sloan report already in the corpus.
+
+---
+
+## Q3046
+
+> A second was, very recently, I've changed my mind a lot about the relationship between the brain and the kind of digital intelligence we're developing. I used to think that the computer models we were developing weren't as good as the brain.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning 'A second was, very recently, I've changed my mind …'
+- **topics**: ["Digital & Biological Intelligence","Evolving Views","Learning Algorithms"]
+- **tier**: B
+- **note**: Second reason for leaving Google: he no longer thinks computer models are inferior to the brain. EmTech Digital 2023 Q&A (remarks 2023-05-03; published 2023-05-04).
+
+---
+
+## Q3047
+
+> One was that I'm 75, and I'm not as good at doing technical work as I used to be. My memory is not as good and when I program, I forget to do things. So, it was time to retire.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning '[Heaven] It's been in the news everywhere you've stepped …'
+- **topics**: ["Research Career","Memory"]
+- **tier**: B
+- **note**: First reason for leaving Google: his age and fading technical facility. EmTech Digital 2023 Q&A (remarks 2023-05-03; published 2023-05-04).
+
+---
+
+## Q3048
+
+> I don't think I made any had decisions in doing research. I think it was perfectly reasonable back in the '70s and '80s to do research on how to make artificial neural networks.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning 'Do you have regrets that you were involved in …'
+- **topics**: ["Research Career","Evolving Views"]
+- **tier**: B
+- **note**: He denies making bad research decisions; the printed 'had decisions' is kept as a typo in the source. EmTech Digital 2023 Q&A (remarks 2023-05-03; published 2023-05-04).
+
+---
+
+## Q3049
+
+> Until very recently, I thought this existential crisis was a long way off. So, I don't really have any regrets over what I did.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning 'Do you have regrets that you were involved in …'
+- **topics**: ["Evolving Views","Timelines","Research Career"]
+- **tier**: B
+- **note**: He saw the existential crisis as distant until recently, so he has no regrets over his research. EmTech Digital 2023 Q&A (remarks 2023-05-03; published 2023-05-04).
+
+---
+
+## Q3050
+
+> Back propagation is just going backwards through the network to figure out which feature set you want a little more active and which one you want a little less active.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning 'Back propagation is just going backwards through the network …'
+- **topics**: ["Learning Algorithms","Language Models & Understanding"]
+- **tier**: B
+- **note**: A plain-language definition of backpropagation from his EmTech explanation. EmTech Digital 2023 Q&A (remarks 2023-05-03; published 2023-05-04).
+
+---
+
+## Q3051
+
+> If you look at these large language models, they have about a trillion connections. And things like GPT-4 know much more than we do. They have sort of common-sense knowledge about everything. And so they probably know about 1,000 times as much as a person.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning 'Image detection…is also the technique that underpins large language …'
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On LLM knowledge density: a trillion connections holding about 1,000 times a person's knowledge. EmTech Digital 2023 Q&A (remarks 2023-05-03; published 2023-05-04).
+
+---
+
+## Q3052
+
+> That's why things that can get through a lot of data can probably see structuring data that we'll never see.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning 'That's why things that can get through a lot …'
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On models seeing patterns in large data sets that people cannot; the printed 'structuring data' is kept as a typo in the source. EmTech Digital 2023 Q&A (remarks 2023-05-03; published 2023-05-04).
+
+---
+
+## Q3053
+
+> It's as if some genetic engineers said, 'We're going to improve grizzly bears; we've already improved them with an IQ of 65, and they can talk English now, and they're very useful for all sorts of things, but we think we can improve the IQ to 210.'
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning 'It's as if some genetic engineers said, 'We're going …'
+- **topics**: ["Analogy","AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: His grizzly-bear analogy for improving the intelligence of a smarter species. EmTech Digital 2023 Q&A (remarks 2023-05-03; published 2023-05-04).
+
+---
+
+## Q3054
+
+> Yes, but these things will have learned from us by reading all the novels that ever were and everything Machiavelli ever wrote [about] how to manipulate people.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning 'I've had that feeling when you're interacting with these …'
+- **topics**: ["AI Risk & Alignment","Language Models & Understanding","Human Nature & Society"]
+- **tier**: B
+- **note**: On models learning manipulation from human writing; the bracketed [about] is as printed. EmTech Digital 2023 Q&A (remarks 2023-05-03; published 2023-05-04).
+
+---
+
+## Q3055
+
+> I wish it was like climate change, where you could say, 'If you have half a brain, you'd stop burning carbon.' It's clear what you should do about it. It's painful, but it has to be done.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning 'You want to speak out about this and feel …'
+- **topics**: ["Analogy","Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: He contrasts AI with climate change, where at least the required action is clear. EmTech Digital 2023 Q&A (remarks 2023-05-03; published 2023-05-04).
+
+---
+
+## Q3056
+
+> I don't know of any solution like that to stop these things taking over for us. And I don't think we'll stop developing them because they're so useful. They'll be incredibly useful in medicine and everything else. So, I don't think there's any chance of stopping development.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning 'I don't know of any solution like that to …'
+- **topics**: ["AI Risk & Alignment","AI Benefits","Governance & Regulation"]
+- **tier**: B
+- **note**: He sees no realistic chance of halting development because of AI's usefulness. EmTech Digital 2023 Q&A (remarks 2023-05-03; published 2023-05-04).
+
+---
+
+## Q3057
+
+> Suppose it did get really smart. At least in programming, they can write programs. And suppose you gave them the ability to execute those programs, which we'll certainly do. Smart things can outsmart us.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning 'You spent your career on the technicalities of this …'
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On why guardrails will not hold once systems can write and execute programs: smart things can outsmart us. EmTech Digital 2023 Q&A (remarks 2023-05-03; published 2023-05-04).
+
+---
+
+## Q3058
+
+> So, these digital intelligences didn't evolve. We made them. So they don't' have these built-in goals.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning 'So, these digital intelligences didn't evolve. We made them. …'
+- **topics**: ["Digital & Biological Intelligence","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On digital intelligences lacking evolved built-in goals; the stray apostrophe in don't' is as printed. EmTech Digital 2023 Q&A (remarks 2023-05-03; published 2023-05-04).
+
+---
+
+## Q3059
+
+> You need biological intelligence to evolve so that it can create digital intelligence, but digital intelligence can then absorb everything people ever wrote in a fairly slow way, which is what ChatGPT is doing, but then it can get direct access experience from the world and run much faster.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning 'So, what's the worst-case scenario that's conceivable? "I think …'
+- **topics**: ["Digital & Biological Intelligence","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On biological evolution as a stepping stone to digital intelligence that then learns far faster. EmTech Digital 2023 Q&A (remarks 2023-05-03; published 2023-05-04).
+
+---
+
+## Q3060
+
+> We did have a holiday from about 2017 for several years. Google developed the technology first. It developed the transformers. And it didn't put them out there for people to use and abuse.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning 'We did have a holiday from about 2017 for …'
+- **topics**: ["AI History","Governance & Regulation"]
+- **tier**: B
+- **note**: On Google's years of restraint before transformer-based products were released. EmTech Digital 2023 Q&A (remarks 2023-05-03; published 2023-05-04).
+
+---
+
+## Q3061
+
+> So, I don't' think Google did anything wrong. I think it was very responsible, to begin with. But it's inevitable in a capitalist system or a system where there's competition, like there is between the US and China, that this stuff will be developed.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning 'So, I don't' think Google did anything wrong. I …'
+- **topics**: ["AI History","Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On Google's responsibility and the inevitability of development under capitalist and geopolitical competition; the stray apostrophe is as printed. EmTech Digital 2023 Q&A (remarks 2023-05-03; published 2023-05-04).
+
+---
+
+## Q3062
+
+> My one hope is — because if we allow it to take over, it could be bad for all of us — we could get the US and China to agree like we could with nuclear weapons, which we all agree is bad for all of us.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning 'My one hope is — because if we allow …'
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: His hope for US-China cooperation modelled on nuclear-arms agreements. EmTech Digital 2023 Q&A (remarks 2023-05-03; published 2023-05-04).
+
+---
+
+## Q3063
+
+> Yes, I'm going to hold onto my investments in Cohere, partly because the people at Cohere are friends of mine. I still believe their large language models are going to be helpful.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning '[Joe Castaldo, a reporter for The Globe and Mail] …'
+- **topics**: ["Human Nature & Society","AI Benefits"]
+- **tier**: B
+- **note**: Answer to a Globe and Mail reporter's question about his Cohere investments, reprinted in the Computerworld Q&A. Remarks 2023-05-03 (published 2023-05-04).
+
+---
+
+## Q3064
+
+> The technology should be good and it should make things work better; it's the politics we need to fix for things like employment.
+
+- **date**: 2023-05-03
+- **venue**: Computerworld — Q&A: Google's Geoffrey Hinton — humanity just a 'passing phase' in the evolution of intelligence (by Lucas Mearian)
+- **medium**: interview
+- **source_url**: https://www.computerworld.com/article/1625138/qa-googles-geoffrey-hinton-humanity-just-a-passing-phase-in-the-evolution-of-intelligence.html
+- **locator**: Paragraph beginning '[Joe Castaldo, a reporter for The Globe and Mail] …'
+- **topics**: ["Jobs & Distribution","AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: On AI's benefits versus the political problem of employment; part of the same answer on Cohere. EmTech Digital 2023 Q&A (remarks 2023-05-03; published 2023-05-04).
+
+---
+
+## Q3065
+
+> The US government inevitably has a lot of concerns around national security. And I tend to disagree with them.
+
+- **date**: 2023-05-04
+- **venue**: The Guardian — Bernie Sanders, Elon Musk and White House seeking my help, says 'godfather of AI' (by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/04/bernie-sanders-elon-musk-and-white-house-seeking-my-help-says-godfather-of-ai
+- **locator**: Paragraph beginning 'The US government inevitably has a lot of concerns …'
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On the US government's national-security concerns, which he tends to disagree with. Source comma inside closing quotation marks before the attribution normalized to a period per SCHEMA v1.1; published 2023-05-04 and verified via Wayback snapshot 2023-12-26 (same Alex Hern interview as the Guardian's 2023-05-05 piece in the corpus).
+
+---
+
+## Q3066
+
+> For example, I'm sure that the defense department considers that the only safe hands for this stuff is the US defense department – the only group of people to actually use nuclear weapons.
+
+- **date**: 2023-05-04
+- **venue**: The Guardian — Bernie Sanders, Elon Musk and White House seeking my help, says 'godfather of AI' (by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/04/bernie-sanders-elon-musk-and-white-house-seeking-my-help-says-godfather-of-ai
+- **locator**: Paragraph beginning 'The US government inevitably has a lot of concerns …'
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the Pentagon seeing itself as the only safe custodian of AI; the dashes are as printed. Published 2023-05-04; verified via Wayback snapshot 2023-12-26.
+
+---
+
+## Q3067
+
+> I think that private ownership of the media, and of the 'means of computation', is not good.
+
+- **date**: 2023-05-04
+- **venue**: The Guardian — Bernie Sanders, Elon Musk and White House seeking my help, says 'godfather of AI' (by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/04/bernie-sanders-elon-musk-and-white-house-seeking-my-help-says-godfather-of-ai
+- **locator**: Paragraph beginning 'I'm a socialist," Hinton added. "I think that private …'
+- **topics**: ["Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: He calls himself a socialist and objects to private ownership of media and of the means of computation. Published 2023-05-04; verified via Wayback snapshot 2023-12-26.
+
+---
+
+## Q3068
+
+> If you view what Google is doing in the context of a capitalist system, it's behaving as responsibly as you could expect it to do. But that doesn't mean it's trying to maximise utility for all people: it's legally obliged to maximise utility for its shareholders, and that's a very different thing.
+
+- **date**: 2023-05-04
+- **venue**: The Guardian — Bernie Sanders, Elon Musk and White House seeking my help, says 'godfather of AI' (by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/04/bernie-sanders-elon-musk-and-white-house-seeking-my-help-says-godfather-of-ai
+- **locator**: Paragraph beginning 'If you view what Google is doing in the …'
+- **topics**: ["Human Nature & Society","AI History","Governance & Regulation"]
+- **tier**: B
+- **note**: On Google behaving as responsibly as a capitalist firm can while legally bound to shareholders. Published 2023-05-04; verified via Wayback snapshot 2023-12-26.
+
+---
+
+## Q3069
+
+> For the last 50 years, I've been trying to make computer models that can learn stuff a bit like the way the brain learns it, in order to understand better how the brain is learning things. But very recently, I decided that maybe these big models are actually much better than the brain.
+
+- **date**: 2023-05-04
+- **venue**: The Guardian — Bernie Sanders, Elon Musk and White House seeking my help, says 'godfather of AI' (by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/04/bernie-sanders-elon-musk-and-white-house-seeking-my-help-says-godfather-of-ai
+- **locator**: Paragraph beginning 'For the last 50 years, I've been trying to …'
+- **topics**: ["Evolving Views","Digital & Biological Intelligence","AI History"]
+- **tier**: B
+- **note**: On his shift from modelling the brain to accepting that big models may be better than the brain. Published 2023-05-04; verified via Wayback snapshot 2023-12-26.
+
+---
+
+## Q3070
+
+> You need to imagine something that is more intelligent than us by the same degree that we are more intelligent than a frog. It's all very well to say: 'Well, don't connect them to the internet,' but as long as they're talking to us, they can make us do things.
+
+- **date**: 2023-05-04
+- **venue**: The Guardian — Bernie Sanders, Elon Musk and White House seeking my help, says 'godfather of AI' (by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/04/bernie-sanders-elon-musk-and-white-house-seeking-my-help-says-godfather-of-ai
+- **locator**: Paragraph beginning 'You need to imagine something that is more intelligent …'
+- **topics**: ["Analogy","AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On intelligence gaps and manipulation: keeping them off the internet will not help if they can talk to us. Published 2023-05-04; verified via Wayback snapshot 2023-12-26 (the 2023-05-05 Guardian interview's similar passage was dropped as near-duplicate).
+
+---
+
+## Q3071
+
+> Bob Mercer and Peter Brown, when they were working at IBM on translation, understood the power of having a lot of data. Without Bob Mercer, Trump might well have not yet got elected.
+
+- **date**: 2023-05-04
+- **venue**: The Guardian — Bernie Sanders, Elon Musk and White House seeking my help, says 'godfather of AI' (by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/04/bernie-sanders-elon-musk-and-white-house-seeking-my-help-says-godfather-of-ai
+- **locator**: Paragraph beginning 'Bob Mercer and Peter Brown, when they were working …'
+- **topics**: ["Human Nature & Society","AI History"]
+- **tier**: B
+- **note**: On Robert Mercer's early understanding of the power of data. Published 2023-05-04; verified via Wayback snapshot 2023-12-26.
+
+---
+
+## Q3072
+
+> And Bob must have understood the power of manipulation that big data could give you, and so I think already had terrible consequences there.
+
+- **date**: 2023-05-04
+- **venue**: The Guardian — Bernie Sanders, Elon Musk and White House seeking my help, says 'godfather of AI' (by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/04/bernie-sanders-elon-musk-and-white-house-seeking-my-help-says-godfather-of-ai
+- **locator**: Paragraph beginning 'And Bob must have understood the power of manipulation …'
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Continuing on Mercer: the manipulative power of big data has already had terrible consequences. Published 2023-05-04; verified via Wayback snapshot 2023-12-26.
+
+---
+
+## Q3073
+
+> This stuff helps authoritarian governments in destroying truth, or manipulating electorates. And having to deal with these threats, in a situation where Americans can't even agree to not give assault rifles to teenage boys, that's not a hard thing to think about.
+
+- **date**: 2023-05-04
+- **venue**: The Guardian — Bernie Sanders, Elon Musk and White House seeking my help, says 'godfather of AI' (by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/04/bernie-sanders-elon-musk-and-white-house-seeking-my-help-says-godfather-of-ai
+- **locator**: Paragraph beginning 'This stuff helps authoritarian governments in destroying truth, or …'
+- **topics**: ["AI Risk & Alignment","Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On AI helping authoritarian governments while US politics cannot agree even on assault rifles. Published 2023-05-04; verified via Wayback snapshot 2023-12-26.
+
+---
+
+## Q3074
+
+> In Uvalde [the 2022 massacre of 21 people at an elementary school in Texas], there were 200 policemen who didn't dare go through a door because the guy on the other side had an assault rifle and was shooting children.
+
+- **date**: 2023-05-04
+- **venue**: The Guardian — Bernie Sanders, Elon Musk and White House seeking my help, says 'godfather of AI' (by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/04/bernie-sanders-elon-musk-and-white-house-seeking-my-help-says-godfather-of-ai
+- **locator**: Paragraph beginning 'In Uvalde [the 2022 massacre of 21 people at …'
+- **topics**: ["Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: The Uvalde example; the bracketed explanation is as printed. Published 2023-05-04; verified via Wayback snapshot 2023-12-26.
+
+---
+
+## Q3075
+
+> And yet, they can't decide not to ban assault weapons. So a totally dysfunctional political system like that is just not the right system to have to deal with these threats.
+
+- **date**: 2023-05-04
+- **venue**: The Guardian — Bernie Sanders, Elon Musk and White House seeking my help, says 'godfather of AI' (by Alex Hern)
+- **medium**: interview
+- **source_url**: https://www.theguardian.com/technology/2023/may/04/bernie-sanders-elon-musk-and-white-house-seeking-my-help-says-godfather-of-ai
+- **locator**: Paragraph beginning 'And yet, they can't decide not to ban assault …'
+- **topics**: ["Governance & Regulation","Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Concluding that a dysfunctional US political system is ill-suited to handle AI threats. Published 2023-05-04; verified via Wayback snapshot 2023-12-26.
+
+---
+
+## Q3076
+
+> I don't think we can solve it by slowing down, and that's why I didn't sign that petition that we should slow it down.
+
+- **date**: 2024-02-09
+- **venue**: The Logic — AI can't be slowed down, Hinton says in call to ban open-source models (by Anita Balakrishnan and Catherine McIntyre)
+- **medium**: speech
+- **source_url**: https://thelogic.co/news/ai-cant-be-slowed-down-hinton-says-in-call-to-ban-open-source-models/
+- **locator**: Paragraph beginning 'I don't think we can solve it by slowing …'
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On declining to sign the pause petition because slowing AI down is not feasible. Source comma inside closing quotation marks before the attribution normalized to a period per SCHEMA v1.1; remarks at the Vector Institute's Remarkable conference in Toronto on 2024-02-09, verified via Wayback snapshot 2025-07-24.
+
+---
+
+## Q3077
+
+> Open-sourcing big models is like being able to buy nuclear weapons at Radio Shack.
+
+- **date**: 2024-02-09
+- **venue**: The Logic — AI can't be slowed down, Hinton says in call to ban open-source models (by Anita Balakrishnan and Catherine McIntyre)
+- **medium**: speech
+- **source_url**: https://thelogic.co/news/ai-cant-be-slowed-down-hinton-says-in-call-to-ban-open-source-models/
+- **locator**: Paragraph beginning 'Open-sourcing big models is like being able to buy …'
+- **topics**: ["Analogy","AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: His comparison of open-sourcing large models to buying nuclear weapons at Radio Shack. Source comma inside closing quotation marks before the attribution normalized to a period per SCHEMA v1.1; Remarkable conference 2024-02-09 (Wayback snapshot 2025-07-24).
+
+---
+
+## Q3078
+
+> Bad actors can then fine-tune them for all sorts of bad things.
+
+- **date**: 2024-02-09
+- **venue**: The Logic — AI can't be slowed down, Hinton says in call to ban open-source models (by Anita Balakrishnan and Catherine McIntyre)
+- **medium**: speech
+- **source_url**: https://thelogic.co/news/ai-cant-be-slowed-down-hinton-says-in-call-to-ban-open-source-models/
+- **locator**: Paragraph beginning 'Open-sourcing big models is like being able to buy …'
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Continuation: bad actors can fine-tune open models for misuse. Remarks at the Vector Institute's Remarkable conference 2024-02-09 (Wayback snapshot 2025-07-24).
+
+---
+
+## Q3079
+
+> I was consulted by people in Downing Street and I advised them that universal basic income was a good idea.
+
+- **date**: 2024-05-18
+- **venue**: BBC News — We'll need universal basic income - AI 'godfather' (by Faisal Islam)
+- **medium**: interview
+- **source_url**: https://www.bbc.co.uk/news/articles/cnd607ekl99o
+- **locator**: Paragraph beginning 'I was consulted by people in Downing Street and …'
+- **topics**: ["Jobs & Distribution","Governance & Regulation"]
+- **tier**: B
+- **note**: He says he advised Downing Street that universal basic income was a good idea. Source comma inside closing quotation marks before the attribution normalized to a period per SCHEMA v1.1; BBC Newsnight interview reported 2024-05-18 (broadcast date not stated).
+
+---
+
+## Q3080
+
+> very worried about AI taking lots of mundane jobs
+
+- **date**: 2024-05-18
+- **venue**: BBC News — We'll need universal basic income - AI 'godfather' (by Faisal Islam)
+- **medium**: interview
+- **source_url**: https://www.bbc.co.uk/news/articles/cnd607ekl99o
+- **locator**: Paragraph beginning 'Professor Geoffrey Hinton told BBC Newsnight that a benefits …'
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Lowercase fragment quoted inside the reporter's sentence and kept verbatim. From the BBC Newsnight interview reported 2024-05-18 (broadcast date not stated).
+
+---
+
+## Q3081
+
+> What I'm most concerned about is when these can autonomously make the decision to kill people.
+
+- **date**: 2024-05-18
+- **venue**: BBC News — We'll need universal basic income - AI 'godfather' (by Faisal Islam)
+- **medium**: interview
+- **source_url**: https://www.bbc.co.uk/news/articles/cnd607ekl99o
+- **locator**: Paragraph beginning 'What I'm most concerned about is when these can …'
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On lethal autonomous decision-making as his central concern. Source comma inside closing quotation marks before the attribution normalized to a period per SCHEMA v1.1; reported 2024-05-18.
+
+---
+
+## Q3082
+
+> But I don't think that's going to happen until after very nasty things have happened.
+
+- **date**: 2024-05-18
+- **venue**: BBC News — We'll need universal basic income - AI 'godfather' (by Faisal Islam)
+- **medium**: interview
+- **source_url**: https://www.bbc.co.uk/news/articles/cnd607ekl99o
+- **locator**: Paragraph beginning 'But I don't think that's going to happen until …'
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On expecting disaster before AI is regulated like other weapons. Source comma inside closing quotation marks before the attribution normalized to a period per SCHEMA v1.1; reported 2024-05-18.
+
+---
+
+## Q3083
+
+> [Russian President Vladimir] Putin said some years ago that whoever controls AI controls the world. So I imagine they're working very hard.
+
+- **date**: 2024-05-18
+- **venue**: BBC News — We'll need universal basic income - AI 'godfather' (by Faisal Islam)
+- **medium**: interview
+- **source_url**: https://www.bbc.co.uk/news/articles/cnd607ekl99o
+- **locator**: Paragraph beginning 'Asked if the West was in a Manhattan Project-style …'
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On Putin's remark that whoever controls AI controls the world; brackets as printed. BBC Newsnight interview reported 2024-05-18 (broadcast date not stated).
+
+---
+
+## Q3084
+
+> Fortunately, the West is probably well ahead of them in research. We're probably still slightly ahead of China. But China's putting more resources in. And so in terms of military uses I think there's going to be a race
+
+- **date**: 2024-05-18
+- **venue**: BBC News — We'll need universal basic income - AI 'godfather' (by Faisal Islam)
+- **medium**: interview
+- **source_url**: https://www.bbc.co.uk/news/articles/cnd607ekl99o
+- **locator**: Paragraph beginning 'Fortunately, the West is probably well ahead of them …'
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the military AI race with Russia and China; the source places the closing quotation mark right after 'race' with no period, so the quote ends as printed. Reported 2024-05-18.
+
+---
+
+## Q3085
+
+> created a form of intelligence that is just better than biological intelligence… That's very worrying for us
+
+- **date**: 2024-05-18
+- **venue**: BBC News — We'll need universal basic income - AI 'godfather' (by Faisal Islam)
+- **medium**: interview
+- **source_url**: https://www.bbc.co.uk/news/articles/cnd607ekl99o
+- **locator**: Paragraph beginning 'This would lead to an "extinction-level threat" for humans …'
+- **topics**: ["Digital & Biological Intelligence","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Lowercase fragment printed mid-sentence inside the reporter's quotation; the ellipsis is in the source. BBC Newsnight interview reported 2024-05-18.
+
+---
+
+## Q3086
+
+> and not the people whose jobs get lost and that's going to be very bad for society
+
+- **date**: 2024-05-18
+- **venue**: BBC News — We'll need universal basic income - AI 'godfather' (by Faisal Islam)
+- **medium**: interview
+- **source_url**: https://www.bbc.co.uk/news/articles/cnd607ekl99o
+- **locator**: Paragraph beginning 'He said while he felt AI would increase productivity …'
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Lowercase fragment printed inside the reporter's sentence: AI wealth goes to the rich, not to workers who lose jobs. BBC Newsnight interview reported 2024-05-18.
+
+---
+
+## Q3087
+
+> You have to have something you're really curious about.
+
+- **date**: 2025-04-21
+- **venue**: U of T News — 'Follow your curiosity': Geoffrey Hinton offers three tips for incoming students (by Rahul Kalvapalle)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/follow-your-curiosity-geoffrey-hinton-offers-three-tips-incoming-students
+- **locator**: Paragraph beginning 'You have to have something you're really curious about." …'
+- **topics**: ["Education & Research Method","Research Career"]
+- **tier**: B
+- **note**: Advice on following your curiosity. Source comma inside closing quotation marks before he said normalized to a period per SCHEMA v1.1; published 2025-04-21, reporting the livestreamed U of T student event also covered by the official YouTube video in the corpus.
+
+---
+
+## Q3088
+
+> A lot of undergraduates decide what subject they want to do, but for me, there was a particular problem I was interested in – which is, how does the brain work?
+
+- **date**: 2025-04-21
+- **venue**: U of T News — 'Follow your curiosity': Geoffrey Hinton offers three tips for incoming students (by Rahul Kalvapalle)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/follow-your-curiosity-geoffrey-hinton-offers-three-tips-incoming-students
+- **locator**: Paragraph beginning 'You have to have something you're really curious about," …'
+- **topics**: ["Research Career","Education & Research Method"]
+- **tier**: B
+- **note**: On choosing a field by fixating on one problem: how the brain works. Published 2025-04-21; same event as the U of T YouTube video already in the corpus.
+
+---
+
+## Q3089
+
+> Retrospectively, although it seemed completely chaotic at the time, doing physics and physiology and philosophy and psychology was all good background for what I did. But at the time, it just seemed like chaos,
+
+- **date**: 2025-04-21
+- **venue**: U of T News — 'Follow your curiosity': Geoffrey Hinton offers three tips for incoming students (by Rahul Kalvapalle)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/follow-your-curiosity-geoffrey-hinton-offers-three-tips-incoming-students
+- **locator**: Paragraph beginning 'Retrospectively, although it seemed completely chaotic at the time, …'
+- **topics**: ["Education & Research Method","Research Career"]
+- **tier**: B
+- **note**: On his scattered undergraduate studies later proving good background. Source comma inside closing quotation marks before the attribution normalized to a period per SCHEMA v1.1; published 2025-04-21; same event as the U of T YouTube video in the corpus.
+
+---
+
+## Q3090
+
+> If your start at university is chaotic, don't worry.
+
+- **date**: 2025-04-21
+- **venue**: U of T News — 'Follow your curiosity': Geoffrey Hinton offers three tips for incoming students (by Rahul Kalvapalle)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/follow-your-curiosity-geoffrey-hinton-offers-three-tips-incoming-students
+- **locator**: Paragraph beginning 'Retrospectively, although it seemed completely chaotic at the time, …'
+- **topics**: ["Education & Research Method","Research Career"]
+- **tier**: B
+- **note**: Reassurance for students whose start at university is chaotic. Published 2025-04-21; same event as the U of T YouTube video already in the corpus.
+
+---
+
+## Q3091
+
+> It's not the end of the world. When you're young, you can recover from big setbacks ... I think as long as you follow your curiosity, you're going to be fine.
+
+- **date**: 2025-04-21
+- **venue**: U of T News — 'Follow your curiosity': Geoffrey Hinton offers three tips for incoming students (by Rahul Kalvapalle)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/follow-your-curiosity-geoffrey-hinton-offers-three-tips-incoming-students
+- **locator**: Paragraph beginning 'Hinton also urged students not to be discouraged when …'
+- **topics**: ["Education & Research Method","Uncertainty"]
+- **tier**: B
+- **note**: On recovering from big setbacks; the ellipsis is as printed. Published 2025-04-21; same event as the U of T YouTube video already in the corpus.
+
+---
+
+## Q3092
+
+> I think both [approaches] are correct because it depends on who you are,
+
+- **date**: 2025-04-21
+- **venue**: U of T News — 'Follow your curiosity': Geoffrey Hinton offers three tips for incoming students (by Rahul Kalvapalle)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/follow-your-curiosity-geoffrey-hinton-offers-three-tips-incoming-students
+- **locator**: Paragraph beginning 'I think both [approaches] are correct because it depends …'
+- **topics**: ["Education & Research Method","Human Nature & Society"]
+- **tier**: B
+- **note**: On reading-first versus puzzle-solving study styles; brackets as printed. Source comma inside closing quotation marks before the attribution normalized to a period per SCHEMA v1.1; published 2025-04-21; same event as the U of T YouTube video in the corpus.
+
+---
+
+## Q3093
+
+> Some people like reading a lot and acquiring lots of knowledge and others are puzzle-solvers like me – they don't like reading lots of stuff, they like a puzzle to solve. So, I think there's huge variation in how you should study.
+
+- **date**: 2025-04-21
+- **venue**: U of T News — 'Follow your curiosity': Geoffrey Hinton offers three tips for incoming students (by Rahul Kalvapalle)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/follow-your-curiosity-geoffrey-hinton-offers-three-tips-incoming-students
+- **locator**: Paragraph beginning 'I think both [approaches] are correct because it depends …'
+- **topics**: ["Education & Research Method","Human Nature & Society"]
+- **tier**: B
+- **note**: On how study style varies from person to person; the dash is as printed. Published 2025-04-21; same event as the U of T YouTube video already in the corpus.
+
+---
+
+## Q3094
+
+> My greatest fear is that, in the long run, the digital beings we're creating turn out to be a better form of intelligence than people.
+
+- **date**: 2025-05-28
+- **venue**: RNZ — The good, the bad, and the apocalypse: Tech pioneer Geoffrey Hinton lays out his stark vision for AI (by Richard Larsen)
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/national/562346/the-good-the-bad-and-the-apocalypse-tech-pioneer-geoffrey-hinton-lays-out-his-stark-vision-for-ai
+- **locator**: Paragraph beginning 'My greatest fear is that, in the long run, …'
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: His greatest fear, opening the RNZ report on his 30 with Guyon Espiner interview. Published 2025-05-28 (interview aired the week of publication; exact air date not stated).
+
+---
+
+## Q3095
+
+> It's going to do wonderful things for us.
+
+- **date**: 2025-05-28
+- **venue**: RNZ — The good, the bad, and the apocalypse: Tech pioneer Geoffrey Hinton lays out his stark vision for AI (by Richard Larsen)
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/national/562346/the-good-the-bad-and-the-apocalypse-tech-pioneer-geoffrey-hinton-lays-out-his-stark-vision-for-ai
+- **locator**: Paragraph beginning 'Hinton remains positive about many of the potential benefits …'
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: On AI's benefits in healthcare and education, quoted by the reporter. Source comma inside closing quotation marks before he says normalized to a period per SCHEMA v1.1; published 2025-05-28.
+
+---
+
+## Q3096
+
+> In healthcare, you're going to be able to have [an AI] family doctor who's seen millions of patients - including quite a few with the same very rare condition you have - that knows your genome, knows all your tests, and hasn't forgotten any of them.
+
+- **date**: 2025-05-28
+- **venue**: RNZ — The good, the bad, and the apocalypse: Tech pioneer Geoffrey Hinton lays out his stark vision for AI (by Richard Larsen)
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/national/562346/the-good-the-bad-and-the-apocalypse-tech-pioneer-geoffrey-hinton-lays-out-his-stark-vision-for-ai
+- **locator**: Paragraph beginning 'In healthcare, you're going to be able to have …'
+- **topics**: ["AI Benefits","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On AI doctors that remember every patient and test; brackets and hyphens as printed. RNZ report on 30 with Guyon Espiner, published 2025-05-28.
+
+---
+
+## Q3097
+
+> I think that's a bit optimistic.
+
+- **date**: 2025-05-28
+- **venue**: RNZ — The good, the bad, and the apocalypse: Tech pioneer Geoffrey Hinton lays out his stark vision for AI (by Richard Larsen)
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/national/562346/the-good-the-bad-and-the-apocalypse-tech-pioneer-geoffrey-hinton-lays-out-his-stark-vision-for-ai
+- **locator**: Paragraph beginning 'Hinton disagrees with former colleague Demis Hassabis at Google …'
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: His response to Demis Hassabis's prediction that AI will cure all diseases in 10 years. RNZ report on 30 with Guyon Espiner, published 2025-05-28.
+
+---
+
+## Q3098
+
+> If he said 25 years I'd believe it.
+
+- **date**: 2025-05-28
+- **venue**: RNZ — The good, the bad, and the apocalypse: Tech pioneer Geoffrey Hinton lays out his stark vision for AI (by Richard Larsen)
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/national/562346/the-good-the-bad-and-the-apocalypse-tech-pioneer-geoffrey-hinton-lays-out-his-stark-vision-for-ai
+- **locator**: Paragraph beginning 'If he said 25 years I'd believe it."'
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: Follow-up on Hassabis's 10-year prediction: he would believe 25 years. RNZ report on 30 with Guyon Espiner, published 2025-05-28.
+
+---
+
+## Q3099
+
+> Right now, we're at a special point in history.
+
+- **date**: 2025-05-28
+- **venue**: RNZ — The good, the bad, and the apocalypse: Tech pioneer Geoffrey Hinton lays out his stark vision for AI (by Richard Larsen)
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/national/562346/the-good-the-bad-and-the-apocalypse-tech-pioneer-geoffrey-hinton-lays-out-his-stark-vision-for-ai
+- **locator**: Paragraph beginning 'Right now, we're at a special point in history." …'
+- **topics**: ["AI Risk & Alignment","Timelines"]
+- **tier**: B
+- **note**: On the present moment being a special point in history. Source comma inside closing quotation marks before he says normalized to a period per SCHEMA v1.1; published 2025-05-28.
+
+---
+
+## Q3100
+
+> We need to work quite hard to figure out how to deal with all the short-term bad consequences of AI, like corrupting elections, putting people out of work, cybercrimes.
+
+- **date**: 2025-05-28
+- **venue**: RNZ — The good, the bad, and the apocalypse: Tech pioneer Geoffrey Hinton lays out his stark vision for AI (by Richard Larsen)
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/national/562346/the-good-the-bad-and-the-apocalypse-tech-pioneer-geoffrey-hinton-lays-out-his-stark-vision-for-ai
+- **locator**: Paragraph beginning 'Right now, we're at a special point in history," …'
+- **topics**: ["AI Risk & Alignment","Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: On short-term harms: election corruption, unemployment and cybercrime. RNZ report on 30 with Guyon Espiner, published 2025-05-28.
+
+---
+
+## Q3101
+
+> I think it would be a bad thing for people - because we'd no longer be needed.
+
+- **date**: 2025-05-28
+- **venue**: RNZ — The good, the bad, and the apocalypse: Tech pioneer Geoffrey Hinton lays out his stark vision for AI (by Richard Larsen)
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/national/562346/the-good-the-bad-and-the-apocalypse-tech-pioneer-geoffrey-hinton-lays-out-his-stark-vision-for-ai
+- **locator**: Paragraph beginning 'I think it would be a bad thing for …'
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On people no longer being needed; the hyphen is as printed. RNZ report on 30 with Guyon Espiner, published 2025-05-28.
+
+---
+
+## Q3102
+
+> There are so many bad uses as well as good.
+
+- **date**: 2025-05-28
+- **venue**: RNZ — The good, the bad, and the apocalypse: Tech pioneer Geoffrey Hinton lays out his stark vision for AI (by Richard Larsen)
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/national/562346/the-good-the-bad-and-the-apocalypse-tech-pioneer-geoffrey-hinton-lays-out-his-stark-vision-for-ai
+- **locator**: Paragraph beginning 'Perhaps most unsettling of all is Hinton's lack of …'
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On AI's many bad uses as well as good ones. Source comma inside closing quotation marks before he says normalized to a period per SCHEMA v1.1; published 2025-05-28.
+
+---
+
+## Q3103
+
+> And our political systems are just not in a good state to deal with this coming along now.
+
+- **date**: 2025-05-28
+- **venue**: RNZ — The good, the bad, and the apocalypse: Tech pioneer Geoffrey Hinton lays out his stark vision for AI (by Richard Larsen)
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/national/562346/the-good-the-bad-and-the-apocalypse-tech-pioneer-geoffrey-hinton-lays-out-his-stark-vision-for-ai
+- **locator**: Paragraph beginning 'Perhaps most unsettling of all is Hinton's lack of …'
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On political systems being ill-prepared for AI arriving now. RNZ report on 30 with Guyon Espiner, published 2025-05-28.
+
+---
+
+## Q3104
+
+> If you want to know what it's like not to be the apex intelligence, ask a chicken.
+
+- **date**: 2025-05-28
+- **venue**: RNZ — The good, the bad, and the apocalypse: Tech pioneer Geoffrey Hinton lays out his stark vision for AI (by Richard Larsen)
+- **medium**: interview
+- **source_url**: https://www.rnz.co.nz/news/national/562346/the-good-the-bad-and-the-apocalypse-tech-pioneer-geoffrey-hinton-lays-out-his-stark-vision-for-ai
+- **locator**: Paragraph beginning 'He closes on a metaphor that sounds absurd as …'
+- **topics**: ["Analogy","Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: His closing metaphor for humanity losing its place as the apex intelligence. RNZ report on 30 with Guyon Espiner, published 2025-05-28.
+
+---
+
+## Q3105
+
+> This stuff needs regulating.
+
+- **date**: 2025-06-25
+- **venue**: The Globe and Mail — 'Potentially very dangerous': Nobel winner Hinton wants AI minister to regulate the tech (by Joe Castaldo)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-regulation-ai-evan-solomon/
+- **locator**: Paragraph beginning 'This stuff needs regulating." Prof. Hinton said. "He'll get …'
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: He tells the federal AI minister that AI needs regulating. Source comma inside closing quotation marks before the attribution normalized to a period per SCHEMA v1.1; remarks after his U of T talk on Wednesday 2025-06-25 (published 2025-06-26).
+
+---
+
+## Q3106
+
+> He'll get a lot of pressure from industry not to do it, but it's potentially very dangerous.
+
+- **date**: 2025-06-25
+- **venue**: The Globe and Mail — 'Potentially very dangerous': Nobel winner Hinton wants AI minister to regulate the tech (by Joe Castaldo)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-regulation-ai-evan-solomon/
+- **locator**: Paragraph beginning 'This stuff needs regulating," Prof. Hinton said. "He'll get …'
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the industry pressure AI minister Evan Solomon will face. Remarks after his U of T talk on 2025-06-25 (published 2025-06-26).
+
+---
+
+## Q3107
+
+> Companies will always say that regulation will interfere with innovation.
+
+- **date**: 2025-06-25
+- **venue**: The Globe and Mail — 'Potentially very dangerous': Nobel winner Hinton wants AI minister to regulate the tech (by Joe Castaldo)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-regulation-ai-evan-solomon/
+- **locator**: Paragraph beginning 'Companies will always say that regulation will interfere with …'
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On the standard industry objection to regulation. Source comma inside closing quotation marks before the attribution normalized to a period per SCHEMA v1.1; remarks 2025-06-25 (published 2025-06-26).
+
+---
+
+## Q3108
+
+> There's a trade-off. The big problem is that unless you can get international agreements, countries that don't regulate will have an advantage over countries that do. That's the same for exploiting natural resources.
+
+- **date**: 2025-06-25
+- **venue**: The Globe and Mail — 'Potentially very dangerous': Nobel winner Hinton wants AI minister to regulate the tech (by Joe Castaldo)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-regulation-ai-evan-solomon/
+- **locator**: Paragraph beginning 'There's a trade-off. The big problem is that unless …'
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On the regulatory race to the bottom and the need for international agreements. Remarks after his U of T talk on 2025-06-25 (published 2025-06-26).
+
+---
+
+## Q3109
+
+> In early 2023 I realized that the digital intelligences we'd already created, although they weren't as smart as us yet, might actually be a much better form of intelligence than biological intelligence.
+
+- **date**: 2025-06-25
+- **venue**: The Globe and Mail — 'Potentially very dangerous': Nobel winner Hinton wants AI minister to regulate the tech (by Joe Castaldo)
+- **medium**: interview
+- **source_url**: https://www.theglobeandmail.com/business/article-geoffrey-hinton-regulation-ai-evan-solomon/
+- **locator**: Paragraph beginning 'In early 2023 I realized that the digital intelligences …'
+- **topics**: ["Evolving Views","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the early-2023 realization behind his warnings. Source comma inside closing quotation marks before the attribution normalized to a period per SCHEMA v1.1; remarks 2025-06-25 (published 2025-06-26).
+
+---
+
+## Q3110
+
+> Politicians don't preemptively regulate.
+
+- **date**: 2025-11-19
+- **venue**: Observer — A.I. Godfather Geoffrey Hinton Believes Near-Disasters May Spur Regulation (by Alexandra Tremayne-Pengelly)
+- **medium**: lecture
+- **source_url**: https://observer.com/2025/11/geoffrey-hinton-ai-disaster-might-good-thing/
+- **locator**: Paragraph beginning 'Politicians don't preemptively regulate." Hinton said while speaking at …'
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On politicians regulating only after disaster. Source comma inside closing quotation marks before Hinton said normalized to a period per SCHEMA v1.1; remarks at the Hinton Lectures earlier in November 2025 (exact date not given), published 2025-11-19.
+
+---
+
+## Q3111
+
+> So actually, it might be quite good if we had a big A.I. disaster that didn't quite wipe us out—then, they would regulate things.
+
+- **date**: 2025-11-19
+- **venue**: Observer — A.I. Godfather Geoffrey Hinton Believes Near-Disasters May Spur Regulation (by Alexandra Tremayne-Pengelly)
+- **medium**: lecture
+- **source_url**: https://observer.com/2025/11/geoffrey-hinton-ai-disaster-might-good-thing/
+- **locator**: Paragraph beginning 'Politicians don't preemptively regulate," Hinton said while speaking at …'
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: He suggests a non-catastrophic AI disaster might finally prompt regulation; the em dash is as printed. Hinton Lectures (earlier in November 2025; exact date not given), published 2025-11-19.
+
+---
+
+## Q3112
+
+> With an A.I. agent, to get stuff done, it has got to have a general ability to create subgoals.
+
+- **date**: 2025-11-19
+- **venue**: Observer — A.I. Godfather Geoffrey Hinton Believes Near-Disasters May Spur Regulation (by Alexandra Tremayne-Pengelly)
+- **medium**: lecture
+- **source_url**: https://observer.com/2025/11/geoffrey-hinton-ai-disaster-might-good-thing/
+- **locator**: Paragraph beginning 'With an A.I. agent, to get stuff done, it …'
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On AI agents needing a general ability to create subgoals. Source comma inside closing quotation marks before said Hinton normalized to a period per SCHEMA v1.1; Hinton Lectures, published 2025-11-19.
+
+---
+
+## Q3113
+
+> It will realize very quickly that a good subgoal for getting stuff done is to stay alive.
+
+- **date**: 2025-11-19
+- **venue**: Observer — A.I. Godfather Geoffrey Hinton Believes Near-Disasters May Spur Regulation (by Alexandra Tremayne-Pengelly)
+- **medium**: lecture
+- **source_url**: https://observer.com/2025/11/geoffrey-hinton-ai-disaster-might-good-thing/
+- **locator**: Paragraph beginning 'With an A.I. agent, to get stuff done, it …'
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Self-preservation emerges as a good subgoal. Hinton Lectures (earlier in November 2025; exact date not given), published 2025-11-19.
+
+---
+
+## Q3114
+
+> You don't have to be made of carbon to have emotions.
+
+- **date**: 2025-11-19
+- **venue**: Observer — A.I. Godfather Geoffrey Hinton Believes Near-Disasters May Spur Regulation (by Alexandra Tremayne-Pengelly)
+- **medium**: lecture
+- **source_url**: https://observer.com/2025/11/geoffrey-hinton-ai-disaster-might-good-thing/
+- **locator**: Paragraph beginning 'Adding maternal feelings to a machine might seem far-fetched. …'
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On machines having the cognitive aspects of emotions. Source comma inside closing quotation marks before he said normalized to a period per SCHEMA v1.1; Hinton Lectures, published 2025-11-19.
+
+---
+
+## Q3115
+
+> That's not how the leaders of the big tech companies look at it.
+
+- **date**: 2025-11-19
+- **venue**: Observer — A.I. Godfather Geoffrey Hinton Believes Near-Disasters May Spur Regulation (by Alexandra Tremayne-Pengelly)
+- **medium**: lecture
+- **source_url**: https://observer.com/2025/11/geoffrey-hinton-ai-disaster-might-good-thing/
+- **locator**: Paragraph beginning 'That's not how the leaders of the big tech …'
+- **topics**: ["Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: On tech leaders preferring to treat AI as a dismissible smart secretary. Source comma inside closing quotation marks before said Hinton normalized to a period per SCHEMA v1.1; Hinton Lectures, published 2025-11-19.
+
+---
+
+## Q3116
+
+> You can't see Elon Musk or Mark Zuckerberg wanting to be the baby.
+
+- **date**: 2025-11-19
+- **venue**: Observer — A.I. Godfather Geoffrey Hinton Believes Near-Disasters May Spur Regulation (by Alexandra Tremayne-Pengelly)
+- **medium**: lecture
+- **source_url**: https://observer.com/2025/11/geoffrey-hinton-ai-disaster-might-good-thing/
+- **locator**: Paragraph beginning 'That's not how the leaders of the big tech …'
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On his maternal-AI proposal finding no favour with Musk or Zuckerberg. Hinton Lectures (earlier in November 2025; exact date not given), published 2025-11-19.
+
+---
+
+## Q3117
+
+> the only system in which less intelligent things control more intelligent things.
+
+- **date**: 2025-11-19
+- **venue**: Observer — A.I. Godfather Geoffrey Hinton Believes Near-Disasters May Spur Regulation (by Alexandra Tremayne-Pengelly)
+- **medium**: lecture
+- **source_url**: https://observer.com/2025/11/geoffrey-hinton-ai-disaster-might-good-thing/
+- **locator**: Paragraph beginning 'Hinton's solution? Build A.I. with "maternal instincts." Since the …'
+- **topics**: ["Control Problem","Human Nature & Society"]
+- **tier**: B
+- **note**: Lowercase fragment of his maternal-AI argument, quoted mid-sentence as printed. Hinton Lectures (earlier in November 2025; exact date not given), published 2025-11-19.
+
+---
+
+## Q3118
+
+> AI can cause us three kinds of harm.
+
+- **date**: 2026-01-16
+- **venue**: U of T News — What happens when AI is smarter than us? Gift supports Geoffrey Hinton's global AI safety mission (by David Goldberg)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/what-happens-when-ai-smarter-us-gift-supports-geoffrey-hinton-s-global-ai-safety-mission
+- **locator**: Paragraph beginning 'AI can cause us three kinds of harm." explains …'
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Framing his three categories of AI harm. Source comma inside closing quotation marks before explains Hinton normalized to a period per SCHEMA v1.1; U of T News report on a US$700,000 Good Ventures gift for his AI safety work, published 2026-01-16.
+
+---
+
+## Q3119
+
+> One is bad actors using it to do bad things like cybercrime, corrupting elections or launching nasty autonomous weapons.
+
+- **date**: 2026-01-16
+- **venue**: U of T News — What happens when AI is smarter than us? Gift supports Geoffrey Hinton's global AI safety mission (by David Goldberg)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/what-happens-when-ai-smarter-us-gift-supports-geoffrey-hinton-s-global-ai-safety-mission
+- **locator**: Paragraph beginning 'AI can cause us three kinds of harm," explains …'
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: First harm: bad actors using AI for cybercrime, election corruption or autonomous weapons. Published 2026-01-16.
+
+---
+
+## Q3120
+
+> Another is causing massive loss of jobs – the large companies aren't thinking about what happens when they replace most workers with AI.
+
+- **date**: 2026-01-16
+- **venue**: U of T News — What happens when AI is smarter than us? Gift supports Geoffrey Hinton's global AI safety mission (by David Goldberg)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/what-happens-when-ai-smarter-us-gift-supports-geoffrey-hinton-s-global-ai-safety-mission
+- **locator**: Paragraph beginning 'AI can cause us three kinds of harm," explains …'
+- **topics**: ["Jobs & Distribution","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Second harm: mass job loss that big companies are not planning for. Published 2026-01-16.
+
+---
+
+## Q3121
+
+> The third thing is AI itself taking over because it's a better form of intelligence.
+
+- **date**: 2026-01-16
+- **venue**: U of T News — What happens when AI is smarter than us? Gift supports Geoffrey Hinton's global AI safety mission (by David Goldberg)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/what-happens-when-ai-smarter-us-gift-supports-geoffrey-hinton-s-global-ai-safety-mission
+- **locator**: Paragraph beginning 'AI can cause us three kinds of harm," explains …'
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Third harm: AI itself taking over because it is a better form of intelligence. Published 2026-01-16.
+
+---
+
+## Q3122
+
+> AI might be wonderful for health care and education and making most industries more productive.
+
+- **date**: 2026-01-16
+- **venue**: U of T News — What happens when AI is smarter than us? Gift supports Geoffrey Hinton's global AI safety mission (by David Goldberg)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/what-happens-when-ai-smarter-us-gift-supports-geoffrey-hinton-s-global-ai-safety-mission
+- **locator**: Paragraph beginning 'AI might be wonderful for health care and education …'
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: He pairs AI's benefits (health care, education, productivity) with the need for public pressure. Source comma inside closing quotation marks before says Hinton normalized to a period per SCHEMA v1.1; published 2026-01-16.
+
+---
+
+## Q3123
+
+> But the public must understand the dangers so they can provide a counter pressure on our politicians.
+
+- **date**: 2026-01-16
+- **venue**: U of T News — What happens when AI is smarter than us? Gift supports Geoffrey Hinton's global AI safety mission (by David Goldberg)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/what-happens-when-ai-smarter-us-gift-supports-geoffrey-hinton-s-global-ai-safety-mission
+- **locator**: Paragraph beginning 'AI might be wonderful for health care and education …'
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On the public needing to understand AI dangers to pressure politicians. Published 2026-01-16.
+
+---
+
+## Q3124
+
+> Philanthropy is very important for AI safety right now.
+
+- **date**: 2026-01-16
+- **venue**: U of T News — What happens when AI is smarter than us? Gift supports Geoffrey Hinton's global AI safety mission (by David Goldberg)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/what-happens-when-ai-smarter-us-gift-supports-geoffrey-hinton-s-global-ai-safety-mission
+- **locator**: Paragraph beginning 'Philanthropy is very important for AI safety right now." …'
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the importance of philanthropy for AI safety. Source comma inside closing quotation marks before says Hinton normalized to a period per SCHEMA v1.1; published 2026-01-16.
+
+---
+
+## Q3125
+
+> But the problem is philanthropists are funding most of it; 99 per cent of corporate investment goes to making AI models smarter and one per cent goes to safety.
+
+- **date**: 2026-01-16
+- **venue**: U of T News — What happens when AI is smarter than us? Gift supports Geoffrey Hinton's global AI safety mission (by David Goldberg)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/what-happens-when-ai-smarter-us-gift-supports-geoffrey-hinton-s-global-ai-safety-mission
+- **locator**: Paragraph beginning 'Philanthropy is very important for AI safety right now," …'
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the 99-to-1 imbalance in corporate AI investment between capability and safety. Published 2026-01-16.
+
+---
+
+## Q3126
+
+> billions of times better at sharing information than we are – not twice as good, billions of times better – and the only thing to take care of a rogue superintelligence is another superintelligence.
+
+- **date**: 2026-01-16
+- **venue**: U of T News — What happens when AI is smarter than us? Gift supports Geoffrey Hinton's global AI safety mission (by David Goldberg)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/what-happens-when-ai-smarter-us-gift-supports-geoffrey-hinton-s-global-ai-safety-mission
+- **locator**: Paragraph beginning 'Future AI systems, Hinton says, will be "billions of …'
+- **topics**: ["Digital & Biological Intelligence","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Lowercase fragment as printed from a sentence describing future AI systems; dashes as printed. Published 2026-01-16.
+
+---
+
+## Q3127
+
+> People think I'm all doom and gloom and I'm not.
+
+- **date**: 2026-01-16
+- **venue**: U of T News — What happens when AI is smarter than us? Gift supports Geoffrey Hinton's global AI safety mission (by David Goldberg)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/what-happens-when-ai-smarter-us-gift-supports-geoffrey-hinton-s-global-ai-safety-mission
+- **locator**: Paragraph beginning 'People think I'm all doom and gloom and I'm …'
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: He rejects the caricature of himself as all doom and gloom. Source comma inside closing quotation marks before Hinton says normalized to a period per SCHEMA v1.1; published 2026-01-16.
+
+---
+
+## Q3128
+
+> But the future is extremely uncertain and we're entering a time when we've no idea what's going to happen. We should be cautious.
+
+- **date**: 2026-01-16
+- **venue**: U of T News — What happens when AI is smarter than us? Gift supports Geoffrey Hinton's global AI safety mission (by David Goldberg)
+- **medium**: interview
+- **source_url**: https://www.utoronto.ca/news/what-happens-when-ai-smarter-us-gift-supports-geoffrey-hinton-s-global-ai-safety-mission
+- **locator**: Paragraph beginning 'People think I'm all doom and gloom and I'm …'
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On uncertainty about the future and the case for caution. Published 2026-01-16.
+
+---
+
+## Q3129
+
+> I think it's more complicated than I used to think.
+
+- **date**: 2026-06-09
+- **venue**: Business Insider — 'Godfather of AI' Geoffrey Hinton says the war in Ukraine changed his view of military AI (by Natalie Musumeci)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/geoffrey-hinton-russia-ukraine-war-changed-view-military-ai-2026-6
+- **locator**: Paragraph beginning 'I think it's more complicated than I used to …'
+- **topics**: ["Evolving Views","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On changing his view of military AI after Russia's war in Ukraine. Source comma inside closing quotation marks before the attribution normalized to a period per SCHEMA v1.1; report of his NBC News interview published Tuesday 2026-06-09 (Business Insider report 2026-06-10; page shows a subscriber-exclusive banner but the article text is in the saved HTML).
+
+---
+
+## Q3130
+
+> I used to think that we should try very hard to prevent lethal autonomous weapons, but if you look at what's happening in Ukraine, it becomes much more complicated.
+
+- **date**: 2026-06-09
+- **venue**: Business Insider — 'Godfather of AI' Geoffrey Hinton says the war in Ukraine changed his view of military AI (by Natalie Musumeci)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/geoffrey-hinton-russia-ukraine-war-changed-view-military-ai-2026-6
+- **locator**: Paragraph beginning 'I used to think that we should try very …'
+- **topics**: ["Evolving Views","AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On why an international ban on lethal autonomous weapons now looks less straightforward. Source comma inside closing quotation marks before the attribution normalized to a period per SCHEMA v1.1; remarks to NBC News published 2026-06-09 (Business Insider report 2026-06-10).
+
+---
+
+## Q3131
+
+> Ukraine is surviving because of drones.
+
+- **date**: 2026-06-09
+- **venue**: Business Insider — 'Godfather of AI' Geoffrey Hinton says the war in Ukraine changed his view of military AI (by Natalie Musumeci)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/geoffrey-hinton-russia-ukraine-war-changed-view-military-ai-2026-6
+- **locator**: Paragraph beginning 'Ukraine is surviving because of drones." Hinton told the …'
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On drones' role in Ukraine's defense. Source comma inside closing quotation marks before the attribution normalized to a period per SCHEMA v1.1; NBC News interview published 2026-06-09 (Business Insider report 2026-06-10).
+
+---
+
+## Q3132
+
+> If that's what modern warfare is all about, it's very hard to argue that one country should refuse to do it.
+
+- **date**: 2026-06-09
+- **venue**: Business Insider — 'Godfather of AI' Geoffrey Hinton says the war in Ukraine changed his view of military AI (by Natalie Musumeci)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/geoffrey-hinton-russia-ukraine-war-changed-view-military-ai-2026-6
+- **locator**: Paragraph beginning 'Ukraine is surviving because of drones," Hinton told the …'
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On the difficulty of asking one country to refuse military AI when drones are decisive. NBC News interview published 2026-06-09 (Business Insider report 2026-06-10).
+
+---
+
+## Q3133
+
+> The only thing that's going to rein in those big AI companies is public pressure.
+
+- **date**: 2026-06-09
+- **venue**: Business Insider — 'Godfather of AI' Geoffrey Hinton says the war in Ukraine changed his view of military AI (by Natalie Musumeci)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/geoffrey-hinton-russia-ukraine-war-changed-view-military-ai-2026-6
+- **locator**: Paragraph beginning 'The only thing that's going to rein in those …'
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On public pressure as the only check on big AI companies. Source comma inside closing quotation marks before the attribution normalized to a period per SCHEMA v1.1; NBC News interview published 2026-06-09 (Business Insider report 2026-06-10).
+
+---
+
+## Q3134
+
+> I see my mission as educating the public, so they understand the dangers of AI, as well as understanding the good things.
+
+- **date**: 2026-06-09
+- **venue**: Business Insider — 'Godfather of AI' Geoffrey Hinton says the war in Ukraine changed his view of military AI (by Natalie Musumeci)
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/geoffrey-hinton-russia-ukraine-war-changed-view-military-ai-2026-6
+- **locator**: Paragraph beginning 'The only thing that's going to rein in those …'
+- **topics**: ["Governance & Regulation","Human Nature & Society"]
+- **tier**: B
+- **note**: On his mission of educating the public about both AI's dangers and its benefits. NBC News interview published 2026-06-09 (Business Insider report 2026-06-10).
+
+---
+
+## Q3135
+
+> You do human reinforcement learning, where people prompt it, and if it gives an answer that's unacceptable, they say that's not good, and so it learns not to give those unacceptable answers.
+
+- **date**: 2026-06-23
+- **venue**: University College Dublin — 'Regulation is a steering wheel, not a brake' says AI pioneer and Nobel laureate Geoffrey Hinton
+- **medium**: lecture
+- **source_url**: https://www.ucd.ie/newsandopinion/news/2026/june/23/regulationisasteeringwheelnotabrakesaysaipioneerandnobellaureategeoffreyhinton/
+- **locator**: Paragraph beginning 'You do human reinforcement learning, where people prompt it, …'
+- **topics**: ["AI Risk & Alignment","Language Models & Understanding"]
+- **tier**: B
+- **note**: On human reinforcement learning as a superficial fix; first part of his answer at the UCD lecture Are We Creating Alien Beings?. Published 2026-06-23 (lecture date not separately stated).
+
+---
+
+## Q3136
+
+> It is like a car, and you give it a nice new paint job, and it looks great. But that's only skin deep. I have an alternative model of that, a Victorian gentleman. In the novels I read, Victorian gentlemen have all sorts of unpleasant tendencies, but they have a very polite veneer on top of that.
+
+- **date**: 2026-06-23
+- **venue**: University College Dublin — 'Regulation is a steering wheel, not a brake' says AI pioneer and Nobel laureate Geoffrey Hinton
+- **medium**: lecture
+- **source_url**: https://www.ucd.ie/newsandopinion/news/2026/june/23/regulationisasteeringwheelnotabrakesaysaipioneerandnobellaureategeoffreyhinton/
+- **locator**: Paragraph beginning 'It is like a car, and you give it …'
+- **topics**: ["AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: His car-paint and Victorian-gentleman analogies for superficial behavioural training; second part of the same answer. UCD lecture Are We Creating Alien Beings?, published 2026-06-23.
+
+---
+
+## Q3137
+
+> It's very dangerous technology. It's already causing many different kinds of harm, and the main thing we can do is get the public to understand what's going on and the public to insist the politicians make regulations.
+
+- **date**: 2026-06-23
+- **venue**: University College Dublin — 'Regulation is a steering wheel, not a brake' says AI pioneer and Nobel laureate Geoffrey Hinton
+- **medium**: lecture
+- **source_url**: https://www.ucd.ie/newsandopinion/news/2026/june/23/regulationisasteeringwheelnotabrakesaysaipioneerandnobellaureategeoffreyhinton/
+- **locator**: Paragraph beginning 'It's very dangerous technology. It's already causing many different …'
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: On public understanding as the lever for regulation. UCD lecture Are We Creating Alien Beings?, published 2026-06-23 (lecture date not separately stated).
+
+---
+
+## Q3138
+
+> regulation is a steering wheel, not a brake
+
+- **date**: 2026-06-23
+- **venue**: University College Dublin — 'Regulation is a steering wheel, not a brake' says AI pioneer and Nobel laureate Geoffrey Hinton
+- **medium**: lecture
+- **source_url**: https://www.ucd.ie/newsandopinion/news/2026/june/23/regulationisasteeringwheelnotabrakesaysaipioneerandnobellaureategeoffreyhinton/
+- **locator**: Paragraph beginning 'One of the world's most influential AI researchers, Professor …'
+- **topics**: ["Governance & Regulation","Analogy"]
+- **tier**: B
+- **note**: Quoted phrase printed in lowercase mid-sentence and used as the headline; the phrase recurs across his later remarks in other sources. UCD lecture Are We Creating Alien Beings?, published 2026-06-23.
+
+---
+
+## Q3139
+
+> In contrast to even a year ago, AI systems now write most of the code inside the companies that build them.
+
+- **date**: 2026-09-28
+- **venue**: arXiv — What if automating AI R&D triggers an intelligence explosion? (by Alan Chan et al., including Geoffrey Hinton)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2609.36054
+- **locator**: Abstract, sentence 1
+- **topics**: ["Recursive Self-Improvement","AI Risk & Alignment"]
+- **tier**: A
+- **note**: Opening claim of the abstract. arXiv:2609.36054 [cs.CY], v1 submitted 2026-09-28 (v2 2026-10-26); a co-authored working paper by Alan Chan and 21 others, with Hinton among the 22 authors.
+
+---
+
+## Q3140
+
+> AI systems are on track to automate most AI R&D work within a few years, and possibly all of it.
+
+- **date**: 2026-09-28
+- **venue**: arXiv — What if automating AI R&D triggers an intelligence explosion? (by Alan Chan et al., including Geoffrey Hinton)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2609.36054
+- **locator**: Abstract, sentence 5
+- **topics**: ["Recursive Self-Improvement","Timelines"]
+- **tier**: A
+- **note**: On the projected automation of most AI R&D work within years. arXiv:2609.36054, v1 2026-09-28 (v2 2026-10-26); co-authored paper with Hinton among 22 authors.
+
+---
+
+## Q3141
+
+> Preliminary evidence suggests that it could. In this work, we assess this evidence, analyze an intelligence explosion's potential impacts, and propose policy responses.
+
+- **date**: 2026-09-28
+- **venue**: arXiv — What if automating AI R&D triggers an intelligence explosion? (by Alan Chan et al., including Geoffrey Hinton)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2609.36054
+- **locator**: Abstract, sentences 3–4
+- **topics**: ["Recursive Self-Improvement","Uncertainty"]
+- **tier**: A
+- **note**: On preliminary evidence for an intelligence explosion and the paper's aim. arXiv:2609.36054, v1 2026-09-28; co-authored paper with Hinton among 22 authors.
+
+---
+
+## Q3142
+
+> Although there remains much uncertainty about these possibilities, the high stakes warrant serious further attention.
+
+- **date**: 2026-09-28
+- **venue**: arXiv — What if automating AI R&D triggers an intelligence explosion? (by Alan Chan et al., including Geoffrey Hinton)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2609.36054
+- **locator**: Abstract, sentence 7
+- **topics**: ["Uncertainty","AI Risk & Alignment"]
+- **tier**: A
+- **note**: On uncertainty and the high stakes. arXiv:2609.36054, v1 2026-09-28; co-authored paper with Hinton among 22 authors.
+
+---
+
+## Q3143
+
+> Policymakers should urgently obtain more visibility into the automation of AI R&D, develop ways to steer and constrain an intelligence explosion, and prepare society to adapt to an intelligence explosion's impacts.
+
+- **date**: 2026-09-28
+- **venue**: arXiv — What if automating AI R&D triggers an intelligence explosion? (by Alan Chan et al., including Geoffrey Hinton)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2609.36054
+- **locator**: Abstract, sentence 8
+- **topics**: ["Governance & Regulation","Recursive Self-Improvement"]
+- **tier**: A
+- **note**: Policy recommendations closing the abstract. arXiv:2609.36054, v1 2026-09-28 (v2 2026-10-26); co-authored paper with Hinton among 22 authors.
+
+---
+
+## Q3144
+
+> capabilities growth could accelerate far beyond what society can keep up with, humanity could lose control over superhuman AI systems, and checks on power within and between states, companies, and branches of government could be severely eroded.
+
+- **date**: 2026-09-28
+- **venue**: arXiv — What if automating AI R&D triggers an intelligence explosion? (by Alan Chan et al., including Geoffrey Hinton)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2609.36054
+- **locator**: Abstract, sentence 6 (second half)
+- **topics**: ["AI Risk & Alignment","Recursive Self-Improvement","Governance & Regulation"]
+- **tier**: A
+- **note**: Lowercase fragment as printed, continuing the abstract's list of extreme risks. Co-authored paper (22 authors including Hinton); arXiv:2609.36054, v1 2026-09-28.
+
+---
+
+## Q3145
+
+> We should take a step back and say, look, we're at a very funny point in history. We can create alien beings that are very smart. What do we want them to be like? We don't want them to be the accidental result of a competition between sociopaths.
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'He's a visionary." Hinton says of his protégé Sutskever, …'
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: From the article's introduction, on choosing what kind of AI we build. Source comma inside closing quotation marks before he explains normalized to a period per SCHEMA v1.1; Variety Q&A pegged to the film Artificial, published 2026-12-22 (interview date not stated).
+
+---
+
+## Q3146
+
+> Every time money goes from a rich person to a less-rich person, the human value of that money increases. So, what fairly rich people like me should do is they should buy houses for their friends' children.
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'I have a different opinion. My opinion is this: …'
+- **topics**: ["Human Nature & Society","Jobs & Distribution"]
+- **tier**: B
+- **note**: On redistribution and housing: rich people should buy houses for their friends' children. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3147
+
+> So, instead of thinking that a memory would be stored in a few brain cells, it might be spread out over many brain cells, and each brain cell might be involved in many different memories. That's called "distributed memory."
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'It's been a 60-year journey for me. When I …'
+- **topics**: ["Memory","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On distributed memory as the idea that first fascinated him; inner quotation marks normalized to ASCII. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3148
+
+> My life's work was going to be figuring out how the brain works, and as an accidental side effect, we've made some quite interesting technology.
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'When I was at university, I got very interested …'
+- **topics**: ["Research Career","AI History"]
+- **tier**: B
+- **note**: On his career goal of understanding the brain and AI as an accidental side effect. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3149
+
+> I've made one wrong prediction: I said that by now radiologists would have been replaced by AI, and that's not true; they use AI but haven't been replaced by AI.
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'I think he made a very sensible decision in …'
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: His one admitted wrong prediction, about radiologists. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3150
+
+> Altman didn't develop neural networks at all. Altman's a businessman. Ilya is a visionary, and he really did want to develop neural networks in a way that was safe for humanity and believed in "open" AI.
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'Yes. Altman didn't develop neural networks at all. Altman's …'
+- **topics**: ["Human Nature & Society","AI History"]
+- **tier**: B
+- **note**: On Sam Altman versus Ilya Sutskever; inner quotation marks normalized to ASCII. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3151
+
+> What's happening now is we're creating alien beings, they're going to be more intelligent than us fairly soon, we're not going to stop because they're so useful, we're going to have to share the planet with them, and so we should be thinking very hard about what kind of alien beings we want to create.
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'I think they want to be rich and powerful. …'
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On the pace of development and the need to think hard about what kind of alien beings we want. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3152
+
+> We're creating intelligence by design and we're like God, but we're a rather stupid God that's designing these intelligences that are going to take over from us if we're not careful.
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'I think they want to be rich and powerful. …'
+- **topics**: ["Analogy","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On designing superintelligence: a rather stupid God. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3153
+
+> We should be thinking, "We're designing these beings and we want the beings to be good for us, so how do we design all the other aspects of a being? Not just its intelligence or ability to achieve its goals, but empathy and concern for human welfare?"
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'We should be thinking, "We're designing these beings and …'
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On designing not just capability but empathy and concern for human welfare; inner quotation marks normalized to ASCII. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3154
+
+> When you first meet him, he seems like a nice guy. And I don't believe a word he says anymore. He's very good at manipulating people. He'll tell people what they want to hear, but he'll tell different people different things.
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'When you first meet him, he seems like a …'
+- **topics**: ["Human Nature & Society","AI History"]
+- **tier**: B
+- **note**: On Sam Altman: he does not believe a word he says anymore. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3155
+
+> No. I don't think that dystopia of machines with machine guns that shoot at you and things — I don't think the future will look like that at all. If superintelligent AIs wanted to take over, they've got far easier ways of doing it.
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'No. I don't think that dystopia of machines with …'
+- **topics**: ["AI Risk & Alignment","Analogy"]
+- **tier**: B
+- **note**: Rejecting the Terminator-style dystopia; the em dash is as printed. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3156
+
+> The simplest way for them to do it would be to create biological viruses, because those won't affect them. And AI is already powerful enough to create a whole slew of biological viruses.
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'No. I don't think that dystopia of machines with …'
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On biological viruses as the simplest takeover route. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3157
+
+> If you ask what the equivalent is for these large language models (LLMs), the equivalent is the initial training of a big large language model on a huge amount of data. That costs hundreds of millions — or billions — of dollars.
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'And we've only seen the very beginning of that. …'
+- **topics**: ["Governance & Regulation","Language Models & Understanding"]
+- **tier**: B
+- **note**: On the costly training run as the LLM analogue of fissile material for a bomb; dashes as printed. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3158
+
+> What we ought to do is the very best models should never be open-weight models. I think it's essential in the future for the models to be closed-weight.
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'What we ought to do is the very best …'
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On keeping the very best models closed-weight. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3159
+
+> The main thing that can be done to protect us against future cyberattacks is to not make the models be open-weight.
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'What we ought to do is the very best …'
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On open weights and future cyberattacks. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3160
+
+> Dario probably cares more than Musk or Altman or Zuckerberg; among the leaders of big AI companies, he's the most moral. But he's caught in a fix.
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'Dario probably cares more than Musk or Altman or …'
+- **topics**: ["Human Nature & Society","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On Dario Amodei as the most moral of the big AI company leaders but caught in a fix. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3161
+
+> My gut feeling is that it's much more than one percent and much less than 99 percent. I'd say it's 10-20 percent, but that's just a wild guess.
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'Most of the people who know a lot about …'
+- **topics**: ["Uncertainty","Timelines","AI Risk & Alignment"]
+- **tier**: B
+- **note**: His gut estimate of the probability that AI causes the end of humanity: 10-20 percent, a wild guess. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3162
+
+> I don't have any guilty regret. I felt that what I did, given the knowledge that I had at the time, was a reasonable thing to do. I'm sad that it's led to this dangerous technology.
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'When we were doing research back in the 1980s, …'
+- **topics**: ["Research Career","Evolving Views"]
+- **tier**: B
+- **note**: On regret: no guilt, but sadness at the dangerous technology he helped create. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3163
+
+> When we were doing research back in the 1980s, we thought it was way in the future and thought there would be plenty of time to adjust to it. So, we didn't see the dangers and just saw all the good things it would do.
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'When we were doing research back in the 1980s, …'
+- **topics**: ["AI History","Evolving Views"]
+- **tier**: B
+- **note**: On 1980s research and seeing only the benefits at the time. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3164
+
+> It depends on what we do now when it comes to the kinds of alien beings we'd like to have rather than having this competition between not-very-moral people to make profits as quickly as possible. If we do that, it's going to be a net negative.
+
+- **date**: 2026-12-22
+- **venue**: Variety — 'Godfather of AI' Geoffrey Hinton on 'Artificial,' Sam Altman, Elon Musk and Why AI Must Stop Being a 'Competition Between Sociopaths' (by Marlow Stern)
+- **medium**: interview
+- **source_url**: https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/
+- **locator**: Paragraph beginning 'Not if it leads to the end of humanity, …'
+- **topics**: ["AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: On whether AI is a net positive depending on what we do now. Variety Q&A, published 2026-12-22.
+
+---
+
+## Q3165
+
+> But once it's learned from data, we have no idea what all those numbers mean.
+
+- **date**: 2026-12-25
+- **venue**: CBC News — Why 'neuralese' has AI safety experts so worried (by Eli Glasner)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280
+- **locator**: Paragraph beginning 'He says AI models learn by changing the strength …'
+- **topics**: ["Language Models & Understanding","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the opacity of learned network weights. CBC News feature published 2026-12-25 reporting his CBC News interview (interview date not stated).
+
+---
+
+## Q3166
+
+> I don't really understand what's going on in your brain [either].
+
+- **date**: 2026-12-25
+- **venue**: CBC News — Why 'neuralese' has AI safety experts so worried (by Eli Glasner)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280
+- **locator**: Paragraph beginning 'The systems are similar to humans, Hinton said, in …'
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On human and AI brains alike being opaque; brackets as printed. CBC News feature published 2026-12-25.
+
+---
+
+## Q3167
+
+> That's what's happening with these models … and for that reason, it's much harder to see what they're thinking.
+
+- **date**: 2026-12-25
+- **venue**: CBC News — Why 'neuralese' has AI safety experts so worried (by Eli Glasner)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280
+- **locator**: Paragraph beginning 'That's what's happening with these models … and for …'
+- **topics**: ["Language Models & Understanding","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Comparing models' compressed reasoning to a child outgrowing written steps; the ellipsis is as printed. CBC News feature published 2026-12-25.
+
+---
+
+## Q3168
+
+> It's very good because they're very smart and we can get them to do lots of things for us.
+
+- **date**: 2026-12-25
+- **venue**: CBC News — Why 'neuralese' has AI safety experts so worried (by Eli Glasner)
+- **medium**: interview
+- **source_url**: https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280
+- **locator**: Paragraph beginning 'What we're doing is we're developing a kind of …'
+- **topics**: ["AI Benefits","AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the benefits of alien intelligences; the following clause about whether they care about us closely repeats a quote already in the corpus and was dropped. CBC News feature published 2026-12-25.
+
