@@ -21618,3 +21618,348 @@
 - **tier**: B
 - **note**: Second quoted sentence after the attribution 'Hinton said on Wednesday'.
 
+---
+
+## Q1442
+
+> So, um there's nothing new in what I'm going to say. I think the AI will be amazing in healthcare. Uh so, in healthcare, um I made a prediction um in 2016 that um in the next 5 years AI would replace radiologists in interpreting medical scans.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:01:56–00:02:18
+- **topics**: ["AI Benefits","Timelines","Evolving Views"]
+- **tier**: B
+- **note**: Opening the conversation on what AI will do well: a 2016 prediction that AI would within five years replace radiologists interpreting medical scans. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1443
+
+> I was wrong. Um I got the time scale wrong. It's beginning to happen now. Right now, I think there's over 250 applications approved by the FDA for using AI for interpreting medical scans.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:02:19–00:02:32
+- **topics**: ["AI Benefits","Timelines","Uncertainty"]
+- **tier**: B
+- **note**: Correcting the 2016 forecast ('I was wrong') and citing the number of FDA-approved applications for AI interpretation of medical scans. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1444
+
+> Diagnosis will get much better. We already know from more than a year ago that if you take difficult cases to diagnose, then AI gets about 50% right and the doctors only get about 40% right. the combination gets about 60% right and that'll save a lot of lives.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:03:47–00:04:06
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: On AI diagnosis: 50% correct for AI, 40% for doctors, 60% for the combination on difficult cases. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1445
+
+> So my university doesn't like me talking about this, but AI will be much better at tutoring people. So we already know that if you take a child and give them a personal tutor, they learn about twice as fast as in a classroom.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:04:40–00:04:55
+- **topics**: ["Education & Research Method","AI Benefits"]
+- **tier**: B
+- **note**: On AI tutoring: a personal tutor doubles learning speed, and he expects AI to do even better. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1446
+
+> I think the last level where that'll happen is educating PhD students because that's more an apprenticeship. Um it's not so much teaching facts as teaching approaches.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:05:18–00:05:31
+- **topics**: ["Education & Research Method","AI Benefits"]
+- **tier**: B
+- **note**: On which level AI tutoring will reach last: PhD training, which is more apprenticeship than fact-teaching. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1447
+
+> There's one area in which that's particularly easy which is mathematics because mathematics is a closed system. So you're going to get AIs that play mathematics. That is they ask themselves I wonder if I could prove this. I wonder if I could prove that.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:06:44–00:07:02
+- **topics**: ["AI Benefits","Recursive Self-Improvement","Timelines"]
+- **tier**: B
+- **note**: On AI and mathematics: because mathematics is a closed system, AIs can try proofs for themselves. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1448
+
+> And you can learn from the Monte Carlo roll out. And you no longer need humans to tell you what good moves are. You can figure it out. It'll be the same in mathematics.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:07:53–00:08:03
+- **topics**: ["Learning Algorithms","Recursive Self-Improvement"]
+- **tier**: B
+- **note**: On learning without human experts: Monte Carlo rollouts worked for Go, and he expects the same for mathematics. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1449
+
+> I'm very cautious about making those predictions um because of my false prediction in 2016 that we'd by now have um AI radiologists replacing ordinary radiologists reading scans. Um it's very hard to see five years ahead. The best way to understand how hard that is is to look five years back.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:10:12–00:10:34
+- **topics**: ["Timelines","Uncertainty","Evolving Views"]
+- **tier**: B
+- **note**: On why he is cautious about five-year predictions: his own false 2016 forecast about radiologists. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1450
+
+> If you look five years back um from now, we were just beginning to see things like GPT2, which seemed amazing at the time because it could generate coherent text. We never had things like that before. Um the coherent text wasn't very good and was full of nonsense, but it was coherent.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:10:31–00:10:51
+- **topics**: ["AI History","Timelines","Language Models & Understanding"]
+- **tier**: B
+- **note**: Using GPT-2, which seemed amazing when it appeared, as a yardstick for how primitive today's systems may look in five years. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1451
+
+> It was a surprise. So, if you'd asked me 10 years ago, I would have confidently predicted we wouldn't have chat bots you could talk to about anything. We wouldn't have a system like GPT4 or Gemini 2.5 where it's a not very good expert at everything.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:11:51–00:12:06
+- **topics**: ["Evolving Views","Language Models & Understanding","Timelines"]
+- **tier**: B
+- **note**: On being surprised by the speed of progress: ten years earlier he would have confidently predicted no general chatbots. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1452
+
+> So for many many years AI was dominated by symbolic AI which thought that reasoning was the essence of intelligence but was completely convinced that the way to do reasoning is like logic.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:12:34–00:12:49
+- **topics**: ["AI History","Language Models & Understanding","Independent Thinking"]
+- **tier**: B
+- **note**: On how symbolic AI treated logic as the only way to do reasoning. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1453
+
+> I think this is complete nonsense. I think chain of thought reasoning has shown that it the reasoning is all done in English um by systems that know how to understand English and understanding English does not consist of converting English sentences into logical forms.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:13:32–00:13:52
+- **topics**: ["Language Models & Understanding","Independent Thinking"]
+- **tier**: B
+- **note**: On what he calls 'complete nonsense' — the claim that reasoning needs a hybrid neural-symbolic system — and his view that reasoning is done in English. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1454
+
+> So rather than taking a sentence made of words and converting that into an unambiguous logical form, what they do is take these word symbols and convert the word symbols into big vectors of neural activity, big sets of active features.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:14:13–00:14:32
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On how chatbots turn word symbols into big vectors of active features rather than logical forms. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1455
+
+> So you sort of hedge your bets and then use multiple layers of neural net to gradually disambiguate it to clean it up by interacting with the feature vectors for other words in the context. And once you've turned these words into the right feature vectors, that is understanding.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:14:49–00:15:09
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On disambiguating words through layers of a neural network: once words become the right feature vectors, that is understanding. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1456
+
+> Um, so understanding is much more like protein folding than it is like turning each sentence into a logical form. So the whole model that linguists and symbolic AI people have had of understanding is just wrong.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:17:24–00:17:44
+- **topics**: ["Analogy","Language Models & Understanding"]
+- **tier**: B
+- **note**: His analogy for understanding: more like protein folding than translating sentences into a logical form. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1457
+
+> If you take people who make petrol engines that actually electric motors are better, um they might come back and say, "We agree electric motors are great. What we're going to do is we're going to use electric motors to inject the petrol into the engine. That's what neurosymbolic AI is like.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:17:58–00:18:16
+- **topics**: ["Analogy","AI History","Independent Thinking"]
+- **tier**: B
+- **note**: His electric-motor analogy mocking neurosymbolic AI: using an electric motor to inject petrol into a petrol engine. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1458
+
+> So, philosophically, you could ask, if a child just listened to the radio, could they learn about the world? The only thing they do is listen to the radio. And philosophers will often tell you they couldn't. But actually, what's happened in chatbots is they just seen strings of text and they have learned about the world.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:19:41–00:20:01
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence","Education & Research Method"]
+- **tier**: B
+- **note**: On the 'child listening to the radio' question: chatbots have learned about the world from strings of text alone. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1459
+
+> Um, I think it's real. I think we're seeing it. I think we're even seeing agents interact with other agents, which is slightly scary.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:22:31–00:22:37
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: On agentic AI: he says agents are real and even interacting with other agents, which is 'slightly scary'. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1460
+
+> So there was hype then but my overall opinion is in the last few years if anything air has been underhyped
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:23:27–00:23:35
+- **topics**: ["AI History","Timelines","Evolving Views"]
+- **tier**: B
+- **note**: On the history of AI hype: the backpropagation enthusiasm of the 1980s, and his view that recent years have if anything been underhyped. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1461
+
+> There is a limit unless you can generate your own training data. So, with language models, um, most of the data in the world is siloed in companies. the freely available data has largely been used up.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:23:58–00:24:13
+- **topics**: ["Timelines","Language Models & Understanding"]
+- **tier**: B
+- **note**: On scaling limits: freely available data largely used up, with much of the rest siloed inside companies. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1462
+
+> They're almost impossible to predict. We don't know when they'll happen, but I don't believe that things like transformers, which Google produced in 2017 um and made a big difference. I don't believe that's the last big breakthrough we'll get.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:26:09–00:26:26
+- **topics**: ["Timelines","Uncertainty","AI History"]
+- **tier**: B
+- **note**: On unpredictable breakthroughs: transformers, which Google produced in 2017, won't be the last big one. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1463
+
+> The brain can't possibly keep around all the previous activations of the neurons. It's only got the same neurons. So, how does it get that kind of hugely rich context? And it's clear the only way it can do that is by having memory in short-term connection strengths.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:28:03–00:28:22
+- **topics**: ["Memory","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: On memory in the brain: a transformer-like context cannot be kept as neural activity, so the brain must use short-term connection strengths. Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
+---
+
+## Q1464
+
+> So, the brain is solving the problem of with very limited training data, how do we learn using huge numbers of connections? The AIs are still solving the problem of with a huge amount of training training data, how do we learn using not many connections where not many is now a trillion.
+
+- **date**: 2025-12-22
+- **venue**: GITEX AI EUROPE — AI’s Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=M9ZNCkJJ0Sg
+- **locator**: YouTube auto-captions 00:30:44–00:31:02
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms"]
+- **tier**: B
+- **note**: Comparing the brain (limited training data, a hundred trillion connections) with large chatbots (huge data, about a trillion connections). Auto-generated YouTube captions; on-stage conversation with an Economist editor, so the host's questions were excluded and speaker attribution inferred from context; caption errors preserved.
+
