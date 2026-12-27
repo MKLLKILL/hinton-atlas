@@ -22068,3 +22068,993 @@
 - **tier**: B
 - **note**: On surgical robots: his guess is 'quite a lot' in 10 years, but it might be 20. Manual English YouTube captions (not auto-generated); on-stage conversation and student Q&A, so the host's questions were excluded and speaker attribution inferred from the captions and context; caption errors preserved.
 
+---
+
+## Q1472
+
+> I strongly believe that to make the digital models work better we had to make them more like the brain and until very recently I believed that and then a few months ago I suddenly did a flip I suddenly decided actually back propagation running on digital computers might be a much better learning algorithm than anything the brain's got
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:03:39–00:04:04
+- **topics**: ["Evolving Views","Digital & Biological Intelligence","Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Hinton explains his sudden flip on backprop possibly beating the brain's learning algorithm. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1473
+
+> I started thinking that maybe these digital systems have something the brain doesn't have which is you can have many copies of the same model running on different Hardware and when one copy learns something it can communicate that to all the other copies by communicating the weight changes with a bandwidth of trillions of bits
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:05:04–00:05:30
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms","Distillation"]
+- **tier**: B
+- **note**: Hinton describes the digital advantage of many copies sharing weight updates at high bandwidth. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1474
+
+> I didn't sign it because I thought it was silly in the sense that what they're calling for is something completely infeasible if you did that in the states they wouldn't do it in China they wouldn't do it in Russia um so there was never any chance that everyone would be stopped
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:23:17–00:23:37
+- **topics**: ["Governance & Regulation","AI Risk & Alignment","Uncertainty"]
+- **tier**: B
+- **note**: Hinton explains why he did not sign the letter calling for a pause on models larger than GPT-4. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1475
+
+> I also agree with Sam Altman that if you think about the existential risk of these things getting out of control then the best way to handle that given that you can't stop this stuff developing is for the people developing it to be doing experiments as they develop it understanding much more about how you control it
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:23:34–00:23:59
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton agrees with Altman that developers must experiment to learn how to control AI. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1476
+
+> I want to sort of sound a warning that we've got to take this very seriously right now it's kind of 99 of the money goes into developing yes and one percent into safety it should be much more like 50 50.
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:24:36–00:24:48
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton calls for safety to get far more of AI spending, closer to 50/50 rather than 99/1. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1477
+
+> I think in five years time they could well be smarter than people now
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:13:31–00:13:39
+- **topics**: ["Timelines","AI Risk & Alignment","Evolving Views"]
+- **tier**: B
+- **note**: Hinton projects current progress five years forward and warns models could be smarter than people. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1478
+
+> I don't think I agree with that I just I think I can imagine now a society in which um it's not going anywhere in your sense it's it's not um you're not getting more of you but what you're doing makes you happy it's sustainable
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:51:50–00:52:11
+- **topics**: ["Human Nature & Society","AI Benefits","Uncertainty"]
+- **tier**: B
+- **note**: Hinton responds to the host's case for progress by imagining a sustainable, non-growing society. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1479
+
+> I think the purpose of life is make as many copies of yourself as possible that's what evolution seems to do and we've evolved we've we've evolved as hominids that live in small warring tribes and that's our evolutionary history and it's recent that's a recently life history we haven't been able to change that much
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:47:42–00:48:09
+- **topics**: ["Human Nature & Society","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton, an atheist, describes life's purpose as replication and traces humanity's tribal inheritance. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1480
+
+> I think people are very biased and actually understanding the bias in an AI system is easier than understanding the bias in a person because you can just freeze the AI system and do experiments on it
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:17:51–00:18:05
+- **topics**: ["AI Risk & Alignment","Human Nature & Society","Independent Thinking"]
+- **tier**: B
+- **note**: Hinton argues AI bias is easier to study than human bias because you can freeze the system. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1481
+
+> I said in 2016 that by 2021 we wouldn't need Radiologists um I was talking in the context of interpreting scans so what I meant was we wouldn't need them for interpreting scans that was over ambitious
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:20:20–00:20:35
+- **topics**: ["Timelines","Evolving Views","AI Benefits"]
+- **tier**: B
+- **note**: Hinton revisits his 2016 prediction about radiologists and calls it over-ambitious. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1482
+
+> I think it'll still be a few years before we move to a system where most of the interpretation of scans is done by these AI systems with Radiologists looking over their shoulders um but that's coming and that'll be tremendously useful
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:20:54–00:21:09
+- **topics**: ["AI Benefits","Timelines","Jobs & Distribution"]
+- **tier**: B
+- **note**: Hinton expects scan interpretation to be done by AI with radiologists overseeing within a few years. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1483
+
+> I think there's going to be things like making better Nano materials um obviously things like Alpha fold where Alpha folders now done about a billion years work in predicting protein structure if it was done the old way by PhD students
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:21:16–00:21:35
+- **topics**: ["AI Benefits","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton cites nanomaterials and AlphaFold's protein-structure results as major AI benefits. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1484
+
+> I'm just a scientist who noticed something that might happen I'm not a policy expert
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:25:26–00:25:32
+- **topics**: ["Research Career","Uncertainty"]
+- **tier**: B
+- **note**: Hinton describes his role as a scientist rather than a policy expert. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1485
+
+> I think we're not really very clear about exactly how they managed to do these reasoning tasks and looking at how you can control them as they develop
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:54:44–00:54:59
+- **topics**: ["Language Models & Understanding","Control Problem","Uncertainty"]
+- **tier**: B
+- **note**: Hinton says we still do not clearly understand how models perform reasoning tasks. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1486
+
+> I used to think it was way off 30 50 100 years now I think I have very little confidence in predicting how far off it is but I would guess five to twenty with very low confidence
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:32:57–00:33:13
+- **topics**: ["Timelines","Uncertainty","Evolving Views"]
+- **tier**: B
+- **note**: Hinton gives his revised five-to-twenty-year guess for takeover, with low confidence. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1487
+
+> I do play Chess at a very low level and when I look at Alpha zero it's not just that he's doing lots of calculation because he's doing a lot less calculation than deep blue is doing I believe um but it's got very good intuitions and it makes brilliant peace sacrifices in this kind of Justified way
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:13:53–00:14:15
+- **topics**: ["Digital & Biological Intelligence","Analogy","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton explains AlphaZero's chess intuition as more than brute-force calculation. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1488
+
+> I should emphasize I'm not really an expert on these alignment problems as people have been thinking about them much longer than me
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:55:04–00:55:12
+- **topics**: ["Uncertainty","Research Career","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton stresses that he came to alignment late and is not its expert. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1489
+
+> I couldn't get it to compete with back prop and that was one of the things that made me think that maybe back propagation is just much better than what the brain's got
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:56:09–00:56:19
+- **topics**: ["AI History","Learning Algorithms","Evolving Views","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton says failing to scale forward-forward against backprop helped shift his view. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1490
+
+> I got this from Alan Newell at Carnegie Mellon who used to tell The Graduate students if you're not working 80 hours a week you're not a serious scientist and I'm afraid that's been my view um it may not have done me much good in life um but it's time to stop doing that
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:57:09–00:57:33
+- **topics**: ["Research Career","Education & Research Method","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton recalls Alan Newell's 80-hour-week dictum and says it is time to stop. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1491
+
+> I don't think I'll be able to stop doing research because it's so much fun um even when you're not as good as you used to be at it
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:57:33–00:57:44
+- **topics**: ["Research Career","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton says he will keep doing research because it is fun. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1492
+
+> I don't intend to sort of make that a full-time job what I enjoy much more is fiddling about with programs that are implementing interesting algorithms and see how to make them work that's that's what I like doing that's what I'm good at
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 01:00:09–01:00:26
+- **topics**: ["Research Career","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton says his passion is getting interesting algorithms working, not full-time activism. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1493
+
+> I suspect I'll keep um encouraging people to work on the alignment problem work on thinking about how to keep this is under control and I'll probably keep giving the occasional lecture about that
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:59:56–01:00:09
+- **topics**: ["AI Risk & Alignment","Research Career"]
+- **tier**: B
+- **note**: Hinton says he will keep encouraging people to work on alignment and control. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1494
+
+> I don't see that as a reason to be Luddite and to stop developing AI because AI has tremendous good it can do
+
+- **date**: 2023-05-10
+- **venue**: The Robot Brains Podcast — S3 E9 Geoff Hinton, the "Godfather of AI", quits Google to warn of AI risks (Host: Pieter Abbeel)
+- **medium**: podcast
+- **source_url**: https://www.youtube.com/watch?v=rLG68k2blOc
+- **locator**: YouTube auto-captions 00:19:26–00:19:35
+- **topics**: ["AI Benefits","Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says job losses and unfair distribution are no argument for being a Luddite. Auto-generated YouTube captions; podcast interview with host Pieter Abbeel, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1495
+
+> I'm Geoffrey Hinton. I'm an emeritus professor at the University of Toronto. I spent the last 50 years trying to make neural networks learn, and now they do.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:00:02–00:00:08
+- **topics**: ["AI History","Learning Algorithms","Research Career"]
+- **tier**: B
+- **note**: Hinton introduces himself and his 50-year effort to make neural networks learn. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1496
+
+> The development of AI, the recent explosion in AI, has been caused by three things. There's the research that went into developing better ways of allowing neural networks to learn. And that's the kind of thing Yoshua and Yann and me and many other people were doing.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:00:27–00:00:48
+- **topics**: ["AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton attributes the AI explosion to research on neural-network learning, together with compute and data. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1497
+
+> So, it seemed to me that we needed to figure out how you could learn the connection strengths in a neural network, and that would give us a kind of intelligence that was much more like human intelligence, and would do things like explain intuition.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:02:36–00:02:51
+- **topics**: ["Digital & Biological Intelligence","Learning Algorithms","AI History"]
+- **tier**: B
+- **note**: Hinton explains why he focused on learning connection strengths in neural networks. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1498
+
+> So, for me, seeing that that symbolic approach just didn't make sense, I thought that as we made AI more and more like the brain, it would get smarter and smarter, and eventually we'd end up with something as intelligent as people, but it might take another 30 or 50 years.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:02:58–00:03:14
+- **topics**: ["AI History","Timelines","Evolving Views","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton recalls his earlier 30-to-50-year expectation for human-level AI. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1499
+
+> By 2023, I was worried that it might only take like 5 to 20 years, and it might be much smarter than people. So, yeah, that was that's when I got scared of AI.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:03:11–00:03:25
+- **topics**: ["Timelines","Evolving Views","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton recalls how by 2023 he feared a much shorter timeline to superhuman AI. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1500
+
+> What you got to realize is that these large language models came from a little language model a long time ago, which was using backpropagation to predict the next word, and that model was not designed for technological reasons. That was designed as a model of how humans learn the meanings of words.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:03:25–00:03:43
+- **topics**: ["Language Models & Understanding","AI History","Learning Algorithms"]
+- **tier**: B
+- **note**: Hinton traces LLMs back to a small backprop model designed to explain how humans learn word meanings. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1501
+
+> So, these large language models, just like us, don't store any text inside them. They generate text when they need it. What's inside is just a whole bunch of neural activities and interactions between neurons. And that's the same for the artificial neural nets and for real neural nets like us.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:03:43–00:04:02
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton argues that LLMs, like biological brains, generate text rather than store it. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1502
+
+> Now, the issue the big issue about whether they're conscious or sentient or have subjective experience is not to do with scientific progress in AI, it's to do with the fact that almost all people in our culture have a very crummy incorrect model of what the mind is and what consciousness is.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:04:17–00:04:34
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton argues disputes about AI consciousness stem from confused folk models of the mind. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1503
+
+> But, I'll give you an example of an AI having a subjective experience. Suppose I have a multimodal AI which can point and it has a camera and it can talk and I train it up and then I put an object in front of it and say, "Point at the object." It'll point at the object, no problem.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:04:43–00:05:00
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton sets up his prism thought experiment about subjective experience. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1504
+
+> And the chatbot says, "Oh, I see. The prism bent the light rays. So, the object's actually there, but I had the subjective experience that it was there." Now, if it says that, it's using the phrase subjective experience in exactly the way we use it.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:05:17–00:05:30
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton argues that the chatbot's prism answer uses "subjective experience" exactly as people do. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1505
+
+> It's going to increase productivity in almost every company cuz anytime you want to predict something from data, AI will help you make better predictions, particularly if you've got a lot of data, and most companies do.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:05:43–00:05:55
+- **topics**: ["AI Benefits","Jobs & Distribution"]
+- **tier**: B
+- **note**: Hinton describes AI's productivity gains from better predictions. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1506
+
+> Many people have talked about the short-term risks. Um I think those are very important. I've spent most of my time talking about the long-term risk because some people think that's just science fiction. And the long-term risk is that AIs will get smarter than us and will take over.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:06:03–00:06:18
+- **topics**: ["AI Risk & Alignment","Timelines","Control Problem"]
+- **tier**: B
+- **note**: Hinton distinguishes short-term risks from the long-term risk of takeover. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1507
+
+> They'll take control. And we have no experience of things smarter than us. We don't know what it's going to be like, and we don't know whether we can keep control.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:06:18–00:06:27
+- **topics**: ["Control Problem","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton notes that humanity has no experience of things smarter than itself. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1508
+
+> If we can't keep control, that might be the end of humanity. If we can keep control, it might make life very easy for everybody. I don't know.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:06:27–00:06:36
+- **topics**: ["Control Problem","Human Nature & Society","Uncertainty"]
+- **tier**: B
+- **note**: Hinton says whether we keep control may decide whether AI ends or eases humanity. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1509
+
+> And in those circumstances, you might think it would be good idea to just pause the development of AI, but that's not going to happen. There's so many good things it can do, and so much money to be made by developing it, that the big tech companies are going to develop it very fast, whatever we say.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:06:34–00:06:52
+- **topics**: ["Governance & Regulation","AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton explains why pausing AI development is not going to happen. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1510
+
+> So, it's not an option to stop the development, and so the only option is to try and figure out how we can keep it safe when it's more intelligent than us.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:06:49–00:07:00
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton argues safety is the only option once stopping development is off the table. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1511
+
+> In North America, for example, about 200,000 people a year die from bad diagnoses, and AI is already better than doctors at diagnosing difficult cases. AI combined with a doctor is much better than doctors, and AI is improving all the time. So, there's going to be far fewer deaths from bad diagnoses.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:07:04–00:07:23
+- **topics**: ["AI Benefits","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton cites 200,000 North American deaths a year from bad diagnoses as a target for AI. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1512
+
+> And AI will be able to, not yet, but it will in a few years, be able to have intelligent tutors who understand what it is that the child doesn't understand, and can give them just the information they need to correct their mistakes. That'll be great for everybody, including adults.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:07:33–00:07:50
+- **topics**: ["AI Benefits","Education & Research Method","Jobs & Distribution"]
+- **tier**: B
+- **note**: Hinton describes AI tutors that tailor explanations to a child's misunderstandings. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1513
+
+> And then there's pessimists like Eliezer Yudkowsky who think it's almost certainly going to take over. Um, we should start bombing data centers now. I'm neither of those. I'm in between. I think it's very, very uncertain.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:08:06–00:08:20
+- **topics**: ["AI Risk & Alignment","Uncertainty","Timelines"]
+- **tier**: B
+- **note**: Hinton positions himself between optimists like LeCun and pessimists like Yudkowsky. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1514
+
+> We don't know if we can prevent AIs taking over. Um, we should be doing a lot of research now on whether we can. I'm worried. I don't think doom's inevitable, but I don't think we should ignore the possibility. And I think we should be working very hard now to avert it.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:08:28–00:08:45
+- **topics**: ["AI Risk & Alignment","Uncertainty","Control Problem"]
+- **tier**: B
+- **note**: Hinton says he is worried, but does not think doom is inevitable. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1515
+
+> It's going to be very bad if they make lethal autonomous weapons, which they're already trying to do, and they'll succeed in a few years' time. There's going to be very nasty things happen with those. And all of the regulations at present by governments don't regulate those.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:09:11–00:09:27
+- **topics**: ["AI Risk & Alignment","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton warns about lethal autonomous weapons and the lack of regulation covering them. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1516
+
+> So, the European regulations, for example, have a clause in them that explicitly says, "None of these regulations apply to military uses of AI." So, we're going to see very nasty military uses of AI, and I don't think there's much stopping that.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:09:25–00:09:42
+- **topics**: ["Governance & Regulation","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton notes that the European AI rules explicitly exempt military uses. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1517
+
+> The advice I give to young people is um first, work on AI safety, but that's not the only thing you should work on. So, my experience has been that the way you do the best research is by pursuing something you're really very interested in. So, curiosity is what drives really good research.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:10:54–00:11:13
+- **topics**: ["Research Career","Education & Research Method","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton advises young people to work on AI safety while following their curiosity. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1518
+
+> In particular, you should look for something where everybody else seems to have one approach, and you think there's something wrong with it. You just have a gut feeling that there's something wrong with the way they're doing things, and you need to explore that.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:11:11–00:11:25
+- **topics**: ["Research Career","Independent Thinking","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton advises looking for a field where everybody else's approach seems wrong. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1519
+
+> Often, it turns out your gut feeling was wrong, but sometimes your gut feeling is sensible. People are doing things wrong, and if you explore it long enough, you figure out what it they're doing wrong, and you figure out how to do it right. That's where a lot of the very best research comes from.
+
+- **date**: 2024-12-12
+- **venue**: VinFuture Prize — Prof. Geoffrey Hinton on Deep Learning and the Importance of AI Safety
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eFLD5xvUL7k
+- **locator**: YouTube auto-captions 00:11:22–00:11:38
+- **topics**: ["Research Career","Independent Thinking","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton says the best research comes from pursuing a hunch even if it is often wrong. Auto-generated YouTube captions; edited interview recorded around the VinFuture Prize, Hinton is the only speaker in the answers, so attribution is direct; caption errors preserved.
+
+---
+
+## Q1520
+
+> This is why your students can be smarter than you. When you say something intelligent and sensible, your students listen to it and absorb the information. And when you say something daft, they just ignore you. And then they end up smarter than you.
+
+- **date**: 2026-11-15
+- **venue**: King's Entrepreneurship Lab — Godfather of AI: Why AI Ends Up Smarter Than Its Teachers
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=om0XpssH2gI
+- **locator**: YouTube auto-captions 00:00:14–00:00:32
+- **topics**: ["Language Models & Understanding","Education & Research Method","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton explains why students can end up smarter than their teachers, an analogy he later applies to learning with noisy labels. Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1521
+
+> I do believe that we're creating alien beings. So, I believe that um the psychology of these alien beings is very important. Um I don't have much trust in psychologists, so.
+
+- **date**: 2026-11-15
+- **venue**: King's Entrepreneurship Lab — Godfather of AI: Why AI Ends Up Smarter Than Its Teachers
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=om0XpssH2gI
+- **locator**: YouTube auto-captions 00:00:34–00:00:47
+- **topics**: ["AI Risk & Alignment","Digital & Biological Intelligence","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton says the AI systems we are creating are alien beings whose psychology matters. Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1522
+
+> And it was all going fine until I gave it to a five year old who happened to be the grandson of JD Bernal, who was a famous scientist. Um and he looked at it and he pointed at the red circle and said, you painted that one the wrong color.
+
+- **date**: 2026-11-15
+- **venue**: King's Entrepreneurship Lab — Godfather of AI: Why AI Ends Up Smarter Than Its Teachers
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=om0XpssH2gI
+- **locator**: YouTube auto-captions 00:02:00–00:02:20
+- **topics**: ["Analogy","Human Nature & Society","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton recalls his undergraduate colour-versus-shape experiment and a child's unexpected response. Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1523
+
+> But kids are agents. They're doing an experiment. They know they're doing an experiment. They wonder what the point of the experiment is. They think they've got the point of the experiment.
+
+- **date**: 2026-11-15
+- **venue**: King's Entrepreneurship Lab — Godfather of AI: Why AI Ends Up Smarter Than Its Teachers
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=om0XpssH2gI
+- **locator**: YouTube auto-captions 00:02:32–00:02:40
+- **topics**: ["Human Nature & Society","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton argues the children in his experiment behaved as agents with theories about the task. Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1524
+
+> And there is some chance, just a small chance, but some chance that a chatbot would look at it and say, you painted that one the wrong color.
+
+- **date**: 2026-11-15
+- **venue**: King's Entrepreneurship Lab — Godfather of AI: Why AI Ends Up Smarter Than Its Teachers
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=om0XpssH2gI
+- **locator**: YouTube auto-captions 00:03:09–00:03:18
+- **topics**: ["Language Models & Understanding","Human Nature & Society","Analogy"]
+- **tier**: B
+- **note**: Hinton imagines a multimodal chatbot giving the same response as the child. Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1525
+
+> Whereas in 1970 when I did that experiment, there was just no chance that you could have a model that would say you painted that one the wrong color. But now we have a model that might do that.
+
+- **date**: 2026-11-15
+- **venue**: King's Entrepreneurship Lab — Godfather of AI: Why AI Ends Up Smarter Than Its Teachers
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=om0XpssH2gI
+- **locator**: YouTube auto-captions 00:03:24–00:03:37
+- **topics**: ["AI History","Language Models & Understanding","Analogy"]
+- **tier**: B
+- **note**: Hinton contrasts the impossibility of such a model in 1970 with today's chatbots. Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1526
+
+> That's sort of what they're doing now cuz they read half a document and from the half document they've read they understand a lot about who wrote that document, the personality of the person who wrote that document.
+
+- **date**: 2026-11-15
+- **venue**: King's Entrepreneurship Lab — Godfather of AI: Why AI Ends Up Smarter Than Its Teachers
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=om0XpssH2gI
+- **locator**: YouTube auto-captions 00:05:21–00:05:34
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton explains that predicting text requires modelling the writer's personality. Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1527
+
+> And then they presumably in some sense take on that personality so so as to be able to predict the next word.
+
+- **date**: 2026-11-15
+- **venue**: King's Entrepreneurship Lab — Godfather of AI: Why AI Ends Up Smarter Than Its Teachers
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=om0XpssH2gI
+- **locator**: YouTube auto-captions 00:05:32–00:05:39
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton says the model then adopts that personality to predict the next word. Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1528
+
+> If that's all it does, maybe we are. Although just by imitating humans, I think you can get much smarter than humans.
+
+- **date**: 2026-11-15
+- **venue**: King's Entrepreneurship Lab — Godfather of AI: Why AI Ends Up Smarter Than Its Teachers
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=om0XpssH2gI
+- **locator**: YouTube auto-captions 00:06:18–00:06:26
+- **topics**: ["Language Models & Understanding","Digital & Biological Intelligence","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton argues that imitating humans does not cap how intelligent AI can become. Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1529
+
+> Many people think that when you train a neural net, it can't do better than the people who produced the training data. And that's nonsense. You can train a neural net and it can do much better than the intelligence that produced the labels it's trained on when you're doing supervised training.
+
+- **date**: 2026-11-15
+- **venue**: King's Entrepreneurship Lab — Godfather of AI: Why AI Ends Up Smarter Than Its Teachers
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=om0XpssH2gI
+- **locator**: YouTube auto-captions 00:06:26–00:06:46
+- **topics**: ["Language Models & Understanding","Learning Algorithms","Distillation"]
+- **tier**: B
+- **note**: Hinton rejects the idea that a neural net cannot exceed the quality of its training labels. Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1530
+
+> So, what you do is you corrupt the data set by making half of the answers be wrong, and then you train your neural net on that. And many people think, well, you get like 50% correct because it's 50% correct in the training data. No, you get like 95% correct.
+
+- **date**: 2026-11-15
+- **venue**: King's Entrepreneurship Lab — Godfather of AI: Why AI Ends Up Smarter Than Its Teachers
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=om0XpssH2gI
+- **locator**: YouTube auto-captions 00:00:01–00:00:17
+- **topics**: ["Learning Algorithms","Language Models & Understanding","Education & Research Method"]
+- **tier**: B
+- **note**: Hinton uses the corrupted-label MNIST example to show nets learn underlying structure. Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1531
+
+> I didn't say consciousness doesn't play any role. I believe I believe that people have unconscious processing and conscious processing. That is when they're slowly and deliberately working through something.
+
+- **date**: 2026-11-15
+- **venue**: King's Entrepreneurship Lab — Godfather of AI: Why AI Ends Up Smarter Than Its Teachers
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=om0XpssH2gI
+- **locator**: YouTube auto-captions 00:08:32–00:08:44
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton corrects the interviewer's gloss, distinguishing unconscious from conscious processing. Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1532
+
+> Like if you're playing a game of chess and you think if he goes there I'll go here and then it then he'll go there and oh whoops. That's conscious deliberative processing, right?
+
+- **date**: 2026-11-15
+- **venue**: King's Entrepreneurship Lab — Godfather of AI: Why AI Ends Up Smarter Than Its Teachers
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=om0XpssH2gI
+- **locator**: YouTube auto-captions 00:08:44–00:08:54
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence","Analogy"]
+- **tier**: B
+- **note**: Hinton illustrates conscious deliberative processing with chess calculation. Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1533
+
+> When you're not sort of thinking through the moves ahead, you're just saying that's where knights need to go. That's basically unconscious processing.
+
+- **date**: 2026-11-15
+- **venue**: King's Entrepreneurship Lab — Godfather of AI: Why AI Ends Up Smarter Than Its Teachers
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=om0XpssH2gI
+- **locator**: YouTube auto-captions 00:09:04–00:09:12
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence","Analogy"]
+- **tier**: B
+- **note**: Hinton contrasts deliberative calculation with the intuitive, unconscious kind of chess judgement. Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1534
+
+> I want to put down a marker that I don't completely agree with you saying they have lived nothing. They've lived through trying to predict what all these people said and having conversations with people
+
+- **date**: 2026-11-15
+- **venue**: King's Entrepreneurship Lab — Godfather of AI: Why AI Ends Up Smarter Than Its Teachers
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=om0XpssH2gI
+- **locator**: YouTube auto-captions 00:09:32–00:09:43
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton challenges the host's framing that LLMs have "lived nothing". Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1535
+
+> I agree the learning was turned off when they had the conversation. So let's say they've actually lived through trying to predict all this text. Now you say that's not living but for them that's the closest they get.
+
+- **date**: 2026-11-15
+- **venue**: King's Entrepreneurship Lab — Godfather of AI: Why AI Ends Up Smarter Than Its Teachers
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=om0XpssH2gI
+- **locator**: YouTube auto-captions 00:09:46–00:09:56
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton argues text-based LLMs still "lived through" predicting human text and conversation. Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1536
+
+> And the old version of this question is if you put a child in a room with a radio and all they could do was listen to the radio, could they understand how the world worked? And philosophers were very confident the answer was no. Um I think most of them were. And I think the answer is yes.
+
+- **date**: 2026-11-15
+- **venue**: King's Entrepreneurship Lab — Godfather of AI: Why AI Ends Up Smarter Than Its Teachers
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=om0XpssH2gI
+- **locator**: YouTube auto-captions 00:10:13–00:10:36
+- **topics**: ["Consciousness & Experience","Language Models & Understanding","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton recalls the philosophical debate about a child learning about the world from a radio. Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1537
+
+> Um obviously it's easier to understand if you have a body and you manipulate things and you can see things and you can feel things. Um but the philosophical question is could you really understand 3D space and the structure of the world and how objects feel just from reading text? And I think you could with enough text.
+
+- **date**: 2026-11-15
+- **venue**: King's Entrepreneurship Lab — Godfather of AI: Why AI Ends Up Smarter Than Its Teachers
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=om0XpssH2gI
+- **locator**: YouTube auto-captions 00:10:52–00:11:13
+- **topics**: ["Digital & Biological Intelligence","Consciousness & Experience","Language Models & Understanding"]
+- **tier**: B
+- **note**: Hinton grants that embodiment helps but argues text alone can teach understanding of the world. Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
+
