@@ -1,4 +1,4 @@
-# Verified Sources (v1.23: 1537 quotes)
+# Verified Sources (v1.24: 1551 quotes)
 
 > Verification date: 2026-12-28. This table lists only the sources actually cited in `quotes.md`. Every quote was compared verbatim against the fetched page, transcript or paper text; the full quote text is stored only in `quotes.md` (whitespace and curly quotes/apostrophes normalized; individual attribution-comma normalizations are noted in the corresponding `note`). Other sources from the research draft were not added until verified.
 
@@ -90,6 +90,7 @@
 | Nayeema Raza — Godfather of AI: I Asked Him The Dumb Questions WE ALL HAVE | 2025-12-02 | Official video, auto-generated captions | B | <https://www.youtube.com/watch?v=Px3HfB2UkyU> | Q0374–Q0397 |
 | GITEX AI EUROPE — *AI's Next Frontier: A Conversation with Nobel Laureate Sir Geoffrey Hinton* | 2025-12-22 | Official video, auto-generated captions | B | <https://www.youtube.com/watch?v=M9ZNCkJJ0Sg> | Q1442–Q1464 |
 | City of Hobart — *Professor Geoffrey Hinton - AI and Our Future* | 2026-01-08 | Official video, auto-generated captions | B | <https://www.youtube.com/watch?v=UccvsYEp9yc> | Q1147–Q1168 |
+| LBC — *'Godfather of AI' predicts ALL jobs will be 'wiped out' by AI* | 2026-01-28 | Official video, auto-generated captions | B | <https://www.youtube.com/watch?v=eddSGoSYnSU> | Q1538–Q1551 |
 | McDonald Institute — *2026 Ewan Lecture by Prof. Geoffrey Hinton: "Living with Alien Beings"* | 2026-02-04 | Official video, auto-generated captions | B | <https://www.youtube.com/watch?v=M8RogoEDsQQ> | Q0570–Q0594 |
 | Peston (ITV) — *Godfather of AI Geoffrey Hinton WARNS: AI IS CONSCIOUS and socialism is the only solution* | 2026-02-18 | Official video, auto-generated captions | B | <https://www.youtube.com/watch?v=XznmHde7e7Y> | Q0711–Q0722 |
 | CBC Radio Ideas — *AI must foster 'maternal instincts' or we risk extinction, warns Geoffrey Hinton* (interview with Nahlah Ayed; Q&A by Nicola Luksic) | 2026-02-18 (aired; page published 2026-07-28) | Edited Q&A excerpt | B | <https://www.cbc.ca/radio/ideas/geoffrey-hinton-maternal-instincts-9.7094116> | Q0827–Q0842 |
@@ -182,3 +183,4 @@
 - **GITEX AI Europe (v1.21)**: Q1442–Q1464 come from the official GITEX AI EUROPE YouTube upload of an on-stage conversation with Hinton (uploaded 2025-12-22), using auto-generated English captions. Mid-sentence quotes were extended back to their sentence start within the 60-word limit where possible; two quotes that could not be extended were dropped. No quote starts lowercase.
 - **University of Toronto conversation (v1.22)**: Q1465–Q1471 come from the official University of Toronto YouTube upload *Meet a Nobel laureate: A conversation with University Professor Emeritus Geoffrey Hinton* (2025-04-21), using its manual English captions. The captions carry little sentence punctuation, so seventeen candidate quotes that began mid-sentence could not be extended back to a sentence start within the 60-word limit and were dropped; the seven kept quotes all begin at sentence starts, and caption slips such as lowercase 'i' are preserved.
 - **YouTube batch 5 (v1.23)**: Q1472–Q1537 come from three official YouTube uploads with auto-generated English captions: The Robot Brains Podcast (2023-05-10), a VinFuture Prize interview (2024-12-12) and a King's Entrepreneurship Lab talk (2026-11-15). Speaker attribution is inferred from the Q&A context, ASR errors and disfluencies are preserved and noted, and no quote starts lowercase.
+- **LBC interview (v1.24)**: Q1538–Q1551 come from the official LBC YouTube upload (2026-01-28) with auto-generated English captions; speaker attribution is inferred from the interview context and ASR errors are preserved.

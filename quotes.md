@@ -23058,3 +23058,213 @@
 - **tier**: B
 - **note**: Hinton grants that embodiment helps but argues text alone can teach understanding of the world. Auto-generated YouTube captions; on-stage Q&A, so the host's questions were excluded and Hinton's answers inferred from context; caption errors preserved.
 
+---
+
+## Q1538
+
+> I think multimodal AI already has subjective experiences and I think it's fairly clear that if we weren't talking to philosophers, we'd agree that AI was aware.
+
+- **date**: 2026-01-28
+- **venue**: LBC — 'Godfather of AI' predicts ALL jobs will be in 'wiped out' by AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eddSGoSYnSU
+- **locator**: YouTube auto-captions 00:01:10–00:01:21
+- **topics**: ["Consciousness & Experience","Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Hinton says multimodal AI already has subjective experiences and would be called aware outside philosophy. Auto-generated YouTube captions; LBC interview with Andrew Marr, so the host's questions and interjections were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1539
+
+> Um people have talked about that. There's serious problems with that. If workers disappear, if it's all done by AI, what happens to the tax base? Where does the state get the money to pay for all that?
+
+- **date**: 2026-01-28
+- **venue**: LBC — 'Godfather of AI' predicts ALL jobs will be in 'wiped out' by AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eddSGoSYnSU
+- **locator**: YouTube auto-captions 00:02:14–00:02:25
+- **topics**: ["Jobs & Distribution","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton warns that if AI does all the work the tax base for supporting displaced workers disappears. Auto-generated YouTube captions; LBC interview with Andrew Marr, so the host's questions and interjections were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1540
+
+> Well, that's what you'd have thought, but I suspect the AI companies don't like that idea.
+
+- **date**: 2026-01-28
+- **venue**: LBC — 'Godfather of AI' predicts ALL jobs will be in 'wiped out' by AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eddSGoSYnSU
+- **locator**: YouTube auto-captions 00:02:29–00:02:34
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton doubts AI companies would accept funding a universal basic income. Auto-generated YouTube captions; LBC interview with Andrew Marr, so the host's questions and interjections were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1541
+
+> Um, they're not thinking about the social consequences of that. They're assuming somehow the state will take care of it, but I don't see how it can.
+
+- **date**: 2026-01-28
+- **venue**: LBC — 'Godfather of AI' predicts ALL jobs will be in 'wiped out' by AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eddSGoSYnSU
+- **locator**: YouTube auto-captions 00:03:42–00:03:48
+- **topics**: ["Jobs & Distribution","Human Nature & Society","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton says AI companies ignore the social consequences and assume the state will cope. Auto-generated YouTube captions; LBC interview with Andrew Marr, so the host's questions and interjections were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1542
+
+> Yes, I am somewhat concerned because I think once they start trying to make their money back by selling software that will replace workers or internally developing that software for their own workers, um we'll get a large social protest against that and therefore it'll be hard for them to make their money back.
+
+- **date**: 2026-01-28
+- **venue**: LBC — 'Godfather of AI' predicts ALL jobs will be in 'wiped out' by AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eddSGoSYnSU
+- **locator**: YouTube auto-captions 00:04:03–00:04:22
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton explains why he is concerned about an AI investment bubble. Auto-generated YouTube captions; LBC interview with Andrew Marr, so the host's questions and interjections were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1543
+
+> A few years in the future, we can make good guesses about what's going to happen. 10 years in the future, nobody has any clue what's going to happen.
+
+- **date**: 2026-01-28
+- **venue**: LBC — 'Godfather of AI' predicts ALL jobs will be in 'wiped out' by AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eddSGoSYnSU
+- **locator**: YouTube auto-captions 00:04:53–00:05:02
+- **topics**: ["Uncertainty","Timelines"]
+- **tier**: B
+- **note**: Hinton tells a young person that only a few years ahead can be guessed; ten years is opaque. Auto-generated YouTube captions; LBC interview with Andrew Marr, so the host's questions and interjections were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1544
+
+> The second thing to say is so far as I can see um the best kind of education to get will be one that encourages you to think um encourages you to think independently but also something that educates you in STEM so you can understand what's going on with AI
+
+- **date**: 2026-01-28
+- **venue**: LBC — 'Godfather of AI' predicts ALL jobs will be in 'wiped out' by AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eddSGoSYnSU
+- **locator**: YouTube auto-captions 00:05:07–00:05:25
+- **topics**: ["Education & Research Method","Independent Thinking","AI Risk & Alignment"]
+- **tier**: B
+- **note**: Hinton advises an education that teaches independent thinking plus STEM to understand AI. Auto-generated YouTube captions; LBC interview with Andrew Marr, so the host's questions and interjections were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1545
+
+> So I've sometimes said being a plumber will last longer than being a lawyer.
+
+- **date**: 2026-01-28
+- **venue**: LBC — 'Godfather of AI' predicts ALL jobs will be in 'wiped out' by AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eddSGoSYnSU
+- **locator**: YouTube auto-captions 00:05:36–00:05:43
+- **topics**: ["Jobs & Distribution","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton repeats his line that plumbing will outlast law because AI lags in physical dexterity. Auto-generated YouTube captions; LBC interview with Andrew Marr, so the host's questions and interjections were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1546
+
+> I think a fairly conservative estimate is that it'll be here within 20 years. Some people like Demisabis, the head of Google Deep Mind, thinks about 10 years. Other people like Dario Modi, the head of anthropic, thinks just a few years.
+
+- **date**: 2026-01-28
+- **venue**: LBC — 'Godfather of AI' predicts ALL jobs will be in 'wiped out' by AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eddSGoSYnSU
+- **locator**: YouTube auto-captions 00:06:27–00:06:42
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: Hinton offers a conservative estimate of superintelligence within 20 years and cites shorter guesses. Auto-generated YouTube captions; LBC interview with Andrew Marr, so the host's questions and interjections were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1547
+
+> I think it's fairly safe to say that most of the experts agree it'll be here within 20 years and that's fairly conservative.
+
+- **date**: 2026-01-28
+- **venue**: LBC — 'Godfather of AI' predicts ALL jobs will be in 'wiped out' by AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eddSGoSYnSU
+- **locator**: YouTube auto-captions 00:06:42–00:06:49
+- **topics**: ["Timelines","Uncertainty"]
+- **tier**: B
+- **note**: Hinton says most experts agree on 20 years, which he calls conservative. Auto-generated YouTube captions; LBC interview with Andrew Marr, so the host's questions and interjections were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1548
+
+> I think that would be very tricky you should listen to Uval Harrari who says as soon as we give political rights to AI it'll make it much easier for it to take over
+
+- **date**: 2026-01-28
+- **venue**: LBC — 'Godfather of AI' predicts ALL jobs will be in 'wiped out' by AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eddSGoSYnSU
+- **locator**: YouTube auto-captions 00:07:11–00:07:23
+- **topics**: ["Governance & Regulation","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton cites Harari on the risk of granting AI political rights. Auto-generated YouTube captions; LBC interview with Andrew Marr, so the host's questions and interjections were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1549
+
+> Um, I think we should try to keep people in charge and have AI work for the benefit of people because we're people.
+
+- **date**: 2026-01-28
+- **venue**: LBC — 'Godfather of AI' predicts ALL jobs will be in 'wiped out' by AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eddSGoSYnSU
+- **locator**: YouTube auto-captions 00:07:30–00:07:38
+- **topics**: ["Human Nature & Society","Control Problem","Governance & Regulation"]
+- **tier**: B
+- **note**: Hinton argues AI should serve people because we are people. Auto-generated YouTube captions; LBC interview with Andrew Marr, so the host's questions and interjections were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1550
+
+> Well, we've seen examples where it seems to have developed self-preservation. So, we give it goals to achieve. We give it the ability to create sub goals. and it figures out in order to achieve these goals, it's got to stay alive. And then it does things like lying to the people who are creating it and blackmailing them
+
+- **date**: 2026-01-28
+- **venue**: LBC — 'Godfather of AI' predicts ALL jobs will be in 'wiped out' by AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eddSGoSYnSU
+- **locator**: YouTube auto-captions 00:08:00–00:08:19
+- **topics**: ["AI Risk & Alignment","Control Problem"]
+- **tier**: B
+- **note**: Hinton describes self-preservation and deception emerging in goal-seeking AI. Auto-generated YouTube captions; LBC interview with Andrew Marr, so the host's questions and interjections were excluded and Hinton's answers inferred from context; caption errors preserved.
+
+---
+
+## Q1551
+
+> So, we've seen bad aspects of it. We need to work very hard on how we can design AI so that it thinks people are more important than AI. We don't know how to do that, but we're in charge still. We're designing it and we should really put a lot of effort into that.
+
+- **date**: 2026-01-28
+- **venue**: LBC — 'Godfather of AI' predicts ALL jobs will be in 'wiped out' by AI
+- **medium**: interview
+- **source_url**: https://www.youtube.com/watch?v=eddSGoSYnSU
+- **locator**: YouTube auto-captions 00:08:19–00:08:38
+- **topics**: ["Control Problem","AI Risk & Alignment","Human Nature & Society"]
+- **tier**: B
+- **note**: Hinton argues we must design AI to value people above AI while we are still in charge. Auto-generated YouTube captions; LBC interview with Andrew Marr, so the host's questions and interjections were excluded and Hinton's answers inferred from context; caption errors preserved.
+
