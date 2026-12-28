@@ -1,5 +1,7 @@
 # Hinton Atlas — Geoffrey Hinton Quotes
 
+[![validate](https://github.com/MKLLKILL/hinton-atlas/actions/workflows/validate.yml/badge.svg)](https://github.com/MKLLKILL/hinton-atlas/actions/workflows/validate.yml)
+
 > Hinton Atlas: a traceable, verifiable, agent-ready corpus of Geoffrey Hinton's public English quotes — with an Agent Skill for retrieval.
 
 **English** | [简体中文](README.zh-CN.md)

@@ -35,6 +35,15 @@ New quotes, corrections to quotations, and script improvements are welcome. Plea
 
 5. Open a PR and explain where and how you checked the original text (page title, timestamp, subtitle/transcript paragraph, etc.). Verification notes are welcome, but do not submit long copyrighted transcripts, audio, or video.
 
+### Continuous integration
+
+Every push and pull request runs [`.github/workflows/validate.yml`](.github/workflows/validate.yml), which checks two things:
+
+- `python3 scripts/build_pages.py --check` — the corpus pages, `index/` and `data/` must be in sync. The job fails and lists the drifting files if you edited a quote page, an index or a JSON export without rebuilding, or if a stale page is left behind.
+- `python3 scripts/validate.py` — the field rules, duplicates, cross-file parity and every relative link in the repository.
+
+Both commands must pass locally before you push, and the workflow must be green before a PR can be merged.
+
 ## Do not
 
 - Invent quotes, dates, links, or `locator` values; if no original source exists, put the candidate in `appendix.md` with the reason.

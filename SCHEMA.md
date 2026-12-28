@@ -164,7 +164,10 @@ The validator checks the export against the pages field by field, so the two can
 ```bash
 python3 scripts/validate.py     # pages, fields, enums, word limit, duplicates, cross-file parity
 python3 scripts/build_pages.py  # normalize pages, regenerate index/ and data/
+python3 scripts/build_pages.py --check  # same, but only report drift (exit 1 if out of sync)
 ```
+
+Both commands also run in CI on every push and pull request; see `.github/workflows/validate.yml`.
 
 Validation must pass before committing. A change to fields or the vocabulary is a schema version change and requires updating `SCHEMA.md`, `scripts/validate.py` (`TOPICS` / `MEDIA` constants), `SKILL.md`, `CONTRIBUTING.md`, and the version log below.
 

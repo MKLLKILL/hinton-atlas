@@ -20,6 +20,7 @@ primary topic), then regenerates:
 """
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import sys
@@ -52,6 +53,9 @@ from corpus_lib import (
 BT = chr(96)
 DASH = chr(8212)
 SEP = " " + DASH + " "
+
+CHECK_ONLY = False
+CHANGES = []
 
 
 def collect_entries():
@@ -138,11 +142,15 @@ def page_text(path, spec):
 
 
 def write_if_changed(path, text):
+    """Write a generated file, or in --check mode only report the difference."""
     target = ROOT / path
-    target.parent.mkdir(parents=True, exist_ok=True)
     old = target.read_text(encoding="utf-8") if target.exists() else None
     if old == text:
         return False
+    if CHECK_ONLY:
+        CHANGES.append(path)
+        return False
+    target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(text, encoding="utf-8")
     return True
 
@@ -164,11 +172,15 @@ def prune_stale(plan):
         found, _ = parse_text(path.read_text(encoding="utf-8"), source=relpath)
         if not found:
             continue
+        if CHECK_ONLY:
+            CHANGES.append(f"{relpath} (stale page, should be removed)")
+            continue
         path.unlink()
         removed.append(relpath)
-    for directory in sorted(QUOTES_DIR.rglob("*"), reverse=True):
-        if directory.is_dir() and not any(directory.iterdir()):
-            directory.rmdir()
+    if not CHECK_ONLY:
+        for directory in sorted(QUOTES_DIR.rglob("*"), reverse=True):
+            if directory.is_dir() and not any(directory.iterdir()):
+                directory.rmdir()
     return removed
 
 
@@ -479,6 +491,19 @@ def write_llms_txt(records, sources, tag_counts):
 
 
 def main() -> int:
+    global CHECK_ONLY
+
+    parser = argparse.ArgumentParser(
+        description="Normalize the paged corpus and regenerate index/ and data/."
+    )
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="do not write anything; exit 1 if the corpus, index/ and data/ are out of sync",
+    )
+    args = parser.parse_args()
+    CHECK_ONLY = args.check
+
     entries, errors = collect_entries()
     if errors:
         print(f"FAILED: {len(errors)} parse error(s):")
@@ -570,6 +595,16 @@ def main() -> int:
         written.append("index/README.md")
     if write_llms_txt(records, sources, tag_counts):
         written.append("llms.txt")
+
+    if CHECK_ONLY:
+        if CHANGES:
+            print(f"FAILED: {len(CHANGES)} generated path(s) are out of sync with the corpus:")
+            for path in CHANGES:
+                print(f"  - {path}")
+            print("\nFix with: python3 scripts/build_pages.py")
+            return 1
+        print("OK: generated pages, index/ and data/ are in sync with the corpus")
+        return 0
 
     print(f"quotes: {len(records)} entries in {len(plan)} pages")
     print(f"pages rewritten: {len(changed)}")
