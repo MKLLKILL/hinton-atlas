@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, Uncertainty
 
-> 40 quotes from 2026 whose primary topic is `Uncertainty`. These quotes are also listed in the [topic index](../../index/by-topic/uncertainty.md). Entry format: `SCHEMA.md`.
+> 39 quotes from 2026 whose primary topic is `Uncertainty`. These quotes are also listed in the [topic index](../../index/by-topic/uncertainty.md). Entry format: `SCHEMA.md`.
 
 ### Q3127
 
@@ -209,21 +209,6 @@
 - **topics**: ["Uncertainty","AI Risk & Alignment"]
 - **tier**: B
 - **note**: Hinton says calling it a 1% chance would be very foolish, that a 10% chance seems not unreasonable to him, and that nobody really knows how to give a sensible estimate; repeated ASR words preserved. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
-
----
-
-### Q4884
-
-> Nobody knows how to estimate it.
-
-- **date**: 2026-09-10
-- **venue**: Business Insider — The 'Godfather of AI' says it's not 'unreasonable' to believe there's a 10% chance the technology will end humanity
-- **medium**: interview
-- **source_url**: https://www.businessinsider.com/geoffrey-hinton-godfather-of-ai-human-extinction-odds-2026-9
-- **locator**: Paragraph quoting Hinton in the Business Insider report of 10 September 2026
-- **topics**: ["Uncertainty", "AI Risk & Alignment"]
-- **tier**: B
-- **note**: On the difficulty of estimating the risk of human extinction.
 
 ---
 

@@ -1,6 +1,6 @@
 # Quotes by year
 
-> 4943 quotes, 1986-10-09 — 2026-12-27. 25 quotes carry no date. Every quote lives in exactly one page. Years with more than 300 quotes are split into one page per primary topic, and no page holds more than 300 quotes.
+> 4940 quotes, 1986-10-09 — 2026-12-27. 25 quotes carry no date. Every quote lives in exactly one page. Years with more than 300 quotes are split into one page per primary topic, and no page holds more than 300 quotes.
 
 [Back to index](README.md) — [topics](by-topic.md) — [sources](by-source.md) — [JSONL](../data/quotes.jsonl)
 
@@ -128,6 +128,6 @@
 | 2026 | Mortal Computers | 9 | [mortal-computers](../quotes/2026/mortal-computers.md) |
 | 2026 | Recursive Self-Improvement | 24 | [recursive-self-improvement](../quotes/2026/recursive-self-improvement.md) |
 | 2026 | Research Career | 22 | [research-career](../quotes/2026/research-career.md) |
-| 2026 | Timelines | 61 | [timelines](../quotes/2026/timelines.md) |
-| 2026 | Uncertainty | 40 | [uncertainty](../quotes/2026/uncertainty.md) |
+| 2026 | Timelines | 59 | [timelines](../quotes/2026/timelines.md) |
+| 2026 | Uncertainty | 39 | [uncertainty](../quotes/2026/uncertainty.md) |
 | undated | - | 25 | [undated](../quotes/undated.md) |

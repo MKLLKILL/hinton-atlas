@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, Timelines
 
-> 61 quotes from 2026 whose primary topic is `Timelines`. These quotes are also listed in the [topic index](../../index/by-topic/timelines.md). Entry format: `SCHEMA.md`.
+> 59 quotes from 2026 whose primary topic is `Timelines`. These quotes are also listed in the [topic index](../../index/by-topic/timelines.md). Entry format: `SCHEMA.md`.
 
 ### Q2340
 
@@ -497,21 +497,6 @@
 
 ---
 
-### Q4889
-
-> Exponentials grow very fast.
-
-- **date**: 2026-10-07
-- **venue**: Business Insider — The Godfather of AI wants an FDA-style approval system for the technology
-- **medium**: interview
-- **source_url**: https://www.businessinsider.com/godfather-of-ai-wants-fda-style-approval-system-2026-10
-- **locator**: Paragraph quoting Hinton in the Business Insider report of 7 October 2026
-- **topics**: ["Timelines", "Recursive Self-Improvement"]
-- **tier**: B
-- **note**: Attribution comma inside the closing quotation mark normalized to a period; short interjection as printed.
-
----
-
 ### Q1006
 
 > Um, we might have several years, but most of the AI experts think we will have much smarter AIs in a few years time and the ones we got already have already crossed the threshold that spells danger.
@@ -839,21 +824,6 @@
 - **topics**: ["Timelines","Governance & Regulation","Jobs & Distribution"]
 - **tier**: B
 - **note**: On expecting major catastrophes within a few years without much stronger regulation. Interview for the Future of Life Institute (video uploaded 2026-12-11). Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
-
----
-
-### Q4876
-
-> I don't believe we're going to slow it down.
-
-- **date**: 2026-12-11
-- **venue**: Beyond AI — "They're Going To Decide Who Will Survive" (Geoffrey Hinton; third-party transcript page)
-- **medium**: podcast
-- **source_url**: https://blumify.io/t/youtube/WHAPcIU3myY/theyre-going-to-decide-who-will-survive-geoffrey-hinton/transcript
-- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 11 December 2026
-- **topics**: ["Timelines", "Governance & Regulation"]
-- **tier**: B
-- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
 
 ---
 

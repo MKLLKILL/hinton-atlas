@@ -48,7 +48,7 @@
 | [Q4761](../../quotes/1994.md#user-content-q4761) | 1994-12 | A | In this paper we demonstrate that it is possible to \compile down" some of the knowledge ... |
 | [Q4715](../../quotes/1995.md#user-content-q4715) | 1995-01 | A | An autoencoder network uses a set of weights to convert an input vector into a ... |
 | [Q4716](../../quotes/1995.md#user-content-q4716) | 1995-01 | A | It then uses a set of weights to convert the generative representation vector into an ... |
-| [Q4717](../../quotes/1995.md#user-content-q4717) | 1995-01 | A | We derive an objective function for training autoencoders based on the Minimum ... |
+| [Q4717](../../quotes/1995.md#user-content-q4717) | 1995-01 | A | Although maximum likelihood fitting is intractable for generative models that use ... |
 | [Q4718](../../quotes/1995.md#user-content-q4718) | 1995-01 | A | The aim is to minimize the information required to describe both the representation ... |
 | [Q4719](../../quotes/1995.md#user-content-q4719) | 1995-01 | A | This information is minimized by choosing representation vectors stochastically according ... |
 | [Q4720](../../quotes/1995.md#user-content-q4720) | 1995-01 | A | Unfortunately, if the representation vectors use distributed representations, it is ... |
@@ -1278,7 +1278,7 @@
 | [Q3479](../../quotes/2026/ai-history.md#user-content-q3479) | 2026-10-28 | B | Um from personal experience. So, when artificial neural networks started working for ... |
 | [Q3491](../../quotes/2026/language-models-and-understanding.md#user-content-q3491) | 2026-10-28 | B | Because when he challenged behaviorism, um, one of his arguments was just simple ... |
 | [Q4859](../../quotes/2026/learning-algorithms.md#user-content-q4859) | 2026-10-28 | B | And what happened for several years, quite a few years, is that every time they made the ... |
-| [Q4860](../../quotes/2026/learning-algorithms.md#user-content-q4860) | 2026-10-28 | B | And it got better in a very predictable way. |
+| [Q4860](../../quotes/2026/learning-algorithms.md#user-content-q4860) | 2026-10-28 | B | And there are neural nets where they can generate their own data. |
 | [Q4861](../../quotes/2026/learning-algorithms.md#user-content-q4861) | 2026-10-28 | B | And if you do that, you're never going to get that much better than the experts. And you ... |
 | [Q4862](../../quotes/2026/learning-algorithms.md#user-content-q4862) | 2026-10-28 | B | But later on, they made it play against itself. |
 | [Q4863](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q4863) | 2026-10-28 | B | And it's way way better than a person will ever be. |

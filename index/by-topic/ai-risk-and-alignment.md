@@ -1,4 +1,4 @@
-# AI Risk & Alignment — 1570 quotes
+# AI Risk & Alignment — 1569 quotes
 
 > Every Hinton Atlas quote tagged `AI Risk & Alignment`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -1077,7 +1077,6 @@
 | [Q2371](../../quotes/2026/governance-and-regulation.md#user-content-q2371) | 2026-09-10 | B | I agree. So, when you think about whether there'll be international collaboration on ... |
 | [Q2372](../../quotes/2026/governance-and-regulation.md#user-content-q2372) | 2026-09-10 | B | But for things like preventing AI from taking over from people, the interests of all the ... |
 | [Q2373](../../quotes/2026/governance-and-regulation.md#user-content-q2373) | 2026-09-10 | B | At the height of the Cold War, America and the Soviet Union collaborated on to prevent a ... |
-| [Q4884](../../quotes/2026/uncertainty.md#user-content-q4884) | 2026-09-10 | B | Nobody knows how to estimate it. |
 | [Q4885](../../quotes/2026/timelines.md#user-content-q4885) | 2026-09-10 | B | Now, I think maybe 10 years, maybe less. And other people think much sooner than that. |
 | [Q3265](../../quotes/2026/uncertainty.md#user-content-q3265) | 2026-09-14 | B | Nobody knows how to estimate the probabilities of these things. [An Anthropic employee] ... |
 | [Q3266](../../quotes/2026/uncertainty.md#user-content-q3266) | 2026-09-14 | B | It's not 1 per cent, it's more than that, and it's not 99 per cent, it's less than that. |

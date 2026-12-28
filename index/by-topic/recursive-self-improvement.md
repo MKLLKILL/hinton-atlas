@@ -1,4 +1,4 @@
-# Recursive Self-Improvement — 76 quotes
+# Recursive Self-Improvement — 75 quotes
 
 > Every Hinton Atlas quote tagged `Recursive Self-Improvement`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -67,7 +67,6 @@
 | [Q1985](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1985) | 2026-09-29 | B | It's just more confirmation that these AI agents are already very smart and are doing ... |
 | [Q3362](../../quotes/2026/recursive-self-improvement.md#user-content-q3362) | 2026-10-02 | A | The idea of an intelligence explosion caused by recursive self improvement has been ... |
 | [Q0433](../../quotes/2026/recursive-self-improvement.md#user-content-q0433) | 2026-10-06 | B | It looks like the idea we're getting this exponential progress might actually be true, in ... |
-| [Q4889](../../quotes/2026/timelines.md#user-content-q4889) | 2026-10-07 | B | Exponentials grow very fast. |
 | [Q1288](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1288) | 2026-10-10 | B | And one of the reasons I don't think it's plausible is cuz of what we've seen recently ... |
 | [Q1034](../../quotes/2026/recursive-self-improvement.md#user-content-q1034) | 2026-10-21 | B | But, if you are worried by inconsistencies in what you believe, you don't need any more ... |
 | [Q4103](../../quotes/2026/recursive-self-improvement.md#user-content-q4103) | 2026-10-27 | B | Although what's happening now is, most new developments in AI are produced by AI. Most of ... |

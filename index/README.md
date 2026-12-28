@@ -1,6 +1,6 @@
 # Hinton Atlas index
 
-> 4943 verbatim English quotes by Geoffrey Hinton, from 488 verified sources, 1986-10-09 — 2026-12-27. Every quote lives in exactly one page under `quotes/`; this directory holds the cross-cutting indexes.
+> 4940 verbatim English quotes by Geoffrey Hinton, from 488 verified sources, 1986-10-09 — 2026-12-27. Every quote lives in exactly one page under `quotes/`; this directory holds the cross-cutting indexes.
 
 ## Browse
 
@@ -22,7 +22,7 @@
 
 | File | Rows | Fields |
 |---|---|---|
-| [data/quotes.jsonl](../data/quotes.jsonl) | 4943 | id, quote_en, date, venue, medium, source_url, locator, topics, tier, note, year, primary_topic, page |
+| [data/quotes.jsonl](../data/quotes.jsonl) | 4940 | id, quote_en, date, venue, medium, source_url, locator, topics, tier, note, year, primary_topic, page |
 | [data/sources.jsonl](../data/sources.jsonl) | 488 | source, date, type, tier, url, quote_ids |
 | [data/topics.json](../data/topics.json) | 22 | per-tag counts, slug, index page |
 | [data/index.json](../data/index.json) | 1 | totals, per-year and per-topic counts |

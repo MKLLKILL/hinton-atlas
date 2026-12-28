@@ -1,4 +1,4 @@
-# Uncertainty — 451 quotes
+# Uncertainty — 450 quotes
 
 > Every Hinton Atlas quote tagged `Uncertainty`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -9,7 +9,7 @@
 | [Q2639](../../quotes/1994.md#user-content-q2639) | 1994-12 | A | Different models of a given digit are used to capture different styles of writing, and ... |
 | [Q4715](../../quotes/1995.md#user-content-q4715) | 1995-01 | A | An autoencoder network uses a set of weights to convert an input vector into a ... |
 | [Q4716](../../quotes/1995.md#user-content-q4716) | 1995-01 | A | It then uses a set of weights to convert the generative representation vector into an ... |
-| [Q4717](../../quotes/1995.md#user-content-q4717) | 1995-01 | A | We derive an objective function for training autoencoders based on the Minimum ... |
+| [Q4717](../../quotes/1995.md#user-content-q4717) | 1995-01 | A | Although maximum likelihood fitting is intractable for generative models that use ... |
 | [Q4718](../../quotes/1995.md#user-content-q4718) | 1995-01 | A | The aim is to minimize the information required to describe both the representation ... |
 | [Q4719](../../quotes/1995.md#user-content-q4719) | 1995-01 | A | This information is minimized by choosing representation vectors stochastically according ... |
 | [Q4720](../../quotes/1995.md#user-content-q4720) | 1995-01 | A | Unfortunately, if the representation vectors use distributed representations, it is ... |
@@ -366,7 +366,6 @@
 | [Q2361](../../quotes/2026/uncertainty.md#user-content-q2361) | 2026-09-10 | B | It would be very foolish to say there was like a 1% chance. Nobody knows how to estimate ... |
 | [Q2369](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q2369) | 2026-09-10 | B | But, it's also extremely dangerous. So, we have two possible futures. One future where we ... |
 | [Q2374](../../quotes/2026/timelines.md#user-content-q2374) | 2026-09-10 | B | Again, nobody really knows, but one thing is fairly clear that the estimates of how much ... |
-| [Q4884](../../quotes/2026/uncertainty.md#user-content-q4884) | 2026-09-10 | B | Nobody knows how to estimate it. |
 | [Q3265](../../quotes/2026/uncertainty.md#user-content-q3265) | 2026-09-14 | B | Nobody knows how to estimate the probabilities of these things. [An Anthropic employee] ... |
 | [Q3266](../../quotes/2026/uncertainty.md#user-content-q3266) | 2026-09-14 | B | It's not 1 per cent, it's more than that, and it's not 99 per cent, it's less than that. |
 | [Q3267](../../quotes/2026/uncertainty.md#user-content-q3267) | 2026-09-14 | B | But basically people are doing it on their gut feelings. |

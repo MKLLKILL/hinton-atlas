@@ -1,19 +1,19 @@
 {
   "generated_by": "scripts/build_pages.py",
   "totals": {
-    "quotes": 4943,
+    "quotes": 4940,
     "sources": 488,
     "tags": 22,
     "pages": 125,
     "by_tier": {
       "A": 903,
-      "B": 4040
+      "B": 4037
     },
     "by_medium": {
-      "interview": 2729,
+      "interview": 2727,
       "lecture": 780,
       "paper": 641,
-      "podcast": 441,
+      "podcast": 440,
       "speech": 169,
       "statement": 56,
       "testimony": 41,
@@ -61,13 +61,13 @@
     "2023": 558,
     "2024": 405,
     "2025": 1022,
-    "2026": 1461,
+    "2026": 1458,
     "undated": 25
   },
   "by_topic": {
     "AI Benefits": 357,
     "AI History": 803,
-    "AI Risk & Alignment": 1570,
+    "AI Risk & Alignment": 1569,
     "Analogy": 397,
     "Consciousness & Experience": 228,
     "Control Problem": 457,
@@ -75,7 +75,7 @@
     "Distillation": 73,
     "Education & Research Method": 311,
     "Evolving Views": 290,
-    "Governance & Regulation": 560,
+    "Governance & Regulation": 559,
     "Human Nature & Society": 853,
     "Independent Thinking": 201,
     "Jobs & Distribution": 258,
@@ -83,9 +83,9 @@
     "Learning Algorithms": 1314,
     "Memory": 116,
     "Mortal Computers": 67,
-    "Recursive Self-Improvement": 76,
+    "Recursive Self-Improvement": 75,
     "Research Career": 436,
-    "Timelines": 394,
-    "Uncertainty": 451
+    "Timelines": 392,
+    "Uncertainty": 450
   }
 }

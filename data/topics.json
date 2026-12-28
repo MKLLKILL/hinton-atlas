@@ -18,7 +18,7 @@
     "AI Risk & Alignment": {
       "slug": "ai-risk-and-alignment",
       "kind": "cluster",
-      "quotes": 1570,
+      "quotes": 1569,
       "primary": 818,
       "index": "index/by-topic/ai-risk-and-alignment.md"
     },
@@ -74,7 +74,7 @@
     "Governance & Regulation": {
       "slug": "governance-and-regulation",
       "kind": "cross-cutting",
-      "quotes": 560,
+      "quotes": 559,
       "primary": 312,
       "index": "index/by-topic/governance-and-regulation.md"
     },
@@ -130,7 +130,7 @@
     "Recursive Self-Improvement": {
       "slug": "recursive-self-improvement",
       "kind": "cross-cutting",
-      "quotes": 76,
+      "quotes": 75,
       "primary": 26,
       "index": "index/by-topic/recursive-self-improvement.md"
     },
@@ -144,20 +144,20 @@
     "Timelines": {
       "slug": "timelines",
       "kind": "cross-cutting",
-      "quotes": 394,
-      "primary": 162,
+      "quotes": 392,
+      "primary": 160,
       "index": "index/by-topic/timelines.md"
     },
     "Uncertainty": {
       "slug": "uncertainty",
       "kind": "cross-cutting",
-      "quotes": 451,
-      "primary": 110,
+      "quotes": 450,
+      "primary": 109,
       "index": "index/by-topic/uncertainty.md"
     }
   },
   "totals": {
-    "quotes": 4943,
+    "quotes": 4940,
     "sources": 488,
     "tags": 22
   }

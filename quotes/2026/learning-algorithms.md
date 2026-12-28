@@ -364,13 +364,13 @@
 
 ### Q4860
 
-> And it got better in a very predictable way.
+> And there are neural nets where they can generate their own data.
 
 - **date**: 2026-10-28
 - **venue**: Beyond AI — AI May No Longer Need Humans to Get Smarter (Geoffrey Hinton; third-party transcript page)
 - **medium**: podcast
 - **source_url**: https://blumify.io/t/youtube/e2Mxc-7xKdg/ai-may-no-longer-need-humans-to-get-smarter-says-godfather/transcript
-- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 28 October 2026
+- **locator**: Transcript page, segment on self-generating data in AI
 - **topics**: ["Learning Algorithms", "Timelines"]
 - **tier**: B
 - **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
