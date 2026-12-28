@@ -76,16 +76,35 @@ def plan_layout(entries):
     plan = {}
     for year, items in sorted(by_year.items()):
         if len(items) <= SPLIT_THRESHOLD:
-            plan[f"quotes/{year}.md"] = {"year": year, "topic": None, "entries": items}
-        else:
-            groups = defaultdict(list)
-            for entry in items:
-                groups[primary_topic(entry)].append(entry)
-            for topic, group in groups.items():
-                plan[f"quotes/{year}/{slugify(topic)}.md"] = {
+            plan[f"quotes/{year}.md"] = {
+                "year": year,
+                "topic": None,
+                "part": None,
+                "parts": 1,
+                "entries": items,
+            }
+            continue
+        groups = defaultdict(list)
+        for entry in items:
+            groups[primary_topic(entry)].append(entry)
+        for topic, group in sorted(groups.items()):
+            chunks = [
+                group[index:index + SPLIT_THRESHOLD]
+                for index in range(0, len(group), SPLIT_THRESHOLD)
+            ]
+            slug = slugify(topic)
+            for number, chunk in enumerate(chunks, 1):
+                name = (
+                    f"quotes/{year}/{slug}.md"
+                    if len(chunks) == 1
+                    else f"quotes/{year}/{slug}-{number}.md"
+                )
+                plan[name] = {
                     "year": year,
                     "topic": topic,
-                    "entries": group,
+                    "part": number if len(chunks) > 1 else None,
+                    "parts": len(chunks),
+                    "entries": chunk,
                 }
     return plan
 
@@ -107,8 +126,11 @@ def page_text(path, spec):
         return render_page(title, intro, entries, grouped=True)
     slug = slugify(topic)
     title = f"Hinton Atlas {DASH} {year}, {topic}"
+    part_note = ""
+    if spec.get("parts", 1) > 1:
+        part_note = f" Part {spec['part']} of {spec['parts']}."
     intro = (
-        f"{len(entries)} quotes from {year} whose primary topic is {BT}{topic}{BT}. "
+        f"{len(entries)} quotes from {year} whose primary topic is {BT}{topic}{BT}.{part_note} "
         f"These quotes are also listed in the [topic index]({prefix}index/by-topic/{slug}.md). "
         f"Entry format: {BT}SCHEMA.md{BT}."
     )
@@ -276,8 +298,8 @@ def write_topic_pages(records):
             "90 characters; open the linked page for the full verbatim text with its date, "
             "venue and source.",
             "",
-            f"[Back to index](README.md) {DASH} [all topics](by-topic.md) {DASH} "
-            f"[years](by-year.md) {DASH} [JSONL](../../data/quotes.jsonl)",
+            f"[Back to index](../README.md) {DASH} [all topics](../by-topic.md) {DASH} "
+            f"[years](../by-year.md) {DASH} [JSONL](../../data/quotes.jsonl)",
             "",
             "| ID | Date | Tier | Excerpt |",
             "|---|---|---|---|",
@@ -306,22 +328,25 @@ def write_by_year(records, plan):
     lines = [
         "# Quotes by year",
         "",
-        f"> {len(records)} quotes, {span}.{undated_note} Every quote lives in "
-        "exactly one page; years with more than "
-        f"{SPLIT_THRESHOLD} quotes are split into one page per primary topic.",
+        f"> {len(records)} quotes, {span}.{undated_note} Every quote lives in exactly one page. "
+        f"Years with more than {SPLIT_THRESHOLD} quotes are split into one page per primary topic, "
+        f"and no page holds more than {SPLIT_THRESHOLD} quotes.",
         "",
         f"[Back to index](README.md) {DASH} [topics](by-topic.md) {DASH} [sources](by-source.md) "
         f"{DASH} [JSONL](../data/quotes.jsonl)",
         "",
-        "| Year | Quotes | Pages |",
-        "|---|---|---|",
+        "| Year | Topic | Quotes | Page |",
+        "|---|---|---|---|",
     ]
-    for year in sorted(by_year):
-        links = []
-        for path, spec in sorted(pages_by_year[year]):
-            label = path.split("/")[-1][:-3]
-            links.append(f"[{label}](../{path}) ({len(spec['entries'])})")
-        lines.append(f"| {year} | {len(by_year[year])} | {SEP.join(links)} |")
+    for path in sorted(plan, key=lambda item: (plan[item]["year"], plan[item]["topic"] or "", item)):
+        spec = plan[path]
+        label = path.split("/")[-1][:-3]
+        topic = spec["topic"] or "-"
+        if spec.get("parts", 1) > 1:
+            topic = f"{topic} (part {spec['part']}/{spec['parts']})"
+        lines.append(
+            f"| {spec['year']} | {topic} | {len(spec['entries'])} | [{label}](../{path}) |"
+        )
     lines.append("")
     return write_if_changed("index/by-year.md", "\n".join(lines))
 
@@ -376,7 +401,7 @@ def write_index_landing(records, tag_counts, sources, plan):
         f"{BT}repo:MKLLKILL/hinton-atlas path:quotes mortal computer{BT} searches the pages.",
         f"- Local grep: {BT}grep -ril \"mortal computer\" quotes/{BT}",
         f"- JSONL: {BT}jq -c 'select(.tier == \"A\" and (.topics | index(\"AI Risk & Alignment\"))) "
-        f"{{id, date, quote_en}}' data/quotes.jsonl{BT}",
+        f"| {{id, date, quote_en}}' data/quotes.jsonl{BT}",
         f"- JSONL by topic: {BT}jq -r 'select(.primary_topic == \"Mortal Computers\") | "
         f"\"\\(.id) \\(.date) \\(.quote_en)\"' data/quotes.jsonl{BT}",
         "",
@@ -403,13 +428,12 @@ def write_index_landing(records, tag_counts, sources, plan):
 
 def write_llms_txt(records, sources, tag_counts):
     span, undated = span_text(records)
-    undated_note = f" ({undated} more carry no date)" if undated else ""
     lines = [
         "# Hinton Atlas",
         "",
         f"> Geoffrey Hinton's public English quotes as a traceable, verifiable corpus: "
         f"{len(records)} verbatim quotes from {len(sources)} verified sources "
-        f"({span}{undated_note}), each with date, venue, locator, source tier and topic tags. "
+        f"({span}; {undated} more carry no date), each with date, venue, locator, source tier and topic tags. "
         "English only, no paraphrases. This corpus is a distillation of public material and is "
         "not affiliated with Geoffrey Hinton or any institution.",
         "",

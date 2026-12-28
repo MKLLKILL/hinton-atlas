@@ -2,7 +2,7 @@
 
 > Every Hinton Atlas quote tagged `Education & Research Method`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
-[Back to index](README.md) — [all topics](by-topic.md) — [years](by-year.md) — [JSONL](../../data/quotes.jsonl)
+[Back to index](../README.md) — [all topics](../by-topic.md) — [years](../by-year.md) — [JSONL](../../data/quotes.jsonl)
 
 | ID | Date | Tier | Excerpt |
 |---|---|---|---|
@@ -231,16 +231,16 @@
 | [Q1446](../../quotes/2025/education-and-research-method.md#user-content-q1446) | 2025-12-22 | B | I think the last level where that'll happen is educating PhD students because that's more ... |
 | [Q1458](../../quotes/2025/language-models-and-understanding.md#user-content-q1458) | 2025-12-22 | B | So, philosophically, you could ask, if a child just listened to the radio, could they ... |
 | [Q1168](../../quotes/2026/governance-and-regulation.md#user-content-q1168) | 2026-01-08 | B | At present, 99% of the research on AI goes into how to make it smarter and 1% mainly ... |
-| [Q2338](../../quotes/2026/ai-risk-and-alignment.md#user-content-q2338) | 2026-01-20 | B | I think there's many mistakes we could make, but I think the biggest mistake we could ... |
+| [Q2338](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q2338) | 2026-01-20 | B | I think there's many mistakes we could make, but I think the biggest mistake we could ... |
 | [Q2356](../../quotes/2026/ai-benefits.md#user-content-q2356) | 2026-01-20 | B | So, there's a school in the US. I think it's called the Alpha School. It's expensive ... |
 | [Q2357](../../quotes/2026/education-and-research-method.md#user-content-q2357) | 2026-01-20 | B | And then the teachers spend their time working on projects and social interactions with ... |
 | [Q2358](../../quotes/2026/education-and-research-method.md#user-content-q2358) | 2026-01-20 | B | So, a normal teacher is in broadcast mode in a classroom where they're telling the ... |
-| [Q1740](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1740) | 2026-01-21 | B | We haven't done the research to figure out if we can peacefully coexist with them. It's ... |
+| [Q1740](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1740) | 2026-01-21 | B | We haven't done the research to figure out if we can peacefully coexist with them. It's ... |
 | [Q1544](../../quotes/2026/education-and-research-method.md#user-content-q1544) | 2026-01-28 | B | The second thing to say is so far as I can see um the best kind of education to get will ... |
 | [Q0589](../../quotes/2026/ai-benefits.md#user-content-q0589) | 2026-02-04 | B | Um, that's the situation we're in. Except that AI does huge numbers of good things. It's ... |
-| [Q4385](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4385) | 2026-02-05 | A | This is a great report that provides a thoughtful, detailed and very well researched ... |
+| [Q4385](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4385) | 2026-02-05 | A | This is a great report that provides a thoughtful, detailed and very well researched ... |
 | [Q0060](../../quotes/2026/jobs-and-distribution.md#user-content-q0060) | 2026-02-23 | B | Sometimes I'd say become a plumber. You're too late. |
-| [Q3825](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3825) | 2026-02-24 | A | Over 100 AI experts contributed, representing diverse perspectives and disciplines. |
+| [Q3825](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q3825) | 2026-02-24 | A | Over 100 AI experts contributed, representing diverse perspectives and disciplines. |
 | [Q0324](../../quotes/2026/education-and-research-method.md#user-content-q0324) | 2026-02-26 | A | My view is that people's commitment to being moral is something critical. When they're ... |
 | [Q1638](../../quotes/2026/human-nature-and-society.md#user-content-q1638) | 2026-02-26 | A | By situating AI within historical, philosophical, and technological contexts ... |
 | [Q1273](../../quotes/2026/education-and-research-method.md#user-content-q1273) | 2026-02-28 | B | In physics if you have a disagreement you do an experiment. There is no experiment in ... |
@@ -255,7 +255,7 @@
 | [Q0970](../../quotes/2026/education-and-research-method.md#user-content-q0970) | 2026-04-13 | B | So, maybe you can make that bit of education go four times as fast, which leaves more ... |
 | [Q4594](../../quotes/2026/research-career.md#user-content-q4594) | 2026-04-21 | B | So, um my advice for young researchers is, if you have a idea that other people say is ... |
 | [Q4607](../../quotes/2026/jobs-and-distribution.md#user-content-q4607) | 2026-04-21 | B | So, for example, health care and education are both markets in which if you made um if ... |
-| [Q1431](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1431) | 2026-05-21 | B | Would you teach your child to read on the diaries of serial killers? Probably not. There ... |
+| [Q1431](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1431) | 2026-05-21 | B | Would you teach your child to read on the diaries of serial killers? Probably not. There ... |
 | [Q1813](../../quotes/2026/language-models-and-understanding.md#user-content-q1813) | 2026-05-26 | B | You can't answer questions without understanding what the question is. The idea is just a ... |
 | [Q0657](../../quotes/2026/education-and-research-method.md#user-content-q0657) | 2026-06-04 | B | So, I think Feynman's idea that if you want to understand something you have to build it ... |
 | [Q2116](../../quotes/2026/human-nature-and-society.md#user-content-q2116) | 2026-06-16 | B | I would say it is in a dire state because Trump is doing everything he can to undermine ... |
@@ -273,7 +273,7 @@
 | [Q4316](../../quotes/2026/education-and-research-method.md#user-content-q4316) | 2026-08-05 | B | Now an AI tutor will be able to follow the child's interests. So an AI shooter I believe ... |
 | [Q3928](../../quotes/2026/education-and-research-method.md#user-content-q3928) | 2026-09-15 | B | Really good researchers like to be in a nice society, and Canada has decent health care ... |
 | [Q3933](../../quotes/2026/control-problem.md#user-content-q3933) | 2026-09-17 | B | It's complicated because we still give them their top-level goals. And we're still ... |
-| [Q2398](../../quotes/2026/ai-risk-and-alignment.md#user-content-q2398) | 2026-09-18 | B | So, what we should be doing is putting lots of resources right now, lots of smart young ... |
+| [Q2398](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q2398) | 2026-09-18 | B | So, what we should be doing is putting lots of resources right now, lots of smart young ... |
 | [Q0403](../../quotes/2026/ai-benefits.md#user-content-q0403) | 2026-09-24 | B | Which is why we can't just stop developing it. People are going to want the upside ... |
 | [Q0426](../../quotes/2026/ai-benefits.md#user-content-q0426) | 2026-10-06 | B | So, I think for areas like understanding basic mathematics or science, um AI is ... |
 | [Q0436](../../quotes/2026/education-and-research-method.md#user-content-q0436) | 2026-10-06 | B | So, people used to spend much of their time programming, and now they're spending much of ... |
@@ -288,14 +288,14 @@
 | [Q2320](../../quotes/2026/ai-benefits.md#user-content-q2320) | 2026-10-19 | B | So it's very bad news for graduate students but very good news for the speed of ... |
 | [Q1044](../../quotes/2026/ai-history.md#user-content-q1044) | 2026-10-24 | B | So my little language model, originally in 1985, it wasn't made as a model of how to do ... |
 | [Q1045](../../quotes/2026/education-and-research-method.md#user-content-q1045) | 2026-10-24 | B | There's a different model of teaching that's much better, which is students come with ... |
-| [Q0105](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0105) | 2026-11 | B | If you're raising a child, you can give them some principles. That doesn't have much ... |
-| [Q0114](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0114) | 2026-11 | B | So it seems obvious to me that if you want to make a nice AI, where nice is defined by us ... |
-| [Q0115](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0115) | 2026-11 | B | The first time you show an example of bad behavior, you want it to know that's bad ... |
+| [Q0105](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0105) | 2026-11 | B | If you're raising a child, you can give them some principles. That doesn't have much ... |
+| [Q0114](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0114) | 2026-11 | B | So it seems obvious to me that if you want to make a nice AI, where nice is defined by us ... |
+| [Q0115](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0115) | 2026-11 | B | The first time you show an example of bad behavior, you want it to know that's bad ... |
 | [Q0133](../../quotes/2026/education-and-research-method.md#user-content-q0133) | 2026-11 | B | Well, I also— the main thing I've done is educate students. |
 | [Q0134](../../quotes/2026/research-career.md#user-content-q0134) | 2026-11 | B | I'm too old to do research now. I'm good at pontificating, but I'm too old to do research. |
 | [Q0337](../../quotes/2026/education-and-research-method.md#user-content-q0337) | 2026-11-02 | B | It would be great if you could come to university and you could do one course and you ... |
 | [Q0342](../../quotes/2026/human-nature-and-society.md#user-content-q0342) | 2026-11-02 | B | Then they switched and they said, we'll breed from the hens in the cages that produce the ... |
-| [Q1189](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1189) | 2026-11-11 | B | If you were teaching your kid to read, hopefully you wouldn't teach them to read by using ... |
+| [Q1189](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q1189) | 2026-11-11 | B | If you were teaching your kid to read, hopefully you wouldn't teach them to read by using ... |
 | [Q0462](../../quotes/2026/learning-algorithms.md#user-content-q0462) | 2026-11-13 | B | I think the way they should be trained is they should only be trained on things that ... |
 | [Q0468](../../quotes/2026/ai-benefits.md#user-content-q0468) | 2026-11-13 | B | Okay, so there are some big differences between AI and nuclear weapons. The first big ... |
 | [Q1520](../../quotes/2026/language-models-and-understanding.md#user-content-q1520) | 2026-11-15 | B | This is why your students can be smarter than you. When you say something intelligent and ... |
@@ -303,7 +303,7 @@
 | [Q1523](../../quotes/2026/human-nature-and-society.md#user-content-q1523) | 2026-11-15 | B | But kids are agents. They're doing an experiment. They know they're doing an experiment ... |
 | [Q1528](../../quotes/2026/language-models-and-understanding.md#user-content-q1528) | 2026-11-15 | B | If that's all it does, maybe we are. Although just by imitating humans, I think you can ... |
 | [Q1530](../../quotes/2026/learning-algorithms.md#user-content-q1530) | 2026-11-15 | B | So, what you do is you corrupt the data set by making half of the answers be wrong, and ... |
-| [Q2931](../../quotes/2026/ai-risk-and-alignment.md#user-content-q2931) | 2026-11-20 | B | But what that shows is if you train it on what's right first, at least for mathematics ... |
+| [Q2931](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q2931) | 2026-11-20 | B | But what that shows is if you train it on what's right first, at least for mathematics ... |
 | [Q1085](../../quotes/2026/education-and-research-method.md#user-content-q1085) | 2026-11-25 | B | So we need to think hard about how we train them. We shouldn't train them just on ... |
 | [Q0487](../../quotes/2026/ai-history.md#user-content-q0487) | 2026-12-18 | B | Well, it wasn't just me. I mean, the media likes to have a nice simple story of a hero ... |
 | [Q0492](../../quotes/2026/education-and-research-method.md#user-content-q0492) | 2026-12-18 | B | As long as we As long as we can still do critical thinking, um I think we should kind of ... |

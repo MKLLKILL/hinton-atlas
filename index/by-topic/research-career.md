@@ -2,7 +2,7 @@
 
 > Every Hinton Atlas quote tagged `Research Career`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
-[Back to index](README.md) — [all topics](by-topic.md) — [years](by-year.md) — [JSONL](../../data/quotes.jsonl)
+[Back to index](../README.md) — [all topics](../by-topic.md) — [years](../by-year.md) — [JSONL](../../data/quotes.jsonl)
 
 | ID | Date | Tier | Excerpt |
 |---|---|---|---|
@@ -375,7 +375,7 @@
 | [Q0325](../../quotes/2026/research-career.md#user-content-q0325) | 2026-02-26 | A | The first thing to say is that I'm a scientist. I helped develop AI. I understand how it ... |
 | [Q1263](../../quotes/2026/memory.md#user-content-q1263) | 2026-02-28 | B | When I was at high school in the early 1960s or mid 1960s, I had a very smart friend who ... |
 | [Q1264](../../quotes/2026/research-career.md#user-content-q1264) | 2026-02-28 | B | So I spent my life trying to figure out how you change the strength of connections ... |
-| [Q0926](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0926) | 2026-03-24 | B | I was a fairly late comer to AI safety. Many of my colleagues um have been thinking about ... |
+| [Q0926](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0926) | 2026-03-24 | B | I was a fairly late comer to AI safety. Many of my colleagues um have been thinking about ... |
 | [Q0932](../../quotes/2026/jobs-and-distribution.md#user-content-q0932) | 2026-03-24 | B | my livelihood used to be sort of coming up with scientific ideas and programming. That's ... |
 | [Q4594](../../quotes/2026/research-career.md#user-content-q4594) | 2026-04-21 | B | So, um my advice for young researchers is, if you have a idea that other people say is ... |
 | [Q4595](../../quotes/2026/independent-thinking.md#user-content-q4595) | 2026-04-21 | B | So, you have to realize that most of the time, when you think one thing and everybody ... |
@@ -393,7 +393,7 @@
 | [Q4283](../../quotes/2026/ai-history.md#user-content-q4283) | 2026-06-19 | B | They thought it was crazy wishful thinking to think that you could get a neural network ... |
 | [Q4285](../../quotes/2026/research-career.md#user-content-q4285) | 2026-06-19 | B | And that was a very good start because later on when I believed in neural nets and almost ... |
 | [Q2380](../../quotes/2026/ai-history.md#user-content-q2380) | 2026-09-18 | B | So Canada had an early lead in developing AI because of Yoshua Bengio, myself, and Rich ... |
-| [Q0976](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0976) | 2026-09-22 | B | First of all, I wasn't among the first. People have been mourning about it for about 10 ... |
+| [Q0976](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0976) | 2026-09-22 | B | First of all, I wasn't among the first. People have been mourning about it for about 10 ... |
 | [Q0445](../../quotes/2026/evolving-views.md#user-content-q0445) | 2026-10-06 | B | I don't have regrets of that kind because at the time we were developing this stuff um ... |
 | [Q0446](../../quotes/2026/evolving-views.md#user-content-q0446) | 2026-10-06 | B | One thing I do regret is that it took me a long time to realize how dangerous they were ... |
 | [Q0447](../../quotes/2026/learning-algorithms.md#user-content-q0447) | 2026-10-06 | B | So, there's an an algorithm that me and my co-workers came up with um about 30 years ago ... |
@@ -401,17 +401,17 @@
 | [Q1001](../../quotes/2026/research-career.md#user-content-q1001) | 2026-10-08 | B | I thought, well, since I'm retiring anyway, I might as well just tell people that AI is ... |
 | [Q1760](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q1760) | 2026-10-13 | B | We believed that if you could figure out how the brain learned, machines learned the same ... |
 | [Q1055](../../quotes/2026/research-career.md#user-content-q1055) | 2026-10-24 | B | I left Google because I wanted to retire and watch more Netflix, and I couldn't program ... |
-| [Q4110](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4110) | 2026-10-27 | B | Well, I think as one of the scientists who helped develop it, I feel I've got a ... |
-| [Q4123](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4123) | 2026-10-27 | B | You can't sort of develop it and then just walk away with the money and have a good time. |
+| [Q4110](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4110) | 2026-10-27 | B | Well, I think as one of the scientists who helped develop it, I feel I've got a ... |
+| [Q4123](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4123) | 2026-10-27 | B | You can't sort of develop it and then just walk away with the money and have a good time. |
 | [Q0133](../../quotes/2026/education-and-research-method.md#user-content-q0133) | 2026-11 | B | Well, I also— the main thing I've done is educate students. |
 | [Q0134](../../quotes/2026/research-career.md#user-content-q0134) | 2026-11 | B | I'm too old to do research now. I'm good at pontificating, but I'm too old to do research. |
 | [Q0329](../../quotes/2026/ai-history.md#user-content-q0329) | 2026-11-02 | B | And so in 1985, I got that working on something with about 100 neurons and about 100 ... |
 | [Q0339](../../quotes/2026/ai-history.md#user-content-q0339) | 2026-11-02 | B | I talked at a big machine learning conference— the NeurIPS conference— and said, "If you ... |
-| [Q0845](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0845) | 2026-11-03 | B | I feel I have a duty. I've got a reputation that makes me a spokesperson and I need to ... |
+| [Q0845](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0845) | 2026-11-03 | B | I feel I have a duty. I've got a reputation that makes me a spokesperson and I need to ... |
 | [Q1171](../../quotes/2026/ai-history.md#user-content-q1171) | 2026-11-11 | B | Now the people who believed in that second approach, the two main proponents of that were ... |
 | [Q0469](../../quotes/2026/evolving-views.md#user-content-q0469) | 2026-11-13 | B | Then the things that you did were, at the time, you couldn't have foreseen the ... |
-| [Q4133](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4133) | 2026-11-19 | B | one of the most important researchers working on AI safety. |
-| [Q3509](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3509) | 2026-11-20 | B | I would say we need more people working on safety. |
+| [Q4133](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4133) | 2026-11-19 | B | one of the most important researchers working on AI safety. |
+| [Q3509](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q3509) | 2026-11-20 | B | I would say we need more people working on safety. |
 | [Q3515](../../quotes/2026/evolving-views.md#user-content-q3515) | 2026-11-20 | B | With the knowledge I had then, I would do the same thing again. I don' think I made bad ... |
 | [Q0625](../../quotes/2026/ai-history.md#user-content-q0625) | 2026-11-24 | B | Like, 50 years ago, I predicted neural nets would take over from symbolic AI. I also ... |
 | [Q0487](../../quotes/2026/ai-history.md#user-content-q0487) | 2026-12-18 | B | Well, it wasn't just me. I mean, the media likes to have a nice simple story of a hero ... |

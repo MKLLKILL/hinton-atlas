@@ -2,7 +2,7 @@
 
 > Every Hinton Atlas quote tagged `Jobs & Distribution`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
-[Back to index](README.md) — [all topics](by-topic.md) — [years](by-year.md) — [JSONL](../../data/quotes.jsonl)
+[Back to index](../README.md) — [all topics](../by-topic.md) — [years](../by-year.md) — [JSONL](../../data/quotes.jsonl)
 
 | ID | Date | Tier | Excerpt |
 |---|---|---|---|
@@ -161,11 +161,11 @@
 | [Q0601](../../quotes/2026/jobs-and-distribution.md#user-content-q0601) | 2026-03-16 | B | When we have say 20% unemployment, it'll completely change society. There'll be very ... |
 | [Q0602](../../quotes/2026/jobs-and-distribution.md#user-content-q0602) | 2026-03-16 | B | Um also, the whole taxation system will fail. The taxation system is based on taxing ... |
 | [Q0603](../../quotes/2026/jobs-and-distribution.md#user-content-q0603) | 2026-03-16 | B | Um obviously, people have talked about things like universal basic income, but we don't ... |
-| [Q0615](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0615) | 2026-03-16 | B | But I don't believe that the big companies and governments will be willing to give up on ... |
+| [Q0615](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0615) | 2026-03-16 | B | But I don't believe that the big companies and governments will be willing to give up on ... |
 | [Q0929](../../quotes/2026/jobs-and-distribution.md#user-content-q0929) | 2026-03-24 | B | So, in many markets, when you get AI to do things as well as people or better than ... |
 | [Q0931](../../quotes/2026/timelines.md#user-content-q0931) | 2026-03-24 | B | So, my belief is and the belief of most of the experts is that sometime within the next ... |
 | [Q0932](../../quotes/2026/jobs-and-distribution.md#user-content-q0932) | 2026-03-24 | B | my livelihood used to be sort of coming up with scientific ideas and programming. That's ... |
-| [Q0942](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0942) | 2026-03-24 | B | Whoever gets there first is going to have immense power and be able to make immense ... |
+| [Q0942](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0942) | 2026-03-24 | B | Whoever gets there first is going to have immense power and be able to make immense ... |
 | [Q0943](../../quotes/2026/jobs-and-distribution.md#user-content-q0943) | 2026-03-24 | B | We'll need to have universal basic income so people don't starve. We'll get huge social ... |
 | [Q0944](../../quotes/2026/governance-and-regulation.md#user-content-q0944) | 2026-03-24 | B | We somehow have to have a way of when AI agents replace people, we have to do what Bill ... |
 | [Q0948](../../quotes/2026/ai-benefits.md#user-content-q0948) | 2026-03-24 | B | Oh the best case scenario for humanity is it does all the boring work. We get huge ... |
@@ -192,13 +192,13 @@
 | [Q4311](../../quotes/2026/jobs-and-distribution.md#user-content-q4311) | 2026-08-05 | B | Um, for example, parallegals that job's more or less disappeared. I think AI has taken ... |
 | [Q4313](../../quotes/2026/jobs-and-distribution.md#user-content-q4313) | 2026-08-05 | B | So for example, I have a niece who used to answer complaints to a health service. I won't ... |
 | [Q4314](../../quotes/2026/ai-benefits.md#user-content-q4314) | 2026-08-05 | B | So you have to distinguish jobs where the demand will increase as you can do more. So ... |
-| [Q4326](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4326) | 2026-08-05 | B | Either a rogue AI that's done terrible cyber attacks for example or massive unemployment ... |
+| [Q4326](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4326) | 2026-08-05 | B | Either a rogue AI that's done terrible cyber attacks for example or massive unemployment ... |
 | [Q4091](../../quotes/2026/jobs-and-distribution.md#user-content-q4091) | 2026-08-06 | B | If AI can do routine intellectual labor, any job that consists mainly of routine ... |
 | [Q3925](../../quotes/2026/ai-benefits.md#user-content-q3925) | 2026-09-15 | B | A.I. has got two sides to it. It is going to do tremendous good, but it has also got a ... |
-| [Q2398](../../quotes/2026/ai-risk-and-alignment.md#user-content-q2398) | 2026-09-18 | B | So, what we should be doing is putting lots of resources right now, lots of smart young ... |
+| [Q2398](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q2398) | 2026-09-18 | B | So, what we should be doing is putting lots of resources right now, lots of smart young ... |
 | [Q0986](../../quotes/2026/ai-benefits.md#user-content-q0986) | 2026-09-22 | B | AI has a wonderful upside. It could make everybody much more productive. It could lead to ... |
 | [Q0995](../../quotes/2026/jobs-and-distribution.md#user-content-q0995) | 2026-09-22 | B | We will quite likely in the next few years see large increases in unemployment, which ... |
-| [Q4333](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4333) | 2026-09-23 | B | There's three types of risk. There's bad actors misusing it for things like cyber ... |
+| [Q4333](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4333) | 2026-09-23 | B | There's three types of risk. There's bad actors misusing it for things like cyber ... |
 | [Q0403](../../quotes/2026/ai-benefits.md#user-content-q0403) | 2026-09-24 | B | Which is why we can't just stop developing it. People are going to want the upside ... |
 | [Q0416](../../quotes/2026/human-nature-and-society.md#user-content-q0416) | 2026-09-24 | B | They got much more money than they could ever spend, but they'd rather have a longer ... |
 | [Q0425](../../quotes/2026/jobs-and-distribution.md#user-content-q0425) | 2026-10-06 | B | I still think being a plumber is a pretty good idea for the next 10 years or so because ... |
@@ -209,22 +209,22 @@
 | [Q1284](../../quotes/2026/jobs-and-distribution.md#user-content-q1284) | 2026-10-10 | B | I think AI is going to cause massive unemployment. So, um, my advice is let the ... |
 | [Q1296](../../quotes/2026/governance-and-regulation.md#user-content-q1296) | 2026-10-10 | B | Uh present the big AI companies they pay a lot of money for electricity, they pay a lot ... |
 | [Q1301](../../quotes/2026/jobs-and-distribution.md#user-content-q1301) | 2026-10-10 | B | Um the government is going to have to figure out how to tax AI workers. If it doesn't ... |
-| [Q0740](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0740) | 2026-10-14 | B | So, at present, what's happening is the big companies are racing to make AI as ... |
+| [Q0740](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0740) | 2026-10-14 | B | So, at present, what's happening is the big companies are racing to make AI as ... |
 | [Q0746](../../quotes/2026/timelines.md#user-content-q0746) | 2026-10-14 | B | I made one well-known wrong prediction that by now radiologists would have been replaced ... |
 | [Q4096](../../quotes/2026/jobs-and-distribution.md#user-content-q4096) | 2026-10-27 | B | And then there's sort of accidental harms where the AI companies, to make all their ... |
 | [Q4097](../../quotes/2026/jobs-and-distribution.md#user-content-q4097) | 2026-10-27 | B | And as Bill Gates has pointed out recently, the only solution for that is to tax AI. But ... |
 | [Q4113](../../quotes/2026/ai-benefits.md#user-content-q4113) | 2026-10-27 | B | Unlike nuclear weapons, AI has a lot of benefits in healthcare, in education, in making ... |
 | [Q4120](../../quotes/2026/jobs-and-distribution.md#user-content-q4120) | 2026-10-27 | B | And two things will happen at the same time. You'll get a lot of unemployment, so ... |
-| [Q4127](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4127) | 2026-10-27 | B | Well, as long as I know that I'm encouraging people to figure out how to stop social ... |
+| [Q4127](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4127) | 2026-10-27 | B | Well, as long as I know that I'm encouraging people to figure out how to stop social ... |
 | [Q0122](../../quotes/2026/jobs-and-distribution.md#user-content-q0122) | 2026-11 | B | So it's gonna be a big crisis unless you can effectively tax the AI workers. |
 | [Q0123](../../quotes/2026/jobs-and-distribution.md#user-content-q0123) | 2026-11 | B | When they're made unemployed by the chatbots, then any other job that you could quickly ... |
 | [Q0128](../../quotes/2026/jobs-and-distribution.md#user-content-q0128) | 2026-11 | B | It all depends on having workers who work for a living. And you tax their income. That's ... |
 | [Q0129](../../quotes/2026/jobs-and-distribution.md#user-content-q0129) | 2026-11 | B | I've never understood why you should get taxed more on money you earned than on money you ... |
-| [Q0844](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0844) | 2026-11-03 | B | we fail to manage the risks and … have a huge gap between rich and poor, huge cultural ... |
+| [Q0844](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0844) | 2026-11-03 | B | we fail to manage the risks and … have a huge gap between rich and poor, huge cultural ... |
 | [Q1063](../../quotes/2026/jobs-and-distribution.md#user-content-q1063) | 2026-11-10 | B | Already AI is better than all but the very best mathematicians at proving theorems. So ... |
 | [Q1065](../../quotes/2026/jobs-and-distribution.md#user-content-q1065) | 2026-11-10 | B | Um there's also the huge risk of massive unemployment. Nobody knows whether we're going ... |
 | [Q0468](../../quotes/2026/ai-benefits.md#user-content-q0468) | 2026-11-13 | B | Okay, so there are some big differences between AI and nuclear weapons. The first big ... |
-| [Q3506](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3506) | 2026-11-20 | B | There's many different risks from AI. The existential threat is just one of them. There's ... |
+| [Q3506](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q3506) | 2026-11-20 | B | There's many different risks from AI. The existential threat is just one of them. There's ... |
 | [Q3507](../../quotes/2026/jobs-and-distribution.md#user-content-q3507) | 2026-11-20 | B | I suspect that in the next few years we'll see massive job losses, and that'll be create ... |
 | [Q3508](../../quotes/2026/jobs-and-distribution.md#user-content-q3508) | 2026-11-20 | B | And I fear that it won't get that in place fast enough. With the bioweapons and cyber ... |
 | [Q0621](../../quotes/2026/jobs-and-distribution.md#user-content-q0621) | 2026-11-24 | B | I mean, I don't think the AI leaders intend to cause massive unemployment. I think it's a ... |
@@ -235,9 +235,9 @@
 | [Q1077](../../quotes/2026/jobs-and-distribution.md#user-content-q1077) | 2026-11-25 | B | Now that's going to happen at the same time as you lose the tax base. Because most taxes ... |
 | [Q1091](../../quotes/2026/timelines.md#user-content-q1091) | 2026-12-11 | B | I think in a few years time, we'll have major catastrophes unless we have stronger ... |
 | [Q1092](../../quotes/2026/jobs-and-distribution.md#user-content-q1092) | 2026-12-11 | B | Because we've never before had something that can replace mundane human intellectual ... |
-| [Q0471](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0471) | 2026-12-18 | B | Then there's lots of other risks to do with people misusing AI for things like cyber ... |
+| [Q0471](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0471) | 2026-12-18 | B | Then there's lots of other risks to do with people misusing AI for things like cyber ... |
 | [Q0484](../../quotes/2026/jobs-and-distribution.md#user-content-q0484) | 2026-12-18 | B | The question is what to do about it. Um so if AI takes over a lot of jobs, and it looks ... |
 | [Q0485](../../quotes/2026/jobs-and-distribution.md#user-content-q0485) | 2026-12-18 | B | So we're going to get we're probably going to get mass unemployment. And that does two ... |
 | [Q0486](../../quotes/2026/jobs-and-distribution.md#user-content-q0486) | 2026-12-18 | B | I also don't trust big companies to um give away most of their income to people. Uh I ... |
 | [Q3146](../../quotes/2026/human-nature-and-society.md#user-content-q3146) | 2026-12-22 | B | Every time money goes from a rich person to a less-rich person, the human value of that ... |
-| [Q0759](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0759) | 2026-12-27 | B | So, in one future, we don't control the risks of AI properly and it's a very bleak ... |
+| [Q0759](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0759) | 2026-12-27 | B | So, in one future, we don't control the risks of AI properly and it's a very bleak ... |

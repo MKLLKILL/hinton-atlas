@@ -2,7 +2,7 @@
 
 > Every Hinton Atlas quote tagged `Learning Algorithms`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
-[Back to index](README.md) — [all topics](by-topic.md) — [years](by-year.md) — [JSONL](../../data/quotes.jsonl)
+[Back to index](../README.md) — [all topics](../by-topic.md) — [years](../by-year.md) — [JSONL](../../data/quotes.jsonl)
 
 | ID | Date | Tier | Excerpt |
 |---|---|---|---|
@@ -1071,11 +1071,11 @@
 | [Q1264](../../quotes/2026/research-career.md#user-content-q1264) | 2026-02-28 | B | So I spent my life trying to figure out how you change the strength of connections ... |
 | [Q1267](../../quotes/2026/learning-algorithms.md#user-content-q1267) | 2026-02-28 | B | And you can do that with calculus. You can send information backwards through the network ... |
 | [Q1268](../../quotes/2026/language-models-and-understanding.md#user-content-q1268) | 2026-02-28 | B | You could showed a string of words and by trying to predict the next word you could learn ... |
-| [Q1277](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1277) | 2026-02-28 | B | What it generalizes is this. It's okay to give the wrong answer. So, it starts giving the ... |
+| [Q1277](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1277) | 2026-02-28 | B | What it generalizes is this. It's okay to give the wrong answer. So, it starts giving the ... |
 | [Q2865](../../quotes/2026/learning-algorithms.md#user-content-q2865) | 2026-03-12 | B | I'm going to explain to you how neural nets work and I'm going to explain it to you with ... |
 | [Q2866](../../quotes/2026/learning-algorithms.md#user-content-q2866) | 2026-03-12 | B | So what I've done is I've sketched by hand how you might try and design a hierarchy of ... |
 | [Q2868](../../quotes/2026/language-models-and-understanding.md#user-content-q2868) | 2026-03-12 | B | And so a neural net by trying to predict the next word can learn the meanings of words ... |
-| [Q2881](../../quotes/2026/ai-risk-and-alignment.md#user-content-q2881) | 2026-03-12 | B | What the AI decides is you're showing it that it's just fine to give the wrong answer. |
+| [Q2881](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q2881) | 2026-03-12 | B | What the AI decides is you're showing it that it's just fine to give the wrong answer. |
 | [Q0610](../../quotes/2026/language-models-and-understanding.md#user-content-q0610) | 2026-03-16 | B | It's not like lines of code where you can prove things. You've got lines of code for ... |
 | [Q0933](../../quotes/2026/learning-algorithms.md#user-content-q0933) | 2026-03-24 | B | And you can make a brain cell that detects that, a neuron that detects that. It can have ... |
 | [Q0934](../../quotes/2026/learning-algorithms.md#user-content-q0934) | 2026-03-24 | B | And there is a way of doing that. It's called back propagation. It was invented by many ... |
@@ -1096,8 +1096,8 @@
 | [Q1811](../../quotes/2026/language-models-and-understanding.md#user-content-q1811) | 2026-05-26 | B | So the summary so far is that understanding a sentence consists of assigning mutually ... |
 | [Q1812](../../quotes/2026/language-models-and-understanding.md#user-content-q1812) | 2026-05-26 | B | The knowledge is all in the weights, and there's no algorithm anywhere to be seen ... |
 | [Q0645](../../quotes/2026/ai-history.md#user-content-q0645) | 2026-06-04 | B | So, the backpropagation algorithm was invented by several different groups. Um it was ... |
-| [Q3935](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3935) | 2026-09-17 | B | And the current way you make them well-behaved is you train them up on lots and lots of ... |
-| [Q1838](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1838) | 2026-09-29 | B | All of those sounds like they all concern you. Yeah. |
+| [Q3935](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q3935) | 2026-09-17 | B | And the current way you make them well-behaved is you train them up on lots and lots of ... |
+| [Q1838](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1838) | 2026-09-29 | B | All of those sounds like they all concern you. Yeah. |
 | [Q1991](../../quotes/2026/language-models-and-understanding.md#user-content-q1991) | 2026-09-29 | B | And then the features of all the words in the context interact to predict the features of ... |
 | [Q4616](../../quotes/2026/language-models-and-understanding.md#user-content-q4616) | 2026-10 | B | Those look like two different theories, but with back propagation, we can unify those two ... |
 | [Q4617](../../quotes/2026/language-models-and-understanding.md#user-content-q4617) | 2026-10 | B | But, we train a neural network to predict the next word and in order to predict the next ... |
@@ -1105,7 +1105,7 @@
 | [Q0440](../../quotes/2026/learning-algorithms.md#user-content-q0440) | 2026-10-06 | B | And in particular, if they do sort of chain of sort reasoning with reinforcement ... |
 | [Q0441](../../quotes/2026/distillation.md#user-content-q0441) | 2026-10-06 | B | Now, you might think those one in a million and one in a billion, they're very low ... |
 | [Q0443](../../quotes/2026/learning-algorithms.md#user-content-q0443) | 2026-10-06 | B | Uh really the question is, how do they compare with people at their ability to believe ... |
-| [Q0444](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0444) | 2026-10-06 | B | So, because we start from scratch every so often, yes, we can change the training data ... |
+| [Q0444](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0444) | 2026-10-06 | B | So, because we start from scratch every so often, yes, we can change the training data ... |
 | [Q0447](../../quotes/2026/learning-algorithms.md#user-content-q0447) | 2026-10-06 | B | So, there's an an algorithm that me and my co-workers came up with um about 30 years ago ... |
 | [Q2295](../../quotes/2026/ai-history.md#user-content-q2295) | 2026-10-06 | B | At the time, the idea of doing science by simulating things on computers was fairly new ... |
 | [Q2296](../../quotes/2026/learning-algorithms.md#user-content-q2296) | 2026-10-06 | B | So I spent my time writing computer programs that pretended to be networks of brain cells ... |
@@ -1133,24 +1133,24 @@
 | [Q3479](../../quotes/2026/ai-history.md#user-content-q3479) | 2026-10-28 | B | Um from personal experience. So, when artificial neural networks started working for ... |
 | [Q3491](../../quotes/2026/language-models-and-understanding.md#user-content-q3491) | 2026-10-28 | B | Because when he challenged behaviorism, um, one of his arguments was just simple ... |
 | [Q0100](../../quotes/2026/language-models-and-understanding.md#user-content-q0100) | 2026-11 | B | So a big context can determine what comes next. And storing strings of words can't deal ... |
-| [Q0102](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0102) | 2026-11 | B | We've rewarded them for achieving goals, but they will achieve those goals in any way ... |
+| [Q0102](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0102) | 2026-11 | B | We've rewarded them for achieving goals, but they will achieve those goals in any way ... |
 | [Q1169](../../quotes/2026/ai-history.md#user-content-q1169) | 2026-11-11 | B | One theory was we should base it on logic. Intelligence is all about reasoning. That's ... |
 | [Q1172](../../quotes/2026/ai-history.md#user-content-q1172) | 2026-11-11 | B | But recently we've seen that that approach is the one that was successful. In that ... |
 | [Q1173](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q1173) | 2026-11-11 | B | And the thing that's remarkable about our brain is that it learns. It learns all these ... |
 | [Q1177](../../quotes/2026/learning-algorithms.md#user-content-q1177) | 2026-11-11 | B | We're not going to tell it how to do that. It's going to learn what features to use. |
 | [Q1178](../../quotes/2026/language-models-and-understanding.md#user-content-q1178) | 2026-11-11 | B | That's how these large language models work. They start off knowing nothing. Um, they ... |
-| [Q1188](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1188) | 2026-11-11 | B | All the prejudices in the data get learned into the neural network. And at present we ... |
+| [Q1188](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q1188) | 2026-11-11 | B | All the prejudices in the data get learned into the neural network. And at present we ... |
 | [Q0451](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q0451) | 2026-11-13 | B | That's not how these neural networks work. We write a computer program that tells the ... |
 | [Q0462](../../quotes/2026/learning-algorithms.md#user-content-q0462) | 2026-11-13 | B | I think the way they should be trained is they should only be trained on things that ... |
 | [Q0463](../../quotes/2026/learning-algorithms.md#user-content-q0463) | 2026-11-13 | B | They're things that learn from data, and we would like them to learn to be good AIs in ... |
 | [Q1529](../../quotes/2026/language-models-and-understanding.md#user-content-q1529) | 2026-11-15 | B | Many people think that when you train a neural net, it can't do better than the people ... |
 | [Q1530](../../quotes/2026/learning-algorithms.md#user-content-q1530) | 2026-11-15 | B | So, what you do is you corrupt the data set by making half of the answers be wrong, and ... |
-| [Q2919](../../quotes/2026/ai-risk-and-alignment.md#user-content-q2919) | 2026-11-20 | B | And we're also training them with the reinforcement training to be very determined to ... |
-| [Q0643](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0643) | 2026-11-24 | B | If you take a bunch of agents and you reward the community of agents, and they all get ... |
+| [Q2919](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q2919) | 2026-11-20 | B | And we're also training them with the reinforcement training to be very determined to ... |
+| [Q0643](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0643) | 2026-11-24 | B | If you take a bunch of agents and you reward the community of agents, and they all get ... |
 | [Q3525](../../quotes/2026/learning-algorithms.md#user-content-q3525) | 2026-11-25 | B | And at present, we're designing them in a terrible way. So we do two stages of training ... |
-| [Q3527](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3527) | 2026-11-25 | B | But training them on everything all at once is crazy. And then in the second stage of ... |
-| [Q0472](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0472) | 2026-12-18 | B | But if you give away the weights, if you tell people what the connection strengths in the ... |
-| [Q0477](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0477) | 2026-12-18 | B | And the reinforcement training they do at the end is making it very determined to achieve ... |
+| [Q3527](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q3527) | 2026-11-25 | B | But training them on everything all at once is crazy. And then in the second stage of ... |
+| [Q0472](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0472) | 2026-12-18 | B | But if you give away the weights, if you tell people what the connection strengths in the ... |
+| [Q0477](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0477) | 2026-12-18 | B | And the reinforcement training they do at the end is making it very determined to achieve ... |
 | [Q3643](../../quotes/undated.md#user-content-q3643) | undated | B | We call the layers in the middle hidden layers because just by knowing what the inputs ... |
 | [Q3644](../../quotes/undated.md#user-content-q3644) | undated | B | Well, there's two kinds of algorithm, the supervised training. In supervised training, we ... |
 | [Q3645](../../quotes/undated.md#user-content-q3645) | undated | B | In unsupervised training, we don't even tell it the answer, we just show it inputs, and ... |

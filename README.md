@@ -41,7 +41,7 @@ This repository is built around **verbatim English quotes**. Every quote can be 
 ├── CONTRIBUTING.md          # Contribution guide
 ├── appendix.md              # Tier D uncertain items (currently empty)
 ├── llms.txt                 # Entry point for crawlers and LLM agents
-├── quotes/                  # The corpus: 123 pages, one canonical home per quote
+├── quotes/                  # The corpus: 124 pages, one canonical home per quote
 │   ├── 1986.md              #   year pages, entries grouped by primary topic
 │   ├── ...
 │   └── 2026/                #   years above 300 quotes: one page per topic
@@ -126,7 +126,7 @@ python3 scripts/validate.py     # pages, fields, enums, word limit, duplicates, 
 python3 scripts/build_pages.py  # normalize pages, regenerate index/ and data/
 ```
 
-Current statistics: 4639 quotes (686 tier A, 3953 tier B) in 123 pages, 436 verified sources, 22 topics (13 clusters + 9 cross-cutting tags), 1986-10-09 to 2026-12-27. See [`index/README.md`](index/README.md), [`index/by-topic.md`](index/by-topic.md), [`index/by-year.md`](index/by-year.md), and [`references/sources.md`](references/sources.md).
+Current statistics: 4639 quotes (686 tier A, 3953 tier B) in 124 pages, 436 verified sources, 22 topics (13 clusters + 9 cross-cutting tags), 1986-10-09 to 2026-12-27. See [`index/README.md`](index/README.md), [`index/by-topic.md`](index/by-topic.md), [`index/by-year.md`](index/by-year.md), and [`references/sources.md`](references/sources.md).
 
 ## Use as an Agent Skill
 
@@ -197,7 +197,7 @@ Use this repository directory as a skill directory (or copy `SKILL.md`, `quotes/
 - [x] v1.53 expansion: 4385 quotes from 418 sources; added 11 archived @geoffreyhinton X/Twitter sources (2019–2026 posts via Wayback profile snapshots, sotwe and TwStalker mirrors, and individual archived posts)
 - [x] v1.54 expansion: 4461 quotes from 428 sources; added 10 text sources (2023–2026) incl. CNN Fareed Zakaria GPS transcript, three Collision 2023 reports, CBC/CP, Global News, CTV Nobel-week report, Science Canada, CNBC and the official Nobel Prize Conversations AI transcript
 - [x] v1.55 expansion: 4639 quotes from 436 sources; added 8 English-captioned YouTube sources (2023–2026) incl. Schwartz Reisman Institute lecture, MS NOW, The Brand Called You, RNZ 30 with Guyon Espiner, Royal Institution, Common Wealth Canada, UNRISD 2026 and a Starmus 2026 panel
-- [x] v2 restructure for retrievability: the corpus moved from one `quotes.md` file into 123 pages under `quotes/`, with cross-cutting indexes under `index/`, JSONL/JSON exports under `data/`, a `llms.txt` crawler entry point, and cross-file parity checks in the validator; the single-file `quotes.md` was retired
+- [x] v2 restructure for retrievability: the corpus moved from one `quotes.md` file into 124 pages under `quotes/`, with cross-cutting indexes under `index/`, JSONL/JSON exports under `data/`, a `llms.txt` crawler entry point, and cross-file parity checks in the validator; the single-file `quotes.md` was retired
 - [ ] Keep expanding beyond 4639 quotes: YouTube interviews, X posts, congressional testimony transcripts, more lectures, and earlier decades
 - [ ] Audit X and new interviews monthly; append new quotes with new IDs and version them
 - [ ] If Chinese translations are wanted later, add them in a separate field or file, never mixed into the English quote entry

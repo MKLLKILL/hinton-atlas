@@ -2,7 +2,7 @@
 
 > Every Hinton Atlas quote tagged `AI Benefits`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
-[Back to index](README.md) — [all topics](by-topic.md) — [years](by-year.md) — [JSONL](../../data/quotes.jsonl)
+[Back to index](../README.md) — [all topics](../by-topic.md) — [years](../by-year.md) — [JSONL](../../data/quotes.jsonl)
 
 | ID | Date | Tier | Excerpt |
 |---|---|---|---|
@@ -282,7 +282,7 @@
 | [Q2864](../../quotes/2026/jobs-and-distribution.md#user-content-q2864) | 2026-03-12 | B | A radiologist, for example, will spend less time interpreting images and more time ... |
 | [Q2871](../../quotes/2026/ai-benefits.md#user-content-q2871) | 2026-03-12 | B | I made a prediction in 2016 that in the next 5 years AI will by 5 years time AI will be ... |
 | [Q2872](../../quotes/2026/ai-benefits.md#user-content-q2872) | 2026-03-12 | B | I was wrong because I overestimated how fast object recognition would develop. |
-| [Q0615](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0615) | 2026-03-16 | B | But I don't believe that the big companies and governments will be willing to give up on ... |
+| [Q0615](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0615) | 2026-03-16 | B | But I don't believe that the big companies and governments will be willing to give up on ... |
 | [Q0929](../../quotes/2026/jobs-and-distribution.md#user-content-q0929) | 2026-03-24 | B | So, in many markets, when you get AI to do things as well as people or better than ... |
 | [Q0930](../../quotes/2026/education-and-research-method.md#user-content-q0930) | 2026-03-24 | B | So, what we know is that if you have a private tutor, you learn about twice as fast as ... |
 | [Q0948](../../quotes/2026/ai-benefits.md#user-content-q0948) | 2026-03-24 | B | Oh the best case scenario for humanity is it does all the boring work. We get huge ... |
@@ -315,7 +315,7 @@
 | [Q0421](../../quotes/2026/ai-benefits.md#user-content-q0421) | 2026-09-24 | B | This seemed like a pipe dream, but it might even make it so you could talk to a computer ... |
 | [Q3463](../../quotes/2026/ai-benefits.md#user-content-q3463) | 2026-09-24 | B | I think there's a wonderful upside. And that's why we developed this stuff in the first ... |
 | [Q3464](../../quotes/2026/ai-benefits.md#user-content-q3464) | 2026-09-24 | B | So there's a wonderful upside in healthcare and education, in making all industries more ... |
-| [Q3465](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3465) | 2026-09-24 | B | The problem is there's also these big risks. And to get that upside, we have to figure ... |
+| [Q3465](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q3465) | 2026-09-24 | B | The problem is there's also these big risks. And to get that upside, we have to figure ... |
 | [Q1849](../../quotes/2026/ai-history.md#user-content-q1849) | 2026-09-29 | B | The people developing AI over the last 50 years were always concerned with developing it ... |
 | [Q1850](../../quotes/2026/ai-benefits.md#user-content-q1850) | 2026-09-29 | B | Um and then they collaborated these different copies and it turned out in diagnosing very ... |
 | [Q1993](../../quotes/2026/ai-benefits.md#user-content-q1993) | 2026-09-29 | B | Okay, from AI, I should emphasize at this point there's tremendous good will come out of ... |

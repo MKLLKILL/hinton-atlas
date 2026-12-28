@@ -2,7 +2,7 @@
 
 > Every Hinton Atlas quote tagged `AI History`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
-[Back to index](README.md) — [all topics](by-topic.md) — [years](by-year.md) — [JSONL](../../data/quotes.jsonl)
+[Back to index](../README.md) — [all topics](../by-topic.md) — [years](../by-year.md) — [JSONL](../../data/quotes.jsonl)
 
 | ID | Date | Tier | Excerpt |
 |---|---|---|---|
@@ -703,11 +703,11 @@
 | [Q2893](../../quotes/2026/human-nature-and-society.md#user-content-q2893) | 2026-05-21 | B | Then there was the Darwinian Revolution. It took people a long time to accept that we ... |
 | [Q1807](../../quotes/2026/ai-history.md#user-content-q1807) | 2026-05-26 | B | So going back to the 1950s, there were two paradigms for how you make an intelligent ... |
 | [Q0645](../../quotes/2026/ai-history.md#user-content-q0645) | 2026-06-04 | B | So, the backpropagation algorithm was invented by several different groups. Um it was ... |
-| [Q2125](../../quotes/2026/ai-risk-and-alignment.md#user-content-q2125) | 2026-06-16 | B | Artificial intelligence has changed a whole lot in the past few years because people have ... |
+| [Q2125](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q2125) | 2026-06-16 | B | Artificial intelligence has changed a whole lot in the past few years because people have ... |
 | [Q4282](../../quotes/2026/ai-history.md#user-content-q4282) | 2026-06-19 | B | Okay, so um AI started in a meeting in 1956. And right from the beginning, there were two ... |
 | [Q4283](../../quotes/2026/ai-history.md#user-content-q4283) | 2026-06-19 | B | They thought it was crazy wishful thinking to think that you could get a neural network ... |
 | [Q4285](../../quotes/2026/research-career.md#user-content-q4285) | 2026-06-19 | B | And that was a very good start because later on when I believed in neural nets and almost ... |
-| [Q2378](../../quotes/2026/ai-risk-and-alignment.md#user-content-q2378) | 2026-09-18 | B | So, people have been warning about these risks for a while and they haven't been taken ... |
+| [Q2378](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q2378) | 2026-09-18 | B | So, people have been warning about these risks for a while and they haven't been taken ... |
 | [Q2380](../../quotes/2026/ai-history.md#user-content-q2380) | 2026-09-18 | B | So Canada had an early lead in developing AI because of Yoshua Bengio, myself, and Rich ... |
 | [Q2381](../../quotes/2026/ai-history.md#user-content-q2381) | 2026-09-18 | B | So Canada's one of the leading nations for AI, but not at the same scale as the US or ... |
 | [Q0994](../../quotes/2026/ai-history.md#user-content-q0994) | 2026-09-22 | B | In fact, these large language models, um you can think of them as the descendants of a ... |

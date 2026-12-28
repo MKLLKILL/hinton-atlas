@@ -2,7 +2,7 @@
 
 > Every Hinton Atlas quote tagged `Independent Thinking`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
-[Back to index](README.md) — [all topics](by-topic.md) — [years](by-year.md) — [JSONL](../../data/quotes.jsonl)
+[Back to index](../README.md) — [all topics](../by-topic.md) — [years](../by-year.md) — [JSONL](../../data/quotes.jsonl)
 
 | ID | Date | Tier | Excerpt |
 |---|---|---|---|
@@ -163,9 +163,9 @@
 | [Q0593](../../quotes/2026/consciousness-and-experience.md#user-content-q0593) | 2026-02-04 | B | He um many people still think there's something very special about people that computers ... |
 | [Q0594](../../quotes/2026/consciousness-and-experience.md#user-content-q0594) | 2026-02-04 | B | Um, of course, it's very hard to change the opinion of someone when they don't think that ... |
 | [Q1273](../../quotes/2026/education-and-research-method.md#user-content-q1273) | 2026-02-28 | B | In physics if you have a disagreement you do an experiment. There is no experiment in ... |
-| [Q0595](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0595) | 2026-03-16 | B | There's many different risks from AI. And I think it's important not to model them ... |
+| [Q0595](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0595) | 2026-03-16 | B | There's many different risks from AI. And I think it's important not to model them ... |
 | [Q0612](../../quotes/2026/uncertainty.md#user-content-q0612) | 2026-03-16 | B | It's because I have a lot of statistical information that people have used taxes a lot ... |
-| [Q0614](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0614) | 2026-03-16 | B | A different kind of solution has been suggested by Yoshua Bengio um which involves not ... |
+| [Q0614](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0614) | 2026-03-16 | B | A different kind of solution has been suggested by Yoshua Bengio um which involves not ... |
 | [Q0941](../../quotes/2026/education-and-research-method.md#user-content-q0941) | 2026-03-24 | B | Um But the best advice I have is get a good liberal education that teaches you to think ... |
 | [Q4594](../../quotes/2026/research-career.md#user-content-q4594) | 2026-04-21 | B | So, um my advice for young researchers is, if you have a idea that other people say is ... |
 | [Q4595](../../quotes/2026/independent-thinking.md#user-content-q4595) | 2026-04-21 | B | So, you have to realize that most of the time, when you think one thing and everybody ... |
@@ -183,11 +183,11 @@
 | [Q3473](../../quotes/2026/consciousness-and-experience.md#user-content-q3473) | 2026-10-28 | B | But I I actually have a serious point to make, which is I think a lot of the discussion ... |
 | [Q3476](../../quotes/2026/consciousness-and-experience.md#user-content-q3476) | 2026-10-28 | B | Either it's a horse or it isn't. Um, so truth is totally objective in that sense. |
 | [Q0334](../../quotes/2026/language-models-and-understanding.md#user-content-q0334) | 2026-11-02 | B | And then he gave examples of what they wouldn't understand. And if you type the examples ... |
-| [Q0622](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0622) | 2026-11-24 | B | So I think if you think there's a genuine risk that if we don't do something, this stuff ... |
+| [Q0622](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0622) | 2026-11-24 | B | So I think if you think there's a genuine risk that if we don't do something, this stuff ... |
 | [Q0629](../../quotes/2026/language-models-and-understanding.md#user-content-q0629) | 2026-11-24 | B | And the idea that they can answer the question without understanding the question, seems ... |
 | [Q0631](../../quotes/2026/consciousness-and-experience.md#user-content-q0631) | 2026-11-24 | B | So I think that almost all of us have the wrong model of what the mind is and what ... |
 | [Q0633](../../quotes/2026/consciousness-and-experience.md#user-content-q0633) | 2026-11-24 | B | Only what we think of as subjective experience isn't what it is. It's a counterfactual ... |
-| [Q0635](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0635) | 2026-11-24 | B | So I think it's very important to realize that what you do to a chatbot to make it ... |
-| [Q0638](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0638) | 2026-11-24 | B | But we have to accept that because we have to appreciate that if you make another being ... |
+| [Q0635](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0635) | 2026-11-24 | B | So I think it's very important to realize that what you do to a chatbot to make it ... |
+| [Q0638](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0638) | 2026-11-24 | B | But we have to accept that because we have to appreciate that if you make another being ... |
 | [Q0489](../../quotes/2026/independent-thinking.md#user-content-q0489) | 2026-12-18 | B | So it's not so much that they gag you. I mean, maybe they would if they could, but it's ... |
 | [Q0492](../../quotes/2026/education-and-research-method.md#user-content-q0492) | 2026-12-18 | B | As long as we As long as we can still do critical thinking, um I think we should kind of ... |

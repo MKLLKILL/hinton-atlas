@@ -15,7 +15,7 @@
 
 - GitHub search: `repo:MKLLKILL/hinton-atlas Q0123` finds one quote; `repo:MKLLKILL/hinton-atlas path:quotes mortal computer` searches the pages.
 - Local grep: `grep -ril "mortal computer" quotes/`
-- JSONL: `jq -c 'select(.tier == "A" and (.topics | index("AI Risk & Alignment"))) {id, date, quote_en}' data/quotes.jsonl`
+- JSONL: `jq -c 'select(.tier == "A" and (.topics | index("AI Risk & Alignment"))) | {id, date, quote_en}' data/quotes.jsonl`
 - JSONL by topic: `jq -r 'select(.primary_topic == "Mortal Computers") | "\(.id) \(.date) \(.quote_en)"' data/quotes.jsonl`
 
 ## Machine-readable data
@@ -29,6 +29,6 @@
 
 ## Layout
 
-`quotes/` — 123 pages, one canonical home per quote
+`quotes/` — 124 pages, one canonical home per quote
 `index/` — this directory plus one page per tag
 `data/` — JSONL and JSON exports

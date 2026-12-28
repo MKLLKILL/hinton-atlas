@@ -223,16 +223,8 @@ def validate_parity(entries):
                 errors.append(f"{rel(topic_dir)}: link to unknown quote {qid}")
 
     for name in ["index/by-year.md", "index/by-source.md", "index/by-topic.md", "index/README.md"]:
-        path = ROOT / name
-        if not path.exists():
+        if not (ROOT / name).exists():
             errors.append(f"missing file {name}")
-            continue
-        text = path.read_text(encoding="utf-8")
-        for target in re.findall(r"\]\((\.\.?/[^)\s]+)\)", text):
-            file_part = target.split("#", 1)[0]
-            resolved = (path.parent / file_part).resolve()
-            if not resolved.exists():
-                errors.append(f"{name}: link target {target} does not exist")
 
     llms_path = ROOT / "llms.txt"
     if not llms_path.exists():
@@ -242,6 +234,31 @@ def validate_parity(entries):
         if str(len(entries)) not in text:
             errors.append(f"llms.txt: quote count {len(entries)} not mentioned")
     return errors
+
+
+LINK_RE = re.compile(r"\[[^\]]*\]\(([^)\s]+)\)")
+
+
+def validate_links():
+    """Every relative Markdown link in the repository must resolve."""
+    errors = []
+    checked = 0
+    files = [path for path in ROOT.rglob("*.md") if ".git" not in path.parts]
+    llms_path = ROOT / "llms.txt"
+    if llms_path.exists():
+        files.append(llms_path)
+    for path in sorted(files):
+        text = path.read_text(encoding="utf-8")
+        for target in LINK_RE.findall(text):
+            if target.startswith(("http://", "https://", "#", "mailto:")):
+                continue
+            checked += 1
+            file_part = target.split("#", 1)[0]
+            if not file_part:
+                continue
+            if not (path.parent / file_part).resolve().exists():
+                errors.append(f"{rel(path)}: broken link {target}")
+    return errors, checked
 
 
 def print_stats(entries):
@@ -279,7 +296,10 @@ def main() -> int:
         return 1
     errors = parse_errors + validate_entries(entries)
     errors.extend(validate_parity(entries))
+    link_errors, checked = validate_links()
+    errors.extend(link_errors)
     print_stats(entries)
+    print(f"  relative links checked: {checked}")
     if errors:
         print(f"\nFAILED: {len(errors)} problem(s):")
         for err in errors[:60]:

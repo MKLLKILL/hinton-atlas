@@ -43,7 +43,7 @@
 ├── CONTRIBUTING.md          # 贡献指南
 ├── appendix.md              # D 级存疑条目（当前为空）
 ├── llms.txt                 # 爬虫与 LLM Agent 的入口文件
-├── quotes/                  # 语料本体：123 个页面，一条语录只属于一个页面
+├── quotes/                  # 语料本体：124 个页面，一条语录只属于一个页面
 │   ├── 1986.md              #   按年分页，页内按主主题分组
 │   ├── ...
 │   └── 2026/                #   超过 300 条的年份：按主题再分
@@ -128,7 +128,7 @@ python3 scripts/validate.py     # 校验页面、字段、枚举、词数、去�
 python3 scripts/build_pages.py  # 规范化页面，并重建 index/ 与 data/
 ```
 
-当前统计：4639 条（A 级 686、B 级 3953），分布在 123 个页面，436 个已核验来源，22 个主题标签（13 个主题簇 + 9 个交叉标签），1986-10-09 至 2026-12-27。主题分布见 [`index/by-topic.md`](index/by-topic.md)，时间分布见 [`index/by-year.md`](index/by-year.md)，来源清单见 [`references/sources.md`](references/sources.md)。
+当前统计：4639 条（A 级 686、B 级 3953），分布在 124 个页面，436 个已核验来源，22 个主题标签（13 个主题簇 + 9 个交叉标签），1986-10-09 至 2026-12-27。主题分布见 [`index/by-topic.md`](index/by-topic.md)，时间分布见 [`index/by-year.md`](index/by-year.md)，来源清单见 [`references/sources.md`](references/sources.md)。
 
 ## 作为 Agent Skill 使用
 

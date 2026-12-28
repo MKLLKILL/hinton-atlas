@@ -2,7 +2,7 @@
 
 > Every Hinton Atlas quote tagged `Digital & Biological Intelligence`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
-[Back to index](README.md) — [all topics](by-topic.md) — [years](by-year.md) — [JSONL](../../data/quotes.jsonl)
+[Back to index](../README.md) — [all topics](../by-topic.md) — [years](../by-year.md) — [JSONL](../../data/quotes.jsonl)
 
 | ID | Date | Tier | Excerpt |
 |---|---|---|---|
@@ -700,7 +700,7 @@
 | [Q1155](../../quotes/2026/mortal-computers.md#user-content-q1155) | 2026-01-08 | B | So, we do what I call mortal computation. And there's a big advantage to doing mortal ... |
 | [Q1159](../../quotes/2026/distillation.md#user-content-q1159) | 2026-01-08 | B | So, they can communicate millions of times faster than us. That's how things like GPT-5 ... |
 | [Q1160](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q1160) | 2026-01-08 | B | And GPT-5 only has about 1% as many connection strengths as your brain, but it knows ... |
-| [Q3121](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3121) | 2026-01-16 | B | The third thing is AI itself taking over because it's a better form of intelligence. |
+| [Q3121](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q3121) | 2026-01-16 | B | The third thing is AI itself taking over because it's a better form of intelligence. |
 | [Q3126](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q3126) | 2026-01-16 | B | billions of times better at sharing information than we are – not twice as good, billions ... |
 | [Q2359](../../quotes/2026/ai-benefits.md#user-content-q2359) | 2026-01-20 | B | We're going to be at much better at detecting cancers, for example. |
 | [Q1538](../../quotes/2026/consciousness-and-experience.md#user-content-q1538) | 2026-01-28 | B | I think multimodal AI already has subjective experiences and I think it's fairly clear ... |
@@ -753,11 +753,11 @@
 | [Q4287](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q4287) | 2026-06-19 | B | And if you have say 10,000 copies, then each copy only needs to look at 1/10,000 of the ... |
 | [Q4288](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q4288) | 2026-06-19 | B | So, a sentence, for example, only has about 100 bits of information. And so, I can't ... |
 | [Q1747](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q1747) | 2026-08-05 | B | We're actually making new kinds of beings. |
-| [Q1752](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1752) | 2026-08-05 | B | We have to figure out how to design these new beings. |
+| [Q1752](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1752) | 2026-08-05 | B | We have to figure out how to design these new beings. |
 | [Q4304](../../quotes/2026/timelines.md#user-content-q4304) | 2026-08-05 | B | It's obviously better than people at a lot of things. Um, it's much better at knowing a ... |
 | [Q4305](../../quotes/2026/timelines.md#user-content-q4305) | 2026-08-05 | B | Um, most experts think that's going to happen sometime in the next few to 20 years. |
 | [Q4460](../../quotes/2026/human-nature-and-society.md#user-content-q4460) | 2026-08-20 | A | We evolved with small warring bands of chimpanzees, or our common ancestor with ... |
-| [Q2362](../../quotes/2026/ai-risk-and-alignment.md#user-content-q2362) | 2026-09-10 | B | Well, the first thing to realize is it doesn't even have to be able to act in the real ... |
+| [Q2362](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q2362) | 2026-09-10 | B | Well, the first thing to realize is it doesn't even have to be able to act in the real ... |
 | [Q0993](../../quotes/2026/language-models-and-understanding.md#user-content-q0993) | 2026-09-22 | B | And in fact, the fact that they can answer any question you ask them means they must ... |
 | [Q4327](../../quotes/2026/language-models-and-understanding.md#user-content-q4327) | 2026-09-23 | B | Some people claim they're just a fancy form of autocomplete, but ask yourself the ... |
 | [Q4329](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q4329) | 2026-09-23 | B | The thousand copies can then all communicate and they can agree to change their ... |
@@ -766,17 +766,17 @@
 | [Q0406](../../quotes/2026/language-models-and-understanding.md#user-content-q0406) | 2026-09-24 | B | That's been studied by psychologists since the 1930s and people do it all the time. So ... |
 | [Q0407](../../quotes/2026/memory.md#user-content-q0407) | 2026-09-24 | B | That's not how human memory works at all. Human memory consists of reconstructing things ... |
 | [Q0408](../../quotes/2026/language-models-and-understanding.md#user-content-q0408) | 2026-09-24 | B | Okay, some people who would like you to believe that AI, these large language models ... |
-| [Q1831](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1831) | 2026-09-29 | B | When I is much smarter than us, it's going to be very hard for us to stay completely in ... |
+| [Q1831](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1831) | 2026-09-29 | B | When I is much smarter than us, it's going to be very hard for us to stay completely in ... |
 | [Q1850](../../quotes/2026/ai-benefits.md#user-content-q1850) | 2026-09-29 | B | Um and then they collaborated these different copies and it turned out in diagnosing very ... |
 | [Q1989](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q1989) | 2026-09-29 | B | Well, actually I think what's happening behind the scenes in an AI language model is ... |
 | [Q1990](../../quotes/2026/language-models-and-understanding.md#user-content-q1990) | 2026-09-29 | B | Words come in and they convert the words into big sets of features. So the word cat is ... |
-| [Q1998](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1998) | 2026-09-29 | B | No, it's not too late to act. We're still in control. We're still making these things ... |
+| [Q1998](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1998) | 2026-09-29 | B | No, it's not too late to act. We're still in control. We're still making these things ... |
 | [Q4620](../../quotes/2026/language-models-and-understanding.md#user-content-q4620) | 2026-10 | B | And that's what understanding is, and we do it, and neural nets do it, and they ... |
 | [Q4621](../../quotes/2026/language-models-and-understanding.md#user-content-q4621) | 2026-10 | B | There's a philosophical problem of would it be possible to learn how the world works just ... |
 | [Q4622](../../quotes/2026/language-models-and-understanding.md#user-content-q4622) | 2026-10 | B | But philosophically I think it's possible. Um, however, is that a good engineering ... |
 | [Q4628](../../quotes/2026/consciousness-and-experience.md#user-content-q4628) | 2026-10 | B | And chatbots, the existing chatbots already have subjective experiences in that sense ... |
 | [Q4629](../../quotes/2026/consciousness-and-experience.md#user-content-q4629) | 2026-10 | B | But a subjective experience is a counterfactual state of the world that would explain ... |
-| [Q4630](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4630) | 2026-10 | B | These big companies are racing to make it as smart as possible without worrying about all ... |
+| [Q4630](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4630) | 2026-10 | B | These big companies are racing to make it as smart as possible without worrying about all ... |
 | [Q0423](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q0423) | 2026-10-06 | B | My view is it's critical to understand. So, it's very important to understand that we're ... |
 | [Q0442](../../quotes/2026/distillation.md#user-content-q0442) | 2026-10-06 | B | I then thought about these big models and thought about insects. So, most insects, not ... |
 | [Q0443](../../quotes/2026/learning-algorithms.md#user-content-q0443) | 2026-10-06 | B | Uh really the question is, how do they compare with people at their ability to believe ... |
@@ -789,7 +789,7 @@
 | [Q1297](../../quotes/2026/consciousness-and-experience.md#user-content-q1297) | 2026-10-10 | B | I replace them all. Nothing changes in your behavior. Um nothing changes in your beliefs ... |
 | [Q1299](../../quotes/2026/timelines.md#user-content-q1299) | 2026-10-10 | B | I believe that maybe in 10 years um robots will be as dextrous as people, but that's ... |
 | [Q1300](../../quotes/2026/ai-benefits.md#user-content-q1300) | 2026-10-10 | B | So, in healthcare, for example, um it's going to be better at reading scans. It's already ... |
-| [Q1302](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1302) | 2026-10-10 | B | We've got to say look, this is an intelligence of a kind that we're designing. It's not ... |
+| [Q1302](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1302) | 2026-10-10 | B | We've got to say look, this is an intelligence of a kind that we're designing. It's not ... |
 | [Q1760](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q1760) | 2026-10-13 | B | We believed that if you could figure out how the brain learned, machines learned the same ... |
 | [Q0745](../../quotes/2026/consciousness-and-experience.md#user-content-q0745) | 2026-10-14 | B | But there's cognitive aspects of an emotion. Like when you're embarrassed, you don't want ... |
 | [Q2309](../../quotes/2026/consciousness-and-experience.md#user-content-q2309) | 2026-10-19 | B | Yes, I do (think it is conscious). Lots of people are very confident it's not conscious ... |
@@ -801,8 +801,8 @@
 | [Q2010](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q2010) | 2026-10-26 | B | We're now creating alien beings. But, this is the first time, perhaps the first time ... |
 | [Q2013](../../quotes/2026/ai-history.md#user-content-q2013) | 2026-10-26 | B | I quite like the fact that in Terminator, Terminator actually used neural networks. That ... |
 | [Q2014](../../quotes/2026/ai-history.md#user-content-q2014) | 2026-10-26 | B | I also like the fact that in Terminator, Cameron realized they'd be able to mimic voices ... |
-| [Q4094](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4094) | 2026-10-27 | B | And the other immediate threat is making biological viruses. |
-| [Q4118](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4118) | 2026-10-27 | B | They're already capable of designing new viruses to attack people, multicellular ... |
+| [Q4094](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4094) | 2026-10-27 | B | And the other immediate threat is making biological viruses. |
+| [Q4118](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4118) | 2026-10-27 | B | They're already capable of designing new viruses to attack people, multicellular ... |
 | [Q0097](../../quotes/2026/language-models-and-understanding.md#user-content-q0097) | 2026-11 | B | I think the first thing to understand about the AI systems that we have now is they ... |
 | [Q0099](../../quotes/2026/language-models-and-understanding.md#user-content-q0099) | 2026-11 | B | And that pattern of activation of all those features is the meaning of the word cat ... |
 | [Q0335](../../quotes/2026/distillation.md#user-content-q0335) | 2026-11-02 | B | So a sentence only has about 100 bits of information, a medium-sized sentence. And so ... |
@@ -820,12 +820,12 @@
 | [Q1181](../../quotes/2026/language-models-and-understanding.md#user-content-q1181) | 2026-11-11 | B | And it turns out it's very good for this technology of chatbots. And that implies that ... |
 | [Q1183](../../quotes/2026/memory.md#user-content-q1183) | 2026-11-11 | B | That's what memory is. Memory isn't pulling a file from somewhere where the file's been ... |
 | [Q1184](../../quotes/2026/memory.md#user-content-q1184) | 2026-11-11 | B | If you have to make up a good story about what happened 10 years ago, you'll make a story ... |
-| [Q1187](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1187) | 2026-11-11 | B | Now we can talk about AI risk because now you understand these things are actually quite ... |
+| [Q1187](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q1187) | 2026-11-11 | B | Now we can talk about AI risk because now you understand these things are actually quite ... |
 | [Q0450](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q0450) | 2026-11-13 | B | I think what they least understand is that we're making alien beings. It's not computer ... |
 | [Q0451](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q0451) | 2026-11-13 | B | That's not how these neural networks work. We write a computer program that tells the ... |
 | [Q0461](../../quotes/2026/consciousness-and-experience.md#user-content-q0461) | 2026-11-13 | B | And, in fact, if you look at the scientists studying these AIs, when they're not thinking ... |
 | [Q0463](../../quotes/2026/learning-algorithms.md#user-content-q0463) | 2026-11-13 | B | They're things that learn from data, and we would like them to learn to be good AIs in ... |
-| [Q1521](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1521) | 2026-11-15 | B | I do believe that we're creating alien beings. So, I believe that um the psychology of ... |
+| [Q1521](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q1521) | 2026-11-15 | B | I do believe that we're creating alien beings. So, I believe that um the psychology of ... |
 | [Q1526](../../quotes/2026/language-models-and-understanding.md#user-content-q1526) | 2026-11-15 | B | That's sort of what they're doing now cuz they read half a document and from the half ... |
 | [Q1527](../../quotes/2026/language-models-and-understanding.md#user-content-q1527) | 2026-11-15 | B | And then they presumably in some sense take on that personality so so as to be able to ... |
 | [Q1528](../../quotes/2026/language-models-and-understanding.md#user-content-q1528) | 2026-11-15 | B | If that's all it does, maybe we are. Although just by imitating humans, I think you can ... |
@@ -836,22 +836,22 @@
 | [Q1535](../../quotes/2026/consciousness-and-experience.md#user-content-q1535) | 2026-11-15 | B | I agree the learning was turned off when they had the conversation. So let's say they've ... |
 | [Q1536](../../quotes/2026/consciousness-and-experience.md#user-content-q1536) | 2026-11-15 | B | And the old version of this question is if you put a child in a room with a radio and all ... |
 | [Q1537](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q1537) | 2026-11-15 | B | Um obviously it's easier to understand if you have a body and you manipulate things and ... |
-| [Q3496](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3496) | 2026-11-20 | B | It'll be just much smarter than us. It can run rings around us. |
+| [Q3496](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q3496) | 2026-11-20 | B | It'll be just much smarter than us. It can run rings around us. |
 | [Q3502](../../quotes/2026/consciousness-and-experience.md#user-content-q3502) | 2026-11-20 | B | Yes. These things are much more like us than they are like computer software. |
 | [Q3510](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q3510) | 2026-11-20 | B | For the first time in ever we have intelligence by design, not by evolution. |
-| [Q3511](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3511) | 2026-11-20 | B | No, it doesn't need to be in robots. Um they they really do make decisions. |
+| [Q3511](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q3511) | 2026-11-20 | B | No, it doesn't need to be in robots. Um they they really do make decisions. |
 | [Q0630](../../quotes/2026/consciousness-and-experience.md#user-content-q0630) | 2026-11-24 | B | But typically, machines do not go red in the face when they get embarrassed. But they can ... |
 | [Q0632](../../quotes/2026/consciousness-and-experience.md#user-content-q0632) | 2026-11-24 | B | So I would argue, multimodal chatbots, when their perceptual systems go wrong, already ... |
 | [Q0637](../../quotes/2026/human-nature-and-society.md#user-content-q0637) | 2026-11-24 | B | It's going to take a while for us to accept that we are now making other beings that will ... |
-| [Q0640](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0640) | 2026-11-24 | B | OK, I think if we don't do things right, we'll be running the power stations, and we'll ... |
+| [Q0640](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0640) | 2026-11-24 | B | OK, I think if we don't do things right, we'll be running the power stations, and we'll ... |
 | [Q1087](../../quotes/2026/evolving-views.md#user-content-q1087) | 2026-12-11 | B | I didn't really become scared about AI at all until 2023 when I realized that these kinds ... |
 | [Q1090](../../quotes/2026/language-models-and-understanding.md#user-content-q1090) | 2026-12-11 | B | In fact, the large language models were developed from tiny language models, which were ... |
 | [Q1094](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q1094) | 2026-12-11 | B | And there'll be all sorts of things we're just not capable of thinking of that super ... |
-| [Q0472](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0472) | 2026-12-18 | B | But if you give away the weights, if you tell people what the connection strengths in the ... |
+| [Q0472](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0472) | 2026-12-18 | B | But if you give away the weights, if you tell people what the connection strengths in the ... |
 | [Q0474](../../quotes/2026/language-models-and-understanding.md#user-content-q0474) | 2026-12-18 | B | Um superintelligence is a technical term which means an intelligence that's considerably ... |
-| [Q0481](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0481) | 2026-12-18 | B | Um you can use an AI to design a sequence for a virus. So it's just a sequence of little ... |
+| [Q0481](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0481) | 2026-12-18 | B | Um you can use an AI to design a sequence for a virus. So it's just a sequence of little ... |
 | [Q3147](../../quotes/2026/memory.md#user-content-q3147) | 2026-12-22 | B | So, instead of thinking that a memory would be stored in a few brain cells, it might be ... |
-| [Q3151](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3151) | 2026-12-22 | B | What's happening now is we're creating alien beings, they're going to be more intelligent ... |
+| [Q3151](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q3151) | 2026-12-22 | B | What's happening now is we're creating alien beings, they're going to be more intelligent ... |
 | [Q3166](../../quotes/2026/consciousness-and-experience.md#user-content-q3166) | 2026-12-25 | B | I don't really understand what's going on in your brain [either]. |
 | [Q3642](../../quotes/undated.md#user-content-q3642) | undated | B | Real neurons are complicated just like real molecules are complicated. But, if you want ... |
 | [Q3649](../../quotes/undated.md#user-content-q3649) | undated | B | This is just a bet. My personal belief we're going to get close enough to how the brain ... |

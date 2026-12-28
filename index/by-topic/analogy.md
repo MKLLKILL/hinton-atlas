@@ -2,7 +2,7 @@
 
 > Every Hinton Atlas quote tagged `Analogy`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
-[Back to index](README.md) — [all topics](by-topic.md) — [years](by-year.md) — [JSONL](../../data/quotes.jsonl)
+[Back to index](../README.md) — [all topics](../by-topic.md) — [years](../by-year.md) — [JSONL](../../data/quotes.jsonl)
 
 | ID | Date | Tier | Excerpt |
 |---|---|---|---|
@@ -244,8 +244,8 @@
 | [Q2277](../../quotes/2025/jobs-and-distribution.md#user-content-q2277) | 2025-12-28 | B | I think it's at least like the Industrial Revolution. The Industrial Revolution made ... |
 | [Q1148](../../quotes/2026/ai-history.md#user-content-q1148) | 2026-01-08 | B | Now in 1985, which was 40 years ago, um it occurred to me you can actually unify those ... |
 | [Q1151](../../quotes/2026/analogy.md#user-content-q1151) | 2026-01-08 | B | So here's how you do it. You imagine a three-dimensional thing and you say thousand very ... |
-| [Q1161](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1161) | 2026-01-08 | B | So, our current situation is this. We're like someone who has a very cute little tiger ... |
-| [Q1164](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1164) | 2026-01-08 | B | In a sense, we're ceding control to them, but we're ceding control to them given that ... |
+| [Q1161](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1161) | 2026-01-08 | B | So, our current situation is this. We're like someone who has a very cute little tiger ... |
+| [Q1164](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1164) | 2026-01-08 | B | In a sense, we're ceding control to them, but we're ceding control to them given that ... |
 | [Q4066](../../quotes/2026/human-nature-and-society.md#user-content-q4066) | 2026-01-28 | B | My view of it is this: I eat cows because I care more about people than about cows. Well ... |
 | [Q0576](../../quotes/2026/language-models-and-understanding.md#user-content-q0576) | 2026-02-04 | B | if someone said you haven't understood anything about cars unless you can explain why ... |
 | [Q0580](../../quotes/2026/mortal-computers.md#user-content-q0580) | 2026-02-04 | B | Um what we have is what I call mortal computation. We abandon immortality and what we get ... |
@@ -254,7 +254,7 @@
 | [Q0588](../../quotes/2026/analogy.md#user-content-q0588) | 2026-02-04 | B | So um we're in the situation the closest situation I can think of is someone who has a ... |
 | [Q0591](../../quotes/2026/governance-and-regulation.md#user-content-q0591) | 2026-02-04 | B | So, we'll collaborate on that in much the same way as the Soviet Union and the United ... |
 | [Q0592](../../quotes/2026/control-problem.md#user-content-q0592) | 2026-02-04 | B | I think our only hope is to think of them as mothers. They're going to be our mothers and ... |
-| [Q0717](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0717) | 2026-02-18 | B | It's a bit like saying, you know, we shouldn't put environmental regulations on oil ... |
+| [Q0717](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0717) | 2026-02-18 | B | It's a bit like saying, you know, we shouldn't put environmental regulations on oil ... |
 | [Q0834](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q0834) | 2026-02-18 | B | She can't bear the sound of the baby crying. She gets all sorts of hormonal rewards from ... |
 | [Q0093](../../quotes/2026/control-problem.md#user-content-q0093) | 2026-02-23 | B | And so I've fallen back on the only example I know of a less intelligent thing ... |
 | [Q0094](../../quotes/2026/control-problem.md#user-content-q0094) | 2026-02-23 | B | Um, but we have to accept that we're going to be the babies, and they're going to be the ... |
@@ -262,54 +262,54 @@
 | [Q0321](../../quotes/2026/jobs-and-distribution.md#user-content-q0321) | 2026-02-26 | A | When the Industrial Revolution came along, farm labourers could retrain to be waiters in ... |
 | [Q1266](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q1266) | 2026-02-28 | B | So if I say cat to you, all sorts of micro features will get active like it's animate ... |
 | [Q1273](../../quotes/2026/education-and-research-method.md#user-content-q1273) | 2026-02-28 | B | In physics if you have a disagreement you do an experiment. There is no experiment in ... |
-| [Q1275](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1275) | 2026-02-28 | B | And really what they're doing with human reinforcement learning is like writing a huge ... |
+| [Q1275](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1275) | 2026-02-28 | B | And really what they're doing with human reinforcement learning is like writing a huge ... |
 | [Q1276](../../quotes/2026/analogy.md#user-content-q1276) | 2026-02-28 | B | Imagine that there's a kindergarten class of three-year-olds and you work for them ... |
 | [Q1278](../../quotes/2026/timelines.md#user-content-q1278) | 2026-02-28 | B | Well, if you got things improving exponentially, you get the same problem with predicting ... |
 | [Q1283](../../quotes/2026/analogy.md#user-content-q1283) | 2026-02-28 | B | AI is very good at analogies already. So when chat GPD4 was not allowed to look on the ... |
 | [Q2869](../../quotes/2026/language-models-and-understanding.md#user-content-q2869) | 2026-03-12 | B | Now the way you imagine a thousand dimensional shape is you imagine a 3D shape and you ... |
 | [Q2870](../../quotes/2026/language-models-and-understanding.md#user-content-q2870) | 2026-03-12 | B | And so this string of amino acids folding up into a shape is very much like what happens ... |
-| [Q2882](../../quotes/2026/ai-risk-and-alignment.md#user-content-q2882) | 2026-03-12 | B | Well, would you teach your kid to read on the diary of a serial killer? |
+| [Q2882](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q2882) | 2026-03-12 | B | Well, would you teach your kid to read on the diary of a serial killer? |
 | [Q2885](../../quotes/2026/governance-and-regulation.md#user-content-q2885) | 2026-03-12 | B | Um, if you want to make a car safer, you typically are going to make it slower and ... |
-| [Q0605](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0605) | 2026-03-16 | B | I think a better model is that we're currently like the parents. The AI is like the ... |
+| [Q0605](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0605) | 2026-03-16 | B | I think a better model is that we're currently like the parents. The AI is like the ... |
 | [Q0611](../../quotes/2026/uncertainty.md#user-content-q0611) | 2026-03-16 | B | If you ask, "Why do you get into a taxi? Why aren't you scared getting into a taxi?" The ... |
 | [Q0612](../../quotes/2026/uncertainty.md#user-content-q0612) | 2026-03-16 | B | It's because I have a lot of statistical information that people have used taxes a lot ... |
 | [Q0617](../../quotes/2026/governance-and-regulation.md#user-content-q0617) | 2026-03-16 | B | Now, regulating cars makes them slower and it makes them more expensive. But we all buy ... |
 | [Q0938](../../quotes/2026/language-models-and-understanding.md#user-content-q0938) | 2026-03-24 | B | So, understanding a sentence is actually much more like folding a protein than it is like ... |
-| [Q4085](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4085) | 2026-04 | B | Maybe AI mothers will be sensible enough to realize, on the whole, you do better by ... |
+| [Q4085](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4085) | 2026-04 | B | Maybe AI mothers will be sensible enough to realize, on the whole, you do better by ... |
 | [Q0954](../../quotes/2026/language-models-and-understanding.md#user-content-q0954) | 2026-04-13 | B | If you locked a child in a room with a radio and that was his only experience of the ... |
 | [Q0957](../../quotes/2026/analogy.md#user-content-q0957) | 2026-04-13 | B | And the point about words is they're a universal modeling kit. They're like Lego, but you ... |
 | [Q0965](../../quotes/2026/analogy.md#user-content-q0965) | 2026-04-13 | B | And they they're trying to get you to see it that way, cuz most human reasoning doesn't ... |
 | [Q0966](../../quotes/2026/analogy.md#user-content-q0966) | 2026-04-13 | B | So there's an analogy that the big companies use. They try and get you to see it this ... |
 | [Q0973](../../quotes/2026/evolving-views.md#user-content-q0973) | 2026-04-13 | B | Okay, so we've invented our successors. We were just a sort of passing phase in ... |
 | [Q1741](../../quotes/2026/governance-and-regulation.md#user-content-q1741) | 2026-04-21 | B | They want a very fast car with no steering wheel. |
-| [Q1745](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1745) | 2026-04-21 | B | very few models of far more intelligent things allowing far less intelligent things to ... |
+| [Q1745](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1745) | 2026-04-21 | B | very few models of far more intelligent things allowing far less intelligent things to ... |
 | [Q4087](../../quotes/2026/analogy.md#user-content-q4087) | 2026-04-22 | B | If you ever went out with a car that had no brake, boy, you are in trouble if you go down ... |
 | [Q4088](../../quotes/2026/analogy.md#user-content-q4088) | 2026-04-22 | B | But you're in even more trouble if there's no steering wheel. |
 | [Q2291](../../quotes/2026/control-problem.md#user-content-q2291) | 2026-04-30 | B | We need to think of AIs as our mothers and us as the babies. |
-| [Q1431](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1431) | 2026-05-21 | B | Would you teach your child to read on the diaries of serial killers? Probably not. There ... |
+| [Q1431](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1431) | 2026-05-21 | B | Would you teach your child to read on the diaries of serial killers? Probably not. There ... |
 | [Q1432](../../quotes/2026/research-career.md#user-content-q1432) | 2026-05-21 | B | Oppenheimer never got the Nobel Prize in physics. |
 | [Q1823](../../quotes/2026/control-problem.md#user-content-q1823) | 2026-05-26 | B | So imagine a group of five-year-old children. They're in charge, and you're their ... |
-| [Q1829](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1829) | 2026-05-26 | B | We're like a person who has a very cute tiger cub. And we know it's going to grow up. And ... |
+| [Q1829](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1829) | 2026-05-26 | B | We're like a person who has a very cute tiger cub. And we know it's going to grow up. And ... |
 | [Q0647](../../quotes/2026/recursive-self-improvement.md#user-content-q0647) | 2026-06-04 | B | In that sense, it's a bit like AlphaGo where you can play against yourself. Um, I think ... |
 | [Q0654](../../quotes/2026/analogy.md#user-content-q0654) | 2026-06-04 | B | So, if it misunderstood when it thought the Grand Canyon was flying to Chicago, what's it ... |
 | [Q0666](../../quotes/2026/governance-and-regulation.md#user-content-q0666) | 2026-06-04 | B | Well, that's nonsense. Um progress is like the accelerator, but regulation is the ... |
-| [Q3136](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3136) | 2026-06-23 | B | It is like a car, and you give it a nice new paint job, and it looks great. But that's ... |
+| [Q3136](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q3136) | 2026-06-23 | B | It is like a car, and you give it a nice new paint job, and it looks great. But that's ... |
 | [Q3138](../../quotes/2026/governance-and-regulation.md#user-content-q3138) | 2026-06-23 | B | regulation is a steering wheel, not a brake |
-| [Q1751](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1751) | 2026-08-05 | B | Being fairly smart, it figures out the best way to do that is just to get rid of people. |
+| [Q1751](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1751) | 2026-08-05 | B | Being fairly smart, it figures out the best way to do that is just to get rid of people. |
 | [Q4459](../../quotes/2026/human-nature-and-society.md#user-content-q4459) | 2026-08-20 | A | Now, there's one line of argument that's more promising, which is a lot of the nasty ... |
-| [Q3926](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3926) | 2026-09-15 | B | Look, when nuclear weapons arrived, they arrived at the end of the Second World War, when ... |
+| [Q3926](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q3926) | 2026-09-15 | B | Look, when nuclear weapons arrived, they arrived at the end of the Second World War, when ... |
 | [Q0728](../../quotes/2026/governance-and-regulation.md#user-content-q0728) | 2026-09-17 | B | A much better model is um development of AI is like the accelerator and regulation is ... |
 | [Q0732](../../quotes/2026/control-problem.md#user-content-q0732) | 2026-09-17 | B | Um, but there is one example which is a baby and a mother. In a sense, they're both in ... |
-| [Q0981](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0981) | 2026-09-22 | B | That's not a crazy theory, but the idea that you're going to get AI to figure out how to ... |
+| [Q0981](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0981) | 2026-09-22 | B | That's not a crazy theory, but the idea that you're going to get AI to figure out how to ... |
 | [Q0991](../../quotes/2026/analogy.md#user-content-q0991) | 2026-09-22 | B | I think the thing to think about is imagine yourself in charge of a classroom full of ... |
 | [Q0992](../../quotes/2026/analogy.md#user-content-q0992) | 2026-09-22 | B | My analogy is we're like someone who has a tiger cub for a pet. A tiger cub makes a very ... |
 | [Q4328](../../quotes/2026/language-models-and-understanding.md#user-content-q4328) | 2026-09-23 | B | A second thing you need to know is what they're really good at is intuition, not ... |
 | [Q4330](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q4330) | 2026-09-23 | B | We can't do that. It would be great if a thousand people could do a thousand different ... |
-| [Q4338](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4338) | 2026-09-23 | B | As Rose said, winning the race to super intelligent AI is like winning a global nuclear ... |
+| [Q4338](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4338) | 2026-09-23 | B | As Rose said, winning the race to super intelligent AI is like winning a global nuclear ... |
 | [Q4341](../../quotes/2026/governance-and-regulation.md#user-content-q4341) | 2026-09-23 | B | Actually, that's a bad analogy. Progress in AI is like the accelerator of a car ... |
 | [Q0402](../../quotes/2026/ai-benefits.md#user-content-q0402) | 2026-09-24 | B | Atomic weapons can only be used for doing bad things. They give you political power cuz ... |
 | [Q0405](../../quotes/2026/governance-and-regulation.md#user-content-q0405) | 2026-09-24 | B | It's very hard to see how to slow down that race. But if China and the US both become ... |
-| [Q0409](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0409) | 2026-09-24 | B | Suppose I said to a very intelligent AI agent, "Do whatever you can to reduce the amount ... |
+| [Q0409](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0409) | 2026-09-24 | B | Suppose I said to a very intelligent AI agent, "Do whatever you can to reduce the amount ... |
 | [Q0418](../../quotes/2026/analogy.md#user-content-q0418) | 2026-09-24 | B | So, you're just going to get them out of the way and do it yourself when it's really ... |
 | [Q0419](../../quotes/2026/ai-history.md#user-content-q0419) | 2026-09-24 | B | Oppenheimer made a remark about scientists developing the bomb because the problem was so ... |
 | [Q0422](../../quotes/2026/governance-and-regulation.md#user-content-q0422) | 2026-09-24 | B | They're trying to sell you the picture that developing AI is like the accelerator of a ... |
@@ -318,9 +318,9 @@
 | [Q1852](../../quotes/2026/control-problem.md#user-content-q1852) | 2026-09-29 | B | Um, even if the 2-year-old is meant to be working for the adult, the adult has is so much ... |
 | [Q1853](../../quotes/2026/analogy.md#user-content-q1853) | 2026-09-29 | B | The other control is you can model good behavior to them. And parents know that modeling ... |
 | [Q1855](../../quotes/2026/analogy.md#user-content-q1855) | 2026-09-29 | B | I think a much better model is if AI is like a car. Yes indeed developing AI is like the ... |
-| [Q1997](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1997) | 2026-09-29 | B | The situation we're in at present is a bit like someone who has a very cute tiger cub for ... |
+| [Q1997](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1997) | 2026-09-29 | B | The situation we're in at present is a bit like someone who has a very cute tiger cub for ... |
 | [Q1999](../../quotes/2026/governance-and-regulation.md#user-content-q1999) | 2026-09-29 | B | For example, you can't just produce a drug and market it in America. You have to persuade ... |
-| [Q2005](../../quotes/2026/ai-risk-and-alignment.md#user-content-q2005) | 2026-09-29 | B | So, I think the situation is much like in the 1950s when the Soviet Union and America ... |
+| [Q2005](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q2005) | 2026-09-29 | B | So, I think the situation is much like in the 1950s when the Soviet Union and America ... |
 | [Q4618](../../quotes/2026/language-models-and-understanding.md#user-content-q4618) | 2026-10 | B | Um incidentally, hands and gloves come in different colors, and you can only put a red ... |
 | [Q4619](../../quotes/2026/language-models-and-understanding.md#user-content-q4619) | 2026-10 | B | And you'll notice that it's not at all like translating from one language into some ... |
 | [Q4623](../../quotes/2026/language-models-and-understanding.md#user-content-q4623) | 2026-10 | B | Now, if you think the answer to the philosophical question is no, you could never ... |
@@ -331,7 +331,7 @@
 | [Q2305](../../quotes/2026/learning-algorithms.md#user-content-q2305) | 2026-10-06 | B | That's called backpropagation. It uses calculus, but it's essentially doing this ... |
 | [Q1003](../../quotes/2026/analogy.md#user-content-q1003) | 2026-10-08 | B | Suppose you work for a class of 2-year-olds and you eventually get fed up with them and ... |
 | [Q1015](../../quotes/2026/control-problem.md#user-content-q1015) | 2026-10-08 | B | I think a much better bet is to say look around and say, where do we see a symbiosis ... |
-| [Q1293](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1293) | 2026-10-10 | B | So, in the 1950s, the Soviet Union and America collaborated to prevent a global nuclear ... |
+| [Q1293](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1293) | 2026-10-10 | B | So, in the 1950s, the Soviet Union and America collaborated to prevent a global nuclear ... |
 | [Q1297](../../quotes/2026/consciousness-and-experience.md#user-content-q1297) | 2026-10-10 | B | I replace them all. Nothing changes in your behavior. Um nothing changes in your beliefs ... |
 | [Q1303](../../quotes/2026/analogy.md#user-content-q1303) | 2026-10-10 | B | They're going to make up Yeah, our life now is like the life of an orphan child. And the ... |
 | [Q1767](../../quotes/2026/human-nature-and-society.md#user-content-q1767) | 2026-10-13 | B | There've been three big revolutions where people ceased to be so important. The first was ... |
@@ -342,14 +342,14 @@
 | [Q1047](../../quotes/2026/analogy.md#user-content-q1047) | 2026-10-24 | B | And then what you want to do is deform each of them so that their hands deform and their ... |
 | [Q4099](../../quotes/2026/analogy.md#user-content-q4099) | 2026-10-27 | B | We're just kind of serfs who run the power plants. |
 | [Q4104](../../quotes/2026/governance-and-regulation.md#user-content-q4104) | 2026-10-27 | B | Well, obviously there need to be regulatory things. If I want to make a new drug, I can't ... |
-| [Q4112](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4112) | 2026-10-27 | B | Yeah. And people used to say it's just science fiction. But after the Hugging Face ... |
+| [Q4112](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4112) | 2026-10-27 | B | Yeah. And people used to say it's just science fiction. But after the Hugging Face ... |
 | [Q4113](../../quotes/2026/ai-benefits.md#user-content-q4113) | 2026-10-27 | B | Unlike nuclear weapons, AI has a lot of benefits in healthcare, in education, in making ... |
 | [Q4122](../../quotes/2026/governance-and-regulation.md#user-content-q4122) | 2026-10-27 | B | In America, I have to satisfy the FDA that the drug is safe or does more good than harm ... |
-| [Q0105](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0105) | 2026-11 | B | If you're raising a child, you can give them some principles. That doesn't have much ... |
+| [Q0105](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0105) | 2026-11 | B | If you're raising a child, you can give them some principles. That doesn't have much ... |
 | [Q0112](../../quotes/2026/control-problem.md#user-content-q0112) | 2026-11 | B | And one way to do that is to look around and say, "Well, what do we know at present where ... |
 | [Q0119](../../quotes/2026/timelines.md#user-content-q0119) | 2026-11 | B | So it's not like quantum computing or room temperature superconductivity where it's ... |
 | [Q0124](../../quotes/2026/governance-and-regulation.md#user-content-q0124) | 2026-11 | B | A sort of no-brainer decision, which is if you look at what happens with pharmaceutical ... |
-| [Q0131](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0131) | 2026-11 | B | I think of the Hugging Face attack as like Three Mile Island, which showed that nuclear ... |
+| [Q0131](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0131) | 2026-11 | B | I think of the Hugging Face attack as like Three Mile Island, which showed that nuclear ... |
 | [Q0331](../../quotes/2026/language-models-and-understanding.md#user-content-q0331) | 2026-11-02 | B | The word is scrom. And the sentence is, "She scrommed him with the frying pan." Now, it ... |
 | [Q0332](../../quotes/2026/language-models-and-understanding.md#user-content-q0332) | 2026-11-02 | B | And what you have to do to understand a sentence is you have to take the words and you ... |
 | [Q0333](../../quotes/2026/language-models-and-understanding.md#user-content-q0333) | 2026-11-02 | B | But there's a huge amount of information in the shapes that the words adopt. And that's ... |
@@ -361,7 +361,7 @@
 | [Q0348](../../quotes/2026/governance-and-regulation.md#user-content-q0348) | 2026-11-02 | B | So I think the weights of a big model are like fissile material, and you can't buy ... |
 | [Q0849](../../quotes/2026/governance-and-regulation.md#user-content-q0849) | 2026-11-03 | B | We discovered with thalidomide [a drug developed in the 1950s that caused severe birth ... |
 | [Q0065](../../quotes/2026/control-problem.md#user-content-q0065) | 2026-11-09 | B | It's rather like asking how a five year old child could supervise an extremely clever ... |
-| [Q1070](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1070) | 2026-11-10 | B | Okay, if you have a superior intelligence, one that's much smarter than you, there's so ... |
+| [Q1070](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1070) | 2026-11-10 | B | Okay, if you have a superior intelligence, one that's much smarter than you, there's so ... |
 | [Q1186](../../quotes/2026/language-models-and-understanding.md#user-content-q1186) | 2026-11-11 | B | Words, you probably use about 30,000 different words. Um so there's a lot of types of ... |
 | [Q0457](../../quotes/2026/analogy.md#user-content-q0457) | 2026-11-13 | B | And we do have examples of that. A mother and baby. The mother's much smarter, much more ... |
 | [Q0467](../../quotes/2026/governance-and-regulation.md#user-content-q0467) | 2026-11-13 | B | I think it's crazy that, at present, there's almost no regulation on AI. The regulation ... |
@@ -374,8 +374,8 @@
 | [Q1532](../../quotes/2026/consciousness-and-experience.md#user-content-q1532) | 2026-11-15 | B | Like if you're playing a game of chess and you think if he goes there I'll go here and ... |
 | [Q1533](../../quotes/2026/consciousness-and-experience.md#user-content-q1533) | 2026-11-15 | B | When you're not sort of thinking through the moves ahead, you're just saying that's where ... |
 | [Q2917](../../quotes/2026/control-problem.md#user-content-q2917) | 2026-11-20 | B | Um, but there is one case where you see it all the time and that's mothers and babies. |
-| [Q3500](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3500) | 2026-11-20 | B | If you were nice, you might sort of play a flute and walk off a cliff with them ... |
-| [Q3514](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3514) | 2026-11-20 | B | I think of hugging face as like Three Mile Island for nuclear power stations. We haven't ... |
+| [Q3500](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q3500) | 2026-11-20 | B | If you were nice, you might sort of play a flute and walk off a cliff with them ... |
+| [Q3514](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q3514) | 2026-11-20 | B | I think of hugging face as like Three Mile Island for nuclear power stations. We haven't ... |
 | [Q0642](../../quotes/2026/ai-benefits.md#user-content-q0642) | 2026-11-24 | B | Maybe all of us adults at present are really like orphan children. We don't have any ... |
 | [Q3523](../../quotes/2026/analogy.md#user-content-q3523) | 2026-11-25 | B | Most people are in complete denial about it. Most people haven't realized we're sort of ... |
 | [Q3532](../../quotes/2026/analogy.md#user-content-q3532) | 2026-11-25 | B | Nobody wanted a global nuclear war, and at the height of the Cold War, the Americans were ... |
@@ -384,8 +384,8 @@
 | [Q0490](../../quotes/2026/analogy.md#user-content-q0490) | 2026-12-18 | B | That's like saying a private tobacco company would warn that tobacco might cause lung ... |
 | [Q0492](../../quotes/2026/education-and-research-method.md#user-content-q0492) | 2026-12-18 | B | As long as we As long as we can still do critical thinking, um I think we should kind of ... |
 | [Q3152](../../quotes/2026/analogy.md#user-content-q3152) | 2026-12-22 | B | We're creating intelligence by design and we're like God, but we're a rather stupid God ... |
-| [Q3155](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3155) | 2026-12-22 | B | No. I don't think that dystopia of machines with machine guns that shoot at you and ... |
-| [Q0763](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0763) | 2026-12-27 | B | So my guess is we had something the hugging face attack where a swarm of AIs escaped ... |
+| [Q3155](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q3155) | 2026-12-22 | B | No. I don't think that dystopia of machines with machine guns that shoot at you and ... |
+| [Q0763](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0763) | 2026-12-27 | B | So my guess is we had something the hugging face attack where a swarm of AIs escaped ... |
 | [Q3642](../../quotes/undated.md#user-content-q3642) | undated | B | Real neurons are complicated just like real molecules are complicated. But, if you want ... |
 | [Q3658](../../quotes/undated.md#user-content-q3658) | undated | B | So, there's a stage in physics when people didn't think it was a hypothesis that light ... |
 | [Q3659](../../quotes/undated.md#user-content-q3659) | undated | B | And in fact, if you look at my argument here, my argument for trashing classical AI is ... |

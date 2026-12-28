@@ -2,7 +2,7 @@
 
 > Every Hinton Atlas quote tagged `Timelines`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
-[Back to index](README.md) — [all topics](by-topic.md) — [years](by-year.md) — [JSONL](../../data/quotes.jsonl)
+[Back to index](../README.md) — [all topics](../by-topic.md) — [years](../by-year.md) — [JSONL](../../data/quotes.jsonl)
 
 | ID | Date | Tier | Excerpt |
 |---|---|---|---|
@@ -254,8 +254,8 @@
 | [Q0830](../../quotes/2026/timelines.md#user-content-q0830) | 2026-02-18 | B | OK, I think the only honest answer is that this is something that's probably not going to ... |
 | [Q0831](../../quotes/2026/timelines.md#user-content-q0831) | 2026-02-18 | B | If you simply look back 10 years, nobody had any idea we'd have chatbots as good as they ... |
 | [Q0832](../../quotes/2026/timelines.md#user-content-q0832) | 2026-02-18 | B | And so if progress is only linear, we can expect that in 10 to 20 years, things will be ... |
-| [Q0840](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0840) | 2026-02-18 | B | It might be that once you develop super-intelligent AI, it goes off and does its own ... |
-| [Q0058](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0058) | 2026-02-23 | B | And we know AI is already very good at persuasion and will soon be much better than ... |
+| [Q0840](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0840) | 2026-02-18 | B | It might be that once you develop super-intelligent AI, it goes off and does its own ... |
+| [Q0058](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0058) | 2026-02-23 | B | And we know AI is already very good at persuasion and will soon be much better than ... |
 | [Q0096](../../quotes/2026/timelines.md#user-content-q0096) | 2026-02-23 | B | It's not necessarily the case, but I think most people, most neural net experts, believe ... |
 | [Q0318](../../quotes/2026/jobs-and-distribution.md#user-content-q0318) | 2026-02-26 | A | I believe a crisis is coming, in which we see massive unemployment caused by AI. I made ... |
 | [Q1278](../../quotes/2026/timelines.md#user-content-q1278) | 2026-02-28 | B | Well, if you got things improving exponentially, you get the same problem with predicting ... |
@@ -266,8 +266,8 @@
 | [Q4069](../../quotes/2026/language-models-and-understanding.md#user-content-q4069) | 2026-04 | B | It can tell you how many letter "R"s there are in the word strawberry. It can do some ... |
 | [Q4070](../../quotes/2026/timelines.md#user-content-q4070) | 2026-04 | B | If you're underwhelmed by the current chatbots, just wait 'til next year. |
 | [Q0951](../../quotes/2026/timelines.md#user-content-q0951) | 2026-04-13 | B | the AI that you're interacting with now is the worst AI you will ever see. It's getting ... |
-| [Q1744](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1744) | 2026-04-21 | B | But we are constructing it. |
-| [Q1746](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1746) | 2026-04-21 | B | We're at the point in history when it's urgent to try and solve this problem. |
+| [Q1744](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1744) | 2026-04-21 | B | But we are constructing it. |
+| [Q1746](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1746) | 2026-04-21 | B | We're at the point in history when it's urgent to try and solve this problem. |
 | [Q4597](../../quotes/2026/timelines.md#user-content-q4597) | 2026-04-21 | B | But it's very obvious that it's it's highly multi-dimensional. And so the idea that ... |
 | [Q4606](../../quotes/2026/jobs-and-distribution.md#user-content-q4606) | 2026-04-21 | B | Um in call centers, AI can already do those jobs about as well as people and soon it'll ... |
 | [Q1418](../../quotes/2026/timelines.md#user-content-q1418) | 2026-05-21 | B | I think it's going to get much more intelligent than us — that's my guess. |
@@ -279,11 +279,11 @@
 | [Q0650](../../quotes/2026/language-models-and-understanding.md#user-content-q0650) | 2026-06-04 | B | It's already way better than us at general knowledge. These AIs know thousands of times ... |
 | [Q0651](../../quotes/2026/language-models-and-understanding.md#user-content-q0651) | 2026-06-04 | B | So it's it's very jagged. Um so the whole concept of AGI that it's going to be equal to ... |
 | [Q0662](../../quotes/2026/timelines.md#user-content-q0662) | 2026-06-04 | B | I think as time goes by, um they're going to get better. The radiologists aren't going to ... |
-| [Q2127](../../quotes/2026/ai-risk-and-alignment.md#user-content-q2127) | 2026-06-16 | B | And that's just the tip of the iceberg. We can expect a lot more things like that over ... |
+| [Q2127](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q2127) | 2026-06-16 | B | And that's just the tip of the iceberg. We can expect a lot more things like that over ... |
 | [Q4290](../../quotes/2026/jobs-and-distribution.md#user-content-q4290) | 2026-06-19 | B | The people who do those jobs are often not very well trained and very badly paid. And ... |
 | [Q4291](../../quotes/2026/jobs-and-distribution.md#user-content-q4291) | 2026-06-19 | B | Already in the West, if you train as a lawyer, it's now hard to get an initial job cuz ... |
 | [Q4292](../../quotes/2026/jobs-and-distribution.md#user-content-q4292) | 2026-06-19 | B | Similarly with programming, um junior programmers who are just doing kind of routine ... |
-| [Q1435](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1435) | 2026-08-05 | B | I anticipate there will be lots of nasty cyberattacks. |
+| [Q1435](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1435) | 2026-08-05 | B | I anticipate there will be lots of nasty cyberattacks. |
 | [Q1439](../../quotes/2026/uncertainty.md#user-content-q1439) | 2026-08-05 | B | Nobody knows what's going to happen. If you ask what AI is going to be like in 10 years' ... |
 | [Q4304](../../quotes/2026/timelines.md#user-content-q4304) | 2026-08-05 | B | It's obviously better than people at a lot of things. Um, it's much better at knowing a ... |
 | [Q4305](../../quotes/2026/timelines.md#user-content-q4305) | 2026-08-05 | B | Um, most experts think that's going to happen sometime in the next few to 20 years. |
@@ -293,11 +293,11 @@
 | [Q2374](../../quotes/2026/timelines.md#user-content-q2374) | 2026-09-10 | B | Again, nobody really knows, but one thing is fairly clear that the estimates of how much ... |
 | [Q3271](../../quotes/2026/governance-and-regulation.md#user-content-q3271) | 2026-09-14 | B | Politicians act very slowly. It's going to be difficult to keep up. |
 | [Q3272](../../quotes/2026/governance-and-regulation.md#user-content-q3272) | 2026-09-14 | B | We've only got a few years. |
-| [Q0013](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0013) | 2026-09-16 | B | Maybe a year, but not much more than a year. |
-| [Q0734](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0734) | 2026-09-17 | B | I'm hopeful. Yeah. But I think we're at a very delicate point in history where what we do ... |
-| [Q3932](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3932) | 2026-09-17 | B | So, this is extremely scary. It's a real warning shot. We may not get another warning ... |
-| [Q3940](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3940) | 2026-09-17 | B | All of this is very feasible, if not now, in the next six months. And nobody knows for ... |
-| [Q2379](../../quotes/2026/ai-risk-and-alignment.md#user-content-q2379) | 2026-09-18 | B | When people warned that something like that might eventually happen, it was regarded as ... |
+| [Q0013](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0013) | 2026-09-16 | B | Maybe a year, but not much more than a year. |
+| [Q0734](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0734) | 2026-09-17 | B | I'm hopeful. Yeah. But I think we're at a very delicate point in history where what we do ... |
+| [Q3932](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q3932) | 2026-09-17 | B | So, this is extremely scary. It's a real warning shot. We may not get another warning ... |
+| [Q3940](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q3940) | 2026-09-17 | B | All of this is very feasible, if not now, in the next six months. And nobody knows for ... |
+| [Q2379](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q2379) | 2026-09-18 | B | When people warned that something like that might eventually happen, it was regarded as ... |
 | [Q0979](../../quotes/2026/timelines.md#user-content-q0979) | 2026-09-22 | B | Everybody has their own opinion, but one thing to notice is that nearly all of the ... |
 | [Q4332](../../quotes/2026/timelines.md#user-content-q4332) | 2026-09-23 | B | Now most of the expert believe that within the next 10 years we'll develop super ... |
 | [Q4342](../../quotes/2026/recursive-self-improvement.md#user-content-q4342) | 2026-09-23 | B | It concerns me because I think it recursive self-improvement has the possibility of ... |
@@ -314,34 +314,34 @@
 | [Q1833](../../quotes/2026/uncertainty.md#user-content-q1833) | 2026-09-29 | B | We've never been here before. We've never made things more intelligent than ourselves ... |
 | [Q1834](../../quotes/2026/uncertainty.md#user-content-q1834) | 2026-09-29 | B | So what happens is people guess a probability based on their gut feeling. But it seems ... |
 | [Q1835](../../quotes/2026/uncertainty.md#user-content-q1835) | 2026-09-29 | B | But a lot of the experts who know a lot about AI now think that between 10 and 20% is a ... |
-| [Q1851](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1851) | 2026-09-29 | B | The other future is where we don't figure out how to contain the risks and that's a ... |
+| [Q1851](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1851) | 2026-09-29 | B | The other future is where we don't figure out how to contain the risks and that's a ... |
 | [Q2002](../../quotes/2026/control-problem.md#user-content-q2002) | 2026-09-29 | B | There's very few examples around of less intelligent things being in control of more ... |
 | [Q3362](../../quotes/2026/recursive-self-improvement.md#user-content-q3362) | 2026-10-02 | A | The idea of an intelligence explosion caused by recursive self improvement has been ... |
 | [Q0425](../../quotes/2026/jobs-and-distribution.md#user-content-q0425) | 2026-10-06 | B | I still think being a plumber is a pretty good idea for the next 10 years or so because ... |
 | [Q0433](../../quotes/2026/recursive-self-improvement.md#user-content-q0433) | 2026-10-06 | B | It looks like the idea we're getting this exponential progress might actually be true, in ... |
 | [Q0434](../../quotes/2026/timelines.md#user-content-q0434) | 2026-10-06 | B | So, it's just a guess, but I guess we have a year or two before everything gets much ... |
 | [Q1006](../../quotes/2026/timelines.md#user-content-q1006) | 2026-10-08 | B | Um, we might have several years, but most of the AI experts think we will have much ... |
-| [Q1010](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1010) | 2026-10-08 | B | And then there's this final risk of AI itself becoming smarter than us and taking over ... |
+| [Q1010](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1010) | 2026-10-08 | B | And then there's this final risk of AI itself becoming smarter than us and taking over ... |
 | [Q1299](../../quotes/2026/timelines.md#user-content-q1299) | 2026-10-10 | B | I believe that maybe in 10 years um robots will be as dextrous as people, but that's ... |
 | [Q1768](../../quotes/2026/human-nature-and-society.md#user-content-q1768) | 2026-10-13 | B | Now we're creating alien beings – meaning we're not the only intelligent beings around ... |
 | [Q0736](../../quotes/2026/language-models-and-understanding.md#user-content-q0736) | 2026-10-14 | B | For for many years the term super intelligence has been used to mean AIs that are more ... |
 | [Q0738](../../quotes/2026/timelines.md#user-content-q0738) | 2026-10-14 | B | Nobody knows for sure. Nobody even knows whether it's inevitable. Most of the experts ... |
 | [Q0746](../../quotes/2026/timelines.md#user-content-q0746) | 2026-10-14 | B | I made one well-known wrong prediction that by now radiologists would have been replaced ... |
-| [Q2315](../../quotes/2026/ai-risk-and-alignment.md#user-content-q2315) | 2026-10-19 | B | The immediate risks that I think will happen, there'll be nasty viruses made by AI. I ... |
+| [Q2315](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q2315) | 2026-10-19 | B | The immediate risks that I think will happen, there'll be nasty viruses made by AI. I ... |
 | [Q1032](../../quotes/2026/timelines.md#user-content-q1032) | 2026-10-21 | B | It's an open question whether that's petering out now. Um there's some neural nets for ... |
 | [Q1056](../../quotes/2026/uncertainty.md#user-content-q1056) | 2026-10-24 | B | People say I'm a doomer. I'm not. When I say 10 to 20% chance it'll destroy us, that's 80 ... |
-| [Q2006](../../quotes/2026/ai-risk-and-alignment.md#user-content-q2006) | 2026-10-26 | B | So, I didn't really start being seriously concerned about the existential threat of AI ... |
+| [Q2006](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q2006) | 2026-10-26 | B | So, I didn't really start being seriously concerned about the existential threat of AI ... |
 | [Q2008](../../quotes/2026/timelines.md#user-content-q2008) | 2026-10-26 | B | What's changed a bit is my view about when AI will get more superintelligent than us. I ... |
 | [Q2009](../../quotes/2026/timelines.md#user-content-q2009) | 2026-10-26 | B | Maybe it'll be longer, but it's every every expert I know who thinks that AI will get ... |
-| [Q4093](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4093) | 2026-10-27 | B | And once AI is better than people, and it will be better than people quite soon at doing ... |
-| [Q4098](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4098) | 2026-10-27 | B | Then, separately from all that, there's the existential threat of AIs getting smarter ... |
-| [Q4100](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4100) | 2026-10-27 | B | Absolutely. It already can in many things. So it's clear AI already knows much more than ... |
+| [Q4093](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4093) | 2026-10-27 | B | And once AI is better than people, and it will be better than people quite soon at doing ... |
+| [Q4098](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4098) | 2026-10-27 | B | Then, separately from all that, there's the existential threat of AIs getting smarter ... |
+| [Q4100](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4100) | 2026-10-27 | B | Absolutely. It already can in many things. So it's clear AI already knows much more than ... |
 | [Q4101](../../quotes/2026/timelines.md#user-content-q4101) | 2026-10-27 | B | It's already much smarter than almost all mathematicians at mathematics, and it's getting ... |
 | [Q4102](../../quotes/2026/timelines.md#user-content-q4102) | 2026-10-27 | B | Almost all the experts think we'll get superintelligence. What superintelligence means is ... |
 | [Q4103](../../quotes/2026/recursive-self-improvement.md#user-content-q4103) | 2026-10-27 | B | Although what's happening now is, most new developments in AI are produced by AI. Most of ... |
-| [Q4111](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4111) | 2026-10-27 | B | I think you need to warn people that, look, this stuff is really dangerous. And unless we ... |
+| [Q4111](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4111) | 2026-10-27 | B | I think you need to warn people that, look, this stuff is really dangerous. And unless we ... |
 | [Q4114](../../quotes/2026/ai-benefits.md#user-content-q4114) | 2026-10-27 | B | We don't want to get rid of it, but we won't benefit from that if we don't deal with the ... |
-| [Q4117](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4117) | 2026-10-27 | B | So that's very worrying, and we're likely to see very bad things over the next few years. |
+| [Q4117](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4117) | 2026-10-27 | B | So that's very worrying, and we're likely to see very bad things over the next few years. |
 | [Q4121](../../quotes/2026/timelines.md#user-content-q4121) | 2026-10-27 | B | And most people think it'll get there within 10 years, most of the experts don't. |
 | [Q4125](../../quotes/2026/ai-benefits.md#user-content-q4125) | 2026-10-27 | B | It'll greatly increase productivity in all industries. Not immediately. It'll take a few ... |
 | [Q4126](../../quotes/2026/ai-benefits.md#user-content-q4126) | 2026-10-27 | B | And another future in which we develop it, and we put a lot of work into coping with the ... |
@@ -353,17 +353,17 @@
 | [Q0449](../../quotes/2026/timelines.md#user-content-q0449) | 2026-11-13 | B | I thought it was 10, 20 years out. But talking to the people inside the big companies ... |
 | [Q0454](../../quotes/2026/timelines.md#user-content-q0454) | 2026-11-13 | B | Already in mathematics, they're smarter than nearly all mathematicians. And most ... |
 | [Q0455](../../quotes/2026/timelines.md#user-content-q0455) | 2026-11-13 | B | It's not too late yet. The worry is that in a few years' time, it may be too late. And ... |
-| [Q4129](../../quotes/2026/ai-risk-and-alignment.md#user-content-q4129) | 2026-11-13 | B | I'm going to actually tell a bunch of government leaders that on Friday, and we'll see ... |
+| [Q4129](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4129) | 2026-11-13 | B | I'm going to actually tell a bunch of government leaders that on Friday, and we'll see ... |
 | [Q2909](../../quotes/2026/uncertainty.md#user-content-q2909) | 2026-11-20 | B | So we've never been here before. We've never had to deal with things that are almost as ... |
 | [Q2920](../../quotes/2026/recursive-self-improvement.md#user-content-q2920) | 2026-11-20 | B | With recursive self-improvement, I think we're going to make them more intelligent than ... |
 | [Q3513](../../quotes/2026/timelines.md#user-content-q3513) | 2026-11-20 | B | What I suspect will happen is sometime in the next six months or a year or so um we'll ... |
-| [Q3514](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3514) | 2026-11-20 | B | I think of hugging face as like Three Mile Island for nuclear power stations. We haven't ... |
+| [Q3514](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q3514) | 2026-11-20 | B | I think of hugging face as like Three Mile Island for nuclear power stations. We haven't ... |
 | [Q3516](../../quotes/2026/evolving-views.md#user-content-q3516) | 2026-11-20 | B | I always thought AI would be super intelligent way in the future and it was no need to ... |
-| [Q0623](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0623) | 2026-11-24 | B | I think it's irresponsible to say the risk is zero, which I think is what he said. He ... |
+| [Q0623](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0623) | 2026-11-24 | B | I think it's irresponsible to say the risk is zero, which I think is what he said. He ... |
 | [Q0624](../../quotes/2026/evolving-views.md#user-content-q0624) | 2026-11-24 | B | I've made one very well-known wrong prediction, which I own. I said radiologists would be ... |
 | [Q0625](../../quotes/2026/ai-history.md#user-content-q0625) | 2026-11-24 | B | Like, 50 years ago, I predicted neural nets would take over from symbolic AI. I also ... |
-| [Q0640](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0640) | 2026-11-24 | B | OK, I think if we don't do things right, we'll be running the power stations, and we'll ... |
-| [Q1078](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1078) | 2026-11-25 | B | Bill Gates has pointed this out. in addition to the bad things that come from people ... |
+| [Q0640](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0640) | 2026-11-24 | B | OK, I think if we don't do things right, we'll be running the power stations, and we'll ... |
+| [Q1078](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q1078) | 2026-11-25 | B | Bill Gates has pointed this out. in addition to the bad things that come from people ... |
 | [Q1079](../../quotes/2026/timelines.md#user-content-q1079) | 2026-11-25 | B | In fact, if you look at my predictions over the last 10 years or so, they've gone from ... |
 | [Q1080](../../quotes/2026/recursive-self-improvement.md#user-content-q1080) | 2026-11-25 | B | And the reason it's come down so sharply is because people are now using AI to make AI ... |
 | [Q1081](../../quotes/2026/uncertainty.md#user-content-q1081) | 2026-11-25 | B | So the thing to bear in mind with AI is it's all very new. It's a very new technology and ... |
@@ -372,17 +372,17 @@
 | [Q1086](../../quotes/2026/timelines.md#user-content-q1086) | 2026-12-11 | B | AI is developing much faster than anybody expected, even the optimists. Um, although it's ... |
 | [Q1087](../../quotes/2026/evolving-views.md#user-content-q1087) | 2026-12-11 | B | I didn't really become scared about AI at all until 2023 when I realized that these kinds ... |
 | [Q1091](../../quotes/2026/timelines.md#user-content-q1091) | 2026-12-11 | B | I think in a few years time, we'll have major catastrophes unless we have stronger ... |
-| [Q1093](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1093) | 2026-12-11 | B | I think it may bring down bits of the financial system. It may design biological weapons ... |
-| [Q0470](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0470) | 2026-12-18 | B | Um in the longer term, there is the existential threat that when AI gets smarter than us ... |
-| [Q0473](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0473) | 2026-12-18 | B | It's too late for models at the level of ability of the ones that are already open ... |
+| [Q1093](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q1093) | 2026-12-11 | B | I think it may bring down bits of the financial system. It may design biological weapons ... |
+| [Q0470](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0470) | 2026-12-18 | B | Um in the longer term, there is the existential threat that when AI gets smarter than us ... |
+| [Q0473](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0473) | 2026-12-18 | B | It's too late for models at the level of ability of the ones that are already open ... |
 | [Q0475](../../quotes/2026/timelines.md#user-content-q0475) | 2026-12-18 | B | Some experts like Paul Cristiano, who's on the board of OpenAI and knows a lot about this ... |
 | [Q0482](../../quotes/2026/recursive-self-improvement.md#user-content-q0482) | 2026-12-18 | B | And Cristiano thinks um in a few years we might be able to have AIs that make other AIs ... |
 | [Q3149](../../quotes/2026/timelines.md#user-content-q3149) | 2026-12-22 | B | I've made one wrong prediction: I said that by now radiologists would have been replaced ... |
 | [Q3161](../../quotes/2026/uncertainty.md#user-content-q3161) | 2026-12-22 | B | My gut feeling is that it's much more than one percent and much less than 99 percent. I'd ... |
 | [Q0756](../../quotes/2026/timelines.md#user-content-q0756) | 2026-12-23 | B | Nearly all the experts on AI believe that sometime within the next 20 years, we'll ... |
-| [Q0759](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0759) | 2026-12-27 | B | So, in one future, we don't control the risks of AI properly and it's a very bleak ... |
-| [Q0762](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0762) | 2026-12-27 | B | So in 2026 it's come much further than most of the experts expected for this year. Um the ... |
-| [Q0763](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0763) | 2026-12-27 | B | So my guess is we had something the hugging face attack where a swarm of AIs escaped ... |
+| [Q0759](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0759) | 2026-12-27 | B | So, in one future, we don't control the risks of AI properly and it's a very bleak ... |
+| [Q0762](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0762) | 2026-12-27 | B | So in 2026 it's come much further than most of the experts expected for this year. Um the ... |
+| [Q0763](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0763) | 2026-12-27 | B | So my guess is we had something the hugging face attack where a swarm of AIs escaped ... |
 | [Q0770](../../quotes/2026/ai-history.md#user-content-q0770) | 2026-12-27 | B | We thought it would be a long, long time before it was comparable with people, and we ... |
 | [Q3649](../../quotes/undated.md#user-content-q3649) | undated | B | This is just a bet. My personal belief we're going to get close enough to how the brain ... |
 | [Q3664](../../quotes/undated.md#user-content-q3664) | undated | B | Yeah, it's very hard to see into the far future. It's like looking a long way through ... |

@@ -2,7 +2,7 @@
 
 > Every Hinton Atlas quote tagged `Evolving Views`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
-[Back to index](README.md) — [all topics](by-topic.md) — [years](by-year.md) — [JSONL](../../data/quotes.jsonl)
+[Back to index](../README.md) — [all topics](../by-topic.md) — [years](../by-year.md) — [JSONL](../../data/quotes.jsonl)
 
 | ID | Date | Tier | Excerpt |
 |---|---|---|---|
@@ -237,17 +237,17 @@
 | [Q0927](../../quotes/2026/evolving-views.md#user-content-q0927) | 2026-03-24 | B | It was getting better rapidly and it seemed to me obvious that just for interpreting ... |
 | [Q0951](../../quotes/2026/timelines.md#user-content-q0951) | 2026-04-13 | B | the AI that you're interacting with now is the worst AI you will ever see. It's getting ... |
 | [Q0973](../../quotes/2026/evolving-views.md#user-content-q0973) | 2026-04-13 | B | Okay, so we've invented our successors. We were just a sort of passing phase in ... |
-| [Q0975](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0975) | 2026-04-13 | B | If it was back like sort of 30 years, what I would do is I would try and get AI ... |
+| [Q0975](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0975) | 2026-04-13 | B | If it was back like sort of 30 years, what I would do is I would try and get AI ... |
 | [Q1429](../../quotes/2026/human-nature-and-society.md#user-content-q1429) | 2026-05-21 | B | Right now, people are reacting just like they did with Copernicus and with Darwin — 'No ... |
 | [Q1810](../../quotes/2026/language-models-and-understanding.md#user-content-q1810) | 2026-05-26 | B | So you'll see many people saying that LLMs don't really understand what they're saying at ... |
-| [Q0668](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0668) | 2026-06-04 | B | I think the most interesting thing is that um Jan now strongly disagrees with both me and ... |
-| [Q0669](../../quotes/2026/ai-risk-and-alignment.md#user-content-q0669) | 2026-06-04 | B | I see that it might be possible to design these new beings so they care about us. It also ... |
+| [Q0668](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0668) | 2026-06-04 | B | I think the most interesting thing is that um Jan now strongly disagrees with both me and ... |
+| [Q0669](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0669) | 2026-06-04 | B | I see that it might be possible to design these new beings so they care about us. It also ... |
 | [Q3129](../../quotes/2026/evolving-views.md#user-content-q3129) | 2026-06-09 | B | I think it's more complicated than I used to think. |
 | [Q3130](../../quotes/2026/evolving-views.md#user-content-q3130) | 2026-06-09 | B | I used to think that we should try very hard to prevent lethal autonomous weapons, but if ... |
 | [Q4458](../../quotes/2026/human-nature-and-society.md#user-content-q4458) | 2026-08-20 | A | Okay, so Yann, who thinks we're gonna be safe, thinks we should think of them as ... |
 | [Q4461](../../quotes/2026/human-nature-and-society.md#user-content-q4461) | 2026-08-20 | A | That's sort of shows up in our politics. Quite a lot right now. These things didn't ... |
 | [Q3277](../../quotes/2026/ai-benefits.md#user-content-q3277) | 2026-09-14 | B | I don't think we should stop developing it altogether. |
-| [Q3930](../../quotes/2026/ai-risk-and-alignment.md#user-content-q3930) | 2026-09-17 | B | I'm very concerned. A few years ago, people would have said something like this was ... |
+| [Q3930](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q3930) | 2026-09-17 | B | I'm very concerned. A few years ago, people would have said something like this was ... |
 | [Q0420](../../quotes/2026/ai-history.md#user-content-q0420) | 2026-09-24 | B | But, AI is very different. When we were developing AI a long time ago, the idea that it ... |
 | [Q0421](../../quotes/2026/ai-benefits.md#user-content-q0421) | 2026-09-24 | B | This seemed like a pipe dream, but it might even make it so you could talk to a computer ... |
 | [Q3466](../../quotes/2026/evolving-views.md#user-content-q3466) | 2026-09-24 | B | I'm slightly embarrassed that I was rather late to the party. I didn't get really ... |
@@ -257,13 +257,13 @@
 | [Q0446](../../quotes/2026/evolving-views.md#user-content-q0446) | 2026-10-06 | B | One thing I do regret is that it took me a long time to realize how dangerous they were ... |
 | [Q1021](../../quotes/2026/evolving-views.md#user-content-q1021) | 2026-10-08 | B | It's happening much faster and it's happening much faster with language. I thought ... |
 | [Q1289](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q1289) | 2026-10-10 | B | And for the first time in history we are able to have intelligence by design. |
-| [Q1294](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1294) | 2026-10-10 | B | But um he thinks we'll develop these super smart AIs that are always submissive and ... |
-| [Q1295](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1295) | 2026-10-10 | B | So, I think the preponderance of the researchers think AI could well go rogue and it ... |
-| [Q1756](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1756) | 2026-10-13 | B | This used to be the domain of science fiction. You're going to have AI agents and they're ... |
-| [Q1758](../../quotes/2026/ai-risk-and-alignment.md#user-content-q1758) | 2026-10-13 | B | All this stuff just a few years ago was written off as complete fantasy. And it's all ... |
+| [Q1294](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1294) | 2026-10-10 | B | But um he thinks we'll develop these super smart AIs that are always submissive and ... |
+| [Q1295](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1295) | 2026-10-10 | B | So, I think the preponderance of the researchers think AI could well go rogue and it ... |
+| [Q1756](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1756) | 2026-10-13 | B | This used to be the domain of science fiction. You're going to have AI agents and they're ... |
+| [Q1758](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1758) | 2026-10-13 | B | All this stuff just a few years ago was written off as complete fantasy. And it's all ... |
 | [Q1061](../../quotes/2026/evolving-views.md#user-content-q1061) | 2026-10-24 | B | And that combination, they really understand language, and they can share billions of ... |
-| [Q2006](../../quotes/2026/ai-risk-and-alignment.md#user-content-q2006) | 2026-10-26 | B | So, I didn't really start being seriously concerned about the existential threat of AI ... |
-| [Q2007](../../quotes/2026/ai-risk-and-alignment.md#user-content-q2007) | 2026-10-26 | B | And, um I guess I've maintained my view that there's a significant chance it'll happen ... |
+| [Q2006](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q2006) | 2026-10-26 | B | So, I didn't really start being seriously concerned about the existential threat of AI ... |
+| [Q2007](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q2007) | 2026-10-26 | B | And, um I guess I've maintained my view that there's a significant chance it'll happen ... |
 | [Q3480](../../quotes/2026/ai-history.md#user-content-q3480) | 2026-10-28 | B | So, there were leading figures, probably the leading figure in North America was Jitendra ... |
 | [Q3481](../../quotes/2026/ai-history.md#user-content-q3481) | 2026-10-28 | B | And then we showed that they worked. And something happened that usually doesn't happen ... |
 | [Q3482](../../quotes/2026/ai-history.md#user-content-q3482) | 2026-10-28 | B | And within a year, they'd all those people who said they'd never work had switched to ... |
