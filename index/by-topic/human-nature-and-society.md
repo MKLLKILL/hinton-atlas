@@ -1,4 +1,4 @@
-# Human Nature & Society — 853 quotes
+# Human Nature & Society — 854 quotes
 
 > Every Hinton Atlas quote tagged `Human Nature & Society`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -575,6 +575,7 @@
 | [Q1636](../../quotes/2026/human-nature-and-society.md#user-content-q1636) | 2026-02-26 | A | We argue that AI constitutes a fourth major decentering revolution in human ... |
 | [Q1637](../../quotes/2026/human-nature-and-society.md#user-content-q1637) | 2026-02-26 | A | The Copernican revolution displaced humans from the center of the universe, the Darwinian ... |
 | [Q1638](../../quotes/2026/human-nature-and-society.md#user-content-q1638) | 2026-02-26 | A | By situating AI within historical, philosophical, and technological contexts ... |
+| [Q4975](../../quotes/2026/human-nature-and-society.md#user-content-q4975) | 2026-02-26 | A | While these impacts are profound, they represent only the surface of a deeper historical ... |
 | [Q1280](../../quotes/2026/ai-benefits.md#user-content-q1280) | 2026-02-28 | B | So, with AI, it's got a huge upside, which is why we developed it. It's going to be ... |
 | [Q1281](../../quotes/2026/governance-and-regulation.md#user-content-q1281) | 2026-02-28 | B | And then there's one thing where their interests are definitely aligned and they will ... |
 | [Q1282](../../quotes/2026/jobs-and-distribution.md#user-content-q1282) | 2026-02-28 | B | So one problem is many people get their sense of selfworth from the job they do and it ... |

@@ -11,14 +11,14 @@
     "AI History": {
       "slug": "ai-history",
       "kind": "cluster",
-      "quotes": 803,
+      "quotes": 808,
       "primary": 355,
       "index": "index/by-topic/ai-history.md"
     },
     "AI Risk & Alignment": {
       "slug": "ai-risk-and-alignment",
       "kind": "cluster",
-      "quotes": 1569,
+      "quotes": 1570,
       "primary": 818,
       "index": "index/by-topic/ai-risk-and-alignment.md"
     },
@@ -46,8 +46,8 @@
     "Digital & Biological Intelligence": {
       "slug": "digital-and-biological-intelligence",
       "kind": "cluster",
-      "quotes": 971,
-      "primary": 268,
+      "quotes": 997,
+      "primary": 278,
       "index": "index/by-topic/digital-and-biological-intelligence.md"
     },
     "Distillation": {
@@ -81,8 +81,8 @@
     "Human Nature & Society": {
       "slug": "human-nature-and-society",
       "kind": "cluster",
-      "quotes": 853,
-      "primary": 184,
+      "quotes": 854,
+      "primary": 185,
       "index": "index/by-topic/human-nature-and-society.md"
     },
     "Independent Thinking": {
@@ -109,8 +109,8 @@
     "Learning Algorithms": {
       "slug": "learning-algorithms",
       "kind": "cluster",
-      "quotes": 1314,
-      "primary": 880,
+      "quotes": 1345,
+      "primary": 901,
       "index": "index/by-topic/learning-algorithms.md"
     },
     "Memory": {
@@ -157,8 +157,8 @@
     }
   },
   "totals": {
-    "quotes": 4940,
-    "sources": 488,
+    "quotes": 4972,
+    "sources": 495,
     "tags": 22
   }
 }

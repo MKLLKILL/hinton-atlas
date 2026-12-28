@@ -1,4 +1,4 @@
-# AI Risk & Alignment — 1569 quotes
+# AI Risk & Alignment — 1570 quotes
 
 > Every Hinton Atlas quote tagged `AI Risk & Alignment`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -910,6 +910,7 @@
 | [Q0319](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0319) | 2026-02-26 | A | AI isn't like that. We don't know the solution to the existential threat. Right now, we ... |
 | [Q0323](../../quotes/2026/governance-and-regulation.md#user-content-q0323) | 2026-02-26 | A | Now, for example, if anybody releases a chatbot that hasn't had very extensive testing as ... |
 | [Q0326](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0326) | 2026-02-26 | A | If we don't find the solution before they become more intelligent than us, I think we're ... |
+| [Q4975](../../quotes/2026/human-nature-and-society.md#user-content-q4975) | 2026-02-26 | A | While these impacts are profound, they represent only the surface of a deeper historical ... |
 | [Q1261](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1261) | 2026-02-28 | B | It's what I call the Volkswagen effect. If it senses that it's being tested, it can act ... |
 | [Q1265](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q1265) | 2026-02-28 | B | And that's what got me really nervous in the beginning of 2023. The idea that digital ... |
 | [Q1270](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1270) | 2026-02-28 | B | So companies like Anthropic believe in kind of constitutional AI. They'd like to try and ... |

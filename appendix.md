@@ -2,7 +2,7 @@
 
 Under the tier definitions in [SCHEMA.md](SCHEMA.md), tier D items (no original source found, or wording that conflicts with known text) do not enter the quote pages under `quotes/`; they are listed only here with the reason.
 
-**The current v1.59 corpus has no tier D entries.**
+**The current v1.61 corpus has no tier D entries.**
 
 ## Entry template
 

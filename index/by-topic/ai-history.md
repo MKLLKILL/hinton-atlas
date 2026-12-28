@@ -1,4 +1,4 @@
-# AI History — 803 quotes
+# AI History — 808 quotes
 
 > Every Hinton Atlas quote tagged `AI History`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -13,6 +13,11 @@
 | [Q2630](../../quotes/1987.md#user-content-q2630) | 1987-03 | A | The main drawback of the learning procedure is the way it scales as the size of the task ... |
 | [Q2631](../../quotes/1988.md#user-content-q2631) | 1988-07 | A | DCPS is a connectionist production system interpreter that uses distributed ... |
 | [Q2632](../../quotes/1988.md#user-content-q2632) | 1988-07 | A | As a connectionist model it consists of many simple, richly interconnected neuron-like ... |
+| [Q4944](../../quotes/1989.md#user-content-q4944) | 1989-03 | A | The authors present a time-delay neural network (TDNN) approach to phoneme recognition ... |
+| [Q4945](../../quotes/1989.md#user-content-q4945) | 1989-03 | A | and (2) the time-delay arrangement enables the network to discover acoustic-phonetic ... |
+| [Q4946](../../quotes/1989.md#user-content-q4946) | 1989-03 | A | As a recognition task, the speaker-dependent recognition of the phonemes B, D, and G in ... |
+| [Q4947](../../quotes/1989.md#user-content-q4947) | 1989-03 | A | For comparison, several discrete hidden Markov models (HMM) were trained to perform the ... |
+| [Q4948](../../quotes/1989.md#user-content-q4948) | 1989-03 | A | Performance evaluation over 1946 testing tokens from three speakers showed that the TDNN ... |
 | [Q0861](../../quotes/1989.md#user-content-q0861) | 1989-09 | A | Each connection computes the derivative, with respect to the connection strength, of a ... |
 | [Q0862](../../quotes/1989.md#user-content-q0862) | 1989-09 | A | These relatively simple, gradient-descent learning procedures work well for small tasks ... |
 | [Q1570](../../quotes/1990.md#user-content-q1570) | 1990-11 | A | Three different ways of mapping part-whole hierarchies into connectionist networks are ... |

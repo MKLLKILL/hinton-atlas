@@ -1,4 +1,4 @@
-# Learning Algorithms — 1314 quotes
+# Learning Algorithms — 1345 quotes
 
 > Every Hinton Atlas quote tagged `Learning Algorithms`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -14,6 +14,11 @@
 | [Q2630](../../quotes/1987.md#user-content-q2630) | 1987-03 | A | The main drawback of the learning procedure is the way it scales as the size of the task ... |
 | [Q2631](../../quotes/1988.md#user-content-q2631) | 1988-07 | A | DCPS is a connectionist production system interpreter that uses distributed ... |
 | [Q2633](../../quotes/1988.md#user-content-q2633) | 1988-07 | A | A second motivation was to show how "coarse coding" or "distributed representations" can ... |
+| [Q4944](../../quotes/1989.md#user-content-q4944) | 1989-03 | A | The authors present a time-delay neural network (TDNN) approach to phoneme recognition ... |
+| [Q4945](../../quotes/1989.md#user-content-q4945) | 1989-03 | A | and (2) the time-delay arrangement enables the network to discover acoustic-phonetic ... |
+| [Q4946](../../quotes/1989.md#user-content-q4946) | 1989-03 | A | As a recognition task, the speaker-dependent recognition of the phonemes B, D, and G in ... |
+| [Q4947](../../quotes/1989.md#user-content-q4947) | 1989-03 | A | For comparison, several discrete hidden Markov models (HMM) were trained to perform the ... |
+| [Q4948](../../quotes/1989.md#user-content-q4948) | 1989-03 | A | Performance evaluation over 1946 testing tokens from three speakers showed that the TDNN ... |
 | [Q0859](../../quotes/1989.md#user-content-q0859) | 1989-09 | A | A major goal of research on networks of neuron-like processing units is to discover ... |
 | [Q0860](../../quotes/1989.md#user-content-q0860) | 1989-09 | A | The learning procedures must be capable of modifying the connection strengths in such a ... |
 | [Q0861](../../quotes/1989.md#user-content-q0861) | 1989-09 | A | Each connection computes the derivative, with respect to the connection strength, of a ... |
@@ -75,6 +80,15 @@
 | [Q4801](../../quotes/1996.md#user-content-q4801) | 1996-01 | A | Linear systems have been used extensively in engineering to model and control the ... |
 | [Q4802](../../quotes/1996.md#user-content-q4802) | 1996-01 | A | In this note, we present the Expectation Maximization (EM) algorithm for estimating the ... |
 | [Q4803](../../quotes/1996.md#user-content-q4803) | 1996-01 | A | We also point out the relationship between linear dynamical systems, factor analysis, and ... |
+| [Q4949](../../quotes/1996.md#user-content-q4949) | 1996-06 | A | We describe a method of recognizing handwritten digits by fitting generative models that ... |
+| [Q4950](../../quotes/1996.md#user-content-q4950) | 1996-06 | A | The splines are adjusted using a novel elastic matching procedure based on the ... |
+| [Q4951](../../quotes/1996.md#user-content-q4951) | 1996-06 | A | This approach has many advantages: 1) the system not only produces a classification of ... |
+| [Q4952](../../quotes/1996.md#user-content-q4952) | 1996-06 | A | 3) the method involves a relatively small number of parameters and hence training is ... |
+| [Q4953](../../quotes/1996.md#user-content-q4953) | 1996-06 | A | We have demonstrated that our method of fitting models to images does not get trapped in ... |
+| [Q4954](../../quotes/1996.md#user-content-q4954) | 1996-06 | A | The main disadvantage of the method is that it requires much more computation than more ... |
+| [Q4955](../../quotes/1996.md#user-content-q4955) | 1996-11 | A | The Helmholtz machine is a new unsupervised learning architecture that uses top-down ... |
+| [Q4956](../../quotes/1996.md#user-content-q4956) | 1996-11 | A | The wake-sleep learning algorithm for the machine involves just the purely local delta ... |
+| [Q4957](../../quotes/1996.md#user-content-q4957) | 1996-11 | A | This paper suggests a number of different varieties of Helmholtz machines, each with its ... |
 | [Q4687](../../quotes/1997.md#user-content-q4687) | 1997-01 | A | We discsus Hinton's (1989) relative payoff procedure (RPP), a static reinforcement ... |
 | [Q4688](../../quotes/1997.md#user-content-q4688) | 1997-01 | A | We show circumstances under which applying the RPP is guaranteed to increase the mean ... |
 | [Q4689](../../quotes/1997.md#user-content-q4689) | 1997-01 | A | The proof is based on a mapping between the RPP and a form of the ... |
@@ -154,6 +168,19 @@
 | [Q2943](../../quotes/2003.md#user-content-q2943) | 2003-12 | A | In models that define probabilities via energies, maximum likelihood learning typically ... |
 | [Q2944](../../quotes/2003.md#user-content-q2944) | 2003-12 | A | But if the data distribution contains modes separated by regions of very low density ... |
 | [Q2945](../../quotes/2003.md#user-content-q2945) | 2003-12 | A | We show how to improve brief MCMC by allowing long-range moves that are suggested by the ... |
+| [Q4958](../../quotes/2003.md#user-content-q4958) | 2003-12 | A | We present a new way of extending independent components analysis (ICA) to overcomplete ... |
+| [Q4959](../../quotes/2003.md#user-content-q4959) | 2003-12 | A | In contrast to the causal generative extensions of ICA which maintain marginal ... |
+| [Q4960](../../quotes/2003.md#user-content-q4960) | 2003-12 | A | This assumption results in marginal dependencies among the features, but conditional ... |
+| [Q4961](../../quotes/2003.md#user-content-q4961) | 2003-12 | A | By assigning energies to the features a probability distribution over the input states is ... |
+| [Q4962](../../quotes/2003.md#user-content-q4962) | 2003-12 | A | Free parameters of this model are trained using the contrastive divergence objective ... |
+| [Q4963](../../quotes/2003.md#user-content-q4963) | 2003-12 | A | When the number of features is equal to the number of input dimensions this energy-based ... |
+| [Q4964](../../quotes/2003.md#user-content-q4964) | 2003-12 | A | In additional experiments we train overcomplete energy-based models to extract features ... |
+| [Q4965](../../quotes/2004.md#user-content-q4965) | 2004-07 | A | Under-complete models, which derive lower dimensional representations of input data, are ... |
+| [Q4966](../../quotes/2004.md#user-content-q4966) | 2004-07 | A | This paper presents the under-complete product of experts (UPoE), where each expert ... |
+| [Q4967](../../quotes/2004.md#user-content-q4967) | 2004-07 | A | Maximum-likelihood learning rules for this model constitute a tractable and exact ... |
+| [Q4968](../../quotes/2004.md#user-content-q4968) | 2004-07 | A | The learning rules for this model coincide with approximate learning rules proposed ... |
+| [Q4969](../../quotes/2004.md#user-content-q4969) | 2004-07 | A | This paper also derives an efficient sequential learning algorithm from this model and ... |
+| [Q4970](../../quotes/2004.md#user-content-q4970) | 2004-07 | A | This paper demonstrates the efficacy of these novel algorithms on high-dimensional ... |
 | [Q0682](../../quotes/2004.md#user-content-q0682) | 2004-12 | A | In this paper we propose a novel method for learning a Mahalanobis distance measure to be ... |
 | [Q0683](../../quotes/2004.md#user-content-q0683) | 2004-12 | A | The algorithm directly maximizes a stochastic variant of the leave-one-out KNN score on ... |
 | [Q0684](../../quotes/2004.md#user-content-q0684) | 2004-12 | A | Unlike other methods, our classification model is non-parametric, making no assumptions ... |
@@ -356,6 +383,10 @@
 | [Q2982](../../quotes/2010.md#user-content-q2982) | 2010-09 | A | This paper reports our recent exploration of the layer-by-layer learning strategy for ... |
 | [Q2983](../../quotes/2010.md#user-content-q2983) | 2010-09 | A | The top layer of the generative model learns binary codes that can be used for efficient ... |
 | [Q2984](../../quotes/2010.md#user-content-q2984) | 2010-09 | A | Each layer of the generative model is fully connected to the layer below and the weights ... |
+| [Q4971](../../quotes/2010.md#user-content-q4971) | 2010-11 | A | We compare 10 methods of classifying fMRI volumes by applying them to data from a ... |
+| [Q4972](../../quotes/2010.md#user-content-q4972) | 2010-11 | A | All methods were tested on three binary classification tasks, and their out-of-sample ... |
+| [Q4973](../../quotes/2010.md#user-content-q4973) | 2010-11 | A | The relative performance of the methods varies considerably across subjects and ... |
+| [Q4974](../../quotes/2010.md#user-content-q4974) | 2010-11 | A | The best overall performers were adaptive quadratic discriminant, support vector machines ... |
 | [Q2985](../../quotes/2010.md#user-content-q2985) | 2010-12 | A | We describe a "log-bilinear" model that computes class probabilities by combining an ... |
 | [Q2986](../../quotes/2010.md#user-content-q2986) | 2010-12 | A | Even though the latent variables can take on exponentially many possible combinations of ... |
 | [Q2987](../../quotes/2010.md#user-content-q2987) | 2010-12 | A | The bilinear score-functions are defined using a three-dimensional weight tensor, and we ... |

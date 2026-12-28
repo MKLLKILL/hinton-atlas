@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, Human Nature & Society
 
-> 77 quotes from 2026 whose primary topic is `Human Nature & Society`. These quotes are also listed in the [topic index](../../index/by-topic/human-nature-and-society.md). Entry format: `SCHEMA.md`.
+> 78 quotes from 2026 whose primary topic is `Human Nature & Society`. These quotes are also listed in the [topic index](../../index/by-topic/human-nature-and-society.md). Entry format: `SCHEMA.md`.
 
 ### Q1735
 
@@ -149,6 +149,21 @@
 - **topics**: ["Human Nature & Society","Education & Research Method"]
 - **tier**: A
 - **note**: Closing sentence of the abstract outlining the paper's scope. Quoted from Hinton's author-hosted PDF text layer.
+
+---
+
+### Q4975
+
+> While these impacts are profound, they represent only the surface of a deeper historical and philosophical shift.
+
+- **date**: 2026-02-26
+- **venue**: *Artificial Intelligence as the Fourth Decentering Revolution: From Cosmic, Biological, and Psychological Displacement to Cognitive Decentering* - Cambria, Mao, Bianchi, Hussain, Oatley & Hinton (Cognitive Computation 18, 2026)
+- **medium**: paper
+- **source_url**: https://doi.org/10.1007/s12559-026-10569-8
+- **locator**: Abstract, sentence 2
+- **topics**: ["Human Nature & Society", "AI Risk & Alignment"]
+- **tier**: A
+- **note**: Quoted from the published abstract of the paper; the publisher page blocked automated access, so the text was verified against the DBLP bibliographic record (via the OpenReview mirror) and Crossref metadata.
 
 ---
 

@@ -1,4 +1,4 @@
-# Digital & Biological Intelligence — 971 quotes
+# Digital & Biological Intelligence — 997 quotes
 
 > Every Hinton Atlas quote tagged `Digital & Biological Intelligence`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -31,6 +31,15 @@
 | [Q0674](../../quotes/1995.md#user-content-q0674) | 1995-09 | A | One fruitful approach is to build a parameterized stochastic generative model ... |
 | [Q0675](../../quotes/1995.md#user-content-q0675) | 1995-09 | A | Our method can be viewed as a form of hierarchical self-supervised learning that may ... |
 | [Q2645](../../quotes/1995.md#user-content-q2645) | 1995-12 | A | In addition to the top-down connections in the generative model, it makes use of ... |
+| [Q4949](../../quotes/1996.md#user-content-q4949) | 1996-06 | A | We describe a method of recognizing handwritten digits by fitting generative models that ... |
+| [Q4950](../../quotes/1996.md#user-content-q4950) | 1996-06 | A | The splines are adjusted using a novel elastic matching procedure based on the ... |
+| [Q4951](../../quotes/1996.md#user-content-q4951) | 1996-06 | A | This approach has many advantages: 1) the system not only produces a classification of ... |
+| [Q4952](../../quotes/1996.md#user-content-q4952) | 1996-06 | A | 3) the method involves a relatively small number of parameters and hence training is ... |
+| [Q4953](../../quotes/1996.md#user-content-q4953) | 1996-06 | A | We have demonstrated that our method of fitting models to images does not get trapped in ... |
+| [Q4954](../../quotes/1996.md#user-content-q4954) | 1996-06 | A | The main disadvantage of the method is that it requires much more computation than more ... |
+| [Q4955](../../quotes/1996.md#user-content-q4955) | 1996-11 | A | The Helmholtz machine is a new unsupervised learning architecture that uses top-down ... |
+| [Q4956](../../quotes/1996.md#user-content-q4956) | 1996-11 | A | The wake-sleep learning algorithm for the machine involves just the purely local delta ... |
+| [Q4957](../../quotes/1996.md#user-content-q4957) | 1996-11 | A | This paper suggests a number of different varieties of Helmholtz machines, each with its ... |
 | [Q4709](../../quotes/1997.md#user-content-q4709) | 1997-01 | A | This paper describes two new methods for modelling the manifolds of digitised images of ... |
 | [Q4710](../../quotes/1997.md#user-content-q4710) | 1997-01 | A | The models allow a priori information about the structure of the manifolds to be combined ... |
 | [Q4711](../../quotes/1997.md#user-content-q4711) | 1997-01 | A | Accurate modelling of the manifolds allows digits to be discriminated using the relative ... |
@@ -87,8 +96,21 @@
 | [Q4774](../../quotes/2002.md#user-content-q4774) | 2002-06 | A | This approach can be applied in a straightforward way to other joints |
 | [Q0677](../../quotes/2002.md#user-content-q0677) | 2002-08 | A | A product of experts (PoE) is therefore an interesting candidate for a perceptual system ... |
 | [Q0680](../../quotes/2002.md#user-content-q0680) | 2002-12 | A | Unlike other dimensionality reduction methods, this probabilistic framework makes it easy ... |
+| [Q4958](../../quotes/2003.md#user-content-q4958) | 2003-12 | A | We present a new way of extending independent components analysis (ICA) to overcomplete ... |
+| [Q4959](../../quotes/2003.md#user-content-q4959) | 2003-12 | A | In contrast to the causal generative extensions of ICA which maintain marginal ... |
+| [Q4960](../../quotes/2003.md#user-content-q4960) | 2003-12 | A | This assumption results in marginal dependencies among the features, but conditional ... |
+| [Q4961](../../quotes/2003.md#user-content-q4961) | 2003-12 | A | By assigning energies to the features a probability distribution over the input states is ... |
+| [Q4962](../../quotes/2003.md#user-content-q4962) | 2003-12 | A | Free parameters of this model are trained using the contrastive divergence objective ... |
+| [Q4963](../../quotes/2003.md#user-content-q4963) | 2003-12 | A | When the number of features is equal to the number of input dimensions this energy-based ... |
+| [Q4964](../../quotes/2003.md#user-content-q4964) | 2003-12 | A | In additional experiments we train overcomplete energy-based models to extract features ... |
 | [Q3943](../../quotes/2004.md#user-content-q3943) | 2004-03-27 | B | Boole thought the human brain worked like a pocket calculator or a standard computer. |
 | [Q3944](../../quotes/2004.md#user-content-q3944) | 2004-03-27 | B | I think we're more like rats. |
+| [Q4965](../../quotes/2004.md#user-content-q4965) | 2004-07 | A | Under-complete models, which derive lower dimensional representations of input data, are ... |
+| [Q4966](../../quotes/2004.md#user-content-q4966) | 2004-07 | A | This paper presents the under-complete product of experts (UPoE), where each expert ... |
+| [Q4967](../../quotes/2004.md#user-content-q4967) | 2004-07 | A | Maximum-likelihood learning rules for this model constitute a tractable and exact ... |
+| [Q4968](../../quotes/2004.md#user-content-q4968) | 2004-07 | A | The learning rules for this model coincide with approximate learning rules proposed ... |
+| [Q4969](../../quotes/2004.md#user-content-q4969) | 2004-07 | A | This paper also derives an efficient sequential learning algorithm from this model and ... |
+| [Q4970](../../quotes/2004.md#user-content-q4970) | 2004-07 | A | This paper demonstrates the efficacy of these novel algorithms on high-dimensional ... |
 | [Q3749](../../quotes/2005.md#user-content-q3749) | 2005-01 | A | We describe a learning procedure for a generative model that contains a hidden Markov ... |
 | [Q3751](../../quotes/2005.md#user-content-q3751) | 2005-01 | A | We show that this hybrid model simultaneously learns parts of objects and their ... |
 | [Q1581](../../quotes/2005.md#user-content-q1581) | 2005-07 | A | If neurons are treated as latent variables, our visual systems are non-linear ... |
@@ -172,6 +194,10 @@
 | [Q2982](../../quotes/2010.md#user-content-q2982) | 2010-09 | A | This paper reports our recent exploration of the layer-by-layer learning strategy for ... |
 | [Q2983](../../quotes/2010.md#user-content-q2983) | 2010-09 | A | The top layer of the generative model learns binary codes that can be used for efficient ... |
 | [Q2984](../../quotes/2010.md#user-content-q2984) | 2010-09 | A | Each layer of the generative model is fully connected to the layer below and the weights ... |
+| [Q4971](../../quotes/2010.md#user-content-q4971) | 2010-11 | A | We compare 10 methods of classifying fMRI volumes by applying them to data from a ... |
+| [Q4972](../../quotes/2010.md#user-content-q4972) | 2010-11 | A | All methods were tested on three binary classification tasks, and their out-of-sample ... |
+| [Q4973](../../quotes/2010.md#user-content-q4973) | 2010-11 | A | The relative performance of the methods varies considerably across subjects and ... |
+| [Q4974](../../quotes/2010.md#user-content-q4974) | 2010-11 | A | The best overall performers were adaptive quadratic discriminant, support vector machines ... |
 | [Q2985](../../quotes/2010.md#user-content-q2985) | 2010-12 | A | We describe a "log-bilinear" model that computes class probabilities by combining an ... |
 | [Q2987](../../quotes/2010.md#user-content-q2987) | 2010-12 | A | The bilinear score-functions are defined using a three-dimensional weight tensor, and we ... |
 | [Q2989](../../quotes/2010.md#user-content-q2989) | 2010-12 | A | Straightforward application of Deep Belief Nets (DBNs) to acoustic modeling produces a ... |
