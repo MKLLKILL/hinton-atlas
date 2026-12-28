@@ -141,7 +141,6 @@ Cross-cutting tags (9):
 - `llms.txt`: generated entry point for crawlers and LLM agents.
 - `references/sources.md`: verified source list and notes (maintained by hand).
 - `appendix.md`: tier D uncertain items.
-- `docs/research-notes.zh-CN.md`: original Chinese research draft, archived unchanged.
 
 ## Machine-readable export
 

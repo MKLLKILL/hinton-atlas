@@ -466,7 +466,7 @@
 - **Singju Post / Hinton Lectures 2026**: the event site lists the 2026 Hinton Lectures on 9–11 November in Toronto, with Hinton giving the opening introduction on the first evening; Singju Post is a third-party transcript published 2026-11-10. `date` uses the evening of 2026-11-09.
 - **I've Got Questions (Singju Post)**: transcript published 2026-11-25; the show's Megaphone RSS feed lists the episode ("The Most Productive Hour You'll Spend on AI, Its Dangers, and Potential Solutions | Geoffrey Hinton") with pubDate 2026-11-24 11:00 UTC. Hinton says "the lectures this week", refers to "the lecture that Paul Christiano gave yesterday" (Christiano lectured on 9, 10, and 11 November), and says he will see the host "in a couple hours at the Hinton Lectures", so the interview was recorded during the lecture week; the exact day is not stated, so `date` is given as `2026-11`. Every quote was checked against the transcript body, not the page's "Key Takeaways" summary.
 
-## Corrections to the research draft
+## Corrections applied during verification
 
 1. **GV podcast date and title**: the draft gave 2024-01-25 and a different title; the page `<title>` is *Geoffrey Hinton on the Exploration of Thought* (Theory and Practice Podcast) with `datePublished` **2022-04-12**. The corpus uses 2022-04-12 and explains this in Q0001's `note`.
 2. **NBC remarks date**: the draft gave 2026-09-17; NBC says the remarks were made "Wednesday evening", i.e. **2026-09-16**, with the report published 09-17. `date` is 2026-09-16 and `note` gives the publication date.
@@ -474,7 +474,7 @@
 4. **Hinton Lectures 2026 date**: the draft's 2026-11-09 matches the event site's 9–11 November schedule; the Singju Post page was published 11-10, noted in each entry.
 5. **Transistor episode title**: the draft called it "Five Decades of Neural Networks"; the page title is *Machine Learning: How Did We Get Here?* with episode title *Five Decades of Neural Networks with Geoffrey Hinton*, produced by the Stanford Digital Economy Lab, dated 2026-02-23.
 6. **Date span**: v1.2 added primary paper sources from 2015 and 2022, and v1.4 added classic papers back to 1986, so the corpus now spans 1986-10-09 to 2026-11-09; the earliest spoken source remains 2022-04-12.
-7. **Research draft location**: the original Chinese draft is archived unchanged at `docs/research-notes.zh-CN.md`; repository documentation is now English-primary.
+7. **Research draft**: the corpus was assembled from an internal Chinese research draft that is not kept in this repository; every quote was re-checked against its original source, and repository documentation is English-primary.
 8. **TVO Today source (v1.3)**: the transcript page on tvo.org is rendered client-side and could not be fetched; the corpus uses the official TVO YouTube upload and its auto-generated English captions instead (tier B), rather than guessing an inaccessible transcript URL.
 9. **AI for Good transcript (v1.3)**: no official transcript is published for the 2024-05-31 keynote interview; the corpus uses Digital Watch Observatory's DiploAI transcript (tier B) and flags its ASR artifacts in each note.
 10. **Nobel lecture transcript (v1.3)**: the corpus cites Singju Post's third-party transcript (tier B) for the 2024-12-08 lecture, with the official Nobel lecture page linked in each note.

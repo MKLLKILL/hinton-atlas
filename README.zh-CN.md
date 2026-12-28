@@ -14,7 +14,7 @@
 
 - **英语是仓库主语言**：代码、注释、脚本输出、文档、元数据与语录条目均为英文。
 - [`README.zh-CN.md`](README.zh-CN.md) 是本 README 的简体中文副语言版本，也是仓库唯一的中文本地化文档。
-- 根目录原始中文调研底稿已原样移至 [`docs/research-notes.zh-CN.md`](docs/research-notes.zh-CN.md) 保留存证；它未经核验，正式语料以 `quotes/` 下的页面为准。
+- 仓库只保留已核验语料：`quotes/` 下的页面是唯一权威版本，未核验的调研底稿不入库；核对依据记录在每条的 `note` 与 [`references/sources.md`](references/sources.md) 中。
 
 ## 设计约定
 
@@ -67,8 +67,6 @@
 │   ├── build_pages.py       # 规范化页面并重建 index/ 与 data/
 │   ├── add_quote.py         # 向正确的页面追加一条语录
 │   └── split_corpus.py      # v1.55 → v2 一次性迁移脚本
-└── docs/
-    └── research-notes.zh-CN.md  # 原始中文调研底稿（未改动）
 ```
 
 ## 怎么查一条语录
@@ -205,9 +203,9 @@ python3 scripts/build_pages.py  # 规范化页面，并重建 index/ 与 data/
 - [ ] 每月巡检 X 与新访谈，新语录用新 `id` 追加并版本化
 - [ ] 如需中文译文，另立独立字段或文件，不混入英文原文条目
 
-## 关于原始调研底稿
+## 来源与核验
 
-原始中文调研底稿已原样保留在 [`docs/research-notes.zh-CN.md`](docs/research-notes.zh-CN.md)。该文档自注“部分内容由豆包工作 AI 生成”，其中部分链接、日期与示例未经核验；**正式语料以已核验的 `quotes/` 页面为准**。核验时对底稿的几处校正见 [`references/sources.md`](references/sources.md) 末尾。
+语料最初整理自一份中文调研底稿，随后逐条与一手来源核对，该底稿不再随仓库保留。**`quotes/` 下的页面是权威版本**：每条的 `note` 记录了核对方式，以及来源与早期底稿不一致之处；核验时做出的校正见 [`references/sources.md`](references/sources.md) 末尾。
 
 ## 许可证与版权
 
