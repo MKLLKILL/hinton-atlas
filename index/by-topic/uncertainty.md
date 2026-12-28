@@ -1,4 +1,4 @@
-# Uncertainty — 450 quotes
+# Uncertainty — 463 quotes
 
 > Every Hinton Atlas quote tagged `Uncertainty`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -6,6 +6,12 @@
 
 | ID | Date | Tier | Excerpt |
 |---|---|---|---|
+| [Q4976](../../quotes/1993.md#user-content-q4976) | 1993-04 | A | Supervised neural networks generalize well if there is much less information in the ... |
+| [Q4977](../../quotes/1993.md#user-content-q4977) | 1993-04 | A | So during learning, it is important to keep the weights simple by penalizing the amount ... |
+| [Q4978](../../quotes/1993.md#user-content-q4978) | 1993-04 | A | The amount of information in a weight can be controlled by adding Gaussian noise and the ... |
+| [Q4979](../../quotes/1993.md#user-content-q4979) | 1993-04 | A | We describe a method of computing the derivatives of the expected squared error and of ... |
+| [Q4980](../../quotes/1993.md#user-content-q4980) | 1993-04 | A | Provided the output units are linear, the exact derivatives can be computed efficiently ... |
+| [Q4981](../../quotes/1993.md#user-content-q4981) | 1993-04 | A | The idea of minimizing the amount of information that is required to communicate the ... |
 | [Q2639](../../quotes/1994.md#user-content-q2639) | 1994-12 | A | Different models of a given digit are used to capture different styles of writing, and ... |
 | [Q4715](../../quotes/1995.md#user-content-q4715) | 1995-01 | A | An autoencoder network uses a set of weights to convert an input vector into a ... |
 | [Q4716](../../quotes/1995.md#user-content-q4716) | 1995-01 | A | It then uses a set of weights to convert the generative representation vector into an ... |
@@ -45,6 +51,13 @@
 | [Q2943](../../quotes/2003.md#user-content-q2943) | 2003-12 | A | In models that define probabilities via energies, maximum likelihood learning typically ... |
 | [Q2944](../../quotes/2003.md#user-content-q2944) | 2003-12 | A | But if the data distribution contains modes separated by regions of very low density ... |
 | [Q2945](../../quotes/2003.md#user-content-q2945) | 2003-12 | A | We show how to improve brief MCMC by allowing long-range moves that are suggested by the ... |
+| [Q4994](../../quotes/2003.md#user-content-q4994) | 2003-12 | A | Boosting algorithms and successful applications thereof abound for classification and ... |
+| [Q4995](../../quotes/2003.md#user-content-q4995) | 2003-12 | A | We propose a sequential approach to adding features to a random field model by training ... |
+| [Q4996](../../quotes/2003.md#user-content-q4996) | 2003-12 | A | Training in each boosting round proceeds in three stages: first we sample negative ... |
+| [Q4997](../../quotes/2003.md#user-content-q4997) | 2003-12 | A | Next, a feature is trained to improve classification performance between data and ... |
+| [Q4998](../../quotes/2003.md#user-content-q4998) | 2003-12 | A | Finally, a coefficient is learned which determines the importance of this feature ... |
+| [Q4999](../../quotes/2003.md#user-content-q4999) | 2003-12 | A | Negative examples only need to be generated once to learn each new feature. |
+| [Q5000](../../quotes/2003.md#user-content-q5000) | 2003-12 | A | The validity of the approach is demonstrated on binary digits and continuous synthetic ... |
 | [Q1578](../../quotes/2004.md#user-content-q1578) | 2004-12 | A | Although this approach has met with considerable success, the causal semantics of these ... |
 | [Q2946](../../quotes/2005.md#user-content-q2946) | 2005-01 | A | Maximum-likelihood (ML) learning of Markov random fields is challenging because it ... |
 | [Q2948](../../quotes/2005.md#user-content-q2948) | 2005-01 | A | Here, we study the properties of CD learning and show that it provides biased estimates ... |

@@ -1,4 +1,4 @@
-# Digital & Biological Intelligence — 997 quotes
+# Digital & Biological Intelligence — 1009 quotes
 
 > Every Hinton Atlas quote tagged `Digital & Biological Intelligence`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -65,6 +65,14 @@
 | [Q4686](../../quotes/1998.md#user-content-q4686) | 1998-01 | A | The recognition model therefore underestimates the ability of the generative model to ... |
 | [Q2647](../../quotes/1999.md#user-content-q2647) | 1999-01 | A | We view perceptual tasks such as vision and speech recognition as inference problems ... |
 | [Q2648](../../quotes/1999.md#user-content-q2648) | 1999-01 | A | The latent variables found by this method are linearly related to the input, but ... |
+| [Q4982](../../quotes/1999.md#user-content-q4982) | 1999-07 | A | It is possible to combine multiple probabilistic models of the same data by multiplying ... |
+| [Q4983](../../quotes/1999.md#user-content-q4983) | 1999-07 | A | This is a very efficient way to model high-dimensional data which simultaneously ... |
+| [Q4984](../../quotes/1999.md#user-content-q4984) | 1999-07 | A | Each individual expert model can focus on giving high probability to data vectors that ... |
+| [Q4985](../../quotes/1999.md#user-content-q4985) | 1999-07 | A | Data vectors that satisfy this one constraint but violate other constraints will be ruled ... |
+| [Q4986](../../quotes/1999.md#user-content-q4986) | 1999-07 | A | Training a product of models appears difficult because, in addition to maximizing the ... |
+| [Q4987](../../quotes/1999.md#user-content-q4987) | 1999-07 | A | It is fine for one model to assign a high probability to an unobserved region as long as ... |
+| [Q4988](../../quotes/1999.md#user-content-q4988) | 1999-07 | A | Fortunately, if the individual models are tractable there is a fairly efficient way to ... |
+| [Q4989](../../quotes/1999.md#user-content-q4989) | 1999-07 | A | This training algorithm suggests a biologically plausible way of learning neural ... |
 | [Q4676](../../quotes/1999.md#user-content-q4676) | 1999-12 | A | Deformable models are an attractive way for characterizing handwritten digits since they ... |
 | [Q4677](../../quotes/1999.md#user-content-q4677) | 1999-12 | A | Images can be classified by separately fitting each digit model to the image, and using a ... |
 | [Q4678](../../quotes/1999.md#user-content-q4678) | 1999-12 | A | We use an elastic matching algorithm to minimize an energy function that includes both ... |
@@ -73,6 +81,10 @@
 | [Q4754](../../quotes/1999.md#user-content-q4754) | 1999-12 | A | We describe a class of probabilistic models that we call credibility networks. |
 | [Q4755](../../quotes/1999.md#user-content-q4755) | 1999-12 | A | Using parse trees as internal representations of images, credibility networks are able to ... |
 | [Q4756](../../quotes/1999.md#user-content-q4756) | 1999-12 | A | Promising results in the problem of segmenting handwritten digits were obtained |
+| [Q4990](../../quotes/2000.md#user-content-q4990) | 2000-07 | A | Linear Relational Embedding (LRE) was introduced (Paccanaro and Hinton, 1999) as a means ... |
+| [Q4991](../../quotes/2000.md#user-content-q4991) | 2000-07 | A | The original formulation cannot use negative information and cannot properly handle data ... |
+| [Q4992](../../quotes/2000.md#user-content-q4992) | 2000-07 | A | In this paper we propose an extended formulation of LRE that solves both these problems. |
+| [Q4993](../../quotes/2000.md#user-content-q4993) | 2000-07 | A | We present results in two simple domains, which show that learning leads to good ... |
 | [Q0875](../../quotes/2000.md#user-content-q0875) | 2000-12 | A | We describe a neurally-inspired, unsupervised learning algorithm that builds a non-linear ... |
 | [Q0876](../../quotes/2000.md#user-content-q0876) | 2000-12 | A | Individuals are then recognized by finding the highest relative probability pair among ... |
 | [Q2940](../../quotes/2001.md#user-content-q2940) | 2001-12 | A | The regularizer takes the form of a Kullback-Leibler divergence and illustrates an ... |

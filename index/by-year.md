@@ -1,6 +1,6 @@
 # Quotes by year
 
-> 4972 quotes, 1986-10-09 — 2026-12-27. 25 quotes carry no date. Every quote lives in exactly one page. Years with more than 300 quotes are split into one page per primary topic, and no page holds more than 300 quotes.
+> 4997 quotes, 1986-10-09 — 2026-12-27. 25 quotes carry no date. Every quote lives in exactly one page. Years with more than 300 quotes are split into one page per primary topic, and no page holds more than 300 quotes.
 
 [Back to index](README.md) — [topics](by-topic.md) — [sources](by-source.md) — [JSONL](../data/quotes.jsonl)
 
@@ -13,17 +13,17 @@
 | 1990 | - | 8 | [1990](../quotes/1990.md) |
 | 1991 | - | 3 | [1991](../quotes/1991.md) |
 | 1992 | - | 3 | [1992](../quotes/1992.md) |
-| 1993 | - | 7 | [1993](../quotes/1993.md) |
+| 1993 | - | 13 | [1993](../quotes/1993.md) |
 | 1994 | - | 8 | [1994](../quotes/1994.md) |
 | 1995 | - | 23 | [1995](../quotes/1995.md) |
 | 1996 | - | 15 | [1996](../quotes/1996.md) |
 | 1997 | - | 23 | [1997](../quotes/1997.md) |
 | 1998 | - | 17 | [1998](../quotes/1998.md) |
-| 1999 | - | 11 | [1999](../quotes/1999.md) |
-| 2000 | - | 9 | [2000](../quotes/2000.md) |
+| 1999 | - | 19 | [1999](../quotes/1999.md) |
+| 2000 | - | 13 | [2000](../quotes/2000.md) |
 | 2001 | - | 6 | [2001](../quotes/2001.md) |
 | 2002 | - | 23 | [2002](../quotes/2002.md) |
-| 2003 | - | 10 | [2003](../quotes/2003.md) |
+| 2003 | - | 17 | [2003](../quotes/2003.md) |
 | 2004 | - | 18 | [2004](../quotes/2004.md) |
 | 2005 | - | 17 | [2005](../quotes/2005.md) |
 | 2006 | - | 19 | [2006](../quotes/2006.md) |

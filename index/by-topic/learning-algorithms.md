@@ -1,4 +1,4 @@
-# Learning Algorithms — 1345 quotes
+# Learning Algorithms — 1370 quotes
 
 > Every Hinton Atlas quote tagged `Learning Algorithms`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -41,6 +41,12 @@
 | [Q4703](../../quotes/1993.md#user-content-q4703) | 1993-04 | A | Learning is treated as a maximum likelihood problem; in particular, we present an ... |
 | [Q4704](../../quotes/1993.md#user-content-q4704) | 1993-04 | A | We also develop an on-line learning algorithm in which the pa<NBH> rameters are updated ... |
 | [Q4705](../../quotes/1993.md#user-content-q4705) | 1993-04 | A | Comparative simulation results are presented in the robot dynamics domain |
+| [Q4976](../../quotes/1993.md#user-content-q4976) | 1993-04 | A | Supervised neural networks generalize well if there is much less information in the ... |
+| [Q4977](../../quotes/1993.md#user-content-q4977) | 1993-04 | A | So during learning, it is important to keep the weights simple by penalizing the amount ... |
+| [Q4978](../../quotes/1993.md#user-content-q4978) | 1993-04 | A | The amount of information in a weight can be controlled by adding Gaussian noise and the ... |
+| [Q4979](../../quotes/1993.md#user-content-q4979) | 1993-04 | A | We describe a method of computing the derivatives of the expected squared error and of ... |
+| [Q4980](../../quotes/1993.md#user-content-q4980) | 1993-04 | A | Provided the output units are linear, the exact derivatives can be computed efficiently ... |
+| [Q4981](../../quotes/1993.md#user-content-q4981) | 1993-04 | A | The idea of minimizing the amount of information that is required to communicate the ... |
 | [Q0219](../../quotes/1993.md#user-content-q0219) | 1993-11-29 | A | An autoencoder network uses a set of recognition weights to convert an input vector into ... |
 | [Q0220](../../quotes/1993.md#user-content-q0220) | 1993-11-29 | A | We derive an objective function for training autoencoders based on the Minimum ... |
 | [Q2638](../../quotes/1994.md#user-content-q2638) | 1994-12 | A | We construct a mixture of locally linear generative models of a collection of pixel-based ... |
@@ -132,6 +138,14 @@
 | [Q2647](../../quotes/1999.md#user-content-q2647) | 1999-01 | A | We view perceptual tasks such as vision and speech recognition as inference problems ... |
 | [Q2648](../../quotes/1999.md#user-content-q2648) | 1999-01 | A | The latent variables found by this method are linearly related to the input, but ... |
 | [Q2649](../../quotes/1999.md#user-content-q2649) | 1999-01 | A | In this paper, we present a unifying framework for stochastic neural networks with ... |
+| [Q4982](../../quotes/1999.md#user-content-q4982) | 1999-07 | A | It is possible to combine multiple probabilistic models of the same data by multiplying ... |
+| [Q4983](../../quotes/1999.md#user-content-q4983) | 1999-07 | A | This is a very efficient way to model high-dimensional data which simultaneously ... |
+| [Q4984](../../quotes/1999.md#user-content-q4984) | 1999-07 | A | Each individual expert model can focus on giving high probability to data vectors that ... |
+| [Q4985](../../quotes/1999.md#user-content-q4985) | 1999-07 | A | Data vectors that satisfy this one constraint but violate other constraints will be ruled ... |
+| [Q4986](../../quotes/1999.md#user-content-q4986) | 1999-07 | A | Training a product of models appears difficult because, in addition to maximizing the ... |
+| [Q4987](../../quotes/1999.md#user-content-q4987) | 1999-07 | A | It is fine for one model to assign a high probability to an unobserved region as long as ... |
+| [Q4988](../../quotes/1999.md#user-content-q4988) | 1999-07 | A | Fortunately, if the individual models are tractable there is a fairly efficient way to ... |
+| [Q4989](../../quotes/1999.md#user-content-q4989) | 1999-07 | A | This training algorithm suggests a biologically plausible way of learning neural ... |
 | [Q4676](../../quotes/1999.md#user-content-q4676) | 1999-12 | A | Deformable models are an attractive way for characterizing handwritten digits since they ... |
 | [Q4677](../../quotes/1999.md#user-content-q4677) | 1999-12 | A | Images can be classified by separately fitting each digit model to the image, and using a ... |
 | [Q4678](../../quotes/1999.md#user-content-q4678) | 1999-12 | A | We use an elastic matching algorithm to minimize an energy function that includes both ... |
@@ -140,6 +154,10 @@
 | [Q4754](../../quotes/1999.md#user-content-q4754) | 1999-12 | A | We describe a class of probabilistic models that we call credibility networks. |
 | [Q4755](../../quotes/1999.md#user-content-q4755) | 1999-12 | A | Using parse trees as internal representations of images, credibility networks are able to ... |
 | [Q4756](../../quotes/1999.md#user-content-q4756) | 1999-12 | A | Promising results in the problem of segmenting handwritten digits were obtained |
+| [Q4990](../../quotes/2000.md#user-content-q4990) | 2000-07 | A | Linear Relational Embedding (LRE) was introduced (Paccanaro and Hinton, 1999) as a means ... |
+| [Q4991](../../quotes/2000.md#user-content-q4991) | 2000-07 | A | The original formulation cannot use negative information and cannot properly handle data ... |
+| [Q4992](../../quotes/2000.md#user-content-q4992) | 2000-07 | A | In this paper we propose an extended formulation of LRE that solves both these problems. |
+| [Q4993](../../quotes/2000.md#user-content-q4993) | 2000-07 | A | We present results in two simple domains, which show that learning leads to good ... |
 | [Q0875](../../quotes/2000.md#user-content-q0875) | 2000-12 | A | We describe a neurally-inspired, unsupervised learning algorithm that builds a non-linear ... |
 | [Q0876](../../quotes/2000.md#user-content-q0876) | 2000-12 | A | Individuals are then recognized by finding the highest relative probability pair among ... |
 | [Q2650](../../quotes/2000.md#user-content-q2650) | 2000-12 | A | The problem of reinforcement learning in large factored Markov decision processes is ... |
@@ -175,6 +193,13 @@
 | [Q4962](../../quotes/2003.md#user-content-q4962) | 2003-12 | A | Free parameters of this model are trained using the contrastive divergence objective ... |
 | [Q4963](../../quotes/2003.md#user-content-q4963) | 2003-12 | A | When the number of features is equal to the number of input dimensions this energy-based ... |
 | [Q4964](../../quotes/2003.md#user-content-q4964) | 2003-12 | A | In additional experiments we train overcomplete energy-based models to extract features ... |
+| [Q4994](../../quotes/2003.md#user-content-q4994) | 2003-12 | A | Boosting algorithms and successful applications thereof abound for classification and ... |
+| [Q4995](../../quotes/2003.md#user-content-q4995) | 2003-12 | A | We propose a sequential approach to adding features to a random field model by training ... |
+| [Q4996](../../quotes/2003.md#user-content-q4996) | 2003-12 | A | Training in each boosting round proceeds in three stages: first we sample negative ... |
+| [Q4997](../../quotes/2003.md#user-content-q4997) | 2003-12 | A | Next, a feature is trained to improve classification performance between data and ... |
+| [Q4998](../../quotes/2003.md#user-content-q4998) | 2003-12 | A | Finally, a coefficient is learned which determines the importance of this feature ... |
+| [Q4999](../../quotes/2003.md#user-content-q4999) | 2003-12 | A | Negative examples only need to be generated once to learn each new feature. |
+| [Q5000](../../quotes/2003.md#user-content-q5000) | 2003-12 | A | The validity of the approach is demonstrated on binary digits and continuous synthetic ... |
 | [Q4965](../../quotes/2004.md#user-content-q4965) | 2004-07 | A | Under-complete models, which derive lower dimensional representations of input data, are ... |
 | [Q4966](../../quotes/2004.md#user-content-q4966) | 2004-07 | A | This paper presents the under-complete product of experts (UPoE), where each expert ... |
 | [Q4967](../../quotes/2004.md#user-content-q4967) | 2004-07 | A | Maximum-likelihood learning rules for this model constitute a tractable and exact ... |
