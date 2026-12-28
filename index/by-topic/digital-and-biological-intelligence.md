@@ -1,4 +1,4 @@
-# Digital & Biological Intelligence — 964 quotes
+# Digital & Biological Intelligence — 966 quotes
 
 > Every Hinton Atlas quote tagged `Digital & Biological Intelligence`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -296,6 +296,7 @@
 | [Q2543](../../quotes/2017.md#user-content-q2543) | 2017-01-18 | B | I have always been convinced that the only way to get artificial intelligence to work is ... |
 | [Q2544](../../quotes/2017.md#user-content-q2544) | 2017-01-18 | B | That is the goal I have been pursuing. We are making progress, though we still have lots ... |
 | [Q3666](../../quotes/2017.md#user-content-q3666) | 2017-01-18 | B | So the best learning machines we know are the human brain. |
+| [Q4805](../../quotes/2017.md#user-content-q4805) | 2017-01-30 | B | Pretty soon, computers are going to be better than radiologist at reading CAT scans, MRI ... |
 | [Q2552](../../quotes/2017.md#user-content-q2552) | 2017-03-31 | B | The question is, can we make neural networks that are 1,000 times bigger? And how can we ... |
 | [Q2565](../../quotes/2017.md#user-content-q2565) | 2017-04-07 | B | I never had doubts, because the brain's got to work somehow. The brain sure as hell ... |
 | [Q2184](../../quotes/2017.md#user-content-q2184) | 2017-08-17 | B | In capsules we want equivariance. As the object's properties change, the representation ... |
@@ -595,6 +596,7 @@
 | [Q2790](../../quotes/2024/ai-benefits.md#user-content-q2790) | 2024-10-08 | B | In North America several hundred thousand people a year die of bad diagnosis. With AI ... |
 | [Q3896](../../quotes/2024/ai-history.md#user-content-q3896) | 2024-10-08 | A | I would say I am someone who doesn't really know what field he's in but would like to ... |
 | [Q1701](../../quotes/2024/digital-and-biological-intelligence.md#user-content-q1701) | 2024-10-29 | B | The internet wasn't producing beings more intelligent than us. |
+| [Q4819](../../quotes/2024/ai-risk-and-alignment.md#user-content-q4819) | 2024-12-06 | A | Then there's designing things like Covid, which you can do much more efficiently using AI ... |
 | [Q0183](../../quotes/2024/learning-algorithms.md#user-content-q0183) | 2024-12-08 | B | In the forward pass, you're communicating activities of neurons to later layers of ... |
 | [Q0184](../../quotes/2024/learning-algorithms.md#user-content-q0184) | 2024-12-08 | B | This makes backpropagation rather implausible as a theory of how the brain works. When ... |
 | [Q0193](../../quotes/2024/learning-algorithms.md#user-content-q0193) | 2024-12-08 | B | The idea of using unlearning during sleep, though, to get an algorithm that's more ... |

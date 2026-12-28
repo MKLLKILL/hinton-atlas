@@ -1,6 +1,6 @@
 # Hinton Atlas — 2024, Independent Thinking
 
-> 2 quotes from 2024 whose primary topic is `Independent Thinking`. These quotes are also listed in the [topic index](../../index/by-topic/independent-thinking.md). Entry format: `SCHEMA.md`.
+> 5 quotes from 2024 whose primary topic is `Independent Thinking`. These quotes are also listed in the [topic index](../../index/by-topic/independent-thinking.md). Entry format: `SCHEMA.md`.
 
 ### Q1101
 
@@ -29,5 +29,50 @@
 - **topics**: ["Independent Thinking","Research Career","Education & Research Method"]
 - **tier**: B
 - **note**: Advice to researchers on persisting with a belief until one understands why it might be wrong.
+
+---
+
+### Q4811
+
+> It seemed to me it was just obvious nonsense, and it turns out I was right. That experience of everybody else around you believing one thing and it being clear to you they're wrong.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What personal qualities are important in succeeding as a scientist?'
+- **topics**: ["Independent Thinking", "Human Nature & Society"]
+- **tier**: A
+- **note**: On what he took from the school experience.
+
+---
+
+### Q4833
+
+> Most ideas you have like that, you are wrong. There's something you haven't thought of or there's something you didn't understand. Just very occasionally you have an idea that's different from what other people believe is right.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What's your advice to young researchers?'
+- **topics**: ["Independent Thinking", "Education & Research Method"]
+- **tier**: A
+- **note**: On the rarity of ideas that are genuinely ahead of consensus.
+
+---
+
+### Q4834
+
+> You should just ignore what other people say. I'm very good at ignoring what other people say.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What's your advice to young researchers?'
+- **topics**: ["Independent Thinking", "Research Career"]
+- **tier**: A
+- **note**: The closing advice of his answer on advice to young researchers.
 
 ---

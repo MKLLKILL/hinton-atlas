@@ -1,6 +1,6 @@
 # Hinton Atlas — 2025, Analogy
 
-> 29 quotes from 2025 whose primary topic is `Analogy`. These quotes are also listed in the [topic index](../../index/by-topic/analogy.md). Entry format: `SCHEMA.md`.
+> 31 quotes from 2025 whose primary topic is `Analogy`. These quotes are also listed in the [topic index](../../index/by-topic/analogy.md). Entry format: `SCHEMA.md`.
 
 ### Q1721
 
@@ -89,6 +89,36 @@
 - **topics**: ["Analogy","AI Risk & Alignment","Uncertainty"]
 - **tier**: B
 - **note**: Contrasting AI with climate change: for climate there is a clear lever, stop burning carbon, but there is no known equivalent for preventing AI takeover. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+### Q4842
+
+> What they actually do is decide are you going to have cheap door handles or cheap flooring? Because there's no way you're going to meet the budget without doing one of those two.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, answer on the summer working in an architect's office
+- **topics**: ["Analogy", "Research Career"]
+- **tier**: A
+- **note**: On what architecture work actually consists of.
+
+---
+
+### Q4846
+
+> Nobody ever says 'Wait a minute, the teeth come up so why do they say bite down?' There's huge numbers of questions that nobody ever asks.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, the 'bite down' story
+- **topics**: ["Analogy", "Independent Thinking"]
+- **tier**: A
+- **note**: On unasked questions; the single quotation marks are as printed in the transcript.
 
 ---
 

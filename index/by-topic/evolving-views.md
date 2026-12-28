@@ -1,4 +1,4 @@
-# Evolving Views — 285 quotes
+# Evolving Views — 287 quotes
 
 > Every Hinton Atlas quote tagged `Evolving Views`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -151,6 +151,8 @@
 | [Q2333](../../quotes/2024/ai-risk-and-alignment.md#user-content-q2333) | 2024-10-25 | B | I think that's what I've been saying. Yes. It really is an existential threat. Some ... |
 | [Q2334](../../quotes/2024/timelines.md#user-content-q2334) | 2024-10-25 | B | I always thought it would be a very long term threat, but I thought it would be 100 years ... |
 | [Q0032](../../quotes/2024/ai-risk-and-alignment.md#user-content-q0032) | 2024-12-06 | A | I would like to have been concerned about this existential threat sooner. I always ... |
+| [Q4826](../../quotes/2024/timelines.md#user-content-q4826) | 2024-12-06 | A | It may be much longer, it's just possible it's a bit shorter. But I think it's quite ... |
+| [Q4828](../../quotes/2024/ai-risk-and-alignment.md#user-content-q4828) | 2024-12-06 | A | But most people just don't think about that problem until it gets close, and the problem ... |
 | [Q4429](../../quotes/2024/evolving-views.md#user-content-q4429) | 2024-12-07 | B | In the same circumstances, I would do the same again. |
 | [Q4430](../../quotes/2024/ai-risk-and-alignment.md#user-content-q4430) | 2024-12-07 | B | However, I think it might have been unfortunate in that we're going to get ... |
 | [Q1498](../../quotes/2024/ai-history.md#user-content-q1498) | 2024-12-12 | B | So, for me, seeing that that symbolic approach just didn't make sense, I thought that as ... |

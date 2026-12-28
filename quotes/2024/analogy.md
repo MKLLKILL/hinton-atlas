@@ -1,6 +1,6 @@
 # Hinton Atlas — 2024, Analogy
 
-> 15 quotes from 2024 whose primary topic is `Analogy`. These quotes are also listed in the [topic index](../../index/by-topic/analogy.md). Entry format: `SCHEMA.md`.
+> 18 quotes from 2024 whose primary topic is `Analogy`. These quotes are also listed in the [topic index](../../index/by-topic/analogy.md). Entry format: `SCHEMA.md`.
 
 ### Q3077
 
@@ -104,6 +104,51 @@
 - **topics**: ["Analogy","AI Risk & Alignment"]
 - **tier**: B
 - **note**: Second Cameron remark, on ignored warnings about the OceanGate Titan submersible.
+
+---
+
+### Q4808
+
+> I thought it might be like those dreams you have when you're younger that you can fly and it's wonderful, and then you wake up and it was only a dream. Then a month later you have a dream that you can fly again.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'How did you first learn about your Nobel Prize?'
+- **topics**: ["Analogy", "Uncertainty"]
+- **tier**: A
+- **note**: On the recurring flying dream he used to explain why he doubted the prize was real.
+
+---
+
+### Q4813
+
+> In fact, what happened with neural nets, the most similar thing I know is what happened with continental drift. That with continental drift, there was this idea that the South America fitted nicely into the armpit of Africa.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What personal qualities are important in succeeding as a scientist?'
+- **topics**: ["Analogy", "AI History"]
+- **tier**: A
+- **note**: On his continental-drift analogy for the rejection of neural networks.
+
+---
+
+### Q4814
+
+> But it wasn't just that, it was that the soil types all down the coast of America matched the soil types from Norway or down to South Africa. There were fossils that linked up. There were glacial scrapes on rocks in the tropics and there were coal deposits in the Arctic.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What personal qualities are important in succeeding as a scientist?'
+- **topics**: ["Analogy", "AI History"]
+- **tier**: A
+- **note**: On the accumulating evidence for continental drift, told as the model for neural-network evidence.
 
 ---
 

@@ -1,4 +1,4 @@
-# Analogy — 383 quotes
+# Analogy — 392 quotes
 
 > Every Hinton Atlas quote tagged `Analogy`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -128,6 +128,10 @@
 | [Q1703](../../quotes/2024/ai-risk-and-alignment.md#user-content-q1703) | 2024-10-29 | B | He basically said it's worse than he thought in Terminator. |
 | [Q1704](../../quotes/2024/analogy.md#user-content-q1704) | 2024-10-29 | B | He also said that carbon fibre submarine wasn't any good. And he was right about that. |
 | [Q0009](../../quotes/2024/ai-risk-and-alignment.md#user-content-q0009) | 2024-12-06 | A | There aren't many examples we know of, of more intelligent things being controlled by ... |
+| [Q4807](../../quotes/2024/uncertainty.md#user-content-q4807) | 2024-12-06 | A | Now you've got, it's a million times more likely that this is a dream than that it's ... |
+| [Q4808](../../quotes/2024/analogy.md#user-content-q4808) | 2024-12-06 | A | I thought it might be like those dreams you have when you're younger that you can fly and ... |
+| [Q4813](../../quotes/2024/analogy.md#user-content-q4813) | 2024-12-06 | A | In fact, what happened with neural nets, the most similar thing I know is what happened ... |
+| [Q4814](../../quotes/2024/analogy.md#user-content-q4814) | 2024-12-06 | A | But it wasn't just that, it was that the soil types all down the coast of America matched ... |
 | [Q0177](../../quotes/2024/analogy.md#user-content-q0177) | 2024-12-08 | B | Now to think about thermal equilibrium, there's a trick physicists use, and it allows ... |
 | [Q0179](../../quotes/2024/learning-algorithms.md#user-content-q0179) | 2024-12-08 | B | The aim of learning in a Boltzmann machine is to ensure that when the network generates ... |
 | [Q0181](../../quotes/2024/learning-algorithms.md#user-content-q0181) | 2024-12-08 | B | What the learning is doing is lowering the energy of configurations the network derives ... |
@@ -167,6 +171,11 @@
 | [Q0363](../../quotes/2025/ai-risk-and-alignment.md#user-content-q0363) | 2025-04-26 | B | So if you look at nuclear weapons, the reason only a few countries have nuclear weapons ... |
 | [Q0364](../../quotes/2025/governance-and-regulation.md#user-content-q0364) | 2025-04-26 | B | So, at the height of the Cold War, the Soviet Union and the US collaborated on preventing ... |
 | [Q0367](../../quotes/2025/ai-risk-and-alignment.md#user-content-q0367) | 2025-04-26 | B | Just people say well we'll get it to align with human interests. But human interests ... |
+| [Q4836](../../quotes/2025/human-nature-and-society.md#user-content-q4836) | 2025-05-15 | A | My sister often said that he would've loved us more if we had six legs. |
+| [Q4842](../../quotes/2025/analogy.md#user-content-q4842) | 2025-05-15 | A | What they actually do is decide are you going to have cheap door handles or cheap ... |
+| [Q4846](../../quotes/2025/analogy.md#user-content-q4846) | 2025-05-15 | A | Nobody ever says 'Wait a minute, the teeth come up so why do they say bite down?' There's ... |
+| [Q4847](../../quotes/2025/independent-thinking.md#user-content-q4847) | 2025-05-15 | A | My son when he was very little, asked a question that very few kids ask, he said, 'Daddy ... |
+| [Q4849](../../quotes/2025/human-nature-and-society.md#user-content-q4849) | 2025-05-15 | A | She said, 'You are down early, dad'. I said 'Yes, I think I figured out how the brain ... |
 | [Q4134](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4134) | 2025-05-20 | B | I think at present we're like someone who's raising a very cute tiger cub. |
 | [Q4532](../../quotes/2025/human-nature-and-society.md#user-content-q4532) | 2025-05-27 | B | We don't do that much reasoning. We think mainly by using analogies and that's what these ... |
 | [Q4533](../../quotes/2025/ai-history.md#user-content-q4533) | 2025-05-27 | B | For 50 years, AI tried to develop reasoning engines because they thought the sort of ... |

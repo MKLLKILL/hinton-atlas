@@ -1,6 +1,6 @@
 # Hinton Atlas — 2024, Control Problem
 
-> 15 quotes from 2024 whose primary topic is `Control Problem`. These quotes are also listed in the [topic index](../../index/by-topic/control-problem.md). Entry format: `SCHEMA.md`.
+> 16 quotes from 2024 whose primary topic is `Control Problem`. These quotes are also listed in the [topic index](../../index/by-topic/control-problem.md). Entry format: `SCHEMA.md`.
 
 ### Q1114
 
@@ -179,6 +179,21 @@
 - **topics**: ["Control Problem","AI Risk & Alignment","Timelines"]
 - **tier**: B
 - **note**: On control as the central question; comma before 'Hinton says' normalized to a period per SCHEMA v1.1.
+
+---
+
+### Q4822
+
+> But because we really don't know, it will make a lot of sense to do a lot of basic research now on whether we can stay in control of things that we create that are more intelligent than us.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What are the greatest risks posed by AI?'
+- **topics**: ["Control Problem", "AI Risk & Alignment"]
+- **tier**: A
+- **note**: On why uncertainty about superintelligence argues for control research now.
 
 ---
 

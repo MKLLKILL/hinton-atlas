@@ -1,4 +1,4 @@
-# Independent Thinking — 185 quotes
+# Independent Thinking — 198 quotes
 
 > Every Hinton Atlas quote tagged `Independent Thinking`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -112,6 +112,13 @@
 | [Q3351](../../quotes/2024/education-and-research-method.md#user-content-q3351) | 2024-12-04 | B | That's a stupid thing to do – so, the boundaries of fields, you just ignore them. |
 | [Q0010](../../quotes/2024/education-and-research-method.md#user-content-q0010) | 2024-12-06 | A | If you have an idea and it seems right to you and it's different from what everybody else ... |
 | [Q0033](../../quotes/2024/education-and-research-method.md#user-content-q0033) | 2024-12-06 | A | To work in a field like that, you have to be confident that you are right even when ... |
+| [Q4810](../../quotes/2024/research-career.md#user-content-q4810) | 2024-12-06 | A | I had actually a couple of things happened when I was very young that helped. One was my ... |
+| [Q4811](../../quotes/2024/independent-thinking.md#user-content-q4811) | 2024-12-06 | A | It seemed to me it was just obvious nonsense, and it turns out I was right. That ... |
+| [Q4812](../../quotes/2024/ai-history.md#user-content-q4812) | 2024-12-06 | A | That was one thing that helped keep me going when everybody said neural networks is ... |
+| [Q4815](../../quotes/2024/ai-history.md#user-content-q4815) | 2024-12-06 | A | They basically refused to allow people to publish neural network stuff in their journals ... |
+| [Q4829](../../quotes/2024/human-nature-and-society.md#user-content-q4829) | 2024-12-06 | A | The scientists still disagree. There's still some scientists who say these big chaps ... |
+| [Q4833](../../quotes/2024/independent-thinking.md#user-content-q4833) | 2024-12-06 | A | Most ideas you have like that, you are wrong. There's something you haven't thought of or ... |
+| [Q4834](../../quotes/2024/independent-thinking.md#user-content-q4834) | 2024-12-06 | A | You should just ignore what other people say. I'm very good at ignoring what other people ... |
 | [Q1518](../../quotes/2024/research-career.md#user-content-q1518) | 2024-12-12 | B | In particular, you should look for something where everybody else seems to have one ... |
 | [Q1519](../../quotes/2024/research-career.md#user-content-q1519) | 2024-12-12 | B | Often, it turns out your gut feeling was wrong, but sometimes your gut feeling is ... |
 | [Q1707](../../quotes/2025/research-career.md#user-content-q1707) | 2025-01-10 | B | So that experience of being the only person to believe in something, and then discovering ... |
@@ -127,6 +134,12 @@
 | [Q0501](../../quotes/2025/language-models-and-understanding.md#user-content-q0501) | 2025-03-21 | B | So what Chomsky didn't really understand is, you have to have models of things, and words ... |
 | [Q0508](../../quotes/2025/learning-algorithms.md#user-content-q0508) | 2025-03-21 | B | And I've made a very naive logical error, which is, if you reach thermal equilibrium, the ... |
 | [Q0029](../../quotes/2025/education-and-research-method.md#user-content-q0029) | 2025-05-15 | A | I get sidetracked a lot by asking questions and I actually like making up questions just ... |
+| [Q4838](../../quotes/2025/research-career.md#user-content-q4838) | 2025-05-15 | A | Not until I was late in my teens did I want to break away and do something different ... |
+| [Q4840](../../quotes/2025/research-career.md#user-content-q4840) | 2025-05-15 | A | After a month I just got totally fed up with it and I left Cambridge. That was the first ... |
+| [Q4846](../../quotes/2025/analogy.md#user-content-q4846) | 2025-05-15 | A | Nobody ever says 'Wait a minute, the teeth come up so why do they say bite down?' There's ... |
+| [Q4847](../../quotes/2025/independent-thinking.md#user-content-q4847) | 2025-05-15 | A | My son when he was very little, asked a question that very few kids ask, he said, 'Daddy ... |
+| [Q4857](../../quotes/2025/language-models-and-understanding.md#user-content-q4857) | 2025-05-15 | A | It's just a statistical trick using correlations. That belief gets a bit thin when you ... |
+| [Q4858](../../quotes/2025/language-models-and-understanding.md#user-content-q4858) | 2025-05-15 | A | It's quite satisfying to get the large language models explaining to the critics of large ... |
 | [Q4147](../../quotes/2025/research-career.md#user-content-q4147) | 2025-05-20 | B | It's a lot of curiosity combined with a remarkable ability to ignore what other people ... |
 | [Q2808](../../quotes/2025/independent-thinking.md#user-content-q2808) | 2025-06-11 | B | My first piece of advice would be, do you believe that because it's convenient for you to ... |
 | [Q0923](../../quotes/2025/ai-history.md#user-content-q0923) | 2025-06-16 | B | Early on I thought neural nets are definitely the way to go to make AI. And almost ... |

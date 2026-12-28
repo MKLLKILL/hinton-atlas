@@ -1,4 +1,4 @@
-# AI History — 786 quotes
+# AI History — 793 quotes
 
 > Every Hinton Atlas quote tagged `AI History`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -518,6 +518,13 @@
 | [Q3341](../../quotes/2024/ai-history.md#user-content-q3341) | 2024-10-10 | B | [He] should have won the Nobel Prize. |
 | [Q3342](../../quotes/2024/ai-history.md#user-content-q3342) | 2024-10-10 | B | But unfortunately, Dave got a horrible brain disease and he died quite young. |
 | [Q1701](../../quotes/2024/digital-and-biological-intelligence.md#user-content-q1701) | 2024-10-29 | B | The internet wasn't producing beings more intelligent than us. |
+| [Q4812](../../quotes/2024/ai-history.md#user-content-q4812) | 2024-12-06 | A | That was one thing that helped keep me going when everybody said neural networks is ... |
+| [Q4813](../../quotes/2024/analogy.md#user-content-q4813) | 2024-12-06 | A | In fact, what happened with neural nets, the most similar thing I know is what happened ... |
+| [Q4814](../../quotes/2024/analogy.md#user-content-q4814) | 2024-12-06 | A | But it wasn't just that, it was that the soil types all down the coast of America matched ... |
+| [Q4815](../../quotes/2024/ai-history.md#user-content-q4815) | 2024-12-06 | A | They basically refused to allow people to publish neural network stuff in their journals ... |
+| [Q4823](../../quotes/2024/language-models-and-understanding.md#user-content-q4823) | 2024-12-06 | A | They're not like computer code. People refer to them sometimes as computer programs ... |
+| [Q4827](../../quotes/2024/ai-history.md#user-content-q4827) | 2024-12-06 | A | If you go back to Turing in the early 1950s, he talks about making things smarter than ... |
+| [Q4832](../../quotes/2024/research-career.md#user-content-q4832) | 2024-12-06 | A | The other half, back in the 1980s, I worked with someone called Terry Sinofsky, who was ... |
 | [Q0170](../../quotes/2024/ai-history.md#user-content-q0170) | 2024-12-08 | B | So today I'm going to do something very foolish. I'm going to try and describe a ... |
 | [Q0171](../../quotes/2024/learning-algorithms.md#user-content-q0171) | 2024-12-08 | B | The whole point of a Hopfield net is that each neuron can locally compute what it needs ... |
 | [Q0172](../../quotes/2024/memory.md#user-content-q0172) | 2024-12-08 | B | Now Hopfield proposed that a good way to use such networks is to make the energy minima ... |

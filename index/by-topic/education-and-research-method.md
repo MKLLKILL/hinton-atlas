@@ -1,4 +1,4 @@
-# Education & Research Method — 301 quotes
+# Education & Research Method — 308 quotes
 
 > Every Hinton Atlas quote tagged `Education & Research Method`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -156,6 +156,7 @@
 | [Q0010](../../quotes/2024/education-and-research-method.md#user-content-q0010) | 2024-12-06 | A | If you have an idea and it seems right to you and it's different from what everybody else ... |
 | [Q0033](../../quotes/2024/education-and-research-method.md#user-content-q0033) | 2024-12-06 | A | To work in a field like that, you have to be confident that you are right even when ... |
 | [Q0034](../../quotes/2024/governance-and-regulation.md#user-content-q0034) | 2024-12-06 | A | I think the scientists have a much better understanding of what this technology is than ... |
+| [Q4833](../../quotes/2024/independent-thinking.md#user-content-q4833) | 2024-12-06 | A | Most ideas you have like that, you are wrong. There's something you haven't thought of or ... |
 | [Q0170](../../quotes/2024/ai-history.md#user-content-q0170) | 2024-12-08 | B | So today I'm going to do something very foolish. I'm going to try and describe a ... |
 | [Q4433](../../quotes/2024/education-and-research-method.md#user-content-q4433) | 2024-12-08 | B | Today I am going to do something very foolish. |
 | [Q1512](../../quotes/2024/ai-benefits.md#user-content-q1512) | 2024-12-12 | B | And AI will be able to, not yet, but it will in a few years, be able to have intelligent ... |
@@ -193,6 +194,12 @@
 | [Q0016](../../quotes/2025/education-and-research-method.md#user-content-q0016) | 2025-05-15 | A | If you look at my academic history at Cambridge, I switched subjects every year and it ... |
 | [Q0017](../../quotes/2025/education-and-research-method.md#user-content-q0017) | 2025-05-15 | A | I think a lot of original research will continue to be done at universities. Because I ... |
 | [Q0029](../../quotes/2025/education-and-research-method.md#user-content-q0029) | 2025-05-15 | A | I get sidetracked a lot by asking questions and I actually like making up questions just ... |
+| [Q4839](../../quotes/2025/research-career.md#user-content-q4839) | 2025-05-15 | A | You went to lectures in the morning, did experiments in the afternoon, and then in the ... |
+| [Q4843](../../quotes/2025/education-and-research-method.md#user-content-q4843) | 2025-05-15 | A | At the end of the physiology course there was a section which I was really looking ... |
+| [Q4844](../../quotes/2025/education-and-research-method.md#user-content-q4844) | 2025-05-15 | A | I did a year of philosophy and basically developed antibodies to philosophy. |
+| [Q4848](../../quotes/2025/education-and-research-method.md#user-content-q4848) | 2025-05-15 | A | I've always envied people who can just read a lot of stuff. If I start reading a ... |
+| [Q4851](../../quotes/2025/research-career.md#user-content-q4851) | 2025-05-15 | A | I guess I need two things. I need smart other people to talk to who know things I don't ... |
+| [Q4852](../../quotes/2025/research-career.md#user-content-q4852) | 2025-05-15 | A | At universities, if you have a PhD student, you are stuck with them and they're stuck ... |
 | [Q4526](../../quotes/2025/ai-benefits.md#user-content-q4526) | 2025-05-27 | B | So AI is going to have many extremely good uses. Quite apart from the fact that um for a ... |
 | [Q4384](../../quotes/2025/human-nature-and-society.md#user-content-q4384) | 2025-06-08 | A | There is a book on Amazon called "Modern AI Revolution" by Geoffrey Hinton. This is a ... |
 | [Q2800](../../quotes/2025/education-and-research-method.md#user-content-q2800) | 2025-06-11 | B | It's what a really good teacher can do. They're misunderstanding this way, and here's an ... |

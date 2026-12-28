@@ -1,6 +1,6 @@
 # Hinton Atlas
 
-> Geoffrey Hinton's public English quotes as a traceable, verifiable corpus: 4803 verbatim quotes from 473 verified sources (1986-10-09 — 2026-12-27; 25 more carry no date), each with date, venue, locator, source tier and topic tags. English only, no paraphrases. This corpus is a distillation of public material and is not affiliated with Geoffrey Hinton or any institution.
+> Geoffrey Hinton's public English quotes as a traceable, verifiable corpus: 4858 verbatim quotes from 476 verified sources (1986-10-09 — 2026-12-27; 25 more carry no date), each with date, venue, locator, source tier and topic tags. English only, no paraphrases. This corpus is a distillation of public material and is not affiliated with Geoffrey Hinton or any institution.
 
 ## Start here
 

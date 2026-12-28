@@ -1,6 +1,6 @@
 # Hinton Atlas — 2024, Human Nature & Society
 
-> 9 quotes from 2024 whose primary topic is `Human Nature & Society`. These quotes are also listed in the [topic index](../../index/by-topic/human-nature-and-society.md). Entry format: `SCHEMA.md`.
+> 13 quotes from 2024 whose primary topic is `Human Nature & Society`. These quotes are also listed in the [topic index](../../index/by-topic/human-nature-and-society.md). Entry format: `SCHEMA.md`.
 
 ### Q4380
 
@@ -134,5 +134,65 @@
 - **topics**: ["Human Nature & Society","Governance & Regulation"]
 - **tier**: B
 - **note**: On land acknowledgments versus his donation to Water First for Indigenous drinking water; bracketed [who lived on the land first] and comma inside the closing quote before 'he said' normalized to a period; remarks at the inaugural Hinton Lectures on 2024-10-28, published 2024-10-29.
+
+---
+
+### Q4821
+
+> If you train a model, suppose you're train your model to decide whether prisoners should get parole. If the historical data is that white prisoners get parole and black prisoners don't, and you train an AI model on historical data, it'll say the same thing.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What are the greatest risks posed by AI?'
+- **topics**: ["Human Nature & Society", "AI Risk & Alignment"]
+- **tier**: A
+- **note**: On how a model trained on historical parole data reproduces the historical bias.
+
+---
+
+### Q4824
+
+> So making these systems behave in a reasonable way, is much like making a child behave in a reasonable way. The controls you really have are, you can reinforce, you can reward it for good behaviour, punish it for bad behaviour.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What are the greatest risks posed by AI?'
+- **topics**: ["Human Nature & Society", "Governance & Regulation"]
+- **tier**: A
+- **note**: On the child-rearing analogy for aligning AI behaviour.
+
+---
+
+### Q4829
+
+> The scientists still disagree. There's still some scientists who say these big chaps, they don't really understand what they're saying despite all the evidence that they do understand what they're saying. Some scientists say it's just a statistical trick.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What responsibilities do scientists have in society?'
+- **topics**: ["Human Nature & Society", "Independent Thinking"]
+- **tier**: A
+- **note**: On the remaining dissent that deep learning is 'just a statistical trick'.
+
+---
+
+### Q4831
+
+> It's ridiculous at this time, in a rich country like Canada that for example, in Ontario, 20% of the indigenous communities do not have safe drinking water. That's just crazy.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What are your plans for the prize money?'
+- **topics**: ["Human Nature & Society", "Jobs & Distribution"]
+- **tier**: A
+- **note**: On safe drinking water in Indigenous communities in Ontario; the 20% figure is his.
 
 ---

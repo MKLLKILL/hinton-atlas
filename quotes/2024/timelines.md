@@ -1,6 +1,6 @@
 # Hinton Atlas — 2024, Timelines
 
-> 18 quotes from 2024 whose primary topic is `Timelines`. These quotes are also listed in the [topic index](../../index/by-topic/timelines.md). Entry format: `SCHEMA.md`.
+> 19 quotes from 2024 whose primary topic is `Timelines`. These quotes are also listed in the [topic index](../../index/by-topic/timelines.md). Entry format: `SCHEMA.md`.
 
 ### Q1115
 
@@ -164,6 +164,21 @@
 - **topics**: ["Timelines","Uncertainty"]
 - **tier**: B
 - **note**: Lowercase fragment as printed, introduced by at least a 50% chance that, so the sentence opens inside the article's quotation. Yomiuri Shimbun interview, published 2024-12-03.
+
+---
+
+### Q4826
+
+> It may be much longer, it's just possible it's a bit shorter. But I think it's quite likely to have happened in 20 years time. Other researchers think it's shorter or longer. That's my guess. Actually, that was my guess a year ago. I guess my guess now is between four and 19 years.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'How much time do we have before AI outsmarts us?'
+- **topics**: ["Timelines", "Evolving Views"]
+- **tier**: A
+- **note**: On his estimate of when AI becomes smarter than us, and how it moved in a year.
 
 ---
 

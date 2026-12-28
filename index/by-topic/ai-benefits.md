@@ -1,4 +1,4 @@
-# AI Benefits — 351 quotes
+# AI Benefits — 353 quotes
 
 > Every Hinton Atlas quote tagged `AI Benefits`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -67,6 +67,7 @@
 | [Q3671](../../quotes/2017.md#user-content-q3671) | 2017-01-18 | B | They're also going to be better at finding patterns in medical data. |
 | [Q3672](../../quotes/2017.md#user-content-q3672) | 2017-01-18 | B | Computers can also be used to design better drugs, and that too will have a impact. |
 | [Q2687](../../quotes/2017.md#user-content-q2687) | 2017-01-23 | A | We find that both label smoothing and the confidence penalty improve state-of-the-art ... |
+| [Q4805](../../quotes/2017.md#user-content-q4805) | 2017-01-30 | B | Pretty soon, computers are going to be better than radiologist at reading CAT scans, MRI ... |
 | [Q2553](../../quotes/2017.md#user-content-q2553) | 2017-03-31 | B | My view is we should be doing everything we can to come up with ways of exploiting the ... |
 | [Q1604](../../quotes/2017.md#user-content-q1604) | 2017-04 | A | Conditional computation, where parts of the network are active on a per-example basis ... |
 | [Q1605](../../quotes/2017.md#user-content-q1605) | 2017-04 | A | In this work, we address these challenges and finally realize the promise of conditional ... |
@@ -170,6 +171,7 @@
 | [Q2323](../../quotes/2024/jobs-and-distribution.md#user-content-q2323) | 2024-10-25 | B | So there's some areas where demand is very elastic. An example would be health care. If I ... |
 | [Q3200](../../quotes/2024/ai-benefits.md#user-content-q3200) | 2024-12-03 | B | I think the development of robots for helping look after old people is an area where ... |
 | [Q3201](../../quotes/2024/ai-benefits.md#user-content-q3201) | 2024-12-03 | B | That's one area where I would expect Japan to have an advantage. |
+| [Q4830](../../quotes/2024/ai-benefits.md#user-content-q4830) | 2024-12-06 | A | Half of my share of the prize money, I donated to an organisation in Canada that trains ... |
 | [Q0188](../../quotes/2024/ai-history.md#user-content-q0188) | 2024-12-08 | B | Netflix actually used restricted Boltzmann machines (RBMs) combined with other methods to ... |
 | [Q0190](../../quotes/2024/ai-history.md#user-content-q0190) | 2024-12-08 | B | This changed the speech recognition community. My graduate students joined various ... |
 | [Q4435](../../quotes/2024/ai-history.md#user-content-q4435) | 2024-12-08 | B | suddenly the speech recognition on the Android got a lot better. |

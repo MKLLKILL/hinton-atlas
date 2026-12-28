@@ -1,6 +1,6 @@
 # Hinton Atlas — 2024, AI History
 
-> 34 quotes from 2024 whose primary topic is `AI History`. These quotes are also listed in the [topic index](../../index/by-topic/ai-history.md). Entry format: `SCHEMA.md`.
+> 37 quotes from 2024 whose primary topic is `AI History`. These quotes are also listed in the [topic index](../../index/by-topic/ai-history.md). Entry format: `SCHEMA.md`.
 
 ### Q1098
 
@@ -299,6 +299,51 @@
 - **topics**: ["AI History","Human Nature & Society"]
 - **tier**: B
 - **note**: Remarks at the U of T celebration event of 2024-10-10, about his late collaborator David Rumelhart. report published 2024-10-17.
+
+---
+
+### Q4812
+
+> That was one thing that helped keep me going when everybody said neural networks is nonsense. It wasn't everybody, but it was almost everybody in computer science.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What personal qualities are important in succeeding as a scientist?'
+- **topics**: ["AI History", "Independent Thinking"]
+- **tier**: A
+- **note**: On the hostile reception of neural networks inside computer science.
+
+---
+
+### Q4815
+
+> They basically refused to allow people to publish neural network stuff in their journals. It was a very similar paradigm shift, and now there's been a more or less complete paradigm shift.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What personal qualities are important in succeeding as a scientist?'
+- **topics**: ["AI History", "Independent Thinking"]
+- **tier**: A
+- **note**: On the pre-1990s refusal to publish neural-network papers.
+
+---
+
+### Q4827
+
+> If you go back to Turing in the early 1950s, he talks about making things smarter than us. He has about one sentence which says, "of course, when they get smarter than us we're finished." He doesn't say it like that, but he implies that.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'Looking back on your career, what could you have done differently?'
+- **topics**: ["AI History", "Control Problem"]
+- **tier**: A
+- **note**: On Turing's warning about smarter-than-human machines; the inner quotation marks are as printed in the transcript.
 
 ---
 

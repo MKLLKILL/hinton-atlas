@@ -1,6 +1,21 @@
 # Hinton Atlas — 2025, Independent Thinking
 
-> 3 quotes from 2025 whose primary topic is `Independent Thinking`. These quotes are also listed in the [topic index](../../index/by-topic/independent-thinking.md). Entry format: `SCHEMA.md`.
+> 4 quotes from 2025 whose primary topic is `Independent Thinking`. These quotes are also listed in the [topic index](../../index/by-topic/independent-thinking.md). Entry format: `SCHEMA.md`.
+
+### Q4847
+
+> My son when he was very little, asked a question that very few kids ask, he said, 'Daddy, why do bridges stay up?' The point is there's nothing underneath the bridge.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, the 'bite down' story
+- **topics**: ["Independent Thinking", "Analogy"]
+- **tier**: A
+- **note**: On his son's question about bridges; the single quotation marks are as printed in the transcript.
+
+---
 
 ### Q2808
 

@@ -1,4 +1,4 @@
-# Control Problem — 438 quotes
+# Control Problem — 442 quotes
 
 > Every Hinton Atlas quote tagged `Control Problem`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -9,6 +9,7 @@
 | [Q4687](../../quotes/1997.md#user-content-q4687) | 1997-01 | A | We discsus Hinton's (1989) relative payoff procedure (RPP), a static reinforcement ... |
 | [Q4688](../../quotes/1997.md#user-content-q4688) | 1997-01 | A | We show circumstances under which applying the RPP is guaranteed to increase the mean ... |
 | [Q4689](../../quotes/1997.md#user-content-q4689) | 1997-01 | A | The proof is based on a mapping between the RPP and a form of the ... |
+| [Q4804](../../quotes/2017.md#user-content-q4804) | 2017-01-30 | B | building autonomous weapons, and they are a real danger. |
 | [Q3786](../../quotes/2020.md#user-content-q3786) | 2020-02-18 | A | There has been an ongoing cycle where stronger defenses against adversarial attacks are ... |
 | [Q3787](../../quotes/2020.md#user-content-q3787) | 2020-02-18 | A | We present a new approach towards ending this cycle where we "deflect'' adversarial ... |
 | [Q3788](../../quotes/2020.md#user-content-q3788) | 2020-02-18 | A | To this end, we first propose a stronger defense based on Capsule Networks that combines ... |
@@ -107,6 +108,8 @@
 | [Q1702](../../quotes/2024/control-problem.md#user-content-q1702) | 2024-10-29 | B | The question is, can we ensure it never wants to take control? Because if it wants to ... |
 | [Q3198](../../quotes/2024/ai-risk-and-alignment.md#user-content-q3198) | 2024-12-03 | B | If we're going to develop stuff that's super intelligent, we have to be seriously worried ... |
 | [Q3347](../../quotes/2024/ai-risk-and-alignment.md#user-content-q3347) | 2024-12-04 | B | I think that can be a world-class centre for figuring out whether there's a way to make a ... |
+| [Q4822](../../quotes/2024/control-problem.md#user-content-q4822) | 2024-12-06 | A | But because we really don't know, it will make a lot of sense to do a lot of basic ... |
+| [Q4827](../../quotes/2024/ai-history.md#user-content-q4827) | 2024-12-06 | A | If you go back to Turing in the early 1950s, he talks about making things smarter than ... |
 | [Q0011](../../quotes/2024/ai-risk-and-alignment.md#user-content-q0011) | 2024-12-10 | A | There is also a longer term existential threat that will arise when we create digital ... |
 | [Q1506](../../quotes/2024/ai-risk-and-alignment.md#user-content-q1506) | 2024-12-12 | B | Many people have talked about the short-term risks. Um I think those are very important ... |
 | [Q1507](../../quotes/2024/control-problem.md#user-content-q1507) | 2024-12-12 | B | They'll take control. And we have no experience of things smarter than us. We don't know ... |
@@ -129,6 +132,7 @@
 | [Q0022](../../quotes/2025/control-problem.md#user-content-q0022) | 2025-05-15 | A | The real question is not will they get more intelligent than us, but if they're more ... |
 | [Q0026](../../quotes/2025/ai-risk-and-alignment.md#user-content-q0026) | 2025-05-15 | A | There's a lot of good can be done with AI and if we can keep it safe, it's gonna be a ... |
 | [Q0030](../../quotes/2025/control-problem.md#user-content-q0030) | 2025-05-15 | A | We should be putting a lot of resources into figuring out; can we generate these hyper ... |
+| [Q4856](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4856) | 2025-05-15 | A | Then there's things that are quite different that depend on AI itself trying to take over. |
 | [Q4138](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4138) | 2025-05-20 | B | So what I've been talking about in public mainly is the long-term risk of AI eventually ... |
 | [Q4540](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4540) | 2025-05-27 | B | Okay. Um, if they were going to take over, it probably wouldn't look like the sci-fi. It ... |
 | [Q4541](../../quotes/2025/control-problem.md#user-content-q4541) | 2025-05-27 | B | So, here's the reason for thinking they might want to. Um, we're now making AI agents ... |

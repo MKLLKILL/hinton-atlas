@@ -1,4 +1,4 @@
-# Governance & Regulation — 548 quotes
+# Governance & Regulation — 553 quotes
 
 > Every Hinton Atlas quote tagged `Governance & Regulation`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -167,6 +167,10 @@
 | [Q3197](../../quotes/2024/governance-and-regulation.md#user-content-q3197) | 2024-12-03 | B | With a bunch of for-profit companies competing, safety is going to get left behind unless ... |
 | [Q3203](../../quotes/2024/ai-risk-and-alignment.md#user-content-q3203) | 2024-12-03 | B | 30% … of the compute resources on safety research. |
 | [Q0034](../../quotes/2024/governance-and-regulation.md#user-content-q0034) | 2024-12-06 | A | I think the scientists have a much better understanding of what this technology is than ... |
+| [Q4816](../../quotes/2024/ai-risk-and-alignment.md#user-content-q4816) | 2024-12-06 | A | There's two kinds of risks. There's relatively short-term risks, which are very important ... |
+| [Q4818](../../quotes/2024/ai-risk-and-alignment.md#user-content-q4818) | 2024-12-06 | A | Another kind of risk is cyber-attacks, where bad actors use these big AI models for ... |
+| [Q4820](../../quotes/2024/ai-risk-and-alignment.md#user-content-q4820) | 2024-12-06 | A | It gets much easier if you release the weights of a large model. They can take a large ... |
+| [Q4824](../../quotes/2024/human-nature-and-society.md#user-content-q4824) | 2024-12-06 | A | So making these systems behave in a reasonable way, is much like making a child behave in ... |
 | [Q4431](../../quotes/2024/governance-and-regulation.md#user-content-q4431) | 2024-12-07 | B | There isn't going to be any regulation there. |
 | [Q4432](../../quotes/2024/governance-and-regulation.md#user-content-q4432) | 2024-12-07 | B | Governments are unwilling to regulate themselves, when it comes to lethal autonomous ... |
 | [Q1509](../../quotes/2024/governance-and-regulation.md#user-content-q1509) | 2024-12-12 | B | And in those circumstances, you might think it would be good idea to just pause the ... |
@@ -201,6 +205,7 @@
 | [Q0023](../../quotes/2025/governance-and-regulation.md#user-content-q0023) | 2025-05-15 | A | My belief is the government ought to mandate that they spend a certain fraction of their ... |
 | [Q0024](../../quotes/2025/governance-and-regulation.md#user-content-q0024) | 2025-05-15 | A | Basically they explicitly say we'd rather have the profits than the safety. They say that ... |
 | [Q0028](../../quotes/2025/governance-and-regulation.md#user-content-q0028) | 2025-05-15 | A | We are not going to stop AI. I think saying we should stop now that might be the rational ... |
+| [Q4855](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4855) | 2025-05-15 | A | There's two kinds of dangers of AI. There's the kind of AI we have now being misused by ... |
 | [Q4139](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4139) | 2025-05-20 | B | So we're going to get very nasty lethal autonomous weapons. after they've done terrible ... |
 | [Q4143](../../quotes/2025/governance-and-regulation.md#user-content-q4143) | 2025-05-20 | B | Uh not entirely. Um I trust some more than others. Um, I don't trust um, Meta. I I'm ... |
 | [Q4144](../../quotes/2025/governance-and-regulation.md#user-content-q4144) | 2025-05-20 | B | Yes, I think they are. Um, I'm quite pleased the government's actually paid attention and ... |

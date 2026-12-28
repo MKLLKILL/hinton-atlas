@@ -1,4 +1,4 @@
-# Language Models & Understanding — 667 quotes
+# Language Models & Understanding — 671 quotes
 
 > Every Hinton Atlas quote tagged `Language Models & Understanding`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -234,6 +234,8 @@
 | [Q3906](../../quotes/2024/language-models-and-understanding.md#user-content-q3906) | 2024-10-08 | A | I think it's clear now that neural nets are much better at processing language than ... |
 | [Q4421](../../quotes/2024/language-models-and-understanding.md#user-content-q4421) | 2024-10-14 | B | These large language models and their ability to deal properly with natural language is ... |
 | [Q4422](../../quotes/2024/language-models-and-understanding.md#user-content-q4422) | 2024-10-14 | B | Nobody thought we would have language models that could answer any question you gave and ... |
+| [Q4823](../../quotes/2024/language-models-and-understanding.md#user-content-q4823) | 2024-12-06 | A | They're not like computer code. People refer to them sometimes as computer programs ... |
+| [Q4825](../../quotes/2024/ai-risk-and-alignment.md#user-content-q4825) | 2024-12-06 | A | It's very important we train them on the kind of behaviour that we would like to see in ... |
 | [Q1500](../../quotes/2024/language-models-and-understanding.md#user-content-q1500) | 2024-12-12 | B | What you got to realize is that these large language models came from a little language ... |
 | [Q1501](../../quotes/2024/language-models-and-understanding.md#user-content-q1501) | 2024-12-12 | B | So, these large language models, just like us, don't store any text inside them. They ... |
 | [Q1124](../../quotes/2024/ai-benefits.md#user-content-q1124) | 2024-12-17 | B | You're not going to be able to have a system where you can just ask any question you ... |
@@ -275,6 +277,8 @@
 | [Q0373](../../quotes/2025/language-models-and-understanding.md#user-content-q0373) | 2025-04-26 | B | And they will spit out words that aren't the answer to the question yet. They'll spit out ... |
 | [Q0019](../../quotes/2025/memory.md#user-content-q0019) | 2025-05-15 | A | Human memory is full of confabulations and the fact that these large language models just ... |
 | [Q0020](../../quotes/2025/language-models-and-understanding.md#user-content-q0020) | 2025-05-15 | A | I think in broad terms, we understand language in the same way as these large models ... |
+| [Q4857](../../quotes/2025/language-models-and-understanding.md#user-content-q4857) | 2025-05-15 | A | It's just a statistical trick using correlations. That belief gets a bit thin when you ... |
+| [Q4858](../../quotes/2025/language-models-and-understanding.md#user-content-q4858) | 2025-05-15 | A | It's quite satisfying to get the large language models explaining to the critics of large ... |
 | [Q4136](../../quotes/2025/language-models-and-understanding.md#user-content-q4136) | 2025-05-20 | B | So, most of the people who say it's just a tool don't have a kind of model of how people ... |
 | [Q4137](../../quotes/2025/language-models-and-understanding.md#user-content-q4137) | 2025-05-20 | B | So the best model we have of how people understand things is that they do it the same way ... |
 | [Q4149](../../quotes/2025/ai-history.md#user-content-q4149) | 2025-05-20 | B | No, I never thought I'd live to see, for example, an AI system or a neural net that could ... |

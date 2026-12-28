@@ -1,6 +1,6 @@
 # Hinton Atlas — 2025, AI Risk & Alignment
 
-> 182 quotes from 2025 whose primary topic is `AI Risk & Alignment`. These quotes are also listed in the [topic index](../../index/by-topic/ai-risk-and-alignment.md). Entry format: `SCHEMA.md`.
+> 184 quotes from 2025 whose primary topic is `AI Risk & Alignment`. These quotes are also listed in the [topic index](../../index/by-topic/ai-risk-and-alignment.md). Entry format: `SCHEMA.md`.
 
 ### Q0823
 
@@ -464,6 +464,36 @@
 - **topics**: ["AI Risk & Alignment","Evolving Views"]
 - **tier**: A
 - **note**: On why he emphasizes long-term existential risk over other concerns.
+
+---
+
+### Q4855
+
+> There's two kinds of dangers of AI. There's the kind of AI we have now being misused by bad people. Being misused for example to target voters to get them to stay home rather than voting for Kamala Harris.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, on the dangers of AI
+- **topics**: ["AI Risk & Alignment", "Governance & Regulation"]
+- **tier**: A
+- **note**: On current misuse of AI for political manipulation.
+
+---
+
+### Q4856
+
+> Then there's things that are quite different that depend on AI itself trying to take over.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, on the dangers of AI
+- **topics**: ["AI Risk & Alignment", "Control Problem"]
+- **tier**: A
+- **note**: On the second class of AI risk, where the systems themselves act.
 
 ---
 

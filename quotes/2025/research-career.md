@@ -1,6 +1,6 @@
 # Hinton Atlas — 2025, Research Career
 
-> 35 quotes from 2025 whose primary topic is `Research Career`. These quotes are also listed in the [topic index](../../index/by-topic/research-career.md). Entry format: `SCHEMA.md`.
+> 46 quotes from 2025 whose primary topic is `Research Career`. These quotes are also listed in the [topic index](../../index/by-topic/research-career.md). Entry format: `SCHEMA.md`.
 
 ### Q1707
 
@@ -314,6 +314,171 @@
 - **topics**: ["Research Career","AI History"]
 - **tier**: B
 - **note**: On naming the Sejnowski-Hinton Prize for Sejnowski; the comma before 'Hinton said' is normalized to a period; THINK magazine Spring 2025 profile, indexed 2025-05-15.
+
+---
+
+### Q4835
+
+> I felt a lot of pressure to become a scientist. I was expected to become a scientist, but I always enjoyed science. So that was okay.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, answer on his father's influence
+- **topics**: ["Research Career", "Human Nature & Society"]
+- **tier**: A
+- **note**: On the expectation to become a scientist. The podcast transcript was produced with speech recognition software and reviewed by a human transcriber, and may contain errors.
+
+---
+
+### Q4837
+
+> When I was little, I wanted to be an entomologist because my father was an entomologist.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, answer on his father's influence
+- **topics**: ["Research Career", "Human Nature & Society"]
+- **tier**: A
+- **note**: On his childhood ambition to follow his father's field.
+
+---
+
+### Q4838
+
+> Not until I was late in my teens did I want to break away and do something different. When I first went to Cambridge, I was doing science and it took a lot of time to do it properly.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, answer on breaking away from expectations
+- **topics**: ["Research Career", "Independent Thinking"]
+- **tier**: A
+- **note**: On when he first rejected the expected path and how seriously he took science at Cambridge.
+
+---
+
+### Q4839
+
+> You went to lectures in the morning, did experiments in the afternoon, and then in the evening I would rewrite the notes I've made during the lectures to make them neat. So that I went over it once more and then it would be time to go to bed. It was like 12 hour days I was doing.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, answer on his first year at Cambridge
+- **topics**: ["Research Career", "Education & Research Method"]
+- **tier**: A
+- **note**: On the punishing work rhythm of his first Cambridge year; the transcript's wording is as spoken.
+
+---
+
+### Q4840
+
+> After a month I just got totally fed up with it and I left Cambridge. That was the first time I made a decision on my own.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, answer on breaking away from expectations
+- **topics**: ["Research Career", "Independent Thinking"]
+- **tier**: A
+- **note**: On leaving Cambridge and making his own decision for the first time.
+
+---
+
+### Q4841
+
+> I went to London and got several different menial jobs in order to pay the rent on an apartment. I read a lot of depressing novels by people like Dostoevsky.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, answer on the year between Cambridge spells
+- **topics**: ["Research Career", "Human Nature & Society"]
+- **tier**: A
+- **note**: On his year in London after leaving Cambridge.
+
+---
+
+### Q4845
+
+> I thought psychologists would tell us how people worked and instead it was rats in mazes. There was some stuff that retrospectively is interesting, signal detection theory, how distinguishing noise and very faint signals and there's some interesting mathematics there. But it wasn't exactly what I wanted to know. I wanted to know how people worked.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, answer on switching to psychology
+- **topics**: ["Research Career", "Human Nature & Society"]
+- **tier**: A
+- **note**: On why he abandoned psychology.
+
+---
+
+### Q4851
+
+> I guess I need two things. I need smart other people to talk to who know things I don't know. One of the best collaborators I've ever had was Terry Sejnowski who knows a lot of physics and a lot of biology that I don't know.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, answer on what makes a good working environment
+- **topics**: ["Research Career", "Education & Research Method"]
+- **tier**: A
+- **note**: On what he needs from a workplace and on Terry Sejnowski.
+
+---
+
+### Q4852
+
+> At universities, if you have a PhD student, you are stuck with them and they're stuck with you for about five years. That's long enough so that after they've got used to you and you've got used to them, you still have four years left.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, answer on universities versus big companies
+- **topics**: ["Research Career", "Education & Research Method"]
+- **tier**: A
+- **note**: On the length of the PhD apprenticeship and what remains after the settling-in period.
+
+---
+
+### Q4853
+
+> I think actually for fundamental original research, universities are better than the big companies. But for resources the big companies are much better.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, answer on universities versus big companies
+- **topics**: ["Research Career", "Jobs & Distribution"]
+- **tier**: A
+- **note**: On the trade-off between universities and large companies for research.
+
+---
+
+### Q4854
+
+> Google treated me very well and the people I dealt with at Google were very nice people. So I felt wrong about criticising Google and other companies for not paying enough attention to safety while working for them.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, on leaving Google
+- **topics**: ["Research Career", "AI Risk & Alignment"]
+- **tier**: A
+- **note**: On why he felt he could not criticise companies from inside them.
 
 ---
 

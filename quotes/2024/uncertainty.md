@@ -1,6 +1,6 @@
 # Hinton Atlas — 2024, Uncertainty
 
-> 6 quotes from 2024 whose primary topic is `Uncertainty`. These quotes are also listed in the [topic index](../../index/by-topic/uncertainty.md). Entry format: `SCHEMA.md`.
+> 8 quotes from 2024 whose primary topic is `Uncertainty`. These quotes are also listed in the [topic index](../../index/by-topic/uncertainty.md). Entry format: `SCHEMA.md`.
 
 ### Q3186
 
@@ -89,5 +89,35 @@
 - **topics**: ["Uncertainty","AI Risk & Alignment","Analogy"]
 - **tier**: B
 - **note**: On why AI cannot be modelled simply on past technologies; comma before 'Hinton says' normalized to a period per SCHEMA v1.1.
+
+---
+
+### Q4806
+
+> So I did a bit of statistical reasoning, and the statistical reasoning goes like this: What's the chance that someone who's really a psychologist trying to understand how the brain works will get the Nobel Prize in Physics? Well, let's say the chance is one in two million.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'How did you first learn about your Nobel Prize?'
+- **topics**: ["Uncertainty", "Research Career"]
+- **tier**: A
+- **note**: He tests the news against the prior odds of a psychologist winning a physics prize. Official Nobel interview transcript recorded 2024-12-06.
+
+---
+
+### Q4807
+
+> Now you've got, it's a million times more likely that this is a dream than that it's reality.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'How did you first learn about your Nobel Prize?'
+- **topics**: ["Uncertainty", "Analogy"]
+- **tier**: A
+- **note**: On the dream-versus-reality calculation he ran after learning of the prize.
 
 ---

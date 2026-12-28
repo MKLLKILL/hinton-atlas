@@ -1,6 +1,6 @@
 # Hinton Atlas — 2024, AI Benefits
 
-> 22 quotes from 2024 whose primary topic is `AI Benefits`. These quotes are also listed in the [topic index](../../index/by-topic/ai-benefits.md). Entry format: `SCHEMA.md`.
+> 23 quotes from 2024 whose primary topic is `AI Benefits`. These quotes are also listed in the [topic index](../../index/by-topic/ai-benefits.md). Entry format: `SCHEMA.md`.
 
 ### Q0154
 
@@ -239,6 +239,21 @@
 - **topics**: ["AI Benefits","Human Nature & Society"]
 - **tier**: B
 - **note**: Continuing on Japan's advantage in elder-care robotics. Yomiuri Shimbun interview, published 2024-12-03.
+
+---
+
+### Q4830
+
+> Half of my share of the prize money, I donated to an organisation in Canada that trains people who live in indigenous communities on the technology of producing safe drinking water. That's good because those people will then stay in the communities and they'll have safe drinking water.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What are your plans for the prize money?'
+- **topics**: ["AI Benefits", "Human Nature & Society"]
+- **tier**: A
+- **note**: On his donation of half the prize money to safe drinking water work in Indigenous communities.
 
 ---
 

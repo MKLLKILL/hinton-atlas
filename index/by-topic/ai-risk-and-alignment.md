@@ -1,4 +1,4 @@
-# AI Risk & Alignment — 1521 quotes
+# AI Risk & Alignment — 1533 quotes
 
 > Every Hinton Atlas quote tagged `AI Risk & Alignment`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -17,6 +17,7 @@
 | [Q3678](../../quotes/2017.md#user-content-q3678) | 2017-01-18 | B | And I think there's much more important things to worry about in the short term. |
 | [Q3679](../../quotes/2017.md#user-content-q3679) | 2017-01-18 | B | Um it would be awful to have somebody like Hitler in charge of um big fleets of small ... |
 | [Q3680](../../quotes/2017.md#user-content-q3680) | 2017-01-18 | B | And we need new things like the Geneva Conventions to limit the use of autonomous weapons. |
+| [Q4804](../../quotes/2017.md#user-content-q4804) | 2017-01-30 | B | building autonomous weapons, and they are a real danger. |
 | [Q2566](../../quotes/2017.md#user-content-q2566) | 2017-04-07 | B | I think that's the scariest bit. And that's not the distant future … That's now. |
 | [Q3998](../../quotes/2017.md#user-content-q3998) | 2017-08-26 | B | The reply said there is no need to do anything about this now because the technology is a ... |
 | [Q3999](../../quotes/2017.md#user-content-q3999) | 2017-08-26 | B | But they certainly have the capacity to do this. |
@@ -415,6 +416,14 @@
 | [Q0008](../../quotes/2024/ai-risk-and-alignment.md#user-content-q0008) | 2024-12-06 | A | Anybody who says it's all going to be fine, it's crazy. Anybody who says they're ... |
 | [Q0009](../../quotes/2024/ai-risk-and-alignment.md#user-content-q0009) | 2024-12-06 | A | There aren't many examples we know of, of more intelligent things being controlled by ... |
 | [Q0032](../../quotes/2024/ai-risk-and-alignment.md#user-content-q0032) | 2024-12-06 | A | I would like to have been concerned about this existential threat sooner. I always ... |
+| [Q4816](../../quotes/2024/ai-risk-and-alignment.md#user-content-q4816) | 2024-12-06 | A | There's two kinds of risks. There's relatively short-term risks, which are very important ... |
+| [Q4818](../../quotes/2024/ai-risk-and-alignment.md#user-content-q4818) | 2024-12-06 | A | Another kind of risk is cyber-attacks, where bad actors use these big AI models for ... |
+| [Q4819](../../quotes/2024/ai-risk-and-alignment.md#user-content-q4819) | 2024-12-06 | A | Then there's designing things like Covid, which you can do much more efficiently using AI ... |
+| [Q4820](../../quotes/2024/ai-risk-and-alignment.md#user-content-q4820) | 2024-12-06 | A | It gets much easier if you release the weights of a large model. They can take a large ... |
+| [Q4821](../../quotes/2024/human-nature-and-society.md#user-content-q4821) | 2024-12-06 | A | If you train a model, suppose you're train your model to decide whether prisoners should ... |
+| [Q4822](../../quotes/2024/control-problem.md#user-content-q4822) | 2024-12-06 | A | But because we really don't know, it will make a lot of sense to do a lot of basic ... |
+| [Q4825](../../quotes/2024/ai-risk-and-alignment.md#user-content-q4825) | 2024-12-06 | A | It's very important we train them on the kind of behaviour that we would like to see in ... |
+| [Q4828](../../quotes/2024/ai-risk-and-alignment.md#user-content-q4828) | 2024-12-06 | A | But most people just don't think about that problem until it gets close, and the problem ... |
 | [Q4429](../../quotes/2024/evolving-views.md#user-content-q4429) | 2024-12-07 | B | In the same circumstances, I would do the same again. |
 | [Q4430](../../quotes/2024/ai-risk-and-alignment.md#user-content-q4430) | 2024-12-07 | B | However, I think it might have been unfortunate in that we're going to get ... |
 | [Q4431](../../quotes/2024/governance-and-regulation.md#user-content-q4431) | 2024-12-07 | B | There isn't going to be any regulation there. |
@@ -508,6 +517,9 @@
 | [Q0028](../../quotes/2025/governance-and-regulation.md#user-content-q0028) | 2025-05-15 | A | We are not going to stop AI. I think saying we should stop now that might be the rational ... |
 | [Q0030](../../quotes/2025/control-problem.md#user-content-q0030) | 2025-05-15 | A | We should be putting a lot of resources into figuring out; can we generate these hyper ... |
 | [Q0031](../../quotes/2025/timelines.md#user-content-q0031) | 2025-05-15 | A | I think it may take up to 20 years, I'd say probably within the next 20 years they get ... |
+| [Q4854](../../quotes/2025/research-career.md#user-content-q4854) | 2025-05-15 | A | Google treated me very well and the people I dealt with at Google were very nice people ... |
+| [Q4855](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4855) | 2025-05-15 | A | There's two kinds of dangers of AI. There's the kind of AI we have now being misused by ... |
+| [Q4856](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4856) | 2025-05-15 | A | Then there's things that are quite different that depend on AI itself trying to take over. |
 | [Q4134](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4134) | 2025-05-20 | B | I think at present we're like someone who's raising a very cute tiger cub. |
 | [Q4135](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4135) | 2025-05-20 | B | I think it's we're at a sort of bifocation point in history. Either we figure out how to ... |
 | [Q4138](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4138) | 2025-05-20 | B | So what I've been talking about in public mainly is the long-term risk of AI eventually ... |

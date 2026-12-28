@@ -1,6 +1,6 @@
 # Hinton Atlas — 2024, Jobs & Distribution
 
-> 19 quotes from 2024 whose primary topic is `Jobs & Distribution`. These quotes are also listed in the [topic index](../../index/by-topic/jobs-and-distribution.md). Entry format: `SCHEMA.md`.
+> 20 quotes from 2024 whose primary topic is `Jobs & Distribution`. These quotes are also listed in the [topic index](../../index/by-topic/jobs-and-distribution.md). Entry format: `SCHEMA.md`.
 
 ### Q1109
 
@@ -239,6 +239,21 @@
 - **topics**: ["Jobs & Distribution","Human Nature & Society"]
 - **tier**: B
 - **note**: Lowercase fragment as printed inside the article's quotation, preceded by Hinton predicted that AI was going to get rid of a lot more jobs than it creates. Yomiuri Shimbun interview, published 2024-12-03.
+
+---
+
+### Q4817
+
+> Some people lose their jobs and other people get rich. That's bad for society. That's one kind of risk and we need to figure out what to do about that, although it's not clear what to do.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What are the greatest risks posed by AI?'
+- **topics**: ["Jobs & Distribution", "Human Nature & Society"]
+- **tier**: A
+- **note**: On unequal sharing of AI-driven productivity gains.
 
 ---
 

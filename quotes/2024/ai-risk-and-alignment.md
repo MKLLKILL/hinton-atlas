@@ -1,6 +1,6 @@
 # Hinton Atlas — 2024, AI Risk & Alignment
 
-> 76 quotes from 2024 whose primary topic is `AI Risk & Alignment`. These quotes are also listed in the [topic index](../../index/by-topic/ai-risk-and-alignment.md). Entry format: `SCHEMA.md`.
+> 82 quotes from 2024 whose primary topic is `AI Risk & Alignment`. These quotes are also listed in the [topic index](../../index/by-topic/ai-risk-and-alignment.md). Entry format: `SCHEMA.md`.
 
 ### Q3078
 
@@ -989,6 +989,96 @@
 - **topics**: ["AI Risk & Alignment","Evolving Views"]
 - **tier**: A
 - **note**: Reflects on wishing he had worried about existential risk sooner; official Nobel interview transcript recorded 2024-12-06.
+
+---
+
+### Q4816
+
+> There's two kinds of risks. There's relatively short-term risks, which are very important and very urgent. They're mainly to do with people misusing AI. People are still in charge, but they're misusing it.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What are the greatest risks posed by AI?'
+- **topics**: ["AI Risk & Alignment", "Governance & Regulation"]
+- **tier**: A
+- **note**: On the split between short-term misuse risks and long-term risks.
+
+---
+
+### Q4818
+
+> Another kind of risk is cyber-attacks, where bad actors use these big AI models for crafting better attacks. To begin with, it's just for doing better phishing. Last year, phishing attacks went up 1,200%.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What are the greatest risks posed by AI?'
+- **topics**: ["AI Risk & Alignment", "Governance & Regulation"]
+- **tier**: A
+- **note**: On AI-assisted cyber-attacks; the 1,200% phishing figure is his.
+
+---
+
+### Q4819
+
+> Then there's designing things like Covid, which you can do much more efficiently using AI and it's soon going to be relatively easy to design things like that. That means one crazy person can cause endless chaos.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What are the greatest risks posed by AI?'
+- **topics**: ["AI Risk & Alignment", "Digital & Biological Intelligence"]
+- **tier**: A
+- **note**: On AI-assisted biological design and the resulting risk.
+
+---
+
+### Q4820
+
+> It gets much easier if you release the weights of a large model. They can take a large model, then fine tune it. People are now releasing weights of large models, which I think is crazy.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What are the greatest risks posed by AI?'
+- **topics**: ["AI Risk & Alignment", "Governance & Regulation"]
+- **tier**: A
+- **note**: On the risk created by releasing model weights for fine-tuning.
+
+---
+
+### Q4825
+
+> It's very important we train them on the kind of behaviour that we would like to see in them. At present, the big chat bots are trained on all the data they can get, which includes things like the diaries of serial killers.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What are the greatest risks posed by AI?'
+- **topics**: ["AI Risk & Alignment", "Language Models & Understanding"]
+- **tier**: A
+- **note**: On training chat bots on unfiltered text; the sentence continues with his child-rearing analogy in the next paragraph.
+
+---
+
+### Q4828
+
+> But most people just don't think about that problem until it gets close, and the problem is close now. So I wish I'd thought about that sooner.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'Looking back on your career, what could you have done differently?'
+- **topics**: ["AI Risk & Alignment", "Evolving Views"]
+- **tier**: A
+- **note**: On the delay in taking the existential risk seriously.
 
 ---
 

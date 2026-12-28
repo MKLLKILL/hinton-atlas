@@ -1,4 +1,4 @@
-# Memory — 115 quotes
+# Memory — 116 quotes
 
 > Every Hinton Atlas quote tagged `Memory`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -66,6 +66,7 @@
 | [Q3178](../../quotes/2024/memory.md#user-content-q3178) | 2024-03-15 | B | There's no sharp line between making stuff up and remembering it. |
 | [Q3179](../../quotes/2024/memory.md#user-content-q3179) | 2024-03-15 | B | So when we recall things that happened a long time ago, we're actually making up stuff ... |
 | [Q0155](../../quotes/2024/ai-benefits.md#user-content-q0155) | 2024-05-31 | B | I would really love it if my family doctor had seen a hundred million patients and could ... |
+| [Q4809](../../quotes/2024/memory.md#user-content-q4809) | 2024-12-06 | A | Holograms had just been invented. This would've been about 1965. He got very interested ... |
 | [Q0172](../../quotes/2024/memory.md#user-content-q0172) | 2024-12-08 | B | Now Hopfield proposed that a good way to use such networks is to make the energy minima ... |
 | [Q0193](../../quotes/2024/learning-algorithms.md#user-content-q0193) | 2024-12-08 | B | The idea of using unlearning during sleep, though, to get an algorithm that's more ... |
 | [Q0194](../../quotes/2024/learning-algorithms.md#user-content-q0194) | 2024-12-08 | B | And I'm still optimistic that when we do eventually understand how the brain learns, it ... |

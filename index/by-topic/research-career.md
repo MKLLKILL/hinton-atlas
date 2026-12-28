@@ -1,4 +1,4 @@
-# Research Career — 413 quotes
+# Research Career — 434 quotes
 
 > Every Hinton Atlas quote tagged `Research Career`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -268,6 +268,11 @@
 | [Q3344](../../quotes/2024/research-career.md#user-content-q3344) | 2024-10-10 | B | At times like this, you remember the people who helped you most when things were very ... |
 | [Q3348](../../quotes/2024/research-career.md#user-content-q3348) | 2024-12-04 | B | There were many times when I could easily have given up and sort of joined the mainstream. |
 | [Q3349](../../quotes/2024/research-career.md#user-content-q3349) | 2024-12-04 | B | But I think my experience as a child made me far more resistant to that. |
+| [Q4806](../../quotes/2024/uncertainty.md#user-content-q4806) | 2024-12-06 | A | So I did a bit of statistical reasoning, and the statistical reasoning goes like this ... |
+| [Q4809](../../quotes/2024/memory.md#user-content-q4809) | 2024-12-06 | A | Holograms had just been invented. This would've been about 1965. He got very interested ... |
+| [Q4810](../../quotes/2024/research-career.md#user-content-q4810) | 2024-12-06 | A | I had actually a couple of things happened when I was very young that helped. One was my ... |
+| [Q4832](../../quotes/2024/research-career.md#user-content-q4832) | 2024-12-06 | A | The other half, back in the 1980s, I worked with someone called Terry Sinofsky, who was ... |
+| [Q4834](../../quotes/2024/independent-thinking.md#user-content-q4834) | 2024-12-06 | A | You should just ignore what other people say. I'm very good at ignoring what other people ... |
 | [Q4429](../../quotes/2024/evolving-views.md#user-content-q4429) | 2024-12-07 | B | In the same circumstances, I would do the same again. |
 | [Q0173](../../quotes/2024/ai-history.md#user-content-q0173) | 2024-12-08 | B | Terry Sejnowski and I, Terry was a student of Hopfield's, proposed a different use for ... |
 | [Q0180](../../quotes/2024/research-career.md#user-content-q0180) | 2024-12-08 | B | While this initially seemed like an extremely difficult problem, Terry Sejnowski and I ... |
@@ -324,6 +329,22 @@
 | [Q4054](../../quotes/2025/research-career.md#user-content-q4054) | 2025-05 | B | He deserves it. |
 | [Q0016](../../quotes/2025/education-and-research-method.md#user-content-q0016) | 2025-05-15 | A | If you look at my academic history at Cambridge, I switched subjects every year and it ... |
 | [Q0017](../../quotes/2025/education-and-research-method.md#user-content-q0017) | 2025-05-15 | A | I think a lot of original research will continue to be done at universities. Because I ... |
+| [Q4835](../../quotes/2025/research-career.md#user-content-q4835) | 2025-05-15 | A | I felt a lot of pressure to become a scientist. I was expected to become a scientist, but ... |
+| [Q4837](../../quotes/2025/research-career.md#user-content-q4837) | 2025-05-15 | A | When I was little, I wanted to be an entomologist because my father was an entomologist. |
+| [Q4838](../../quotes/2025/research-career.md#user-content-q4838) | 2025-05-15 | A | Not until I was late in my teens did I want to break away and do something different ... |
+| [Q4839](../../quotes/2025/research-career.md#user-content-q4839) | 2025-05-15 | A | You went to lectures in the morning, did experiments in the afternoon, and then in the ... |
+| [Q4840](../../quotes/2025/research-career.md#user-content-q4840) | 2025-05-15 | A | After a month I just got totally fed up with it and I left Cambridge. That was the first ... |
+| [Q4841](../../quotes/2025/research-career.md#user-content-q4841) | 2025-05-15 | A | I went to London and got several different menial jobs in order to pay the rent on an ... |
+| [Q4842](../../quotes/2025/analogy.md#user-content-q4842) | 2025-05-15 | A | What they actually do is decide are you going to have cheap door handles or cheap ... |
+| [Q4843](../../quotes/2025/education-and-research-method.md#user-content-q4843) | 2025-05-15 | A | At the end of the physiology course there was a section which I was really looking ... |
+| [Q4844](../../quotes/2025/education-and-research-method.md#user-content-q4844) | 2025-05-15 | A | I did a year of philosophy and basically developed antibodies to philosophy. |
+| [Q4845](../../quotes/2025/research-career.md#user-content-q4845) | 2025-05-15 | A | I thought psychologists would tell us how people worked and instead it was rats in mazes ... |
+| [Q4848](../../quotes/2025/education-and-research-method.md#user-content-q4848) | 2025-05-15 | A | I've always envied people who can just read a lot of stuff. If I start reading a ... |
+| [Q4850](../../quotes/2025/human-nature-and-society.md#user-content-q4850) | 2025-05-15 | A | My children are both adopted and that changes the imposition of expectations somewhat. I ... |
+| [Q4851](../../quotes/2025/research-career.md#user-content-q4851) | 2025-05-15 | A | I guess I need two things. I need smart other people to talk to who know things I don't ... |
+| [Q4852](../../quotes/2025/research-career.md#user-content-q4852) | 2025-05-15 | A | At universities, if you have a PhD student, you are stuck with them and they're stuck ... |
+| [Q4853](../../quotes/2025/research-career.md#user-content-q4853) | 2025-05-15 | A | I think actually for fundamental original research, universities are better than the big ... |
+| [Q4854](../../quotes/2025/research-career.md#user-content-q4854) | 2025-05-15 | A | Google treated me very well and the people I dealt with at Google were very nice people ... |
 | [Q4142](../../quotes/2025/ai-history.md#user-content-q4142) | 2025-05-20 | B | Um I mainly left because I was 75 and I decided I would retire at 75 and the precise ... |
 | [Q4147](../../quotes/2025/research-career.md#user-content-q4147) | 2025-05-20 | B | It's a lot of curiosity combined with a remarkable ability to ignore what other people ... |
 | [Q4148](../../quotes/2025/research-career.md#user-content-q4148) | 2025-05-20 | B | So that's why I set up the company so that I could deal with that problem. And so if it ... |

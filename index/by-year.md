@@ -1,6 +1,6 @@
 # Quotes by year
 
-> 4803 quotes, 1986-10-09 — 2026-12-27. 25 quotes carry no date. Every quote lives in exactly one page. Years with more than 300 quotes are split into one page per primary topic, and no page holds more than 300 quotes.
+> 4858 quotes, 1986-10-09 — 2026-12-27. 25 quotes carry no date. Every quote lives in exactly one page. Years with more than 300 quotes are split into one page per primary topic, and no page holds more than 300 quotes.
 
 [Back to index](README.md) — [topics](by-topic.md) — [sources](by-source.md) — [JSONL](../data/quotes.jsonl)
 
@@ -37,7 +37,7 @@
 | 2014 | - | 62 | [2014](../quotes/2014.md) |
 | 2015 | - | 36 | [2015](../quotes/2015.md) |
 | 2016 | - | 134 | [2016](../quotes/2016.md) |
-| 2017 | - | 161 | [2017](../quotes/2017.md) |
+| 2017 | - | 163 | [2017](../quotes/2017.md) |
 | 2018 | - | 64 | [2018](../quotes/2018.md) |
 | 2019 | - | 182 | [2019](../quotes/2019.md) |
 | 2020 | - | 96 | [2020](../quotes/2020.md) |
@@ -64,47 +64,47 @@
 | 2023 | Research Career | 38 | [research-career](../quotes/2023/research-career.md) |
 | 2023 | Timelines | 22 | [timelines](../quotes/2023/timelines.md) |
 | 2023 | Uncertainty | 24 | [uncertainty](../quotes/2023/uncertainty.md) |
-| 2024 | AI Benefits | 22 | [ai-benefits](../quotes/2024/ai-benefits.md) |
-| 2024 | AI History | 34 | [ai-history](../quotes/2024/ai-history.md) |
-| 2024 | AI Risk & Alignment | 76 | [ai-risk-and-alignment](../quotes/2024/ai-risk-and-alignment.md) |
-| 2024 | Analogy | 15 | [analogy](../quotes/2024/analogy.md) |
+| 2024 | AI Benefits | 23 | [ai-benefits](../quotes/2024/ai-benefits.md) |
+| 2024 | AI History | 37 | [ai-history](../quotes/2024/ai-history.md) |
+| 2024 | AI Risk & Alignment | 82 | [ai-risk-and-alignment](../quotes/2024/ai-risk-and-alignment.md) |
+| 2024 | Analogy | 18 | [analogy](../quotes/2024/analogy.md) |
 | 2024 | Consciousness & Experience | 14 | [consciousness-and-experience](../quotes/2024/consciousness-and-experience.md) |
-| 2024 | Control Problem | 15 | [control-problem](../quotes/2024/control-problem.md) |
+| 2024 | Control Problem | 16 | [control-problem](../quotes/2024/control-problem.md) |
 | 2024 | Digital & Biological Intelligence | 15 | [digital-and-biological-intelligence](../quotes/2024/digital-and-biological-intelligence.md) |
 | 2024 | Distillation | 3 | [distillation](../quotes/2024/distillation.md) |
 | 2024 | Education & Research Method | 15 | [education-and-research-method](../quotes/2024/education-and-research-method.md) |
 | 2024 | Evolving Views | 5 | [evolving-views](../quotes/2024/evolving-views.md) |
 | 2024 | Governance & Regulation | 28 | [governance-and-regulation](../quotes/2024/governance-and-regulation.md) |
-| 2024 | Human Nature & Society | 9 | [human-nature-and-society](../quotes/2024/human-nature-and-society.md) |
-| 2024 | Independent Thinking | 2 | [independent-thinking](../quotes/2024/independent-thinking.md) |
-| 2024 | Jobs & Distribution | 19 | [jobs-and-distribution](../quotes/2024/jobs-and-distribution.md) |
-| 2024 | Language Models & Understanding | 29 | [language-models-and-understanding](../quotes/2024/language-models-and-understanding.md) |
+| 2024 | Human Nature & Society | 13 | [human-nature-and-society](../quotes/2024/human-nature-and-society.md) |
+| 2024 | Independent Thinking | 5 | [independent-thinking](../quotes/2024/independent-thinking.md) |
+| 2024 | Jobs & Distribution | 20 | [jobs-and-distribution](../quotes/2024/jobs-and-distribution.md) |
+| 2024 | Language Models & Understanding | 30 | [language-models-and-understanding](../quotes/2024/language-models-and-understanding.md) |
 | 2024 | Learning Algorithms | 17 | [learning-algorithms](../quotes/2024/learning-algorithms.md) |
-| 2024 | Memory | 5 | [memory](../quotes/2024/memory.md) |
+| 2024 | Memory | 6 | [memory](../quotes/2024/memory.md) |
 | 2024 | Mortal Computers | 5 | [mortal-computers](../quotes/2024/mortal-computers.md) |
-| 2024 | Research Career | 24 | [research-career](../quotes/2024/research-career.md) |
-| 2024 | Timelines | 18 | [timelines](../quotes/2024/timelines.md) |
-| 2024 | Uncertainty | 6 | [uncertainty](../quotes/2024/uncertainty.md) |
+| 2024 | Research Career | 26 | [research-career](../quotes/2024/research-career.md) |
+| 2024 | Timelines | 19 | [timelines](../quotes/2024/timelines.md) |
+| 2024 | Uncertainty | 8 | [uncertainty](../quotes/2024/uncertainty.md) |
 | 2025 | AI Benefits | 52 | [ai-benefits](../quotes/2025/ai-benefits.md) |
 | 2025 | AI History | 62 | [ai-history](../quotes/2025/ai-history.md) |
-| 2025 | AI Risk & Alignment | 182 | [ai-risk-and-alignment](../quotes/2025/ai-risk-and-alignment.md) |
-| 2025 | Analogy | 29 | [analogy](../quotes/2025/analogy.md) |
+| 2025 | AI Risk & Alignment | 184 | [ai-risk-and-alignment](../quotes/2025/ai-risk-and-alignment.md) |
+| 2025 | Analogy | 31 | [analogy](../quotes/2025/analogy.md) |
 | 2025 | Consciousness & Experience | 42 | [consciousness-and-experience](../quotes/2025/consciousness-and-experience.md) |
 | 2025 | Control Problem | 64 | [control-problem](../quotes/2025/control-problem.md) |
 | 2025 | Digital & Biological Intelligence | 50 | [digital-and-biological-intelligence](../quotes/2025/digital-and-biological-intelligence.md) |
 | 2025 | Distillation | 6 | [distillation](../quotes/2025/distillation.md) |
-| 2025 | Education & Research Method | 37 | [education-and-research-method](../quotes/2025/education-and-research-method.md) |
+| 2025 | Education & Research Method | 40 | [education-and-research-method](../quotes/2025/education-and-research-method.md) |
 | 2025 | Evolving Views | 15 | [evolving-views](../quotes/2025/evolving-views.md) |
 | 2025 | Governance & Regulation | 76 | [governance-and-regulation](../quotes/2025/governance-and-regulation.md) |
-| 2025 | Human Nature & Society | 41 | [human-nature-and-society](../quotes/2025/human-nature-and-society.md) |
-| 2025 | Independent Thinking | 3 | [independent-thinking](../quotes/2025/independent-thinking.md) |
+| 2025 | Human Nature & Society | 44 | [human-nature-and-society](../quotes/2025/human-nature-and-society.md) |
+| 2025 | Independent Thinking | 4 | [independent-thinking](../quotes/2025/independent-thinking.md) |
 | 2025 | Jobs & Distribution | 56 | [jobs-and-distribution](../quotes/2025/jobs-and-distribution.md) |
-| 2025 | Language Models & Understanding | 107 | [language-models-and-understanding](../quotes/2025/language-models-and-understanding.md) |
+| 2025 | Language Models & Understanding | 109 | [language-models-and-understanding](../quotes/2025/language-models-and-understanding.md) |
 | 2025 | Learning Algorithms | 39 | [learning-algorithms](../quotes/2025/learning-algorithms.md) |
 | 2025 | Memory | 17 | [memory](../quotes/2025/memory.md) |
 | 2025 | Mortal Computers | 10 | [mortal-computers](../quotes/2025/mortal-computers.md) |
 | 2025 | Recursive Self-Improvement | 2 | [recursive-self-improvement](../quotes/2025/recursive-self-improvement.md) |
-| 2025 | Research Career | 35 | [research-career](../quotes/2025/research-career.md) |
+| 2025 | Research Career | 46 | [research-career](../quotes/2025/research-career.md) |
 | 2025 | Timelines | 43 | [timelines](../quotes/2025/timelines.md) |
 | 2025 | Uncertainty | 30 | [uncertainty](../quotes/2025/uncertainty.md) |
 | 2026 | AI Benefits | 54 | [ai-benefits](../quotes/2026/ai-benefits.md) |

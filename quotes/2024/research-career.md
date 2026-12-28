@@ -1,6 +1,6 @@
 # Hinton Atlas — 2024, Research Career
 
-> 24 quotes from 2024 whose primary topic is `Research Career`. These quotes are also listed in the [topic index](../../index/by-topic/research-career.md). Entry format: `SCHEMA.md`.
+> 26 quotes from 2024 whose primary topic is `Research Career`. These quotes are also listed in the [topic index](../../index/by-topic/research-career.md). Entry format: `SCHEMA.md`.
 
 ### Q0147
 
@@ -299,6 +299,36 @@
 - **topics**: ["Research Career","Independent Thinking"]
 - **tier**: B
 - **note**: On how his childhood made him resistant to following the mainstream.
+
+---
+
+### Q4810
+
+> I had actually a couple of things happened when I was very young that helped. One was my parents who were both atheists sent me to a Christian school, a Christian private school, from the age of seven. Everybody at the school believed in God. The teachers believed in God and the other kids believed in God.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What personal qualities are important in succeeding as a scientist?'
+- **topics**: ["Research Career", "Independent Thinking"]
+- **tier**: A
+- **note**: On the Christian school that hardened him against majority opinion; the singular 'my parents' is as printed.
+
+---
+
+### Q4832
+
+> The other half, back in the 1980s, I worked with someone called Terry Sinofsky, who was actually a student of Hopfield's, on this theory of Boltzmann machines. We worked on it equally.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What are your plans for the prize money?'
+- **topics**: ["Research Career", "AI History"]
+- **tier**: A
+- **note**: On his shared work with Terry Sinofsky on Boltzmann machines and the prize set up in his name.
 
 ---
 

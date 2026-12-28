@@ -1,4 +1,4 @@
-# Human Nature & Society — 829 quotes
+# Human Nature & Society — 843 quotes
 
 > Every Hinton Atlas quote tagged `Human Nature & Society`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -287,6 +287,13 @@
 | [Q3204](../../quotes/2024/jobs-and-distribution.md#user-content-q3204) | 2024-12-03 | B | individuals get poorer because they lose their jobs. |
 | [Q3345](../../quotes/2024/ai-risk-and-alignment.md#user-content-q3345) | 2024-12-04 | B | It will be useful when I talk about AI risks. |
 | [Q3346](../../quotes/2024/ai-risk-and-alignment.md#user-content-q3346) | 2024-12-04 | B | It will make people take me more seriously. |
+| [Q4811](../../quotes/2024/independent-thinking.md#user-content-q4811) | 2024-12-06 | A | It seemed to me it was just obvious nonsense, and it turns out I was right. That ... |
+| [Q4817](../../quotes/2024/jobs-and-distribution.md#user-content-q4817) | 2024-12-06 | A | Some people lose their jobs and other people get rich. That's bad for society. That's one ... |
+| [Q4821](../../quotes/2024/human-nature-and-society.md#user-content-q4821) | 2024-12-06 | A | If you train a model, suppose you're train your model to decide whether prisoners should ... |
+| [Q4824](../../quotes/2024/human-nature-and-society.md#user-content-q4824) | 2024-12-06 | A | So making these systems behave in a reasonable way, is much like making a child behave in ... |
+| [Q4829](../../quotes/2024/human-nature-and-society.md#user-content-q4829) | 2024-12-06 | A | The scientists still disagree. There's still some scientists who say these big chaps ... |
+| [Q4830](../../quotes/2024/ai-benefits.md#user-content-q4830) | 2024-12-06 | A | Half of my share of the prize money, I donated to an organisation in Canada that trains ... |
+| [Q4831](../../quotes/2024/human-nature-and-society.md#user-content-q4831) | 2024-12-06 | A | It's ridiculous at this time, in a rich country like Canada that for example, in Ontario ... |
 | [Q4432](../../quotes/2024/governance-and-regulation.md#user-content-q4432) | 2024-12-07 | B | Governments are unwilling to regulate themselves, when it comes to lethal autonomous ... |
 | [Q1502](../../quotes/2024/consciousness-and-experience.md#user-content-q1502) | 2024-12-12 | B | Now, the issue the big issue about whether they're conscious or sentient or have ... |
 | [Q1504](../../quotes/2024/consciousness-and-experience.md#user-content-q1504) | 2024-12-12 | B | And the chatbot says, "Oh, I see. The prism bent the light rays. So, the object's ... |
@@ -343,6 +350,13 @@
 | [Q0372](../../quotes/2025/human-nature-and-society.md#user-content-q0372) | 2025-04-26 | B | I don't despair, but mainly because even I find it very hard to take it seriously. Ah ... |
 | [Q4383](../../quotes/2025/human-nature-and-society.md#user-content-q4383) | 2025-04-28 | A | Researchgate sent me a fake paper called "The AI Health Revolution: Personalizing Care ... |
 | [Q4052](../../quotes/2025/research-career.md#user-content-q4052) | 2025-05 | B | He puts his whole life into brain science. |
+| [Q4835](../../quotes/2025/research-career.md#user-content-q4835) | 2025-05-15 | A | I felt a lot of pressure to become a scientist. I was expected to become a scientist, but ... |
+| [Q4836](../../quotes/2025/human-nature-and-society.md#user-content-q4836) | 2025-05-15 | A | My sister often said that he would've loved us more if we had six legs. |
+| [Q4837](../../quotes/2025/research-career.md#user-content-q4837) | 2025-05-15 | A | When I was little, I wanted to be an entomologist because my father was an entomologist. |
+| [Q4841](../../quotes/2025/research-career.md#user-content-q4841) | 2025-05-15 | A | I went to London and got several different menial jobs in order to pay the rent on an ... |
+| [Q4845](../../quotes/2025/research-career.md#user-content-q4845) | 2025-05-15 | A | I thought psychologists would tell us how people worked and instead it was rats in mazes ... |
+| [Q4849](../../quotes/2025/human-nature-and-society.md#user-content-q4849) | 2025-05-15 | A | She said, 'You are down early, dad'. I said 'Yes, I think I figured out how the brain ... |
+| [Q4850](../../quotes/2025/human-nature-and-society.md#user-content-q4850) | 2025-05-15 | A | My children are both adopted and that changes the imposition of expectations somewhat. I ... |
 | [Q4140](../../quotes/2025/jobs-and-distribution.md#user-content-q4140) | 2025-05-20 | B | There's a risk of joblessness, of course, and that will cause a bigger gap between rich ... |
 | [Q4141](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4141) | 2025-05-20 | B | And it turns out GPT4 with with access to your Facebook page is much better at persuading ... |
 | [Q4151](../../quotes/2025/governance-and-regulation.md#user-content-q4151) | 2025-05-20 | B | Um, it would be nice if you could not scare the kids, but scare the politicians so they ... |

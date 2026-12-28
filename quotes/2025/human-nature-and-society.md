@@ -1,6 +1,6 @@
 # Hinton Atlas — 2025, Human Nature & Society
 
-> 41 quotes from 2025 whose primary topic is `Human Nature & Society`. These quotes are also listed in the [topic index](../../index/by-topic/human-nature-and-society.md). Entry format: `SCHEMA.md`.
+> 44 quotes from 2025 whose primary topic is `Human Nature & Society`. These quotes are also listed in the [topic index](../../index/by-topic/human-nature-and-society.md). Entry format: `SCHEMA.md`.
 
 ### Q3332
 
@@ -164,6 +164,51 @@
 - **topics**: ["Human Nature & Society","Education & Research Method"]
 - **tier**: A
 - **note**: Posted from @geoffreyhinton; text verified in the archived TwStalker mirror snapshot of 2025-07-19 (post id 1916912033280262458, dated 2025-04-28 via its snowflake id). Flags a fake paper attributed to him and Yann LeCun.
+
+---
+
+### Q4836
+
+> My sister often said that he would've loved us more if we had six legs.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, answer on his father's entomology
+- **topics**: ["Human Nature & Society", "Analogy"]
+- **tier**: A
+- **note**: His sister's joke about their entomologist father.
+
+---
+
+### Q4849
+
+> She said, 'You are down early, dad'. I said 'Yes, I think I figured out how the brain works!' And my daughter said, 'Oh no dad, not again'.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, on his daughter and his breakfast announcements
+- **topics**: ["Human Nature & Society", "Analogy"]
+- **tier**: A
+- **note**: On his daughter's reaction to his work on the brain; the single quotation marks are as printed in the transcript.
+
+---
+
+### Q4850
+
+> My children are both adopted and that changes the imposition of expectations somewhat. I think that made a difference.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, on bringing up his children
+- **topics**: ["Human Nature & Society", "Research Career"]
+- **tier**: A
+- **note**: On adoption and its effect on the expectations placed on his children.
 
 ---
 

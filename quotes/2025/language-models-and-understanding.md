@@ -1,6 +1,6 @@
 # Hinton Atlas — 2025, Language Models & Understanding
 
-> 107 quotes from 2025 whose primary topic is `Language Models & Understanding`. These quotes are also listed in the [topic index](../../index/by-topic/language-models-and-understanding.md). Entry format: `SCHEMA.md`.
+> 109 quotes from 2025 whose primary topic is `Language Models & Understanding`. These quotes are also listed in the [topic index](../../index/by-topic/language-models-and-understanding.md). Entry format: `SCHEMA.md`.
 
 ### Q1712
 
@@ -254,6 +254,36 @@
 - **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
 - **tier**: A
 - **note**: On how LLMs model language; he argues critics lack a workable alternative theory.
+
+---
+
+### Q4857
+
+> It's just a statistical trick using correlations. That belief gets a bit thin when you have arguments with it and it starts beating you at the arguments.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, on the claim that language models do not understand
+- **topics**: ["Language Models & Understanding", "Independent Thinking"]
+- **tier**: A
+- **note**: On the 'just a statistical trick' argument and its weakness under argument.
+
+---
+
+### Q4858
+
+> It's quite satisfying to get the large language models explaining to the critics of large language models why they're wrong.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, on the game he plays with critics' statements
+- **topics**: ["Language Models & Understanding", "Independent Thinking"]
+- **tier**: A
+- **note**: On his game of feeding critics' statements back to a language model.
 
 ---
 

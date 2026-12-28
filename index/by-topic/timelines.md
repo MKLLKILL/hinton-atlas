@@ -1,4 +1,4 @@
-# Timelines — 383 quotes
+# Timelines — 384 quotes
 
 > Every Hinton Atlas quote tagged `Timelines`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -125,6 +125,7 @@
 | [Q1702](../../quotes/2024/control-problem.md#user-content-q1702) | 2024-10-29 | B | The question is, can we ensure it never wants to take control? Because if it wants to ... |
 | [Q3199](../../quotes/2024/timelines.md#user-content-q3199) | 2024-12-03 | B | It's quite likely that China will take the lead from the U.S., maybe not for 20 years or ... |
 | [Q3202](../../quotes/2024/timelines.md#user-content-q3202) | 2024-12-03 | B | within 20 years, we'll have things at least as smart as people, and probably smarter. |
+| [Q4826](../../quotes/2024/timelines.md#user-content-q4826) | 2024-12-06 | A | It may be much longer, it's just possible it's a bit shorter. But I think it's quite ... |
 | [Q4430](../../quotes/2024/ai-risk-and-alignment.md#user-content-q4430) | 2024-12-07 | B | However, I think it might have been unfortunate in that we're going to get ... |
 | [Q1498](../../quotes/2024/ai-history.md#user-content-q1498) | 2024-12-12 | B | So, for me, seeing that that symbolic approach just didn't make sense, I thought that as ... |
 | [Q1499](../../quotes/2024/timelines.md#user-content-q1499) | 2024-12-12 | B | By 2023, I was worried that it might only take like 5 to 20 years, and it might be much ... |

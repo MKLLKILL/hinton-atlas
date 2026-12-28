@@ -1,4 +1,4 @@
-# Jobs & Distribution — 235 quotes
+# Jobs & Distribution — 238 quotes
 
 > Every Hinton Atlas quote tagged `Jobs & Distribution`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -53,6 +53,8 @@
 | [Q1698](../../quotes/2024/jobs-and-distribution.md#user-content-q1698) | 2024-10-29 | B | Potentially, it's very big. You make it so (that) average human intelligence isn't worth ... |
 | [Q1699](../../quotes/2024/jobs-and-distribution.md#user-content-q1699) | 2024-10-29 | B | Journalists are in trouble. |
 | [Q3204](../../quotes/2024/jobs-and-distribution.md#user-content-q3204) | 2024-12-03 | B | individuals get poorer because they lose their jobs. |
+| [Q4817](../../quotes/2024/jobs-and-distribution.md#user-content-q4817) | 2024-12-06 | A | Some people lose their jobs and other people get rich. That's bad for society. That's one ... |
+| [Q4831](../../quotes/2024/human-nature-and-society.md#user-content-q4831) | 2024-12-06 | A | It's ridiculous at this time, in a rich country like Canada that for example, in Ontario ... |
 | [Q1505](../../quotes/2024/ai-benefits.md#user-content-q1505) | 2024-12-12 | B | It's going to increase productivity in almost every company cuz anytime you want to ... |
 | [Q1512](../../quotes/2024/ai-benefits.md#user-content-q1512) | 2024-12-12 | B | And AI will be able to, not yet, but it will in a few years, be able to have intelligent ... |
 | [Q1143](../../quotes/2024/jobs-and-distribution.md#user-content-q1143) | 2024-12-17 | B | And what'll happen is one person with an AI assistant will be doing the jobs that 10 ... |
@@ -64,6 +66,7 @@
 | [Q0355](../../quotes/2025/jobs-and-distribution.md#user-content-q0355) | 2025-04-26 | B | No, I'm thinking it will be a big concern. AI's got so much better in the last few years ... |
 | [Q0356](../../quotes/2025/jobs-and-distribution.md#user-content-q0356) | 2025-04-26 | B | It ought to be that if you can increase productivity, everybody benefits. Um the people ... |
 | [Q0357](../../quotes/2025/jobs-and-distribution.md#user-content-q0357) | 2025-04-26 | B | We know what's going to happen is the extremely rich are going to get even more extremely ... |
+| [Q4853](../../quotes/2025/research-career.md#user-content-q4853) | 2025-05-15 | A | I think actually for fundamental original research, universities are better than the big ... |
 | [Q4140](../../quotes/2025/jobs-and-distribution.md#user-content-q4140) | 2025-05-20 | B | There's a risk of joblessness, of course, and that will cause a bigger gap between rich ... |
 | [Q4150](../../quotes/2025/jobs-and-distribution.md#user-content-q4150) | 2025-05-20 | B | There are other jobs which are very elastic like for example suppose you could make an AI ... |
 | [Q4527](../../quotes/2025/ai-benefits.md#user-content-q4527) | 2025-05-27 | B | Already, AI systems are a bit better than doctors at diagnosing difficult cases. And if ... |

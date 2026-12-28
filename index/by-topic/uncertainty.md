@@ -1,4 +1,4 @@
-# Uncertainty — 438 quotes
+# Uncertainty — 441 quotes
 
 > Every Hinton Atlas quote tagged `Uncertainty`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -212,6 +212,9 @@
 | [Q1700](../../quotes/2024/uncertainty.md#user-content-q1700) | 2024-10-29 | B | It's very hard to model what's going to happen with AI by looking at what's happened to ... |
 | [Q3202](../../quotes/2024/timelines.md#user-content-q3202) | 2024-12-03 | B | within 20 years, we'll have things at least as smart as people, and probably smarter. |
 | [Q0008](../../quotes/2024/ai-risk-and-alignment.md#user-content-q0008) | 2024-12-06 | A | Anybody who says it's all going to be fine, it's crazy. Anybody who says they're ... |
+| [Q4806](../../quotes/2024/uncertainty.md#user-content-q4806) | 2024-12-06 | A | So I did a bit of statistical reasoning, and the statistical reasoning goes like this ... |
+| [Q4807](../../quotes/2024/uncertainty.md#user-content-q4807) | 2024-12-06 | A | Now you've got, it's a million times more likely that this is a dream than that it's ... |
+| [Q4808](../../quotes/2024/analogy.md#user-content-q4808) | 2024-12-06 | A | I thought it might be like those dreams you have when you're younger that you can fly and ... |
 | [Q1508](../../quotes/2024/control-problem.md#user-content-q1508) | 2024-12-12 | B | If we can't keep control, that might be the end of humanity. If we can keep control, it ... |
 | [Q1513](../../quotes/2024/ai-risk-and-alignment.md#user-content-q1513) | 2024-12-12 | B | And then there's pessimists like Eliezer Yudkowsky who think it's almost certainly going ... |
 | [Q1514](../../quotes/2024/ai-risk-and-alignment.md#user-content-q1514) | 2024-12-12 | B | We don't know if we can prevent AIs taking over. Um, we should be doing a lot of research ... |

@@ -1,6 +1,6 @@
 # Hinton Atlas — 2025, Education & Research Method
 
-> 37 quotes from 2025 whose primary topic is `Education & Research Method`. These quotes are also listed in the [topic index](../../index/by-topic/education-and-research-method.md). Entry format: `SCHEMA.md`.
+> 40 quotes from 2025 whose primary topic is `Education & Research Method`. These quotes are also listed in the [topic index](../../index/by-topic/education-and-research-method.md). Entry format: `SCHEMA.md`.
 
 ### Q0258
 
@@ -224,6 +224,51 @@
 - **topics**: ["Education & Research Method","Independent Thinking"]
 - **tier**: A
 - **note**: On his habit of getting sidetracked by questions, from the passage about the cooling coffee-cup question.
+
+---
+
+### Q4843
+
+> At the end of the physiology course there was a section which I was really looking forward to about the central nervous system and I thought they would tell us how it worked.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, answer on switching from physiology
+- **topics**: ["Education & Research Method", "Research Career"]
+- **tier**: A
+- **note**: On the physiology course that disappointed him.
+
+---
+
+### Q4844
+
+> I did a year of philosophy and basically developed antibodies to philosophy.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, answer on switching to philosophy
+- **topics**: ["Education & Research Method", "Research Career"]
+- **tier**: A
+- **note**: On his philosophy year at Cambridge.
+
+---
+
+### Q4848
+
+> I've always envied people who can just read a lot of stuff. If I start reading a scientific paper, I keep getting sidetracked. It takes me a whole day to get through a scientific paper because I'll read a little bit, then think, wait a minute or it'll remind me of something else.
+
+- **date**: 2025-05-15
+- **venue**: Nobel Prize Conversations (Nobel Prize Outreach)
+- **medium**: podcast
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/podcast/
+- **locator**: Transcript, on getting sidetracked while reading
+- **topics**: ["Education & Research Method", "Research Career"]
+- **tier**: A
+- **note**: On how his own reading habits slow him down.
 
 ---
 

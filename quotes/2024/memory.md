@@ -1,6 +1,6 @@
 # Hinton Atlas — 2024, Memory
 
-> 5 quotes from 2024 whose primary topic is `Memory`. These quotes are also listed in the [topic index](../../index/by-topic/memory.md). Entry format: `SCHEMA.md`.
+> 6 quotes from 2024 whose primary topic is `Memory`. These quotes are also listed in the [topic index](../../index/by-topic/memory.md). Entry format: `SCHEMA.md`.
 
 ### Q1107
 
@@ -44,6 +44,21 @@
 - **topics**: ["Memory","Human Nature & Society"]
 - **tier**: B
 - **note**: Elaborating on confabulation in human memory. RNZ Nine to Noon interview report, published 2024-03-15.
+
+---
+
+### Q4809
+
+> Holograms had just been invented. This would've been about 1965. He got very interested in the idea that came from a psychologist called Lashley. The memories were distributed across many neurons and I got very interested in that.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What made you interested in studying AI?'
+- **topics**: ["Memory", "Research Career"]
+- **tier**: A
+- **note**: On the high-school friend's talk about holographic memory that set him on the brain.
 
 ---
 

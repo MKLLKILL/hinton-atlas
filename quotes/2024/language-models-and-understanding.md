@@ -1,6 +1,6 @@
 # Hinton Atlas — 2024, Language Models & Understanding
 
-> 29 quotes from 2024 whose primary topic is `Language Models & Understanding`. These quotes are also listed in the [topic index](../../index/by-topic/language-models-and-understanding.md). Entry format: `SCHEMA.md`.
+> 30 quotes from 2024 whose primary topic is `Language Models & Understanding`. These quotes are also listed in the [topic index](../../index/by-topic/language-models-and-understanding.md). Entry format: `SCHEMA.md`.
 
 ### Q1104
 
@@ -314,6 +314,21 @@
 - **topics**: ["Language Models & Understanding","Timelines","Evolving Views"]
 - **tier**: B
 - **note**: On expectations a decade earlier that language models could not answer any question; interview date not stated, published 2024-10-14.
+
+---
+
+### Q4823
+
+> They're not like computer code. People refer to them sometimes as computer programs. They're not computer programs at all. You write a computer program to tell a neural network how to learn a simulated neural network. But once it starts learning, it extracts structure from data.
+
+- **date**: 2024-12-06
+- **venue**: Nobel Prize interview with Geoffrey Hinton (Stockholm)
+- **medium**: interview
+- **source_url**: https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/
+- **locator**: Section 'What are the greatest risks posed by AI?'
+- **topics**: ["Language Models & Understanding", "AI History"]
+- **tier**: A
+- **note**: On why he does not treat learned systems as ordinary computer programs.
 
 ---
 

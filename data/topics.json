@@ -4,29 +4,29 @@
     "AI Benefits": {
       "slug": "ai-benefits",
       "kind": "cluster",
-      "quotes": 351,
-      "primary": 170,
+      "quotes": 353,
+      "primary": 172,
       "index": "index/by-topic/ai-benefits.md"
     },
     "AI History": {
       "slug": "ai-history",
       "kind": "cluster",
-      "quotes": 786,
-      "primary": 348,
+      "quotes": 793,
+      "primary": 351,
       "index": "index/by-topic/ai-history.md"
     },
     "AI Risk & Alignment": {
       "slug": "ai-risk-and-alignment",
       "kind": "cluster",
-      "quotes": 1521,
-      "primary": 791,
+      "quotes": 1533,
+      "primary": 800,
       "index": "index/by-topic/ai-risk-and-alignment.md"
     },
     "Analogy": {
       "slug": "analogy",
       "kind": "cross-cutting",
-      "quotes": 383,
-      "primary": 118,
+      "quotes": 392,
+      "primary": 123,
       "index": "index/by-topic/analogy.md"
     },
     "Consciousness & Experience": {
@@ -39,14 +39,14 @@
     "Control Problem": {
       "slug": "control-problem",
       "kind": "cross-cutting",
-      "quotes": 438,
-      "primary": 172,
+      "quotes": 442,
+      "primary": 173,
       "index": "index/by-topic/control-problem.md"
     },
     "Digital & Biological Intelligence": {
       "slug": "digital-and-biological-intelligence",
       "kind": "cluster",
-      "quotes": 964,
+      "quotes": 966,
       "primary": 265,
       "index": "index/by-topic/digital-and-biological-intelligence.md"
     },
@@ -60,50 +60,50 @@
     "Education & Research Method": {
       "slug": "education-and-research-method",
       "kind": "cluster",
-      "quotes": 301,
-      "primary": 137,
+      "quotes": 308,
+      "primary": 140,
       "index": "index/by-topic/education-and-research-method.md"
     },
     "Evolving Views": {
       "slug": "evolving-views",
       "kind": "cross-cutting",
-      "quotes": 285,
+      "quotes": 287,
       "primary": 59,
       "index": "index/by-topic/evolving-views.md"
     },
     "Governance & Regulation": {
       "slug": "governance-and-regulation",
       "kind": "cross-cutting",
-      "quotes": 548,
+      "quotes": 553,
       "primary": 307,
       "index": "index/by-topic/governance-and-regulation.md"
     },
     "Human Nature & Society": {
       "slug": "human-nature-and-society",
       "kind": "cluster",
-      "quotes": 829,
-      "primary": 175,
+      "quotes": 843,
+      "primary": 182,
       "index": "index/by-topic/human-nature-and-society.md"
     },
     "Independent Thinking": {
       "slug": "independent-thinking",
       "kind": "cross-cutting",
-      "quotes": 185,
-      "primary": 24,
+      "quotes": 198,
+      "primary": 28,
       "index": "index/by-topic/independent-thinking.md"
     },
     "Jobs & Distribution": {
       "slug": "jobs-and-distribution",
       "kind": "cluster",
-      "quotes": 235,
-      "primary": 178,
+      "quotes": 238,
+      "primary": 179,
       "index": "index/by-topic/jobs-and-distribution.md"
     },
     "Language Models & Understanding": {
       "slug": "language-models-and-understanding",
       "kind": "cluster",
-      "quotes": 667,
-      "primary": 400,
+      "quotes": 671,
+      "primary": 403,
       "index": "index/by-topic/language-models-and-understanding.md"
     },
     "Learning Algorithms": {
@@ -116,8 +116,8 @@
     "Memory": {
       "slug": "memory",
       "kind": "cluster",
-      "quotes": 115,
-      "primary": 63,
+      "quotes": 116,
+      "primary": 64,
       "index": "index/by-topic/memory.md"
     },
     "Mortal Computers": {
@@ -137,28 +137,28 @@
     "Research Career": {
       "slug": "research-career",
       "kind": "cross-cutting",
-      "quotes": 413,
-      "primary": 191,
+      "quotes": 434,
+      "primary": 204,
       "index": "index/by-topic/research-career.md"
     },
     "Timelines": {
       "slug": "timelines",
       "kind": "cross-cutting",
-      "quotes": 383,
-      "primary": 156,
+      "quotes": 384,
+      "primary": 157,
       "index": "index/by-topic/timelines.md"
     },
     "Uncertainty": {
       "slug": "uncertainty",
       "kind": "cross-cutting",
-      "quotes": 438,
-      "primary": 105,
+      "quotes": 441,
+      "primary": 107,
       "index": "index/by-topic/uncertainty.md"
     }
   },
   "totals": {
-    "quotes": 4803,
-    "sources": 473,
+    "quotes": 4858,
+    "sources": 476,
     "tags": 22
   }
 }

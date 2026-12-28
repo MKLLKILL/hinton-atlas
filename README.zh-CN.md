@@ -10,7 +10,7 @@
 
 这是一个以**英文原文**为核心的辛顿语录整理项目：每条语录都能回溯到一手文字稿、演讲/论文原文，或权威媒体的逐字实录，并带有日期、场合、定位、分级和主题标签。仓库同时提供 [`SKILL.md`](SKILL.md)，让 AI Agent 在回答“辛顿说过什么”之前先检索语料，命中就引原文与出处，没命中就明说没有。
 
-**当前版本：v1.57 语料（4803 条，A 级 850、B 级 3953，已逐条与来源正文核对）**，来自 473 个已核验来源，覆盖 13 个主题簇 + 9 个交叉标签（共 22 个标签），时间跨度 1986-10-09 → 2026-12-27；字段规范、校验脚本、主题/时间线视图和 Skill 调用规则均已跑通。
+**当前版本：v1.58 语料（4858 条，A 级 903、B 级 3955，已逐条与来源正文核对）**，来自 476 个已核验来源，覆盖 13 个主题簇 + 9 个交叉标签（共 22 个标签），时间跨度 1986-10-09 → 2026-12-27；字段规范、校验脚本、主题/时间线视图和 Skill 调用规则均已跑通。
 
 ## 语言约定
 
@@ -128,7 +128,7 @@ python3 scripts/validate.py     # 校验页面、字段、枚举、词数、去�
 python3 scripts/build_pages.py  # 规范化页面，并重建 index/ 与 data/
 ```
 
-当前统计：4803 条（A 级 850、B 级 3953），分布在 125 个页面，473 个已核验来源，22 个主题标签（13 个主题簇 + 9 个交叉标签），1986-10-09 至 2026-12-27。主题分布见 [`index/by-topic.md`](index/by-topic.md)，时间分布见 [`index/by-year.md`](index/by-year.md)，来源清单见 [`references/sources.md`](references/sources.md)。
+当前统计：4858 条（A 级 903、B 级 3955），分布在 125 个页面，476 个已核验来源，22 个主题标签（13 个主题簇 + 9 个交叉标签），1986-10-09 至 2026-12-27。主题分布见 [`index/by-topic.md`](index/by-topic.md)，时间分布见 [`index/by-year.md`](index/by-year.md)，来源清单见 [`references/sources.md`](references/sources.md)。
 
 ## 作为 Agent Skill 使用
 
@@ -201,7 +201,8 @@ python3 scripts/build_pages.py  # 规范化页面，并重建 index/ 与 data/
 - [x] v1.55 扩充：4639 条、436 个来源；新增 8 个带英文字幕的 YouTube 来源（2023–2026），含 Schwartz Reisman Institute 讲座、MS NOW、The Brand Called You、RNZ《30 with Guyon Espiner》、英国皇家学会（Royal Institution）、Common Wealth Canada、UNRISD 2026 与 Starmus 2026 小组
 - [x] v1.56 扩充：4671 条、447 个来源；新增 11 篇取自 arXiv 摘要页的辛顿合作论文，含首份 International AI Safety Report 及其 2025 年首次关键更新
 - [x] v1.57 扩充：4803 条、473 个来源；新增 26 篇辛顿经典合作论文（1993-2011）的摘要引文，取自作者自托管 PDF 与 NeurIPS 官方论文集摘要页
-- [ ] 继续向 4803 条以上扩充：YouTube 访谈、X 原帖、国会证词实录、更多讲座与更早年代
+- [x] v1.58 扩充：4858 条、474 个来源；新增诺贝尔奖官方访谈实录与 Nobel Prize Conversations 播客的 53 条引文，以及 BBVA 2017 年访谈报道中的 2 条引文
+- [ ] 继续向 4858 条以上扩充：YouTube 访谈、X 原帖、国会证词实录、更多讲座与更早年代
 - [ ] 每月巡检 X 与新访谈，新语录用新 `id` 追加并版本化
 - [ ] 如需中文译文，另立独立字段或文件，不混入英文原文条目
 
