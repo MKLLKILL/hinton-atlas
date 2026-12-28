@@ -1,6 +1,6 @@
 # Quotes by year
 
-> 4858 quotes, 1986-10-09 — 2026-12-27. 25 quotes carry no date. Every quote lives in exactly one page. Years with more than 300 quotes are split into one page per primary topic, and no page holds more than 300 quotes.
+> 4943 quotes, 1986-10-09 — 2026-12-27. 25 quotes carry no date. Every quote lives in exactly one page. Years with more than 300 quotes are split into one page per primary topic, and no page holds more than 300 quotes.
 
 [Back to index](README.md) — [topics](by-topic.md) — [sources](by-source.md) — [JSONL](../data/quotes.jsonl)
 
@@ -107,27 +107,27 @@
 | 2025 | Research Career | 46 | [research-career](../quotes/2025/research-career.md) |
 | 2025 | Timelines | 43 | [timelines](../quotes/2025/timelines.md) |
 | 2025 | Uncertainty | 30 | [uncertainty](../quotes/2025/uncertainty.md) |
-| 2026 | AI Benefits | 54 | [ai-benefits](../quotes/2026/ai-benefits.md) |
-| 2026 | AI History | 56 | [ai-history](../quotes/2026/ai-history.md) |
+| 2026 | AI Benefits | 55 | [ai-benefits](../quotes/2026/ai-benefits.md) |
+| 2026 | AI History | 60 | [ai-history](../quotes/2026/ai-history.md) |
 | 2026 | AI Risk & Alignment (part 1/2) | 300 | [ai-risk-and-alignment-1](../quotes/2026/ai-risk-and-alignment-1.md) |
-| 2026 | AI Risk & Alignment (part 2/2) | 82 | [ai-risk-and-alignment-2](../quotes/2026/ai-risk-and-alignment-2.md) |
-| 2026 | Analogy | 32 | [analogy](../quotes/2026/analogy.md) |
+| 2026 | AI Risk & Alignment (part 2/2) | 100 | [ai-risk-and-alignment-2](../quotes/2026/ai-risk-and-alignment-2.md) |
+| 2026 | Analogy | 35 | [analogy](../quotes/2026/analogy.md) |
 | 2026 | Consciousness & Experience | 61 | [consciousness-and-experience](../quotes/2026/consciousness-and-experience.md) |
-| 2026 | Control Problem | 66 | [control-problem](../quotes/2026/control-problem.md) |
-| 2026 | Digital & Biological Intelligence | 35 | [digital-and-biological-intelligence](../quotes/2026/digital-and-biological-intelligence.md) |
+| 2026 | Control Problem | 73 | [control-problem](../quotes/2026/control-problem.md) |
+| 2026 | Digital & Biological Intelligence | 38 | [digital-and-biological-intelligence](../quotes/2026/digital-and-biological-intelligence.md) |
 | 2026 | Distillation | 14 | [distillation](../quotes/2026/distillation.md) |
-| 2026 | Education & Research Method | 28 | [education-and-research-method](../quotes/2026/education-and-research-method.md) |
-| 2026 | Evolving Views | 21 | [evolving-views](../quotes/2026/evolving-views.md) |
-| 2026 | Governance & Regulation | 152 | [governance-and-regulation](../quotes/2026/governance-and-regulation.md) |
-| 2026 | Human Nature & Society | 75 | [human-nature-and-society](../quotes/2026/human-nature-and-society.md) |
-| 2026 | Independent Thinking | 2 | [independent-thinking](../quotes/2026/independent-thinking.md) |
-| 2026 | Jobs & Distribution | 78 | [jobs-and-distribution](../quotes/2026/jobs-and-distribution.md) |
-| 2026 | Language Models & Understanding | 134 | [language-models-and-understanding](../quotes/2026/language-models-and-understanding.md) |
-| 2026 | Learning Algorithms | 28 | [learning-algorithms](../quotes/2026/learning-algorithms.md) |
+| 2026 | Education & Research Method | 29 | [education-and-research-method](../quotes/2026/education-and-research-method.md) |
+| 2026 | Evolving Views | 23 | [evolving-views](../quotes/2026/evolving-views.md) |
+| 2026 | Governance & Regulation | 157 | [governance-and-regulation](../quotes/2026/governance-and-regulation.md) |
+| 2026 | Human Nature & Society | 77 | [human-nature-and-society](../quotes/2026/human-nature-and-society.md) |
+| 2026 | Independent Thinking | 3 | [independent-thinking](../quotes/2026/independent-thinking.md) |
+| 2026 | Jobs & Distribution | 92 | [jobs-and-distribution](../quotes/2026/jobs-and-distribution.md) |
+| 2026 | Language Models & Understanding | 136 | [language-models-and-understanding](../quotes/2026/language-models-and-understanding.md) |
+| 2026 | Learning Algorithms | 37 | [learning-algorithms](../quotes/2026/learning-algorithms.md) |
 | 2026 | Memory | 15 | [memory](../quotes/2026/memory.md) |
 | 2026 | Mortal Computers | 9 | [mortal-computers](../quotes/2026/mortal-computers.md) |
-| 2026 | Recursive Self-Improvement | 20 | [recursive-self-improvement](../quotes/2026/recursive-self-improvement.md) |
-| 2026 | Research Career | 21 | [research-career](../quotes/2026/research-career.md) |
-| 2026 | Timelines | 56 | [timelines](../quotes/2026/timelines.md) |
-| 2026 | Uncertainty | 37 | [uncertainty](../quotes/2026/uncertainty.md) |
+| 2026 | Recursive Self-Improvement | 24 | [recursive-self-improvement](../quotes/2026/recursive-self-improvement.md) |
+| 2026 | Research Career | 22 | [research-career](../quotes/2026/research-career.md) |
+| 2026 | Timelines | 61 | [timelines](../quotes/2026/timelines.md) |
+| 2026 | Uncertainty | 40 | [uncertainty](../quotes/2026/uncertainty.md) |
 | undated | - | 25 | [undated](../quotes/undated.md) |

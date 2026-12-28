@@ -1,4 +1,4 @@
-# AI Benefits — 353 quotes
+# AI Benefits — 357 quotes
 
 > Every Hinton Atlas quote tagged `AI Benefits`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -327,6 +327,7 @@
 | [Q0426](../../quotes/2026/ai-benefits.md#user-content-q0426) | 2026-10-06 | B | So, I think for areas like understanding basic mathematics or science, um AI is ... |
 | [Q0431](../../quotes/2026/governance-and-regulation.md#user-content-q0431) | 2026-10-06 | B | Now, an AI can certainly make lots of suggestions, may dream up all sorts of things we ... |
 | [Q0445](../../quotes/2026/evolving-views.md#user-content-q0445) | 2026-10-06 | B | I don't have regrets of that kind because at the time we were developing this stuff um ... |
+| [Q4887](../../quotes/2026/governance-and-regulation.md#user-content-q4887) | 2026-10-07 | B | You have to convince the FDA. And to do that, you have to do a lot of work, about a ... |
 | [Q1002](../../quotes/2026/ai-benefits.md#user-content-q1002) | 2026-10-08 | B | It could be tremendously good for people if we can contain the harms, but we have to be ... |
 | [Q1011](../../quotes/2026/jobs-and-distribution.md#user-content-q1011) | 2026-10-08 | B | Now I think over the next four to five years we're going to get um huge increases in ... |
 | [Q1291](../../quotes/2026/ai-benefits.md#user-content-q1291) | 2026-10-10 | B | I see two possible futures. One future in which we figure out how to how to deal with the ... |
@@ -352,6 +353,9 @@
 | [Q0642](../../quotes/2026/ai-benefits.md#user-content-q0642) | 2026-11-24 | B | Maybe all of us adults at present are really like orphan children. We don't have any ... |
 | [Q1076](../../quotes/2026/ai-benefits.md#user-content-q1076) | 2026-11-25 | B | So many politicians like AI because if you're in countries with aging populations, a ... |
 | [Q3541](../../quotes/2026/human-nature-and-society.md#user-content-q3541) | 2026-11-25 | B | That doesn't mean human creativity is done for. Even when they're much better than us ... |
+| [Q4899](../../quotes/2026/jobs-and-distribution.md#user-content-q4899) | 2026-12-16 | B | And I think for mundane intellectual labor, AI is just going to replace everybody. |
+| [Q4902](../../quotes/2026/jobs-and-distribution.md#user-content-q4902) | 2026-12-16 | B | I think you have to distinguish between two kinds of productive activity. |
+| [Q4903](../../quotes/2026/ai-benefits.md#user-content-q4903) | 2026-12-16 | B | So in healthcare, for example, suppose I made nurses and doctors 10 times as efficient ... |
 | [Q0491](../../quotes/2026/ai-benefits.md#user-content-q0491) | 2026-12-18 | B | Um every day I'm using the chatbot for just mundane things that would have taken me like ... |
 | [Q0492](../../quotes/2026/education-and-research-method.md#user-content-q0492) | 2026-12-18 | B | As long as we As long as we can still do critical thinking, um I think we should kind of ... |
 | [Q3168](../../quotes/2026/ai-benefits.md#user-content-q3168) | 2026-12-25 | B | It's very good because they're very smart and we can get them to do lots of things for us. |

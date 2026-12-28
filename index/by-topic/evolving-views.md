@@ -1,4 +1,4 @@
-# Evolving Views — 287 quotes
+# Evolving Views — 290 quotes
 
 > Every Hinton Atlas quote tagged `Evolving Views`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -281,6 +281,7 @@
 | [Q0061](../../quotes/2026/evolving-views.md#user-content-q0061) | 2026-11-09 | B | I spent most of my career trying to make neural networks more intelligent and for a long ... |
 | [Q1062](../../quotes/2026/timelines.md#user-content-q1062) | 2026-11-10 | B | I used to think we were like 30 years off, then I thought 20 years off, then 10 years ... |
 | [Q0469](../../quotes/2026/evolving-views.md#user-content-q0469) | 2026-11-13 | B | Then the things that you did were, at the time, you couldn't have foreseen the ... |
+| [Q4892](../../quotes/2026/evolving-views.md#user-content-q4892) | 2026-11-13 | B | The assumption always was that if we could make AI intelligent enough, that would ... |
 | [Q3515](../../quotes/2026/evolving-views.md#user-content-q3515) | 2026-11-20 | B | With the knowledge I had then, I would do the same thing again. I don' think I made bad ... |
 | [Q3516](../../quotes/2026/evolving-views.md#user-content-q3516) | 2026-11-20 | B | I always thought AI would be super intelligent way in the future and it was no need to ... |
 | [Q0624](../../quotes/2026/evolving-views.md#user-content-q0624) | 2026-11-24 | B | I've made one very well-known wrong prediction, which I own. I said radiologists would be ... |
@@ -293,3 +294,5 @@
 | [Q0493](../../quotes/2026/evolving-views.md#user-content-q0493) | 2026-12-18 | B | Well, if in the end it wipes us out because we haven't figured out how to develop super ... |
 | [Q3162](../../quotes/2026/research-career.md#user-content-q3162) | 2026-12-22 | B | I don't have any guilty regret. I felt that what I did, given the knowledge that I had at ... |
 | [Q3163](../../quotes/2026/ai-history.md#user-content-q3163) | 2026-12-22 | B | When we were doing research back in the 1980s, we thought it was way in the future and ... |
+| [Q4907](../../quotes/2026/research-career.md#user-content-q4907) | 2026-12-27 | B | I think if you put me back in the 1980s, knowing what I did then, I'd have done the same ... |
+| [Q4909](../../quotes/2026/evolving-views.md#user-content-q4909) | 2026-12-27 | B | So the only thing I really regret is not understanding the risk of super-intelligent AI ... |

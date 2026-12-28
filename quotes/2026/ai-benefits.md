@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, AI Benefits
 
-> 54 quotes from 2026 whose primary topic is `AI Benefits`. These quotes are also listed in the [topic index](../../index/by-topic/ai-benefits.md). Entry format: `SCHEMA.md`.
+> 55 quotes from 2026 whose primary topic is `AI Benefits`. These quotes are also listed in the [topic index](../../index/by-topic/ai-benefits.md). Entry format: `SCHEMA.md`.
 
 ### Q3122
 
@@ -749,6 +749,21 @@
 - **topics**: ["AI Benefits","Jobs & Distribution"]
 - **tier**: B
 - **note**: On politicians liking AI workers for aging populations while it brings the danger of massive unemployment. Address to an ALDE Party event (video uploaded 2026-11-25). Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+### Q4903
+
+> So in healthcare, for example, suppose I made nurses and doctors 10 times as efficient. What would happen is we'd get 10 times as much healthcare, and that'll be great.
+
+- **date**: 2026-12-16
+- **venue**: YouTube — The First Jobs AI Will Take (Geoffrey Hinton and Dario Amodei; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/_hv91okKlVs/the-first-jobs-ai-will-take-geoffrey-hinton-dario-amodei/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 16 December 2026
+- **topics**: ["AI Benefits", "Jobs & Distribution"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
 
 ---
 

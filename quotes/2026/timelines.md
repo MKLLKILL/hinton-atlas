@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, Timelines
 
-> 56 quotes from 2026 whose primary topic is `Timelines`. These quotes are also listed in the [topic index](../../index/by-topic/timelines.md). Entry format: `SCHEMA.md`.
+> 61 quotes from 2026 whose primary topic is `Timelines`. These quotes are also listed in the [topic index](../../index/by-topic/timelines.md). Entry format: `SCHEMA.md`.
 
 ### Q2340
 
@@ -377,6 +377,21 @@
 
 ---
 
+### Q4885
+
+> Now, I think maybe 10 years, maybe less. And other people think much sooner than that.
+
+- **date**: 2026-09-10
+- **venue**: Business Insider — The 'Godfather of AI' says it's not 'unreasonable' to believe there's a 10% chance the technology will end humanity
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/geoffrey-hinton-godfather-of-ai-human-extinction-odds-2026-9
+- **locator**: Paragraph quoting Hinton in the Business Insider report of 10 September 2026
+- **topics**: ["Timelines", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: On his current estimate of the superintelligence timeline, given in the BBC Newsnight interview of 9 September 2026.
+
+---
+
 ### Q0979
 
 > Everybody has their own opinion, but one thing to notice is that nearly all of the experts think that the time is getting shorter. So in 2023, I thought we had maybe 20 to 50 years. Um now I think we have 5 to 10 years. Other people think we have just a few years. Nobody knows who's right.
@@ -479,6 +494,21 @@
 - **topics**: ["Timelines","Uncertainty","AI Risk & Alignment"]
 - **tier**: B
 - **note**: His rough timeline estimate, framed explicitly as a guess, for a sharp deterioration in AI-related risks. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+### Q4889
+
+> Exponentials grow very fast.
+
+- **date**: 2026-10-07
+- **venue**: Business Insider — The Godfather of AI wants an FDA-style approval system for the technology
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/godfather-of-ai-wants-fda-style-approval-system-2026-10
+- **locator**: Paragraph quoting Hinton in the Business Insider report of 7 October 2026
+- **topics**: ["Timelines", "Recursive Self-Improvement"]
+- **tier**: B
+- **note**: Attribution comma inside the closing quotation mark normalized to a period; short interjection as printed.
 
 ---
 
@@ -662,6 +692,21 @@
 
 ---
 
+### Q4893
+
+> Either later this year or next year we'll see Chernobyl, and that may be enough to make people really pay attention.
+
+- **date**: 2026-11-04
+- **venue**: Economic Times — 'Chernobyl-like' blackout soon: 'Godfather of AI' predicts crisis this year or next (by ET Online)
+- **medium**: interview
+- **source_url**: https://economictimes.indiatimes.com/news/new-updates/chernobyl-like-blackout-soon-godfather-of-ai-predicts-major-crisis-this-year-or-next-nobel-laureate-geoffrey-hinton-warns-of-risks-to-financial-markets-power-systems/printarticle/135543734.cms
+- **locator**: Paragraph quoting Hinton in the Economic Times report of 4 November 2026
+- **topics**: ["Timelines", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: Attribution comma inside the closing quotation mark normalized to a period. The report prints 'Chernobyl' where The Guardian interview of 3 November 2026 printed 'Chornobyl'; the spelling here is the report's own.
+
+---
+
 ### Q1062
 
 > I used to think we were like 30 years off, then I thought 20 years off, then 10 years off. I think we're now closer than that for getting super intelligence.
@@ -797,6 +842,21 @@
 
 ---
 
+### Q4876
+
+> I don't believe we're going to slow it down.
+
+- **date**: 2026-12-11
+- **venue**: Beyond AI — "They're Going To Decide Who Will Survive" (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/WHAPcIU3myY/theyre-going-to-decide-who-will-survive-geoffrey-hinton/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 11 December 2026
+- **topics**: ["Timelines", "Governance & Regulation"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
 ### Q0475
 
 > Some experts like Paul Cristiano, who's on the board of OpenAI and knows a lot about this stuff, thinks it might be as soon as 18 months. I hope it's not nearly that soon. Um I think we'll get there within about 10 years, um maybe sooner.
@@ -839,5 +899,20 @@
 - **topics**: ["Timelines","Uncertainty"]
 - **tier**: B
 - **note**: Hinton says most AI experts expect superintelligent agents, much smarter than humans, to be built within the next 20 years. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+### Q4890
+
+> Many people, including people like Paul Christiano, who's on the board of OpenAI and really knows a lot about AI risks, think that 2027 could be a year in which AI tries to take over.
+
+- **date**: 2026-12-27
+- **venue**: Business Insider — The 'Godfather of AI' says the industry could face its Chernobyl moment in 2027
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12
+- **locator**: Paragraph quoting Hinton in the Business Insider report of 27 December 2026
+- **topics**: ["Timelines", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: Attribution comma inside the closing quotation mark normalized to a period; remarks made in ABC's 'This Week' on 27 December 2026.
 
 ---

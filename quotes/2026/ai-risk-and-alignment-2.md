@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, AI Risk & Alignment
 
-> 82 quotes from 2026 whose primary topic is `AI Risk & Alignment`. Part 2 of 2. These quotes are also listed in the [topic index](../../index/by-topic/ai-risk-and-alignment.md). Entry format: `SCHEMA.md`.
+> 100 quotes from 2026 whose primary topic is `AI Risk & Alignment`. Part 2 of 2. These quotes are also listed in the [topic index](../../index/by-topic/ai-risk-and-alignment.md). Entry format: `SCHEMA.md`.
 
 ### Q1187
 
@@ -797,6 +797,156 @@
 
 ---
 
+### Q4923
+
+> Um, I don't think there's much point doing that because there's so many ways it will be so simple.
+
+- **date**: 2026-11-26
+- **venue**: YouTube — Godfather Of AI: "We Are Not Prepared For What's Coming" (Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/ooEB43_SyV8/godfather-of-ai-we-are-not-prepared-for-whats-coming/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 26 November 2026
+- **topics**: ["AI Risk & Alignment", "Uncertainty"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the disfluency is as transcribed.
+
+---
+
+### Q4925
+
+> Um, so yeah, I don't think it's really worth speculating, but there are some obvious ways like a massive cyber attacks that bring down everything.
+
+- **date**: 2026-11-26
+- **venue**: YouTube — Godfather Of AI: "We Are Not Prepared For What's Coming" (Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/ooEB43_SyV8/godfather-of-ai-we-are-not-prepared-for-whats-coming/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 26 November 2026
+- **topics**: ["AI Risk & Alignment", "Uncertainty"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4926
+
+> They probably wouldn't want that cuz they'd stop working, too.
+
+- **date**: 2026-11-26
+- **venue**: YouTube — Godfather Of AI: "We Are Not Prepared For What's Coming" (Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/ooEB43_SyV8/godfather-of-ai-we-are-not-prepared-for-whats-coming/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 26 November 2026
+- **topics**: ["AI Risk & Alignment", "Control Problem"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4927
+
+> A biological virus that got rid of people, well, they wouldn't want to get rid of the people that run the power stations.
+
+- **date**: 2026-11-26
+- **venue**: YouTube — Godfather Of AI: "We Are Not Prepared For What's Coming" (Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/ooEB43_SyV8/godfather-of-ai-we-are-not-prepared-for-whats-coming/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 26 November 2026
+- **topics**: ["AI Risk & Alignment", "Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4928
+
+> So then you get into all these details and the details aren't really relevant.
+
+- **date**: 2026-11-26
+- **venue**: YouTube — Godfather Of AI: "We Are Not Prepared For What's Coming" (Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/ooEB43_SyV8/godfather-of-ai-we-are-not-prepared-for-whats-coming/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 26 November 2026
+- **topics**: ["AI Risk & Alignment", "Uncertainty"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4929
+
+> Cuz it doesn't want you to know what its full powers are, apparently.
+
+- **date**: 2026-12-09
+- **venue**: YouTube — Should We Be Afraid Of AI? (Neil deGrasse Tyson, Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/6F5G-wufrFM/should-we-be-afraid-of-ai-neil-degrasse-tyson-geoffrey/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 9 December 2026
+- **topics**: ["AI Risk & Alignment", "Uncertainty"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page showing the first three minutes of the recording; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4937
+
+> There's a lot of talk in, you know, the AI uh existential risk community, like worrying about artificial intelligence, about value alignment, like making sure that the AI's value the same things that we do, like our existence, for example, right?
+
+- **date**: 2026-12-09
+- **venue**: YouTube — Should We Be Afraid Of AI? (Neil deGrasse Tyson, Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/6F5G-wufrFM/should-we-be-afraid-of-ai-neil-degrasse-tyson-geoffrey/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 9 December 2026
+- **topics**: ["AI Risk & Alignment", "Control Problem"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the fillers are as transcribed.
+
+---
+
+### Q4938
+
+> And but I think a little bit, at least what I hear, and I'm I'm not an expert, but what I hear, it seems a little bit off the mark because they're talking about what to in to the AI.
+
+- **date**: 2026-12-09
+- **venue**: YouTube — Should We Be Afraid Of AI? (Neil deGrasse Tyson, Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/6F5G-wufrFM/should-we-be-afraid-of-ai-neil-degrasse-tyson-geoffrey/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 9 December 2026
+- **topics**: ["AI Risk & Alignment", "Independent Thinking"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the disfluencies are as transcribed.
+
+---
+
+### Q4940
+
+> Artificial intelligences should be able to do the same thing. And in fact, they better be able to do that if they're going to be truly intelligent.
+
+- **date**: 2026-12-09
+- **venue**: YouTube — Should We Be Afraid Of AI? (Neil deGrasse Tyson, Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/6F5G-wufrFM/should-we-be-afraid-of-ai-neil-degrasse-tyson-geoffrey/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 9 December 2026
+- **topics**: ["AI Risk & Alignment", "Independent Thinking"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4941
+
+> So, if that happens, yeah, then, you know, who knows what they're going to eventually be motivated to do, if anything.
+
+- **date**: 2026-12-09
+- **venue**: YouTube — Should We Be Afraid Of AI? (Neil deGrasse Tyson, Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/6F5G-wufrFM/should-we-be-afraid-of-ai-neil-degrasse-tyson-geoffrey/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 9 December 2026
+- **topics**: ["AI Risk & Alignment", "Uncertainty"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
 ### Q1088
 
 > We are not at all prepared for it. We don't know how to keep them under control. We don't know if that's possible. It just seems to me it would be crazy to develop super intelligence before we know we can stay in control.
@@ -854,6 +1004,111 @@
 - **topics**: ["AI Risk & Alignment","Human Nature & Society"]
 - **tier**: B
 - **note**: On companies chasing intelligence while nobody works on making AIs care about us. Interview for the Future of Life Institute (video uploaded 2026-12-11). Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+### Q4870
+
+> And there's risks that come from AI getting super smart and suddenly it doesn't need us.
+
+- **date**: 2026-12-11
+- **venue**: Beyond AI — "They're Going To Decide Who Will Survive" (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/WHAPcIU3myY/theyre-going-to-decide-who-will-survive-geoffrey-hinton/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 11 December 2026
+- **topics**: ["AI Risk & Alignment", "Timelines"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4877
+
+> And we have to face the possibility that unless we do something soon, we're near the end.
+
+- **date**: 2026-12-11
+- **venue**: Beyond AI — "They're Going To Decide Who Will Survive" (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/WHAPcIU3myY/theyre-going-to-decide-who-will-survive-geoffrey-hinton/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 11 December 2026
+- **topics**: ["AI Risk & Alignment", "Timelines"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4878
+
+> There's cyber attacks. So between 2023 and 2024, they increased by about a factor of 12, 1,200%.
+
+- **date**: 2026-12-11
+- **venue**: Beyond AI — "They're Going To Decide Who Will Survive" (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/WHAPcIU3myY/theyre-going-to-decide-who-will-survive-geoffrey-hinton/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 11 December 2026
+- **topics**: ["AI Risk & Alignment", "Jobs & Distribution"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the passage starts lowercase because the page inserts a timestamp link before it.
+
+---
+
+### Q4880
+
+> But the phishing attacks are really trying to get your login credentials.
+
+- **date**: 2026-12-11
+- **venue**: Beyond AI — "They're Going To Decide Who Will Survive" (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/WHAPcIU3myY/theyre-going-to-decide-who-will-survive-geoffrey-hinton/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 11 December 2026
+- **topics**: ["AI Risk & Alignment", "Language Models & Understanding"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4882
+
+> I'm struggling at the moment because there's a bunch of AI scams on X and also Meta.
+
+- **date**: 2026-12-11
+- **venue**: Beyond AI — "They're Going To Decide Who Will Survive" (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/WHAPcIU3myY/theyre-going-to-decide-who-will-survive-geoffrey-hinton/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 11 December 2026
+- **topics**: ["AI Risk & Alignment", "Governance & Regulation"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4919
+
+> I think there's a good chance that major banks will get taken down.
+
+- **date**: 2026-12-16
+- **venue**: NewsGhana — Hinton warns AI attacks could bring down major banks (by Roger A. Agana)
+- **medium**: interview
+- **source_url**: https://web.archive.org/web/20261217151227/https://newsghana.com.gh/hinton-warns-ai-attacks-could-bring-down-major-banks/
+- **locator**: Paragraph quoting Hinton in the NewsGhana report of 16 December 2026
+- **topics**: ["AI Risk & Alignment", "Control Problem"]
+- **tier**: B
+- **note**: From the Future of Life Institute interview released on 11 December 2026; attribution comma inside the closing quotation mark normalized to a period.
+
+---
+
+### Q4920
+
+> I just don't think the banking system's safe.
+
+- **date**: 2026-12-16
+- **venue**: NewsGhana — Hinton warns AI attacks could bring down major banks (by Roger A. Agana)
+- **medium**: interview
+- **source_url**: https://web.archive.org/web/20261217151227/https://newsghana.com.gh/hinton-warns-ai-attacks-could-bring-down-major-banks/
+- **locator**: Paragraph quoting Hinton in the NewsGhana report of 16 December 2026
+- **topics**: ["AI Risk & Alignment", "Uncertainty"]
+- **tier**: B
+- **note**: From the same Future of Life Institute interview of 11 December 2026.
 
 ---
 
@@ -1229,5 +1484,20 @@
 - **topics**: ["AI Risk & Alignment","Governance & Regulation"]
 - **tier**: B
 - **note**: Hinton compares the cost of training a frontier model to fissile material for nuclear weapons (caption renders 'fissile' as 'fizzile') and argues the main barrier to misuse is training cost. Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+### Q4908
+
+> Now we have very dangerous AI already, and it's getting smarter all the time.
+
+- **date**: 2026-12-27
+- **venue**: Fortune — 'Godfather of AI' says he would do the same thing he did in the 1980s when he pioneered artificial neural networks--but shares his only regret (by Jason Ma)
+- **medium**: interview
+- **source_url**: https://fortune.com/2026/12/27/geoffrey-hinton-godfather-of-ai-only-regret-superintelligence-warning/
+- **locator**: Paragraph quoting Hinton in the Fortune report of 27 December 2026
+- **topics**: ["AI Risk & Alignment", "Timelines"]
+- **tier**: B
+- **note**: Attribution comma inside the closing quotation mark normalized to a period.
 
 ---

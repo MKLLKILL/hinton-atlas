@@ -1,4 +1,4 @@
-# Independent Thinking — 198 quotes
+# Independent Thinking — 201 quotes
 
 > Every Hinton Atlas quote tagged `Independent Thinking`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -202,5 +202,8 @@
 | [Q0633](../../quotes/2026/consciousness-and-experience.md#user-content-q0633) | 2026-11-24 | B | Only what we think of as subjective experience isn't what it is. It's a counterfactual ... |
 | [Q0635](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0635) | 2026-11-24 | B | So I think it's very important to realize that what you do to a chatbot to make it ... |
 | [Q0638](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0638) | 2026-11-24 | B | But we have to accept that because we have to appreciate that if you make another being ... |
+| [Q4938](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4938) | 2026-12-09 | B | And but I think a little bit, at least what I hear, and I'm I'm not an expert, but what I ... |
+| [Q4939](../../quotes/2026/independent-thinking.md#user-content-q4939) | 2026-12-09 | B | Like you can change your mind as a human being. You can change your values. You can ... |
+| [Q4940](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4940) | 2026-12-09 | B | Artificial intelligences should be able to do the same thing. And in fact, they better be ... |
 | [Q0489](../../quotes/2026/independent-thinking.md#user-content-q0489) | 2026-12-18 | B | So it's not so much that they gag you. I mean, maybe they would if they could, but it's ... |
 | [Q0492](../../quotes/2026/education-and-research-method.md#user-content-q0492) | 2026-12-18 | B | As long as we As long as we can still do critical thinking, um I think we should kind of ... |

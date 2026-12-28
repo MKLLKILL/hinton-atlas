@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, Governance & Regulation
 
-> 152 quotes from 2026 whose primary topic is `Governance & Regulation`. These quotes are also listed in the [topic index](../../index/by-topic/governance-and-regulation.md). Entry format: `SCHEMA.md`.
+> 157 quotes from 2026 whose primary topic is `Governance & Regulation`. These quotes are also listed in the [topic index](../../index/by-topic/governance-and-regulation.md). Entry format: `SCHEMA.md`.
 
 ### Q1163
 
@@ -1457,6 +1457,51 @@
 
 ---
 
+### Q4886
+
+> You're not allowed to just make a new drug and release it on the market.
+
+- **date**: 2026-10-07
+- **venue**: Business Insider — The Godfather of AI wants an FDA-style approval system for the technology
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/godfather-of-ai-wants-fda-style-approval-system-2026-10
+- **locator**: Paragraph quoting Hinton in the Business Insider report of 7 October 2026
+- **topics**: ["Governance & Regulation", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: Attribution comma inside the closing quotation mark normalized to a period; the sentence ends at the attribution, so the second half of the remark is a separate entry.
+
+---
+
+### Q4887
+
+> You have to convince the FDA. And to do that, you have to do a lot of work, about a billion dollars worth of work.
+
+- **date**: 2026-10-07
+- **venue**: Business Insider — The Godfather of AI wants an FDA-style approval system for the technology
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/godfather-of-ai-wants-fda-style-approval-system-2026-10
+- **locator**: Paragraph quoting Hinton in the Business Insider report of 7 October 2026
+- **topics**: ["Governance & Regulation", "AI Benefits"]
+- **tier**: B
+- **note**: Continuation of the same answer in the Nayeema Raza 'Smart Girl Dumb Questions' podcast of 6 October 2026, as reported by Business Insider.
+
+---
+
+### Q4888
+
+> That seems like the very least we should have for AI.
+
+- **date**: 2026-10-07
+- **venue**: Business Insider — The Godfather of AI wants an FDA-style approval system for the technology
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/godfather-of-ai-wants-fda-style-approval-system-2026-10
+- **locator**: Paragraph quoting Hinton in the Business Insider report of 7 October 2026
+- **topics**: ["Governance & Regulation", "Timelines"]
+- **tier**: B
+- **note**: Attribution comma inside the closing quotation mark normalized to a period.
+
+---
+
 ### Q1007
 
 > I believe at one point the big energy companies said, "We will police ourselves." And most companies, I'm sure the asbestos companies said it. I'm sure the tobacco companies said it.
@@ -1952,6 +1997,21 @@
 
 ---
 
+### Q4917
+
+> chatbots have less regulation on them than a ham sandwich
+
+- **date**: 2026-11-14
+- **venue**: Irish Examiner — 'Godfather of AI' warns humanity could be 'toast' if artificial intelligence cannot be controlled (by Louise Burne)
+- **medium**: interview
+- **source_url**: https://www.irishexaminer.com/news/arid-41937552.html
+- **locator**: Paragraph quoting Hinton in the Irish Examiner report of 14 November 2026
+- **topics**: ["Governance & Regulation", "Analogy"]
+- **tier**: B
+- **note**: Words Hinton gave to RTÉ's Liveline, quoted inside the report; the passage starts lowercase because the article embeds it in a sentence, and the quotation marks are not part of the quote.
+
+---
+
 ### Q2926
 
 > Oh I think it would be perfectly rational to stop now, do lots of research on whether we can develop super intelligence safely and not develop it unless we can figure out a way to develop it safely.
@@ -2174,6 +2234,21 @@
 - **topics**: ["Governance & Regulation","AI Risk & Alignment"]
 - **tier**: B
 - **note**: On OpenAI's mission drifting from safety to making money for data centers. Interview for the Future of Life Institute (video uploaded 2026-12-11). Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+### Q4883
+
+> And we've been, you know, we spent weeks and weeks and weeks and weeks and end emailing Meta telling them, please take this down.
+
+- **date**: 2026-12-11
+- **venue**: Beyond AI — "They're Going To Decide Who Will Survive" (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/WHAPcIU3myY/theyre-going-to-decide-who-will-survive-geoffrey-hinton/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 11 December 2026
+- **topics**: ["Governance & Regulation", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
 
 ---
 

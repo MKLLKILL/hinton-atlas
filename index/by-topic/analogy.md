@@ -1,4 +1,4 @@
-# Analogy — 392 quotes
+# Analogy — 397 quotes
 
 > Every Hinton Atlas quote tagged `Analogy`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -377,6 +377,7 @@
 | [Q0468](../../quotes/2026/ai-benefits.md#user-content-q0468) | 2026-11-13 | B | Okay, so there are some big differences between AI and nuclear weapons. The first big ... |
 | [Q4131](../../quotes/2026/control-problem.md#user-content-q4131) | 2026-11-14 | B | It's rather like asking a five-year-old child to supervise an extremely tough adult ... |
 | [Q4132](../../quotes/2026/control-problem.md#user-content-q4132) | 2026-11-14 | B | There are not many examples in nature of a less intelligent system controlling more ... |
+| [Q4917](../../quotes/2026/governance-and-regulation.md#user-content-q4917) | 2026-11-14 | B | chatbots have less regulation on them than a ham sandwich |
 | [Q1522](../../quotes/2026/analogy.md#user-content-q1522) | 2026-11-15 | B | And it was all going fine until I gave it to a five year old who happened to be the ... |
 | [Q1524](../../quotes/2026/language-models-and-understanding.md#user-content-q1524) | 2026-11-15 | B | And there is some chance, just a small chance, but some chance that a chatbot would look ... |
 | [Q1525](../../quotes/2026/ai-history.md#user-content-q1525) | 2026-11-15 | B | Whereas in 1970 when I did that experiment, there was just no chance that you could have ... |
@@ -389,6 +390,10 @@
 | [Q3523](../../quotes/2026/analogy.md#user-content-q3523) | 2026-11-25 | B | Most people are in complete denial about it. Most people haven't realized we're sort of ... |
 | [Q3532](../../quotes/2026/analogy.md#user-content-q3532) | 2026-11-25 | B | Nobody wanted a global nuclear war, and at the height of the Cold War, the Americans were ... |
 | [Q3536](../../quotes/2026/analogy.md#user-content-q3536) | 2026-11-25 | B | This is the equivalent of a vaccine. A vaccine, you give the bad thing, but weaken ... |
+| [Q4924](../../quotes/2026/analogy.md#user-content-q4924) | 2026-11-26 | B | You could get a flute and you could walk off a cliff with them coming behind you. Um ... |
+| [Q4869](../../quotes/2026/analogy.md#user-content-q4869) | 2026-12-11 | B | If you want to know what life's like when you're not the apex intelligence, ask a chicken. |
+| [Q4873](../../quotes/2026/analogy.md#user-content-q4873) | 2026-12-11 | B | Suppose you have a nice little tiger cub. Accept that you better be sure that when it ... |
+| [Q4894](../../quotes/2026/jobs-and-distribution.md#user-content-q4894) | 2026-12-16 | B | If you use a tractor to replace physical labor, you need far fewer people now. Other ... |
 | [Q0479](../../quotes/2026/control-problem.md#user-content-q0479) | 2026-12-18 | B | If you could make AIs that really cared about us, they also would turn down the ... |
 | [Q0490](../../quotes/2026/analogy.md#user-content-q0490) | 2026-12-18 | B | That's like saying a private tobacco company would warn that tobacco might cause lung ... |
 | [Q0492](../../quotes/2026/education-and-research-method.md#user-content-q0492) | 2026-12-18 | B | As long as we As long as we can still do critical thinking, um I think we should kind of ... |

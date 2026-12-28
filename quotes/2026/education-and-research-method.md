@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, Education & Research Method
 
-> 28 quotes from 2026 whose primary topic is `Education & Research Method`. These quotes are also listed in the [topic index](../../index/by-topic/education-and-research-method.md). Entry format: `SCHEMA.md`.
+> 29 quotes from 2026 whose primary topic is `Education & Research Method`. These quotes are also listed in the [topic index](../../index/by-topic/education-and-research-method.md). Entry format: `SCHEMA.md`.
 
 ### Q2357
 
@@ -389,6 +389,21 @@
 - **topics**: ["Education & Research Method","Digital & Biological Intelligence","Analogy"]
 - **tier**: B
 - **note**: Third-party transcript (Singju Post, published 26 Nov 2026) of Hinton's 2026 Maxwell Lecture at Cambridge on 2 Nov 2026. University analogy for digital models sharing what each copy learns.
+
+---
+
+### Q4912
+
+> And we released an episode on the podcast actually this morning where we had a debate about AI agents with some a CEO of a big AI agent company and a few other people.
+
+- **date**: 2026-11-23
+- **venue**: YouTube — Future of AI: Humanity Is Not Ready for What Comes Next (Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/AD1V6KACK2U/future-of-ai-humanity-is-not-ready-for-what-comes-next/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 23 November 2026
+- **topics**: ["Education & Research Method", "Jobs & Distribution"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
 
 ---
 

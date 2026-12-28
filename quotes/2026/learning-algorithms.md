@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, Learning Algorithms
 
-> 28 quotes from 2026 whose primary topic is `Learning Algorithms`. These quotes are also listed in the [topic index](../../index/by-topic/learning-algorithms.md). Entry format: `SCHEMA.md`.
+> 37 quotes from 2026 whose primary topic is `Learning Algorithms`. These quotes are also listed in the [topic index](../../index/by-topic/learning-algorithms.md). Entry format: `SCHEMA.md`.
 
 ### Q1267
 
@@ -347,6 +347,96 @@
 
 ---
 
+### Q4859
+
+> And what happened for several years, quite a few years, is that every time they made the neural net bigger and gave it more data, it got better. It scaled.
+
+- **date**: 2026-10-28
+- **venue**: Beyond AI — AI May No Longer Need Humans to Get Smarter (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/e2Mxc-7xKdg/ai-may-no-longer-need-humans-to-get-smarter-says-godfather/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 28 October 2026
+- **topics**: ["Learning Algorithms", "AI History"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page showing the first three minutes of the recording; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4860
+
+> And it got better in a very predictable way.
+
+- **date**: 2026-10-28
+- **venue**: Beyond AI — AI May No Longer Need Humans to Get Smarter (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/e2Mxc-7xKdg/ai-may-no-longer-need-humans-to-get-smarter-says-godfather/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 28 October 2026
+- **topics**: ["Learning Algorithms", "Timelines"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4861
+
+> And if you do that, you're never going to get that much better than the experts. And you also you run out of data from experts.
+
+- **date**: 2026-10-28
+- **venue**: Beyond AI — AI May No Longer Need Humans to Get Smarter (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/e2Mxc-7xKdg/ai-may-no-longer-need-humans-to-get-smarter-says-godfather/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 28 October 2026
+- **topics**: ["Learning Algorithms", "AI History"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4862
+
+> But later on, they made it play against itself.
+
+- **date**: 2026-10-28
+- **venue**: Beyond AI — AI May No Longer Need Humans to Get Smarter (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/e2Mxc-7xKdg/ai-may-no-longer-need-humans-to-get-smarter-says-godfather/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 28 October 2026
+- **topics**: ["Learning Algorithms", "AI History"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4865
+
+> It didn't have good intuitions. It just used massive search.
+
+- **date**: 2026-10-28
+- **venue**: Beyond AI — AI May No Longer Need Humans to Get Smarter (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/e2Mxc-7xKdg/ai-may-no-longer-need-humans-to-get-smarter-says-godfather/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 28 October 2026
+- **topics**: ["Learning Algorithms", "AI History"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4867
+
+> neural nets could get just keep on getting better cuz they could generate more and more data about
+
+- **date**: 2026-10-28
+- **venue**: Beyond AI — AI May No Longer Need Humans to Get Smarter (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/e2Mxc-7xKdg/ai-may-no-longer-need-humans-to-get-smarter-says-godfather/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 28 October 2026
+- **topics**: ["Learning Algorithms", "AI History"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the passage starts lowercase because the page prints a timestamp link before it, and the sentence continues across a music marker printed by the page.
+
+---
+
 ### Q1177
 
 > We're not going to tell it how to do that. It's going to learn what features to use.
@@ -419,5 +509,50 @@
 - **topics**: ["Learning Algorithms","Language Models & Understanding"]
 - **tier**: B
 - **note**: Hinton describes the first training stage as next-word prediction on documents. Auto-generated YouTube captions from the ALDE Party panel 'The AI choice for Europe' at the ALDE Party Council in Dublin; Hinton's turns are identified by the '>>' speaker-change markers and Q&A context, and ASR errors (e.g. 'Soviet Soviet Union', 'AI's') are preserved.
+
+---
+
+### Q4933
+
+> The code written by the human is code that tells the neural net how to change its connection strengths on the basis of the neurons when you show it data.
+
+- **date**: 2026-12-09
+- **venue**: YouTube — Should We Be Afraid Of AI? (Neil deGrasse Tyson, Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/6F5G-wufrFM/should-we-be-afraid-of-ai-neil-degrasse-tyson-geoffrey/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 9 December 2026
+- **topics**: ["Learning Algorithms", "Language Models & Understanding"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4934
+
+> That's code. And we can look at the lines of that code and say what they're meant to be doing and change the lines of that code.
+
+- **date**: 2026-12-09
+- **venue**: YouTube — Should We Be Afraid Of AI? (Neil deGrasse Tyson, Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/6F5G-wufrFM/should-we-be-afraid-of-ai-neil-degrasse-tyson-geoffrey/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 9 December 2026
+- **topics**: ["Learning Algorithms", "Language Models & Understanding"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4935
+
+> neural net that's looking at lots of data, what the neural net learns is these connection strengths. They're not code in the same sense.
+
+- **date**: 2026-12-09
+- **venue**: YouTube — Should We Be Afraid Of AI? (Neil deGrasse Tyson, Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/6F5G-wufrFM/should-we-be-afraid-of-ai-neil-degrasse-tyson-geoffrey/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 9 December 2026
+- **topics**: ["Learning Algorithms", "Language Models & Understanding"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the passage starts lowercase because the page prints a timestamp link between 'big' and 'neural net'.
 
 ---

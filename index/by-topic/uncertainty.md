@@ -1,4 +1,4 @@
-# Uncertainty — 441 quotes
+# Uncertainty — 451 quotes
 
 > Every Hinton Atlas quote tagged `Uncertainty`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -366,6 +366,7 @@
 | [Q2361](../../quotes/2026/uncertainty.md#user-content-q2361) | 2026-09-10 | B | It would be very foolish to say there was like a 1% chance. Nobody knows how to estimate ... |
 | [Q2369](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q2369) | 2026-09-10 | B | But, it's also extremely dangerous. So, we have two possible futures. One future where we ... |
 | [Q2374](../../quotes/2026/timelines.md#user-content-q2374) | 2026-09-10 | B | Again, nobody really knows, but one thing is fairly clear that the estimates of how much ... |
+| [Q4884](../../quotes/2026/uncertainty.md#user-content-q4884) | 2026-09-10 | B | Nobody knows how to estimate it. |
 | [Q3265](../../quotes/2026/uncertainty.md#user-content-q3265) | 2026-09-14 | B | Nobody knows how to estimate the probabilities of these things. [An Anthropic employee] ... |
 | [Q3266](../../quotes/2026/uncertainty.md#user-content-q3266) | 2026-09-14 | B | It's not 1 per cent, it's more than that, and it's not 99 per cent, it's less than that. |
 | [Q3267](../../quotes/2026/uncertainty.md#user-content-q3267) | 2026-09-14 | B | But basically people are doing it on their gut feelings. |
@@ -437,6 +438,15 @@
 | [Q0626](../../quotes/2026/language-models-and-understanding.md#user-content-q0626) | 2026-11-24 | B | So in the same way, I think we can understand a lot about what goes on in these neural ... |
 | [Q0627](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0627) | 2026-11-24 | B | If you took away those training examples, maybe it wouldn't say that, but they don't ... |
 | [Q1081](../../quotes/2026/uncertainty.md#user-content-q1081) | 2026-11-25 | B | So the thing to bear in mind with AI is it's all very new. It's a very new technology and ... |
+| [Q4923](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4923) | 2026-11-26 | B | Um, I don't think there's much point doing that because there's so many ways it will be ... |
+| [Q4925](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4925) | 2026-11-26 | B | Um, so yeah, I don't think it's really worth speculating, but there are some obvious ways ... |
+| [Q4928](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4928) | 2026-11-26 | B | So then you get into all these details and the details aren't really relevant. |
+| [Q4929](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4929) | 2026-12-09 | B | Cuz it doesn't want you to know what its full powers are, apparently. |
+| [Q4936](../../quotes/2026/language-models-and-understanding.md#user-content-q4936) | 2026-12-09 | B | It's a trillion real numbers, and nobody quite knows how they work. |
+| [Q4941](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4941) | 2026-12-09 | B | So, if that happens, yeah, then, you know, who knows what they're going to eventually be ... |
+| [Q4874](../../quotes/2026/uncertainty.md#user-content-q4874) | 2026-12-11 | B | So I think it might be hopeless. |
+| [Q4875](../../quotes/2026/uncertainty.md#user-content-q4875) | 2026-12-11 | B | But I also think we might be able to. And it'd be sort of crazy if people weren't extinct ... |
+| [Q4920](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4920) | 2026-12-16 | B | I just don't think the banking system's safe. |
 | [Q0475](../../quotes/2026/timelines.md#user-content-q0475) | 2026-12-18 | B | Some experts like Paul Cristiano, who's on the board of OpenAI and knows a lot about this ... |
 | [Q0478](../../quotes/2026/control-problem.md#user-content-q0478) | 2026-12-18 | B | Well, we need to create it so that its main want is to be nice to us. We don't know if we ... |
 | [Q0480](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0480) | 2026-12-18 | B | No, but it's clear that since our future may depend on it, we should be putting a lot of ... |

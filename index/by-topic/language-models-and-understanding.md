@@ -1,4 +1,4 @@
-# Language Models & Understanding — 671 quotes
+# Language Models & Understanding — 678 quotes
 
 > Every Hinton Atlas quote tagged `Language Models & Understanding`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -661,7 +661,14 @@
 | [Q3526](../../quotes/2026/language-models-and-understanding.md#user-content-q3526) | 2026-11-25 | B | They can sort of take on the mind of a serial killer to predict the next word in a serial ... |
 | [Q3538](../../quotes/2026/language-models-and-understanding.md#user-content-q3538) | 2026-11-25 | B | The way they know things is the way we know things. The way they understand things is the ... |
 | [Q3540](../../quotes/2026/ai-history.md#user-content-q3540) | 2026-11-25 | B | And I took that as definitive it wasn't there because the guy I challenged was Sergey ... |
+| [Q4922](../../quotes/2026/human-nature-and-society.md#user-content-q4922) | 2026-11-26 | B | So, we have to figure out how to make them nice while they still talk English. |
+| [Q4933](../../quotes/2026/learning-algorithms.md#user-content-q4933) | 2026-12-09 | B | The code written by the human is code that tells the neural net how to change its ... |
+| [Q4934](../../quotes/2026/learning-algorithms.md#user-content-q4934) | 2026-12-09 | B | That's code. And we can look at the lines of that code and say what they're meant to be ... |
+| [Q4935](../../quotes/2026/learning-algorithms.md#user-content-q4935) | 2026-12-09 | B | neural net that's looking at lots of data, what the neural net learns is these connection ... |
+| [Q4936](../../quotes/2026/language-models-and-understanding.md#user-content-q4936) | 2026-12-09 | B | It's a trillion real numbers, and nobody quite knows how they work. |
 | [Q1090](../../quotes/2026/language-models-and-understanding.md#user-content-q1090) | 2026-12-11 | B | In fact, the large language models were developed from tiny language models, which were ... |
+| [Q4879](../../quotes/2026/language-models-and-understanding.md#user-content-q4879) | 2026-12-11 | B | And that's probably because these large language models make it much easier to do ... |
+| [Q4880](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4880) | 2026-12-11 | B | But the phishing attacks are really trying to get your login credentials. |
 | [Q0474](../../quotes/2026/language-models-and-understanding.md#user-content-q0474) | 2026-12-18 | B | Um superintelligence is a technical term which means an intelligence that's considerably ... |
 | [Q0491](../../quotes/2026/ai-benefits.md#user-content-q0491) | 2026-12-18 | B | Um every day I'm using the chatbot for just mundane things that would have taken me like ... |
 | [Q3157](../../quotes/2026/governance-and-regulation.md#user-content-q3157) | 2026-12-22 | B | If you ask what the equivalent is for these large language models (LLMs), the equivalent ... |

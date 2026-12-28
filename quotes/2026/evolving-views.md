@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, Evolving Views
 
-> 21 quotes from 2026 whose primary topic is `Evolving Views`. These quotes are also listed in the [topic index](../../index/by-topic/evolving-views.md). Entry format: `SCHEMA.md`.
+> 23 quotes from 2026 whose primary topic is `Evolving Views`. These quotes are also listed in the [topic index](../../index/by-topic/evolving-views.md). Entry format: `SCHEMA.md`.
 
 ### Q1734
 
@@ -227,6 +227,21 @@
 
 ---
 
+### Q4892
+
+> The assumption always was that if we could make AI intelligent enough, that would obviously be a good thing.
+
+- **date**: 2026-11-13
+- **venue**: Daily Mail — British Godfather of AI to warn ministers: There's a 'meaningful risk' that AI will start killing people in next SIX MONTHS (by Isabella Machin)
+- **medium**: interview
+- **source_url**: https://www.dailymail.com/news/article-16288959/AI-years-kill-humans-Godfather-AI-warns.html
+- **locator**: Paragraph quoting Hinton in the Daily Mail report of 13 November 2026
+- **topics**: ["Evolving Views", "Research Career"]
+- **tier**: B
+- **note**: Attribution comma inside the closing quotation mark normalized to a period.
+
+---
+
 ### Q3515
 
 > With the knowledge I had then, I would do the same thing again. I don' think I made bad decisions given the knowledge I had.
@@ -314,5 +329,20 @@
 - **topics**: ["Evolving Views","AI Risk & Alignment","Control Problem"]
 - **tier**: B
 - **note**: Elaborating his remark that humanity might have been better off never developing AI, conditional on failing to make superintelligence safe. Auto-generated YouTube captions; speaker attribution inferred from the Q&A context; caption errors preserved.
+
+---
+
+### Q4909
+
+> So the only thing I really regret is not understanding the risk of super-intelligent AI sooner.
+
+- **date**: 2026-12-27
+- **venue**: Fortune — 'Godfather of AI' says he would do the same thing he did in the 1980s when he pioneered artificial neural networks--but shares his only regret (by Jason Ma)
+- **medium**: interview
+- **source_url**: https://fortune.com/2026/12/27/geoffrey-hinton-godfather-of-ai-only-regret-superintelligence-warning/
+- **locator**: Paragraph quoting Hinton in the Fortune report of 27 December 2026
+- **topics**: ["Evolving Views", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: On his only regret, as reported from ABC's 'This Week' of 27 December 2026.
 
 ---

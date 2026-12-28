@@ -1,4 +1,4 @@
-# Governance & Regulation — 553 quotes
+# Governance & Regulation — 560 quotes
 
 > Every Hinton Atlas quote tagged `Governance & Regulation`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -472,6 +472,9 @@
 | [Q0431](../../quotes/2026/governance-and-regulation.md#user-content-q0431) | 2026-10-06 | B | Now, an AI can certainly make lots of suggestions, may dream up all sorts of things we ... |
 | [Q0432](../../quotes/2026/jobs-and-distribution.md#user-content-q0432) | 2026-10-06 | B | I'm kind of neutral on that. I think it's tackling an important problem, which is if ... |
 | [Q0437](../../quotes/2026/human-nature-and-society.md#user-content-q0437) | 2026-10-06 | B | I think we should still be pushing for people. People's what we care about and even when ... |
+| [Q4886](../../quotes/2026/governance-and-regulation.md#user-content-q4886) | 2026-10-07 | B | You're not allowed to just make a new drug and release it on the market. |
+| [Q4887](../../quotes/2026/governance-and-regulation.md#user-content-q4887) | 2026-10-07 | B | You have to convince the FDA. And to do that, you have to do a lot of work, about a ... |
+| [Q4888](../../quotes/2026/governance-and-regulation.md#user-content-q4888) | 2026-10-07 | B | That seems like the very least we should have for AI. |
 | [Q1007](../../quotes/2026/governance-and-regulation.md#user-content-q1007) | 2026-10-08 | B | I believe at one point the big energy companies said, "We will police ourselves." And ... |
 | [Q1008](../../quotes/2026/governance-and-regulation.md#user-content-q1008) | 2026-10-08 | B | I don't see any reason why AI should be less stringently regulated than that. It's ... |
 | [Q1009](../../quotes/2026/governance-and-regulation.md#user-content-q1009) | 2026-10-08 | B | They can't prove that it's safe because it's an AI and you can't prove much about it, but ... |
@@ -522,6 +525,7 @@
 | [Q0466](../../quotes/2026/ai-history.md#user-content-q0466) | 2026-11-13 | B | That was the original motivation of OpenAI. They said if anybody's going to develop ... |
 | [Q0467](../../quotes/2026/governance-and-regulation.md#user-content-q0467) | 2026-11-13 | B | I think it's crazy that, at present, there's almost no regulation on AI. The regulation ... |
 | [Q4129](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4129) | 2026-11-13 | B | I'm going to actually tell a bunch of government leaders that on Friday, and we'll see ... |
+| [Q4917](../../quotes/2026/governance-and-regulation.md#user-content-q4917) | 2026-11-14 | B | chatbots have less regulation on them than a ham sandwich |
 | [Q2926](../../quotes/2026/governance-and-regulation.md#user-content-q2926) | 2026-11-20 | B | Oh I think it would be perfectly rational to stop now, do lots of research on whether we ... |
 | [Q2927](../../quotes/2026/governance-and-regulation.md#user-content-q2927) | 2026-11-20 | B | And that would be okay if all the leading companies agreed, but Mark Zuckerberg didn't ... |
 | [Q2928](../../quotes/2026/governance-and-regulation.md#user-content-q2928) | 2026-11-20 | B | Um I don't think they're going to get an agreement on that, particularly with Trump there. |
@@ -546,6 +550,9 @@
 | [Q1091](../../quotes/2026/timelines.md#user-content-q1091) | 2026-12-11 | B | I think in a few years time, we'll have major catastrophes unless we have stronger ... |
 | [Q1095](../../quotes/2026/governance-and-regulation.md#user-content-q1095) | 2026-12-11 | B | If you look at what happened with climate change, there wasn't much real action ... |
 | [Q1097](../../quotes/2026/governance-and-regulation.md#user-content-q1097) | 2026-12-11 | B | OpenAI was set up with the primary goal being to develop AI safely. It's migrated over ... |
+| [Q4876](../../quotes/2026/timelines.md#user-content-q4876) | 2026-12-11 | B | I don't believe we're going to slow it down. |
+| [Q4882](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4882) | 2026-12-11 | B | I'm struggling at the moment because there's a bunch of AI scams on X and also Meta. |
+| [Q4883](../../quotes/2026/governance-and-regulation.md#user-content-q4883) | 2026-12-11 | B | And we've been, you know, we spent weeks and weeks and weeks and weeks and end emailing ... |
 | [Q0473](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0473) | 2026-12-18 | B | It's too late for models at the level of ability of the ones that are already open ... |
 | [Q0476](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0476) | 2026-12-18 | B | If we could just slow things down a lot or actually stop things now, it would make a lot ... |
 | [Q0480](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0480) | 2026-12-18 | B | No, but it's clear that since our future may depend on it, we should be putting a lot of ... |

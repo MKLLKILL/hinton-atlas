@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, Recursive Self-Improvement
 
-> 20 quotes from 2026 whose primary topic is `Recursive Self-Improvement`. These quotes are also listed in the [topic index](../../index/by-topic/recursive-self-improvement.md). Entry format: `SCHEMA.md`.
+> 24 quotes from 2026 whose primary topic is `Recursive Self-Improvement`. These quotes are also listed in the [topic index](../../index/by-topic/recursive-self-improvement.md). Entry format: `SCHEMA.md`.
 
 ### Q2888
 
@@ -272,6 +272,21 @@
 
 ---
 
+### Q4916
+
+> It can change itself in a way we can't change ourselves. We can't change our innate endowment, right? There's nothing about itself that it couldn't change.
+
+- **date**: 2026-11-23
+- **venue**: YouTube — Future of AI: Humanity Is Not Ready for What Comes Next (Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/AD1V6KACK2U/future-of-ai-humanity-is-not-ready-for-what-comes-next/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 23 November 2026
+- **topics**: ["Recursive Self-Improvement", "Control Problem"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
 ### Q1080
 
 > And the reason it's come down so sharply is because people are now using AI to make AI smarter. So the chips that AI runs on are being partially designed by AI. The engineering tricks that make AI much more efficient are being partially designed by AI. The architectures um are being now designed by AI.
@@ -284,6 +299,51 @@
 - **topics**: ["Recursive Self-Improvement","Timelines"]
 - **tier**: B
 - **note**: On AI now helping design the chips, engineering tricks and architectures behind smarter AI. Address to an ALDE Party event (video uploaded 2026-11-25). Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+### Q4930
+
+> so they can create subgoals and then try and achieve their subgoals, they very quickly develop the subgoal of surviving.
+
+- **date**: 2026-12-09
+- **venue**: YouTube — Should We Be Afraid Of AI? (Neil deGrasse Tyson, Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/6F5G-wufrFM/should-we-be-afraid-of-ai-neil-degrasse-tyson-geoffrey/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 9 December 2026
+- **topics**: ["Recursive Self-Improvement", "Control Problem"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the passage starts lowercase because the page inserts a section heading before it.
+
+---
+
+### Q4931
+
+> You don't wire into them that they should survive. You give them other things to achieve.
+
+- **date**: 2026-12-09
+- **venue**: YouTube — Should We Be Afraid Of AI? (Neil deGrasse Tyson, Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/6F5G-wufrFM/should-we-be-afraid-of-ai-neil-degrasse-tyson-geoffrey/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 9 December 2026
+- **topics**: ["Recursive Self-Improvement", "Control Problem"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4932
+
+> Because they can reason, they say, look, if I cease to exist, I'm not going to achieve anything. So, I'm I better keep existing.
+
+- **date**: 2026-12-09
+- **venue**: YouTube — Should We Be Afraid Of AI? (Neil deGrasse Tyson, Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/6F5G-wufrFM/should-we-be-afraid-of-ai-neil-degrasse-tyson-geoffrey/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 9 December 2026
+- **topics**: ["Recursive Self-Improvement", "Control Problem"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the disfluency is as transcribed.
 
 ---
 

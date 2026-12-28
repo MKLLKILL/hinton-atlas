@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, AI History
 
-> 56 quotes from 2026 whose primary topic is `AI History`. These quotes are also listed in the [topic index](../../index/by-topic/ai-history.md). Entry format: `SCHEMA.md`.
+> 60 quotes from 2026 whose primary topic is `AI History`. These quotes are also listed in the [topic index](../../index/by-topic/ai-history.md). Entry format: `SCHEMA.md`.
 
 ### Q1147
 
@@ -632,6 +632,36 @@
 
 ---
 
+### Q4864
+
+> Um but it did it in a very boring way. It did it by searching millions of positions.
+
+- **date**: 2026-10-28
+- **venue**: Beyond AI — AI May No Longer Need Humans to Get Smarter (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/e2Mxc-7xKdg/ai-may-no-longer-need-humans-to-get-smarter-says-godfather/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 28 October 2026
+- **topics**: ["AI History", "Learning Algorithms"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the clause continues across a music marker printed by the page.
+
+---
+
+### Q4866
+
+> So if you think about something like AlphaGo, the place Go, initially, it was trained, the early versions of Go playing programs with neural nets were trained to mimic the moves
+
+- **date**: 2026-10-28
+- **venue**: Beyond AI — AI May No Longer Need Humans to Get Smarter (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/e2Mxc-7xKdg/ai-may-no-longer-need-humans-to-get-smarter-says-godfather/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 28 October 2026
+- **topics**: ["AI History", "Learning Algorithms"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the sentence continues across a music marker printed by the page, so the passage is cut where the marker begins.
+
+---
+
 ### Q0101
 
 > That's what we were doing in 1985 on tiny systems because computers were very slow. That's what the big language models do now.
@@ -794,6 +824,36 @@
 - **topics**: ["AI History","Language Models & Understanding"]
 - **tier**: B
 - **note**: Hinton says he challenged Sergey Brin to find the compost-heap analogy on the web and he could not. Auto-generated YouTube captions from the ALDE Party panel 'The AI choice for Europe' at the ALDE Party Council in Dublin; Hinton's turns are identified by the '>>' speaker-change markers and Q&A context, and ASR errors (e.g. 'Soviet Soviet Union', 'AI's') are preserved.
+
+---
+
+### Q4898
+
+> So the classic example people use is automatic telemachines. When automatic telemachines came in, a lot of bank tellers didn't lose their jobs, they just got to do more interesting things.
+
+- **date**: 2026-12-16
+- **venue**: YouTube — The First Jobs AI Will Take (Geoffrey Hinton and Dario Amodei; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/_hv91okKlVs/the-first-jobs-ai-will-take-geoffrey-hinton-dario-amodei/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 16 December 2026
+- **topics**: ["AI History", "Jobs & Distribution"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4900
+
+> Yes, and that's been the case for other technologies, but this is a very different kind of technology.
+
+- **date**: 2026-12-16
+- **venue**: YouTube — The First Jobs AI Will Take (Geoffrey Hinton and Dario Amodei; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/_hv91okKlVs/the-first-jobs-ai-will-take-geoffrey-hinton-dario-amodei/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 16 December 2026
+- **topics**: ["AI History", "Jobs & Distribution"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
 
 ---
 

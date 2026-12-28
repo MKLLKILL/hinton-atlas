@@ -1,4 +1,4 @@
-# AI History — 793 quotes
+# AI History — 803 quotes
 
 > Every Hinton Atlas quote tagged `AI History`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -758,6 +758,13 @@
 | [Q3481](../../quotes/2026/ai-history.md#user-content-q3481) | 2026-10-28 | B | And then we showed that they worked. And something happened that usually doesn't happen ... |
 | [Q3482](../../quotes/2026/ai-history.md#user-content-q3482) | 2026-10-28 | B | And within a year, they'd all those people who said they'd never work had switched to ... |
 | [Q3483](../../quotes/2026/ai-history.md#user-content-q3483) | 2026-10-28 | B | Then a few years later, neural networks started working for language, initially for ... |
+| [Q4859](../../quotes/2026/learning-algorithms.md#user-content-q4859) | 2026-10-28 | B | And what happened for several years, quite a few years, is that every time they made the ... |
+| [Q4861](../../quotes/2026/learning-algorithms.md#user-content-q4861) | 2026-10-28 | B | And if you do that, you're never going to get that much better than the experts. And you ... |
+| [Q4862](../../quotes/2026/learning-algorithms.md#user-content-q4862) | 2026-10-28 | B | But later on, they made it play against itself. |
+| [Q4864](../../quotes/2026/ai-history.md#user-content-q4864) | 2026-10-28 | B | Um but it did it in a very boring way. It did it by searching millions of positions. |
+| [Q4865](../../quotes/2026/learning-algorithms.md#user-content-q4865) | 2026-10-28 | B | It didn't have good intuitions. It just used massive search. |
+| [Q4866](../../quotes/2026/ai-history.md#user-content-q4866) | 2026-10-28 | B | So if you think about something like AlphaGo, the place Go, initially, it was trained ... |
+| [Q4867](../../quotes/2026/learning-algorithms.md#user-content-q4867) | 2026-10-28 | B | neural nets could get just keep on getting better cuz they could generate more and more ... |
 | [Q0098](../../quotes/2026/language-models-and-understanding.md#user-content-q0098) | 2026-11 | B | So the first language models using neural nets weren't made for technology. They were ... |
 | [Q0101](../../quotes/2026/ai-history.md#user-content-q0101) | 2026-11 | B | That's what we were doing in 1985 on tiny systems because computers were very slow ... |
 | [Q0329](../../quotes/2026/ai-history.md#user-content-q0329) | 2026-11-02 | B | And so in 1985, I got that working on something with about 100 neurons and about 100 ... |
@@ -777,6 +784,9 @@
 | [Q0625](../../quotes/2026/ai-history.md#user-content-q0625) | 2026-11-24 | B | Like, 50 years ago, I predicted neural nets would take over from symbolic AI. I also ... |
 | [Q3539](../../quotes/2026/human-nature-and-society.md#user-content-q3539) | 2026-11-25 | B | So already if you take a standard test of creativity and well this was like three years ... |
 | [Q3540](../../quotes/2026/ai-history.md#user-content-q3540) | 2026-11-25 | B | And I took that as definitive it wasn't there because the guy I challenged was Sergey ... |
+| [Q4897](../../quotes/2026/jobs-and-distribution.md#user-content-q4897) | 2026-12-16 | B | In the past, new technologies have come in, which didn't lead to joblessnes, new |
+| [Q4898](../../quotes/2026/ai-history.md#user-content-q4898) | 2026-12-16 | B | So the classic example people use is automatic telemachines. When automatic telemachines ... |
+| [Q4900](../../quotes/2026/ai-history.md#user-content-q4900) | 2026-12-16 | B | Yes, and that's been the case for other technologies, but this is a very different kind ... |
 | [Q0487](../../quotes/2026/ai-history.md#user-content-q0487) | 2026-12-18 | B | Well, it wasn't just me. I mean, the media likes to have a nice simple story of a hero ... |
 | [Q0488](../../quotes/2026/evolving-views.md#user-content-q0488) | 2026-12-18 | B | The idea that um there be all these terrible risks, that seemed fairly absurd um 40 years ... |
 | [Q3148](../../quotes/2026/research-career.md#user-content-q3148) | 2026-12-22 | B | My life's work was going to be figuring out how the brain works, and as an accidental ... |

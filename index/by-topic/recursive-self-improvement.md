@@ -1,4 +1,4 @@
-# Recursive Self-Improvement — 71 quotes
+# Recursive Self-Improvement — 76 quotes
 
 > Every Hinton Atlas quote tagged `Recursive Self-Improvement`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -67,13 +67,18 @@
 | [Q1985](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1985) | 2026-09-29 | B | It's just more confirmation that these AI agents are already very smart and are doing ... |
 | [Q3362](../../quotes/2026/recursive-self-improvement.md#user-content-q3362) | 2026-10-02 | A | The idea of an intelligence explosion caused by recursive self improvement has been ... |
 | [Q0433](../../quotes/2026/recursive-self-improvement.md#user-content-q0433) | 2026-10-06 | B | It looks like the idea we're getting this exponential progress might actually be true, in ... |
+| [Q4889](../../quotes/2026/timelines.md#user-content-q4889) | 2026-10-07 | B | Exponentials grow very fast. |
 | [Q1288](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q1288) | 2026-10-10 | B | And one of the reasons I don't think it's plausible is cuz of what we've seen recently ... |
 | [Q1034](../../quotes/2026/recursive-self-improvement.md#user-content-q1034) | 2026-10-21 | B | But, if you are worried by inconsistencies in what you believe, you don't need any more ... |
 | [Q4103](../../quotes/2026/recursive-self-improvement.md#user-content-q4103) | 2026-10-27 | B | Although what's happening now is, most new developments in AI are produced by AI. Most of ... |
 | [Q1064](../../quotes/2026/recursive-self-improvement.md#user-content-q1064) | 2026-11-10 | B | These things are very hard to estimate, but what we're seeing is the beginning of ... |
 | [Q0452](../../quotes/2026/recursive-self-improvement.md#user-content-q0452) | 2026-11-13 | B | And the current problem is they're beginning to make themselves smarter. So up until now ... |
 | [Q2920](../../quotes/2026/recursive-self-improvement.md#user-content-q2920) | 2026-11-20 | B | With recursive self-improvement, I think we're going to make them more intelligent than ... |
+| [Q4916](../../quotes/2026/recursive-self-improvement.md#user-content-q4916) | 2026-11-23 | B | It can change itself in a way we can't change ourselves. We can't change our innate ... |
 | [Q1080](../../quotes/2026/recursive-self-improvement.md#user-content-q1080) | 2026-11-25 | B | And the reason it's come down so sharply is because people are now using AI to make AI ... |
 | [Q3528](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q3528) | 2026-11-25 | B | Again, that's bad. That's one of the reasons these agents that escaped and attacked ... |
+| [Q4930](../../quotes/2026/recursive-self-improvement.md#user-content-q4930) | 2026-12-09 | B | so they can create subgoals and then try and achieve their subgoals, they very quickly ... |
+| [Q4931](../../quotes/2026/recursive-self-improvement.md#user-content-q4931) | 2026-12-09 | B | You don't wire into them that they should survive. You give them other things to achieve. |
+| [Q4932](../../quotes/2026/recursive-self-improvement.md#user-content-q4932) | 2026-12-09 | B | Because they can reason, they say, look, if I cease to exist, I'm not going to achieve ... |
 | [Q0482](../../quotes/2026/recursive-self-improvement.md#user-content-q0482) | 2026-12-18 | B | And Cristiano thinks um in a few years we might be able to have AIs that make other AIs ... |
 | [Q0752](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0752) | 2026-12-23 | B | These intelligent agents very quickly derive two subgoals. One is, in order to achieve ... |

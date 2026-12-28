@@ -1,4 +1,4 @@
-# Education & Research Method — 308 quotes
+# Education & Research Method — 311 quotes
 
 > Every Hinton Atlas quote tagged `Education & Research Method`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -311,6 +311,9 @@
 | [Q1528](../../quotes/2026/language-models-and-understanding.md#user-content-q1528) | 2026-11-15 | B | If that's all it does, maybe we are. Although just by imitating humans, I think you can ... |
 | [Q1530](../../quotes/2026/learning-algorithms.md#user-content-q1530) | 2026-11-15 | B | So, what you do is you corrupt the data set by making half of the answers be wrong, and ... |
 | [Q2931](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q2931) | 2026-11-20 | B | But what that shows is if you train it on what's right first, at least for mathematics ... |
+| [Q4911](../../quotes/2026/jobs-and-distribution.md#user-content-q4911) | 2026-11-23 | B | this point of joblessness, it it's something that I've been thinking a lot about in ... |
+| [Q4912](../../quotes/2026/education-and-research-method.md#user-content-q4912) | 2026-11-23 | B | And we released an episode on the podcast actually this morning where we had a debate ... |
+| [Q4915](../../quotes/2026/jobs-and-distribution.md#user-content-q4915) | 2026-11-23 | B | So that was one moment and then the other moment was when I used a tool called Replet and ... |
 | [Q1085](../../quotes/2026/education-and-research-method.md#user-content-q1085) | 2026-11-25 | B | So we need to think hard about how we train them. We shouldn't train them just on ... |
 | [Q0487](../../quotes/2026/ai-history.md#user-content-q0487) | 2026-12-18 | B | Well, it wasn't just me. I mean, the media likes to have a nice simple story of a hero ... |
 | [Q0492](../../quotes/2026/education-and-research-method.md#user-content-q0492) | 2026-12-18 | B | As long as we As long as we can still do critical thinking, um I think we should kind of ... |

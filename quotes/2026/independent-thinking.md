@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, Independent Thinking
 
-> 2 quotes from 2026 whose primary topic is `Independent Thinking`. These quotes are also listed in the [topic index](../../index/by-topic/independent-thinking.md). Entry format: `SCHEMA.md`.
+> 3 quotes from 2026 whose primary topic is `Independent Thinking`. These quotes are also listed in the [topic index](../../index/by-topic/independent-thinking.md). Entry format: `SCHEMA.md`.
 
 ### Q4595
 
@@ -14,6 +14,21 @@
 - **topics**: ["Independent Thinking","Research Career","Uncertainty"]
 - **tier**: B
 - **note**: Hinton says when you disagree with everyone you will usually be wrong, but you should not give up until you understand why, because that is where learning comes from. Auto-generated YouTube captions for the UNRISD 2026 Digital World Conference conversation (recorded 2026-04-21, uploaded 2026-04-29); multi-speaker captions have no speaker names; ASR errors preserved.
+
+---
+
+### Q4939
+
+> Like you can change your mind as a human being. You can change your values. You can change your motivations.
+
+- **date**: 2026-12-09
+- **venue**: YouTube — Should We Be Afraid Of AI? (Neil deGrasse Tyson, Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/6F5G-wufrFM/should-we-be-afraid-of-ai-neil-degrasse-tyson-geoffrey/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 9 December 2026
+- **topics**: ["Independent Thinking", "Human Nature & Society"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
 
 ---
 

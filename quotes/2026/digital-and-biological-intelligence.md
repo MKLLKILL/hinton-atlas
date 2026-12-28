@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, Digital & Biological Intelligence
 
-> 35 quotes from 2026 whose primary topic is `Digital & Biological Intelligence`. These quotes are also listed in the [topic index](../../index/by-topic/digital-and-biological-intelligence.md). Entry format: `SCHEMA.md`.
+> 38 quotes from 2026 whose primary topic is `Digital & Biological Intelligence`. These quotes are also listed in the [topic index](../../index/by-topic/digital-and-biological-intelligence.md). Entry format: `SCHEMA.md`.
 
 ### Q1160
 
@@ -422,6 +422,21 @@
 
 ---
 
+### Q4863
+
+> And it's way way better than a person will ever be.
+
+- **date**: 2026-10-28
+- **venue**: Beyond AI — AI May No Longer Need Humans to Get Smarter (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/e2Mxc-7xKdg/ai-may-no-longer-need-humans-to-get-smarter-says-godfather/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 28 October 2026
+- **topics**: ["Digital & Biological Intelligence", "Learning Algorithms"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
 ### Q0336
 
 > And if they've got, say, a trillion weights, when they average those changes, they're communicating of the order of a trillion bits. So that means it's not like they're 10 times as efficient as us, they're billions of times more efficient than us at sharing information.
@@ -512,6 +527,21 @@
 
 ---
 
+### Q4914
+
+> Yeah, it figured out cuz it went on Uber Eatats. It has my my my data I guess and it we put it on the screen in real time so everyone at home could see the agent going through the internet picking the drinks
+
+- **date**: 2026-11-23
+- **venue**: YouTube — Future of AI: Humanity Is Not Ready for What Comes Next (Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/AD1V6KACK2U/future-of-ai-humanity-is-not-ready-for-what-comes-next/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 23 November 2026
+- **topics**: ["Digital & Biological Intelligence", "Jobs & Distribution"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the disfluencies are as transcribed.
+
+---
+
 ### Q1094
 
 > And there'll be all sorts of things we're just not capable of thinking of that super intelligent AI will find it easy to think about.
@@ -524,5 +554,20 @@
 - **topics**: ["Digital & Biological Intelligence","AI Risk & Alignment"]
 - **tier**: B
 - **note**: On superintelligent AI finding it easy to think of attacks humans cannot imagine. Interview for the Future of Life Institute (video uploaded 2026-12-11). Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+### Q4881
+
+> And now with AI, they can clone my voice, my image.
+
+- **date**: 2026-12-11
+- **venue**: Beyond AI — "They're Going To Decide Who Will Survive" (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/WHAPcIU3myY/theyre-going-to-decide-who-will-survive-geoffrey-hinton/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 11 December 2026
+- **topics**: ["Digital & Biological Intelligence", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
 
 ---

@@ -1,4 +1,4 @@
-# Jobs & Distribution — 238 quotes
+# Jobs & Distribution — 258 quotes
 
 > Every Hinton Atlas quote tagged `Jobs & Distribution`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -230,6 +230,12 @@
 | [Q3506](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q3506) | 2026-11-20 | B | There's many different risks from AI. The existential threat is just one of them. There's ... |
 | [Q3507](../../quotes/2026/jobs-and-distribution.md#user-content-q3507) | 2026-11-20 | B | I suspect that in the next few years we'll see massive job losses, and that'll be create ... |
 | [Q3508](../../quotes/2026/jobs-and-distribution.md#user-content-q3508) | 2026-11-20 | B | And I fear that it won't get that in place fast enough. With the bioweapons and cyber ... |
+| [Q4910](../../quotes/2026/jobs-and-distribution.md#user-content-q4910) | 2026-11-23 | B | If AI makes a business much more productive, who gets the benefit? The employee who can ... |
+| [Q4911](../../quotes/2026/jobs-and-distribution.md#user-content-q4911) | 2026-11-23 | B | this point of joblessness, it it's something that I've been thinking a lot about in ... |
+| [Q4912](../../quotes/2026/education-and-research-method.md#user-content-q4912) | 2026-11-23 | B | And we released an episode on the podcast actually this morning where we had a debate ... |
+| [Q4913](../../quotes/2026/jobs-and-distribution.md#user-content-q4913) | 2026-11-23 | B | And it was the first moment where I had no it was another moment where I had a Eureka ... |
+| [Q4914](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q4914) | 2026-11-23 | B | Yeah, it figured out cuz it went on Uber Eatats. It has my my my data I guess and it we ... |
+| [Q4915](../../quotes/2026/jobs-and-distribution.md#user-content-q4915) | 2026-11-23 | B | So that was one moment and then the other moment was when I used a tool called Replet and ... |
 | [Q0621](../../quotes/2026/jobs-and-distribution.md#user-content-q0621) | 2026-11-24 | B | I mean, I don't think the AI leaders intend to cause massive unemployment. I think it's a ... |
 | [Q0639](../../quotes/2026/jobs-and-distribution.md#user-content-q0639) | 2026-11-24 | B | And at present, the big companies are racing, and the countries are racing to make it ... |
 | [Q0641](../../quotes/2026/ai-benefits.md#user-content-q0641) | 2026-11-24 | B | At the other end of the spectrum, if we do this right, it could be wonderful. We could ... |
@@ -238,6 +244,20 @@
 | [Q1077](../../quotes/2026/jobs-and-distribution.md#user-content-q1077) | 2026-11-25 | B | Now that's going to happen at the same time as you lose the tax base. Because most taxes ... |
 | [Q1091](../../quotes/2026/timelines.md#user-content-q1091) | 2026-12-11 | B | I think in a few years time, we'll have major catastrophes unless we have stronger ... |
 | [Q1092](../../quotes/2026/jobs-and-distribution.md#user-content-q1092) | 2026-12-11 | B | Because we've never before had something that can replace mundane human intellectual ... |
+| [Q4878](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4878) | 2026-12-11 | B | There's cyber attacks. So between 2023 and 2024, they increased by about a factor of 12 ... |
+| [Q4894](../../quotes/2026/jobs-and-distribution.md#user-content-q4894) | 2026-12-16 | B | If you use a tractor to replace physical labor, you need far fewer people now. Other ... |
+| [Q4895](../../quotes/2026/jobs-and-distribution.md#user-content-q4895) | 2026-12-16 | B | But if you replace human intelligence, where are they going to go? Where are people who ... |
+| [Q4896](../../quotes/2026/jobs-and-distribution.md#user-content-q4896) | 2026-12-16 | B | I think coding is going away first, or coding is being, you know, done by the AI models ... |
+| [Q4897](../../quotes/2026/jobs-and-distribution.md#user-content-q4897) | 2026-12-16 | B | In the past, new technologies have come in, which didn't lead to joblessnes, new |
+| [Q4898](../../quotes/2026/ai-history.md#user-content-q4898) | 2026-12-16 | B | So the classic example people use is automatic telemachines. When automatic telemachines ... |
+| [Q4899](../../quotes/2026/jobs-and-distribution.md#user-content-q4899) | 2026-12-16 | B | And I think for mundane intellectual labor, AI is just going to replace everybody. |
+| [Q4900](../../quotes/2026/ai-history.md#user-content-q4900) | 2026-12-16 | B | Yes, and that's been the case for other technologies, but this is a very different kind ... |
+| [Q4901](../../quotes/2026/jobs-and-distribution.md#user-content-q4901) | 2026-12-16 | B | You'd have to be very skilled to have a job that it couldn't just do. |
+| [Q4902](../../quotes/2026/jobs-and-distribution.md#user-content-q4902) | 2026-12-16 | B | I think you have to distinguish between two kinds of productive activity. |
+| [Q4903](../../quotes/2026/ai-benefits.md#user-content-q4903) | 2026-12-16 | B | So in healthcare, for example, suppose I made nurses and doctors 10 times as efficient ... |
+| [Q4904](../../quotes/2026/jobs-and-distribution.md#user-content-q4904) | 2026-12-16 | B | So the people who work in call centers, it's not that you're going to have fewer people ... |
+| [Q4905](../../quotes/2026/jobs-and-distribution.md#user-content-q4905) | 2026-12-16 | B | And what those other people do is very problematic because at present, they're poorly ... |
+| [Q4906](../../quotes/2026/jobs-and-distribution.md#user-content-q4906) | 2026-12-16 | B | The monotonous job is going to be taken away. Like if you're a call center agent, if ... |
 | [Q0471](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0471) | 2026-12-18 | B | Then there's lots of other risks to do with people misusing AI for things like cyber ... |
 | [Q0484](../../quotes/2026/jobs-and-distribution.md#user-content-q0484) | 2026-12-18 | B | The question is what to do about it. Um so if AI takes over a lot of jobs, and it looks ... |
 | [Q0485](../../quotes/2026/jobs-and-distribution.md#user-content-q0485) | 2026-12-18 | B | So we're going to get we're probably going to get mass unemployment. And that does two ... |

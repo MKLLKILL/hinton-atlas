@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, Language Models & Understanding
 
-> 134 quotes from 2026 whose primary topic is `Language Models & Understanding`. These quotes are also listed in the [topic index](../../index/by-topic/language-models-and-understanding.md). Entry format: `SCHEMA.md`.
+> 136 quotes from 2026 whose primary topic is `Language Models & Understanding`. These quotes are also listed in the [topic index](../../index/by-topic/language-models-and-understanding.md). Entry format: `SCHEMA.md`.
 
 ### Q1149
 
@@ -1922,6 +1922,21 @@
 
 ---
 
+### Q4936
+
+> It's a trillion real numbers, and nobody quite knows how they work.
+
+- **date**: 2026-12-09
+- **venue**: YouTube — Should We Be Afraid Of AI? (Neil deGrasse Tyson, Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/6F5G-wufrFM/should-we-be-afraid-of-ai-neil-degrasse-tyson-geoffrey/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 9 December 2026
+- **topics**: ["Language Models & Understanding", "Uncertainty"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
 ### Q1090
 
 > In fact, the large language models were developed from tiny language models, which were designed as a model of how people understand language. So the best model we have for how we understand language is these large language models.
@@ -1934,6 +1949,21 @@
 - **topics**: ["Language Models & Understanding","Digital & Biological Intelligence"]
 - **tier**: B
 - **note**: On large language models descending from models of how people understand language. Interview for the Future of Life Institute (video uploaded 2026-12-11). Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+### Q4879
+
+> And that's probably because these large language models make it much easier to do phishing attacks.
+
+- **date**: 2026-12-11
+- **venue**: Beyond AI — "They're Going To Decide Who Will Survive" (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/WHAPcIU3myY/theyre-going-to-decide-who-will-survive-geoffrey-hinton/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 11 December 2026
+- **topics**: ["Language Models & Understanding", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
 
 ---
 

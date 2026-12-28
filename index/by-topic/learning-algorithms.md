@@ -1,4 +1,4 @@
-# Learning Algorithms — 1300 quotes
+# Learning Algorithms — 1314 quotes
 
 > Every Hinton Atlas quote tagged `Learning Algorithms`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -1277,6 +1277,15 @@
 | [Q1038](../../quotes/2026/ai-history.md#user-content-q1038) | 2026-10-24 | B | Then there was a biologically inspired approach where the idea was the essence of ... |
 | [Q3479](../../quotes/2026/ai-history.md#user-content-q3479) | 2026-10-28 | B | Um from personal experience. So, when artificial neural networks started working for ... |
 | [Q3491](../../quotes/2026/language-models-and-understanding.md#user-content-q3491) | 2026-10-28 | B | Because when he challenged behaviorism, um, one of his arguments was just simple ... |
+| [Q4859](../../quotes/2026/learning-algorithms.md#user-content-q4859) | 2026-10-28 | B | And what happened for several years, quite a few years, is that every time they made the ... |
+| [Q4860](../../quotes/2026/learning-algorithms.md#user-content-q4860) | 2026-10-28 | B | And it got better in a very predictable way. |
+| [Q4861](../../quotes/2026/learning-algorithms.md#user-content-q4861) | 2026-10-28 | B | And if you do that, you're never going to get that much better than the experts. And you ... |
+| [Q4862](../../quotes/2026/learning-algorithms.md#user-content-q4862) | 2026-10-28 | B | But later on, they made it play against itself. |
+| [Q4863](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q4863) | 2026-10-28 | B | And it's way way better than a person will ever be. |
+| [Q4864](../../quotes/2026/ai-history.md#user-content-q4864) | 2026-10-28 | B | Um but it did it in a very boring way. It did it by searching millions of positions. |
+| [Q4865](../../quotes/2026/learning-algorithms.md#user-content-q4865) | 2026-10-28 | B | It didn't have good intuitions. It just used massive search. |
+| [Q4866](../../quotes/2026/ai-history.md#user-content-q4866) | 2026-10-28 | B | So if you think about something like AlphaGo, the place Go, initially, it was trained ... |
+| [Q4867](../../quotes/2026/learning-algorithms.md#user-content-q4867) | 2026-10-28 | B | neural nets could get just keep on getting better cuz they could generate more and more ... |
 | [Q0100](../../quotes/2026/language-models-and-understanding.md#user-content-q0100) | 2026-11 | B | So a big context can determine what comes next. And storing strings of words can't deal ... |
 | [Q0102](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0102) | 2026-11 | B | We've rewarded them for achieving goals, but they will achieve those goals in any way ... |
 | [Q1169](../../quotes/2026/ai-history.md#user-content-q1169) | 2026-11-11 | B | One theory was we should base it on logic. Intelligence is all about reasoning. That's ... |
@@ -1294,6 +1303,11 @@
 | [Q0643](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0643) | 2026-11-24 | B | If you take a bunch of agents and you reward the community of agents, and they all get ... |
 | [Q3525](../../quotes/2026/learning-algorithms.md#user-content-q3525) | 2026-11-25 | B | And at present, we're designing them in a terrible way. So we do two stages of training ... |
 | [Q3527](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q3527) | 2026-11-25 | B | But training them on everything all at once is crazy. And then in the second stage of ... |
+| [Q4933](../../quotes/2026/learning-algorithms.md#user-content-q4933) | 2026-12-09 | B | The code written by the human is code that tells the neural net how to change its ... |
+| [Q4934](../../quotes/2026/learning-algorithms.md#user-content-q4934) | 2026-12-09 | B | That's code. And we can look at the lines of that code and say what they're meant to be ... |
+| [Q4935](../../quotes/2026/learning-algorithms.md#user-content-q4935) | 2026-12-09 | B | neural net that's looking at lots of data, what the neural net learns is these connection ... |
+| [Q4896](../../quotes/2026/jobs-and-distribution.md#user-content-q4896) | 2026-12-16 | B | I think coding is going away first, or coding is being, you know, done by the AI models ... |
+| [Q4906](../../quotes/2026/jobs-and-distribution.md#user-content-q4906) | 2026-12-16 | B | The monotonous job is going to be taken away. Like if you're a call center agent, if ... |
 | [Q0472](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0472) | 2026-12-18 | B | But if you give away the weights, if you tell people what the connection strengths in the ... |
 | [Q0477](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0477) | 2026-12-18 | B | And the reinforcement training they do at the end is making it very determined to achieve ... |
 | [Q3643](../../quotes/undated.md#user-content-q3643) | undated | B | We call the layers in the middle hidden layers because just by knowing what the inputs ... |

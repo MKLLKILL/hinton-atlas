@@ -1,4 +1,4 @@
-# Research Career — 434 quotes
+# Research Career — 436 quotes
 
 > Every Hinton Atlas quote tagged `Research Career`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -431,6 +431,7 @@
 | [Q0845](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q0845) | 2026-11-03 | B | I feel I have a duty. I've got a reputation that makes me a spokesperson and I need to ... |
 | [Q1171](../../quotes/2026/ai-history.md#user-content-q1171) | 2026-11-11 | B | Now the people who believed in that second approach, the two main proponents of that were ... |
 | [Q0469](../../quotes/2026/evolving-views.md#user-content-q0469) | 2026-11-13 | B | Then the things that you did were, at the time, you couldn't have foreseen the ... |
+| [Q4892](../../quotes/2026/evolving-views.md#user-content-q4892) | 2026-11-13 | B | The assumption always was that if we could make AI intelligent enough, that would ... |
 | [Q4133](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4133) | 2026-11-19 | B | one of the most important researchers working on AI safety. |
 | [Q3509](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q3509) | 2026-11-20 | B | I would say we need more people working on safety. |
 | [Q3515](../../quotes/2026/evolving-views.md#user-content-q3515) | 2026-11-20 | B | With the knowledge I had then, I would do the same thing again. I don' think I made bad ... |
@@ -439,4 +440,5 @@
 | [Q0489](../../quotes/2026/independent-thinking.md#user-content-q0489) | 2026-12-18 | B | So it's not so much that they gag you. I mean, maybe they would if they could, but it's ... |
 | [Q3148](../../quotes/2026/research-career.md#user-content-q3148) | 2026-12-22 | B | My life's work was going to be figuring out how the brain works, and as an accidental ... |
 | [Q3162](../../quotes/2026/research-career.md#user-content-q3162) | 2026-12-22 | B | I don't have any guilty regret. I felt that what I did, given the knowledge that I had at ... |
+| [Q4907](../../quotes/2026/research-career.md#user-content-q4907) | 2026-12-27 | B | I think if you put me back in the 1980s, knowing what I did then, I'd have done the same ... |
 | [Q3641](../../quotes/undated.md#user-content-q3641) | undated | B | Um I'd like to start by thanking CIFAR. CIFAR was the reason I came to Canada in 1987. |

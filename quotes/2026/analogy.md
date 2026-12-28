@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, Analogy
 
-> 32 quotes from 2026 whose primary topic is `Analogy`. These quotes are also listed in the [topic index](../../index/by-topic/analogy.md). Entry format: `SCHEMA.md`.
+> 35 quotes from 2026 whose primary topic is `Analogy`. These quotes are also listed in the [topic index](../../index/by-topic/analogy.md). Entry format: `SCHEMA.md`.
 
 ### Q1151
 
@@ -449,6 +449,51 @@
 - **topics**: ["Analogy","AI Risk & Alignment"]
 - **tier**: B
 - **note**: Hinton proposes exposing people to labelled fake videos, like a vaccine for cognitive immunity. Auto-generated YouTube captions from the ALDE Party panel 'The AI choice for Europe' at the ALDE Party Council in Dublin; Hinton's turns are identified by the '>>' speaker-change markers and Q&A context, and ASR errors (e.g. 'Soviet Soviet Union', 'AI's') are preserved.
+
+---
+
+### Q4924
+
+> You could get a flute and you could walk off a cliff with them coming behind you. Um, that would be one of the nicer ways to do it.
+
+- **date**: 2026-11-26
+- **venue**: YouTube — Godfather Of AI: "We Are Not Prepared For What's Coming" (Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/ooEB43_SyV8/godfather-of-ai-we-are-not-prepared-for-whats-coming/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 26 November 2026
+- **topics**: ["Analogy", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the disfluency is as transcribed.
+
+---
+
+### Q4869
+
+> If you want to know what life's like when you're not the apex intelligence, ask a chicken.
+
+- **date**: 2026-12-11
+- **venue**: Beyond AI — "They're Going To Decide Who Will Survive" (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/WHAPcIU3myY/theyre-going-to-decide-who-will-survive-geoffrey-hinton/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 11 December 2026
+- **topics**: ["Analogy", "Human Nature & Society"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4873
+
+> Suppose you have a nice little tiger cub. Accept that you better be sure that when it grows up, it never wants to kill you, because if it ever wanted to kill you, you'd be dead in a few seconds.
+
+- **date**: 2026-12-11
+- **venue**: Beyond AI — "They're Going To Decide Who Will Survive" (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/WHAPcIU3myY/theyre-going-to-decide-who-will-survive-geoffrey-hinton/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 11 December 2026
+- **topics**: ["Analogy", "Control Problem"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the tiger-cub analogy is Hinton's.
 
 ---
 

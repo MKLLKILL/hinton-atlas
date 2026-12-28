@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, Uncertainty
 
-> 37 quotes from 2026 whose primary topic is `Uncertainty`. These quotes are also listed in the [topic index](../../index/by-topic/uncertainty.md). Entry format: `SCHEMA.md`.
+> 40 quotes from 2026 whose primary topic is `Uncertainty`. These quotes are also listed in the [topic index](../../index/by-topic/uncertainty.md). Entry format: `SCHEMA.md`.
 
 ### Q3127
 
@@ -209,6 +209,21 @@
 - **topics**: ["Uncertainty","AI Risk & Alignment"]
 - **tier**: B
 - **note**: Hinton says calling it a 1% chance would be very foolish, that a 10% chance seems not unreasonable to him, and that nobody really knows how to give a sensible estimate; repeated ASR words preserved. Auto-generated YouTube captions with unlabelled speakers; a BBC Newsnight interview, so only Hinton's answers are quoted and attribution was inferred from the host's questions and the dialogue context; caption errors preserved. Broadcast/uploaded 2026-09-10.
+
+---
+
+### Q4884
+
+> Nobody knows how to estimate it.
+
+- **date**: 2026-09-10
+- **venue**: Business Insider — The 'Godfather of AI' says it's not 'unreasonable' to believe there's a 10% chance the technology will end humanity
+- **medium**: interview
+- **source_url**: https://www.businessinsider.com/geoffrey-hinton-godfather-of-ai-human-extinction-odds-2026-9
+- **locator**: Paragraph quoting Hinton in the Business Insider report of 10 September 2026
+- **topics**: ["Uncertainty", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: On the difficulty of estimating the risk of human extinction.
 
 ---
 
@@ -539,6 +554,36 @@
 - **topics**: ["Uncertainty","Timelines"]
 - **tier**: B
 - **note**: On AI being very new, making predictions about what happens next very uncertain. Address to an ALDE Party event (video uploaded 2026-11-25). Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+### Q4874
+
+> So I think it might be hopeless.
+
+- **date**: 2026-12-11
+- **venue**: Beyond AI — "They're Going To Decide Who Will Survive" (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/WHAPcIU3myY/theyre-going-to-decide-who-will-survive-geoffrey-hinton/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 11 December 2026
+- **topics**: ["Uncertainty", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the passage starts after a timestamp link printed by the page.
+
+---
+
+### Q4875
+
+> But I also think we might be able to. And it'd be sort of crazy if people weren't extinct 'cause we couldn't be bothered to try.
+
+- **date**: 2026-12-11
+- **venue**: Beyond AI — "They're Going To Decide Who Will Survive" (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/WHAPcIU3myY/theyre-going-to-decide-who-will-survive-geoffrey-hinton/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 11 December 2026
+- **topics**: ["Uncertainty", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
 
 ---
 

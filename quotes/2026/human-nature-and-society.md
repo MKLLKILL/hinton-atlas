@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, Human Nature & Society
 
-> 75 quotes from 2026 whose primary topic is `Human Nature & Society`. These quotes are also listed in the [topic index](../../index/by-topic/human-nature-and-society.md). Entry format: `SCHEMA.md`.
+> 77 quotes from 2026 whose primary topic is `Human Nature & Society`. These quotes are also listed in the [topic index](../../index/by-topic/human-nature-and-society.md). Entry format: `SCHEMA.md`.
 
 ### Q1735
 
@@ -1049,6 +1049,36 @@
 - **topics**: ["Human Nature & Society","AI Benefits"]
 - **tier**: B
 - **note**: Hinton says AI surpassing humans will not end human creativity. Auto-generated YouTube captions from the ALDE Party panel 'The AI choice for Europe' at the ALDE Party Council in Dublin; Hinton's turns are identified by the '>>' speaker-change markers and Q&A context, and ASR errors (e.g. 'Soviet Soviet Union', 'AI's') are preserved.
+
+---
+
+### Q4922
+
+> So, we have to figure out how to make them nice while they still talk English.
+
+- **date**: 2026-11-26
+- **venue**: YouTube — Godfather Of AI: "We Are Not Prepared For What's Coming" (Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/ooEB43_SyV8/godfather-of-ai-we-are-not-prepared-for-whats-coming/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 26 November 2026
+- **topics**: ["Human Nature & Society", "Language Models & Understanding"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4942
+
+> Well, fairly soon they're going to be better than people at manipulating other people.
+
+- **date**: 2026-12-09
+- **venue**: YouTube — Should We Be Afraid Of AI? (Neil deGrasse Tyson, Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/6F5G-wufrFM/should-we-be-afraid-of-ai-neil-degrasse-tyson-geoffrey/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 9 December 2026
+- **topics**: ["Human Nature & Society", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
 
 ---
 

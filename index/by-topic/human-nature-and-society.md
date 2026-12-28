@@ -1,4 +1,4 @@
-# Human Nature & Society — 843 quotes
+# Human Nature & Society — 853 quotes
 
 > Every Hinton Atlas quote tagged `Human Nature & Society`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -810,6 +810,7 @@
 | [Q2924](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q2924) | 2026-11-20 | B | We should figure out how to train kind, nice things that like us more than they like ... |
 | [Q2927](../../quotes/2026/governance-and-regulation.md#user-content-q2927) | 2026-11-20 | B | And that would be okay if all the leading companies agreed, but Mark Zuckerberg didn't ... |
 | [Q3503](../../quotes/2026/consciousness-and-experience.md#user-content-q3503) | 2026-11-20 | B | I do believe that. We're creating alien beings. |
+| [Q4910](../../quotes/2026/jobs-and-distribution.md#user-content-q4910) | 2026-11-23 | B | If AI makes a business much more productive, who gets the benefit? The employee who can ... |
 | [Q0620](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0620) | 2026-11-24 | B | There are many shorter-term risks that are very serious, like risk from bad actors doing ... |
 | [Q0634](../../quotes/2026/human-nature-and-society.md#user-content-q0634) | 2026-11-24 | B | My belief is we're humans, we care about humans, we're making these things, we should ... |
 | [Q0636](../../quotes/2026/governance-and-regulation.md#user-content-q0636) | 2026-11-24 | B | If they are more or less orthogonal, that's great news, because it means China and the US ... |
@@ -827,9 +828,18 @@
 | [Q3537](../../quotes/2026/human-nature-and-society.md#user-content-q3537) | 2026-11-25 | B | We want to make them into what we would consider to be very decent beings, where decent ... |
 | [Q3539](../../quotes/2026/human-nature-and-society.md#user-content-q3539) | 2026-11-25 | B | So already if you take a standard test of creativity and well this was like three years ... |
 | [Q3541](../../quotes/2026/human-nature-and-society.md#user-content-q3541) | 2026-11-25 | B | That doesn't mean human creativity is done for. Even when they're much better than us ... |
+| [Q4922](../../quotes/2026/human-nature-and-society.md#user-content-q4922) | 2026-11-26 | B | So, we have to figure out how to make them nice while they still talk English. |
+| [Q4939](../../quotes/2026/independent-thinking.md#user-content-q4939) | 2026-12-09 | B | Like you can change your mind as a human being. You can change your values. You can ... |
+| [Q4942](../../quotes/2026/human-nature-and-society.md#user-content-q4942) | 2026-12-09 | B | Well, fairly soon they're going to be better than people at manipulating other people. |
 | [Q1092](../../quotes/2026/jobs-and-distribution.md#user-content-q1092) | 2026-12-11 | B | Because we've never before had something that can replace mundane human intellectual ... |
 | [Q1095](../../quotes/2026/governance-and-regulation.md#user-content-q1095) | 2026-12-11 | B | If you look at what happened with climate change, there wasn't much real action ... |
 | [Q1096](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q1096) | 2026-12-11 | B | With these, the big companies are focusing on, how do you make them smarter and smarter ... |
+| [Q4868](../../quotes/2026/control-problem.md#user-content-q4868) | 2026-12-11 | B | We're not used to thinking about things smarter than us. |
+| [Q4869](../../quotes/2026/analogy.md#user-content-q4869) | 2026-12-11 | B | If you want to know what life's like when you're not the apex intelligence, ask a chicken. |
+| [Q4895](../../quotes/2026/jobs-and-distribution.md#user-content-q4895) | 2026-12-16 | B | But if you replace human intelligence, where are they going to go? Where are people who ... |
+| [Q4901](../../quotes/2026/jobs-and-distribution.md#user-content-q4901) | 2026-12-16 | B | You'd have to be very skilled to have a job that it couldn't just do. |
+| [Q4904](../../quotes/2026/jobs-and-distribution.md#user-content-q4904) | 2026-12-16 | B | So the people who work in call centers, it's not that you're going to have fewer people ... |
+| [Q4905](../../quotes/2026/jobs-and-distribution.md#user-content-q4905) | 2026-12-16 | B | And what those other people do is very problematic because at present, they're poorly ... |
 | [Q0471](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0471) | 2026-12-18 | B | Then there's lots of other risks to do with people misusing AI for things like cyber ... |
 | [Q0477](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0477) | 2026-12-18 | B | And the reinforcement training they do at the end is making it very determined to achieve ... |
 | [Q0481](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0481) | 2026-12-18 | B | Um you can use an AI to design a sequence for a virus. So it's just a sequence of little ... |

@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, Control Problem
 
-> 66 quotes from 2026 whose primary topic is `Control Problem`. These quotes are also listed in the [topic index](../../index/by-topic/control-problem.md). Entry format: `SCHEMA.md`.
+> 73 quotes from 2026 whose primary topic is `Control Problem`. These quotes are also listed in the [topic index](../../index/by-topic/control-problem.md). Entry format: `SCHEMA.md`.
 
 ### Q1736
 
@@ -797,6 +797,21 @@
 
 ---
 
+### Q4891
+
+> If it's super-intelligent it's not going to be you controlling it – it's going to be it controlling you.
+
+- **date**: 2026-11-13
+- **venue**: Daily Mail — British Godfather of AI to warn ministers: There's a 'meaningful risk' that AI will start killing people in next SIX MONTHS (by Isabella Machin)
+- **medium**: interview
+- **source_url**: https://www.dailymail.com/news/article-16288959/AI-years-kill-humans-Godfather-AI-warns.html
+- **locator**: Paragraph quoting Hinton in the Daily Mail report of 13 November 2026
+- **topics**: ["Control Problem", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: On control of a superintelligence; the en dash is as printed in the report.
+
+---
+
 ### Q4130
 
 > How can a relatively unintelligent human supervise a system that is much more intelligent than the human?
@@ -839,6 +854,21 @@
 - **topics**: ["Control Problem","Analogy","Human Nature & Society"]
 - **tier**: B
 - **note**: The comma before 'Hinton warns' is normalized to a period; remarks at the inaugural Hinton Lectures in Toronto, article published 2026-11-14.
+
+---
+
+### Q4918
+
+> did take control, we wouldn't be able to take control back
+
+- **date**: 2026-11-14
+- **venue**: Irish Examiner — 'Godfather of AI' warns humanity could be 'toast' if artificial intelligence cannot be controlled (by Louise Burne)
+- **medium**: interview
+- **source_url**: https://www.irishexaminer.com/news/arid-41937552.html
+- **locator**: Paragraph quoting Hinton in the Irish Examiner report of 14 November 2026
+- **topics**: ["Control Problem", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: Part of Hinton's conclusion as quoted inside the report; the passage starts lowercase because the article embeds it in a sentence.
 
 ---
 
@@ -914,6 +944,81 @@
 - **topics**: ["Control Problem","AI Risk & Alignment"]
 - **tier**: B
 - **note**: Hinton says we want AI that cares more about us than about itself. Auto-generated YouTube captions from the ALDE Party panel 'The AI choice for Europe' at the ALDE Party Council in Dublin; Hinton's turns are identified by the '>>' speaker-change markers and Q&A context, and ASR errors (e.g. 'Soviet Soviet Union', 'AI's') are preserved.
+
+---
+
+### Q4921
+
+> I don't think that's going to work. I think we need a different approach.
+
+- **date**: 2026-11-26
+- **venue**: YouTube — Godfather Of AI: "We Are Not Prepared For What's Coming" (Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/ooEB43_SyV8/godfather-of-ai-we-are-not-prepared-for-whats-coming/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 26 November 2026
+- **topics**: ["Control Problem", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page showing the first three minutes of the recording; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4943
+
+> A few years ago, the question was can AI get out of the box? And I said I just locked the box and never, you know, no, it's not getting out of my box.
+
+- **date**: 2026-12-09
+- **venue**: YouTube — Should We Be Afraid Of AI? (Neil deGrasse Tyson, Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/6F5G-wufrFM/should-we-be-afraid-of-ai-neil-degrasse-tyson-geoffrey/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 9 December 2026
+- **topics**: ["Control Problem", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4868
+
+> We're not used to thinking about things smarter than us.
+
+- **date**: 2026-12-11
+- **venue**: Beyond AI — "They're Going To Decide Who Will Survive" (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/WHAPcIU3myY/theyre-going-to-decide-who-will-survive-geoffrey-hinton/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 11 December 2026
+- **topics**: ["Control Problem", "Human Nature & Society"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page showing the first three minutes of the recording; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4871
+
+> What you have to do is prevent it ever wanting to.
+
+- **date**: 2026-12-11
+- **venue**: Beyond AI — "They're Going To Decide Who Will Survive" (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/WHAPcIU3myY/theyre-going-to-decide-who-will-survive-geoffrey-hinton/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 11 December 2026
+- **topics**: ["Control Problem", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4872
+
+> There's no way we're going to prevent it getting rid of us if it wants to.
+
+- **date**: 2026-12-11
+- **venue**: Beyond AI — "They're Going To Decide Who Will Survive" (Geoffrey Hinton; third-party transcript page)
+- **medium**: podcast
+- **source_url**: https://blumify.io/t/youtube/WHAPcIU3myY/theyre-going-to-decide-who-will-survive-geoffrey-hinton/transcript
+- **locator**: Transcript page, timestamped segment in the Beyond AI recording of 11 December 2026
+- **topics**: ["Control Problem", "AI Risk & Alignment"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
 
 ---
 

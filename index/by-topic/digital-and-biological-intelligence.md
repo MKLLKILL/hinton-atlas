@@ -1,4 +1,4 @@
-# Digital & Biological Intelligence — 966 quotes
+# Digital & Biological Intelligence — 971 quotes
 
 > Every Hinton Atlas quote tagged `Digital & Biological Intelligence`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -918,6 +918,7 @@
 | [Q2014](../../quotes/2026/ai-history.md#user-content-q2014) | 2026-10-26 | B | I also like the fact that in Terminator, Cameron realized they'd be able to mimic voices ... |
 | [Q4094](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4094) | 2026-10-27 | B | And the other immediate threat is making biological viruses. |
 | [Q4118](../../quotes/2026/ai-risk-and-alignment-1.md#user-content-q4118) | 2026-10-27 | B | They're already capable of designing new viruses to attack people, multicellular ... |
+| [Q4863](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q4863) | 2026-10-28 | B | And it's way way better than a person will ever be. |
 | [Q0097](../../quotes/2026/language-models-and-understanding.md#user-content-q0097) | 2026-11 | B | I think the first thing to understand about the AI systems that we have now is they ... |
 | [Q0099](../../quotes/2026/language-models-and-understanding.md#user-content-q0099) | 2026-11 | B | And that pattern of activation of all those features is the meaning of the word cat ... |
 | [Q0335](../../quotes/2026/distillation.md#user-content-q0335) | 2026-11-02 | B | So a sentence only has about 100 bits of information, a medium-sized sentence. And so ... |
@@ -955,13 +956,17 @@
 | [Q3502](../../quotes/2026/consciousness-and-experience.md#user-content-q3502) | 2026-11-20 | B | Yes. These things are much more like us than they are like computer software. |
 | [Q3510](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q3510) | 2026-11-20 | B | For the first time in ever we have intelligence by design, not by evolution. |
 | [Q3511](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q3511) | 2026-11-20 | B | No, it doesn't need to be in robots. Um they they really do make decisions. |
+| [Q4913](../../quotes/2026/jobs-and-distribution.md#user-content-q4913) | 2026-11-23 | B | And it was the first moment where I had no it was another moment where I had a Eureka ... |
+| [Q4914](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q4914) | 2026-11-23 | B | Yeah, it figured out cuz it went on Uber Eatats. It has my my my data I guess and it we ... |
 | [Q0630](../../quotes/2026/consciousness-and-experience.md#user-content-q0630) | 2026-11-24 | B | But typically, machines do not go red in the face when they get embarrassed. But they can ... |
 | [Q0632](../../quotes/2026/consciousness-and-experience.md#user-content-q0632) | 2026-11-24 | B | So I would argue, multimodal chatbots, when their perceptual systems go wrong, already ... |
 | [Q0637](../../quotes/2026/human-nature-and-society.md#user-content-q0637) | 2026-11-24 | B | It's going to take a while for us to accept that we are now making other beings that will ... |
 | [Q0640](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0640) | 2026-11-24 | B | OK, I think if we don't do things right, we'll be running the power stations, and we'll ... |
+| [Q4927](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4927) | 2026-11-26 | B | A biological virus that got rid of people, well, they wouldn't want to get rid of the ... |
 | [Q1087](../../quotes/2026/evolving-views.md#user-content-q1087) | 2026-12-11 | B | I didn't really become scared about AI at all until 2023 when I realized that these kinds ... |
 | [Q1090](../../quotes/2026/language-models-and-understanding.md#user-content-q1090) | 2026-12-11 | B | In fact, the large language models were developed from tiny language models, which were ... |
 | [Q1094](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q1094) | 2026-12-11 | B | And there'll be all sorts of things we're just not capable of thinking of that super ... |
+| [Q4881](../../quotes/2026/digital-and-biological-intelligence.md#user-content-q4881) | 2026-12-11 | B | And now with AI, they can clone my voice, my image. |
 | [Q0472](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0472) | 2026-12-18 | B | But if you give away the weights, if you tell people what the connection strengths in the ... |
 | [Q0474](../../quotes/2026/language-models-and-understanding.md#user-content-q0474) | 2026-12-18 | B | Um superintelligence is a technical term which means an intelligence that's considerably ... |
 | [Q0481](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0481) | 2026-12-18 | B | Um you can use an AI to design a sequence for a virus. So it's just a sequence of little ... |

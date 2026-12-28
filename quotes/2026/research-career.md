@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, Research Career
 
-> 21 quotes from 2026 whose primary topic is `Research Career`. These quotes are also listed in the [topic index](../../index/by-topic/research-career.md). Entry format: `SCHEMA.md`.
+> 22 quotes from 2026 whose primary topic is `Research Career`. These quotes are also listed in the [topic index](../../index/by-topic/research-career.md). Entry format: `SCHEMA.md`.
 
 ### Q1166
 
@@ -314,5 +314,20 @@
 - **topics**: ["Research Career","Evolving Views"]
 - **tier**: B
 - **note**: On regret: no guilt, but sadness at the dangerous technology he helped create. Variety Q&A, published 2026-12-22.
+
+---
+
+### Q4907
+
+> I think if you put me back in the 1980s, knowing what I did then, I'd have done the same as I did back then.
+
+- **date**: 2026-12-27
+- **venue**: Fortune — 'Godfather of AI' says he would do the same thing he did in the 1980s when he pioneered artificial neural networks--but shares his only regret (by Jason Ma)
+- **medium**: interview
+- **source_url**: https://fortune.com/2026/12/27/geoffrey-hinton-godfather-of-ai-only-regret-superintelligence-warning/
+- **locator**: Paragraph quoting Hinton in the Fortune report of 27 December 2026
+- **topics**: ["Research Career", "Evolving Views"]
+- **tier**: B
+- **note**: Attribution comma inside the closing quotation mark normalized to a period.
 
 ---

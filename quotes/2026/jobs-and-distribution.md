@@ -1,6 +1,6 @@
 # Hinton Atlas — 2026, Jobs & Distribution
 
-> 78 quotes from 2026 whose primary topic is `Jobs & Distribution`. These quotes are also listed in the [topic index](../../index/by-topic/jobs-and-distribution.md). Entry format: `SCHEMA.md`.
+> 92 quotes from 2026 whose primary topic is `Jobs & Distribution`. These quotes are also listed in the [topic index](../../index/by-topic/jobs-and-distribution.md). Entry format: `SCHEMA.md`.
 
 ### Q1167
 
@@ -1067,6 +1067,66 @@
 
 ---
 
+### Q4910
+
+> If AI makes a business much more productive, who gets the benefit? The employee who can do more?
+
+- **date**: 2026-11-23
+- **venue**: YouTube — Future of AI: Humanity Is Not Ready for What Comes Next (Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/AD1V6KACK2U/future-of-ai-humanity-is-not-ready-for-what-comes-next/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 23 November 2026
+- **topics**: ["Jobs & Distribution", "Human Nature & Society"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page showing the first three minutes of the recording; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4911
+
+> this point of joblessness, it it's something that I've been thinking a lot about in particular because I started messing around with AI agents.
+
+- **date**: 2026-11-23
+- **venue**: YouTube — Future of AI: Humanity Is Not Ready for What Comes Next (Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/AD1V6KACK2U/future-of-ai-humanity-is-not-ready-for-what-comes-next/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 23 November 2026
+- **topics**: ["Jobs & Distribution", "Education & Research Method"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the passage starts lowercase because the page prints an editorial sentence ending in 'On' just before the transcript segment.
+
+---
+
+### Q4913
+
+> And it was the first moment where I had no it was another moment where I had a Eureka moment about what the future might look like when I was able in the interview to tell this agent to order all of us drinks
+
+- **date**: 2026-11-23
+- **venue**: YouTube — Future of AI: Humanity Is Not Ready for What Comes Next (Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/AD1V6KACK2U/future-of-ai-humanity-is-not-ready-for-what-comes-next/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 23 November 2026
+- **topics**: ["Jobs & Distribution", "Digital & Biological Intelligence"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the disfluency is as transcribed.
+
+---
+
+### Q4915
+
+> So that was one moment and then the other moment was when I used a tool called Replet and I built software by just telling the agent what I wanted.
+
+- **date**: 2026-11-23
+- **venue**: YouTube — Future of AI: Humanity Is Not Ready for What Comes Next (Geoffrey Hinton; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/AD1V6KACK2U/future-of-ai-humanity-is-not-ready-for-what-comes-next/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 23 November 2026
+- **topics**: ["Jobs & Distribution", "Education & Research Method"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the product name is as transcribed.
+
+---
+
 ### Q0621
 
 > I mean, I don't think the AI leaders intend to cause massive unemployment. I think it's a side effect of them trying to make lots of money.
@@ -1124,6 +1184,156 @@
 - **topics**: ["Jobs & Distribution","Human Nature & Society"]
 - **tier**: B
 - **note**: On AI replacing mundane intellectual labor in call centers and beyond. Interview for the Future of Life Institute (video uploaded 2026-12-11). Auto-generated YouTube captions; speaker attribution inferred from the context; caption errors preserved.
+
+---
+
+### Q4894
+
+> If you use a tractor to replace physical labor, you need far fewer people now. Other people can go off and do intellectual things.
+
+- **date**: 2026-12-16
+- **venue**: YouTube — The First Jobs AI Will Take (Geoffrey Hinton and Dario Amodei; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/_hv91okKlVs/the-first-jobs-ai-will-take-geoffrey-hinton-dario-amodei/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 16 December 2026
+- **topics**: ["Jobs & Distribution", "Analogy"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page showing the first three minutes of the recording; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4895
+
+> But if you replace human intelligence, where are they going to go? Where are people who work in a call center going to go when an AI can do their job cheaper and better?
+
+- **date**: 2026-12-16
+- **venue**: YouTube — The First Jobs AI Will Take (Geoffrey Hinton and Dario Amodei; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/_hv91okKlVs/the-first-jobs-ai-will-take-geoffrey-hinton-dario-amodei/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 16 December 2026
+- **topics**: ["Jobs & Distribution", "Human Nature & Society"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4896
+
+> I think coding is going away first, or coding is being, you know, done by the AI models first.
+
+- **date**: 2026-12-16
+- **venue**: YouTube — The First Jobs AI Will Take (Geoffrey Hinton and Dario Amodei; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/_hv91okKlVs/the-first-jobs-ai-will-take-geoffrey-hinton-dario-amodei/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 16 December 2026
+- **topics**: ["Jobs & Distribution", "Learning Algorithms"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the disfluency is as transcribed.
+
+---
+
+### Q4897
+
+> In the past, new technologies have come in, which didn't lead to joblessnes, new
+
+- **date**: 2026-12-16
+- **venue**: YouTube — The First Jobs AI Will Take (Geoffrey Hinton and Dario Amodei; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/_hv91okKlVs/the-first-jobs-ai-will-take-geoffrey-hinton-dario-amodei/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 16 December 2026
+- **topics**: ["Jobs & Distribution", "AI History"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the spelling 'joblessnes' is as transcribed, and the sentence continues across a section heading printed by the page.
+
+---
+
+### Q4899
+
+> And I think for mundane intellectual labor, AI is just going to replace everybody.
+
+- **date**: 2026-12-16
+- **venue**: YouTube — The First Jobs AI Will Take (Geoffrey Hinton and Dario Amodei; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/_hv91okKlVs/the-first-jobs-ai-will-take-geoffrey-hinton-dario-amodei/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 16 December 2026
+- **topics**: ["Jobs & Distribution", "AI Benefits"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4901
+
+> You'd have to be very skilled to have a job that it couldn't just do.
+
+- **date**: 2026-12-16
+- **venue**: YouTube — The First Jobs AI Will Take (Geoffrey Hinton and Dario Amodei; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/_hv91okKlVs/the-first-jobs-ai-will-take-geoffrey-hinton-dario-amodei/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 16 December 2026
+- **topics**: ["Jobs & Distribution", "Human Nature & Society"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4902
+
+> I think you have to distinguish between two kinds of productive activity.
+
+- **date**: 2026-12-16
+- **venue**: YouTube — The First Jobs AI Will Take (Geoffrey Hinton and Dario Amodei; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/_hv91okKlVs/the-first-jobs-ai-will-take-geoffrey-hinton-dario-amodei/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 16 December 2026
+- **topics**: ["Jobs & Distribution", "AI Benefits"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4904
+
+> So the people who work in call centers, it's not that you're going to have fewer people getting work done by using chatbots to help them. You're just going to get many fewer people.
+
+- **date**: 2026-12-16
+- **venue**: YouTube — The First Jobs AI Will Take (Geoffrey Hinton and Dario Amodei; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/_hv91okKlVs/the-first-jobs-ai-will-take-geoffrey-hinton-dario-amodei/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 16 December 2026
+- **topics**: ["Jobs & Distribution", "Human Nature & Society"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4905
+
+> And what those other people do is very problematic because at present, they're poorly paid, they're badly trained.
+
+- **date**: 2026-12-16
+- **venue**: YouTube — The First Jobs AI Will Take (Geoffrey Hinton and Dario Amodei; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/_hv91okKlVs/the-first-jobs-ai-will-take-geoffrey-hinton-dario-amodei/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 16 December 2026
+- **topics**: ["Jobs & Distribution", "Human Nature & Society"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; speaker attribution inferred from the question-and-answer context.
+
+---
+
+### Q4906
+
+> The monotonous job is going to be taken away. Like if you're a call center agent, if you're a clerk, you're a researcher, you're a an accountant, why would you want to do that with anything but AI?
+
+- **date**: 2026-12-16
+- **venue**: YouTube — The First Jobs AI Will Take (Geoffrey Hinton and Dario Amodei; third-party transcript page)
+- **medium**: interview
+- **source_url**: https://blumify.io/t/youtube/_hv91okKlVs/the-first-jobs-ai-will-take-geoffrey-hinton-dario-amodei/transcript
+- **locator**: Transcript page, timestamped segment in the recording of 16 December 2026
+- **topics**: ["Jobs & Distribution", "Learning Algorithms"]
+- **tier**: B
+- **note**: Third-party auto-generated transcript page; the disfluency is as transcribed.
 
 ---
 

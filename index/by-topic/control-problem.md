@@ -1,4 +1,4 @@
-# Control Problem — 442 quotes
+# Control Problem — 457 quotes
 
 > Every Hinton Atlas quote tagged `Control Problem`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -408,9 +408,11 @@
 | [Q0459](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0459) | 2026-11-13 | B | With a superintelligent AI, there's so many different ways it could wipe us out. I don't ... |
 | [Q0460](../../quotes/2026/control-problem.md#user-content-q0460) | 2026-11-13 | B | A super intelligent AI will be much better than a person at persuading you of things. So ... |
 | [Q0463](../../quotes/2026/learning-algorithms.md#user-content-q0463) | 2026-11-13 | B | They're things that learn from data, and we would like them to learn to be good AIs in ... |
+| [Q4891](../../quotes/2026/control-problem.md#user-content-q4891) | 2026-11-13 | B | If it's super-intelligent it's not going to be you controlling it – it's going to be it ... |
 | [Q4130](../../quotes/2026/control-problem.md#user-content-q4130) | 2026-11-14 | B | How can a relatively unintelligent human supervise a system that is much more intelligent ... |
 | [Q4131](../../quotes/2026/control-problem.md#user-content-q4131) | 2026-11-14 | B | It's rather like asking a five-year-old child to supervise an extremely tough adult ... |
 | [Q4132](../../quotes/2026/control-problem.md#user-content-q4132) | 2026-11-14 | B | There are not many examples in nature of a less intelligent system controlling more ... |
+| [Q4918](../../quotes/2026/control-problem.md#user-content-q4918) | 2026-11-14 | B | did take control, we wouldn't be able to take control back |
 | [Q2915](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q2915) | 2026-11-20 | B | Um, the idea that we could contain these things or outwit these things so we could ... |
 | [Q2916](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q2916) | 2026-11-20 | B | I think the real question for superintelligence is, if we develop it, can we develop it ... |
 | [Q2917](../../quotes/2026/control-problem.md#user-content-q2917) | 2026-11-20 | B | Um, but there is one case where you see it all the time and that's mothers and babies. |
@@ -423,6 +425,7 @@
 | [Q3501](../../quotes/2026/control-problem.md#user-content-q3501) | 2026-11-20 | B | The crucial thing is um to make sure they don't want to do that. |
 | [Q3504](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q3504) | 2026-11-20 | B | And we're focusing, the big companies are focusing on how to make them more and more ... |
 | [Q3512](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q3512) | 2026-11-20 | B | So they make up these goals. This is called the alignment problem. They can easily make ... |
+| [Q4916](../../quotes/2026/recursive-self-improvement.md#user-content-q4916) | 2026-11-23 | B | It can change itself in a way we can't change ourselves. We can't change our innate ... |
 | [Q0634](../../quotes/2026/human-nature-and-society.md#user-content-q0634) | 2026-11-24 | B | My belief is we're humans, we care about humans, we're making these things, we should ... |
 | [Q1083](../../quotes/2026/control-problem.md#user-content-q1083) | 2026-11-25 | B | But we can't expect when we have super intelligent AI that is stuff much smarter than us ... |
 | [Q3519](../../quotes/2026/control-problem.md#user-content-q3519) | 2026-11-25 | B | So we are going to develop super intelligent AI. It's coming quite quickly and nobody ... |
@@ -430,8 +433,20 @@
 | [Q3529](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q3529) | 2026-11-25 | B | We should be much more cautious about um how we train them to achieve goals. And in ... |
 | [Q3531](../../quotes/2026/governance-and-regulation.md#user-content-q3531) | 2026-11-25 | B | And one place people will collaborate is on this existential threat of AI is taking over ... |
 | [Q3537](../../quotes/2026/human-nature-and-society.md#user-content-q3537) | 2026-11-25 | B | We want to make them into what we would consider to be very decent beings, where decent ... |
+| [Q4921](../../quotes/2026/control-problem.md#user-content-q4921) | 2026-11-26 | B | I don't think that's going to work. I think we need a different approach. |
+| [Q4926](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4926) | 2026-11-26 | B | They probably wouldn't want that cuz they'd stop working, too. |
+| [Q4930](../../quotes/2026/recursive-self-improvement.md#user-content-q4930) | 2026-12-09 | B | so they can create subgoals and then try and achieve their subgoals, they very quickly ... |
+| [Q4931](../../quotes/2026/recursive-self-improvement.md#user-content-q4931) | 2026-12-09 | B | You don't wire into them that they should survive. You give them other things to achieve. |
+| [Q4932](../../quotes/2026/recursive-self-improvement.md#user-content-q4932) | 2026-12-09 | B | Because they can reason, they say, look, if I cease to exist, I'm not going to achieve ... |
+| [Q4937](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4937) | 2026-12-09 | B | There's a lot of talk in, you know, the AI uh existential risk community, like worrying ... |
+| [Q4943](../../quotes/2026/control-problem.md#user-content-q4943) | 2026-12-09 | B | A few years ago, the question was can AI get out of the box? And I said I just locked the ... |
 | [Q1088](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q1088) | 2026-12-11 | B | We are not at all prepared for it. We don't know how to keep them under control. We don't ... |
 | [Q1089](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q1089) | 2026-12-11 | B | I think what made the public really aware of it was this hugging face incident where they ... |
+| [Q4868](../../quotes/2026/control-problem.md#user-content-q4868) | 2026-12-11 | B | We're not used to thinking about things smarter than us. |
+| [Q4871](../../quotes/2026/control-problem.md#user-content-q4871) | 2026-12-11 | B | What you have to do is prevent it ever wanting to. |
+| [Q4872](../../quotes/2026/control-problem.md#user-content-q4872) | 2026-12-11 | B | There's no way we're going to prevent it getting rid of us if it wants to. |
+| [Q4873](../../quotes/2026/analogy.md#user-content-q4873) | 2026-12-11 | B | Suppose you have a nice little tiger cub. Accept that you better be sure that when it ... |
+| [Q4919](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q4919) | 2026-12-16 | B | I think there's a good chance that major banks will get taken down. |
 | [Q0470](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0470) | 2026-12-18 | B | Um in the longer term, there is the existential threat that when AI gets smarter than us ... |
 | [Q0476](../../quotes/2026/ai-risk-and-alignment-2.md#user-content-q0476) | 2026-12-18 | B | If we could just slow things down a lot or actually stop things now, it would make a lot ... |
 | [Q0478](../../quotes/2026/control-problem.md#user-content-q0478) | 2026-12-18 | B | Well, we need to create it so that its main want is to be nice to us. We don't know if we ... |
