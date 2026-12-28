@@ -14,14 +14,16 @@
 
 - **英语是仓库主语言**：代码、注释、脚本输出、文档、元数据与语录条目均为英文。
 - [`README.zh-CN.md`](README.zh-CN.md) 是本 README 的简体中文副语言版本，也是仓库唯一的中文本地化文档。
-- 根目录原始中文调研底稿已原样移至 [`docs/research-notes.zh-CN.md`](docs/research-notes.zh-CN.md) 保留存证；它未经核验，正式语料以 `quotes.md` 为准。
+- 根目录原始中文调研底稿已原样移至 [`docs/research-notes.zh-CN.md`](docs/research-notes.zh-CN.md) 保留存证；它未经核验，正式语料以 `quotes/` 下的页面为准。
 
 ## 设计约定
 
-- **Markdown 存储**：所有语录只存放在一个文件 [`quotes.md`](quotes.md) 中，一条语录一个 `## Qxxxx` 条目；不存音频、视频、整篇转录或截图，只保留原链接与定位。
+- **Markdown 存储，一条语录只有一个归属页面**：每条语录只存在于 [`quotes/`](quotes/) 下的一个页面——按年分页，超过 300 条的年份再按主主题拆分；不存音频、视频、整篇转录或截图，只保留原链接与定位。
 - **只收英文原文**：`quote_en` 逐字照录；目前不设中文翻译字段，条目内的 `venue`/`locator`/`topics`/`note` 也统一用英文。
 - **每条必有原链接**：`source_url` + `locator` 必填，能定位到原文具体位置。
 - **本地只留仓库文本文件**：核对用的抓取内容只作临时处理，不入库、不留副本。
+- **机器可读导出**：[`data/quotes.jsonl`](data/quotes.jsonl) 每行一条语录（字段同上，另加 `year`、`primary_topic`、`page`），Agent 或爬虫一次抓取即可过滤全量语料。
+- **索引均为生成物**：[`index/`](index/)、[`data/`](data/) 与 [`llms.txt`](llms.txt) 全部由 `scripts/build_pages.py` 生成；要改的是语录页面，不是索引。
 
 ## 为什么做这个
 
@@ -36,25 +38,66 @@
 ├── README.md                # 英文 README（主语言）
 ├── README.zh-CN.md          # 简体中文 README（本文件）
 ├── LICENSE                  # MITNC-1.1（MIT + No Capture License）
-├── SCHEMA.md                # 字段、分级、主题词表说明
+├── SCHEMA.md                # 字段、分级、主题词表与页面布局约定
 ├── SKILL.md                 # Agent Skill：调用规则与检索方式
 ├── CONTRIBUTING.md          # 贡献指南
 ├── appendix.md              # D 级存疑条目（当前为空）
-├── quotes.md                # 主数据：全部语录，Markdown 格式
+├── llms.txt                 # 爬虫与 LLM Agent 的入口文件
+├── quotes/                  # 语料本体：123 个页面，一条语录只属于一个页面
+│   ├── 1986.md              #   按年分页，页内按主主题分组
+│   ├── ...
+│   └── 2026/                #   超过 300 条的年份：按主题再分
+│       └── ai-risk-and-alignment.md
+├── index/                   # 自动生成的交叉索引
+│   ├── README.md            #   入口页，含检索方法
+│   ├── by-topic.md          #   22 个主题标签及计数
+│   ├── by-topic/            #   每个标签一页
+│   ├── by-year.md           #   每年一行
+│   └── by-source.md         #   每个已核验来源一行
+├── data/                    # 自动生成的机器可读导出
+│   ├── quotes.jsonl         #   每行一条语录
+│   ├── sources.jsonl        #   每行一个来源
+│   ├── topics.json          #   标签计数、slug 与索引页
+│   └── index.json           #   总量与按年/按标签计数
 ├── references/
-│   ├── quotes-by-topic.md   # 主题视图（自动生成）
-│   ├── timeline.md          # 时间线视图（自动生成）
-│   └── sources.md           # 已核验来源清单与来源备注
+│   └── sources.md           # 已核验来源清单与来源备注（手工维护）
 ├── scripts/
-│   ├── validate.py          # 校验 quotes.md
-│   └── build_views.py       # 生成主题/时间线视图
+│   ├── corpus_lib.py        # 共用解析器与词表
+│   ├── validate.py          # 校验页面、字段与跨文件一致性
+│   ├── build_pages.py       # 规范化页面并重建 index/ 与 data/
+│   ├── add_quote.py         # 向正确的页面追加一条语录
+│   └── split_corpus.py      # v1.55 → v2 一次性迁移脚本
 └── docs/
     └── research-notes.zh-CN.md  # 原始中文调研底稿（未改动）
 ```
 
+## 怎么查一条语录
+
+仓库是按“可被检索”来设计的：浏览器里人工翻、本地 `grep`/`jq`，或爬虫直接抓取都能用。
+
+| 需求 | 去哪里 |
+|---|---|
+| 按主题浏览 | [`index/by-topic.md`](index/by-topic.md)，再进入单个标签页 |
+| 按时间浏览 | [`index/by-year.md`](index/by-year.md)，每行给出对应页面 |
+| 看某个来源收了哪些语录 | [`index/by-source.md`](index/by-source.md) |
+| 用 GitHub 自带搜索 | `repo:MKLLKILL/hinton-atlas Q0123`，或 `repo:MKLLKILL/hinton-atlas path:quotes "mortal computer"` |
+| 本地过滤全量语料 | [`data/quotes.jsonl`](data/quotes.jsonl) 配合 `jq` |
+| 直接取某条语录及出处 | `quotes/2022.md#q0001`，每条语录都有稳定锚点 |
+
+```bash
+# 取所有 A 级、带 “AI Risk & Alignment” 标签的语录（JSON 输出）
+jq -c 'select(.tier == "A" and (.topics | index("AI Risk & Alignment"))) | {id, date, quote_en}' data/quotes.jsonl
+
+# 主主题为 “Mortal Computers” 的全部语录及其页面链接
+jq -r 'select(.primary_topic == "Mortal Computers") | "\(.id) \(.date) \(.page)"' data/quotes.jsonl
+
+# 直接 grep 语录页面
+grep -ril "mortal computer" quotes/
+```
+
 ## 数据长什么样
 
-[`quotes.md`](quotes.md) 里一条语录就是一个 Markdown 条目：
+[`quotes/`](quotes/) 下某个页面（例如 [`quotes/2022.md`](quotes/2022.md)）里，一条语录就是一个 Markdown 条目：
 
 ```markdown
 ## Q0001
@@ -83,15 +126,15 @@
 只依赖 Python 3 标准库（建议 3.9+）：
 
 ```bash
-python3 scripts/validate.py     # 校验 quotes.md：结构、字段、枚举、词数、去重与统计
-python3 scripts/build_views.py  # 由 quotes.md 重新生成主题/时间线视图
+python3 scripts/validate.py     # 校验页面、字段、枚举、词数、去重与跨文件一致性
+python3 scripts/build_pages.py  # 规范化页面，并重建 index/ 与 data/
 ```
 
-当前统计：4639 条（A 级 686、B 级 3953），436 个已核验来源，22 个主题标签（13 个主题簇 + 9 个交叉标签），1986-10-09 至 2026-12-27。各主题分布见 [`references/quotes-by-topic.md`](references/quotes-by-topic.md) 与 [`references/timeline.md`](references/timeline.md)，来源清单见 [`references/sources.md`](references/sources.md)。
+当前统计：4639 条（A 级 686、B 级 3953），分布在 123 个页面，436 个已核验来源，22 个主题标签（13 个主题簇 + 9 个交叉标签），1986-10-09 至 2026-12-27。主题分布见 [`index/by-topic.md`](index/by-topic.md)，时间分布见 [`index/by-year.md`](index/by-year.md)，来源清单见 [`references/sources.md`](references/sources.md)。
 
 ## 作为 Agent Skill 使用
 
-把本仓库目录作为一个 skill 目录（或复制 `SKILL.md`、`quotes.md`、`SCHEMA.md`、`references/`、`appendix.md` 到 skill 目录）。Agent 读入 `SKILL.md` 后会遵守三条硬规则：
+把本仓库目录作为一个 skill 目录（或复制 `SKILL.md`、`quotes/`、`data/quotes.jsonl`、`index/`、`SCHEMA.md`、`references/sources.md`、`appendix.md` 到 skill 目录）。Agent 读入 `SKILL.md` 后会遵守三条硬规则：
 
 1. 回答前先检索语料；
 2. 命中就逐字引用英文原文，并附日期与出处；
@@ -164,7 +207,7 @@ python3 scripts/build_views.py  # 由 quotes.md 重新生成主题/时间线视�
 
 ## 关于原始调研底稿
 
-原始中文调研底稿已原样保留在 [`docs/research-notes.zh-CN.md`](docs/research-notes.zh-CN.md)。该文档自注“部分内容由豆包工作 AI 生成”，其中部分链接、日期与示例未经核验；**正式语料以已核验的 `quotes.md` 为准**。核验时对底稿的几处校正见 [`references/sources.md`](references/sources.md) 末尾。
+原始中文调研底稿已原样保留在 [`docs/research-notes.zh-CN.md`](docs/research-notes.zh-CN.md)。该文档自注“部分内容由豆包工作 AI 生成”，其中部分链接、日期与示例未经核验；**正式语料以已核验的 `quotes/` 页面为准**。核验时对底稿的几处校正见 [`references/sources.md`](references/sources.md) 末尾。
 
 ## 许可证与版权
 

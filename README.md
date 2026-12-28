@@ -6,20 +6,22 @@
 
 This repository is built around **verbatim English quotes**. Every quote can be traced back to a primary transcript, a lecture or paper, or a word-for-word media record, and comes with a date, venue, locator, source tier, and topic tags. The repo also ships [`SKILL.md`](SKILL.md) so that an AI agent searches the corpus before answering "what did Hinton say": if there is a match, it quotes the English text with its source; if not, it says so.
 
-**Current release: v1.55 corpus — 4639 quotes (686 tier A, 3953 tier B; each checked against the source text)**, drawn from 436 verified sources, covering 13 thematic clusters plus 9 cross-cutting tags (22 tags in total) and spanning 1986-10-09 → 2026-12-27. The field spec, validator, topic/timeline views, and Skill rules are all in place.
+**Current release: v1.55 corpus — 4639 quotes (686 tier A, 3953 tier B; each checked against the source text)**, drawn from 436 verified sources, covering 13 thematic clusters plus 9 cross-cutting tags (22 tags in total) and spanning 1986-10-09 → 2026-12-27. The field spec, validator, topic/year/source indexes, JSONL exports and Skill rules are all in place.
 
 ## Language policy
 
 - **English is the repository's primary language.** Code, comments, script output, documentation, metadata, and quote entries are all in English.
 - [`README.zh-CN.md`](README.zh-CN.md) is the Simplified Chinese translation of this README and the only localized document.
-- The original Chinese research draft is kept unchanged for provenance at [`docs/research-notes.zh-CN.md`](docs/research-notes.zh-CN.md). It is an unchecked working document; `quotes.md` is the canonical corpus.
+- The original Chinese research draft is kept unchanged for provenance at [`docs/research-notes.zh-CN.md`](docs/research-notes.zh-CN.md). It is an unchecked working document; the pages under `quotes/` are the canonical corpus.
 
 ## Design conventions
 
-- **Markdown-only storage**: every quote lives in a single file, [`quotes.md`](quotes.md), one `## Qxxxx` entry per quote. No audio, video, full transcripts, or screenshots are stored — only original links and locators.
+- **Markdown-only storage, one canonical home per quote**: every quote lives in exactly one page under [`quotes/`](quotes/) — one page per year, and years with more than 300 quotes are split into one page per primary topic. No audio, video, full transcripts, or screenshots are stored — only original links and locators.
 - **English source text only**: `quote_en` is copied verbatim; there is currently no translation field, and `venue` / `locator` / `topics` / `note` are written in English too.
 - **Original link for every quote**: `source_url` + `locator` are required so each quote can be traced to a specific place in the source.
 - **Text files only in the repo**: material fetched for checking is temporary and never committed.
+- **Machine-readable export**: [`data/quotes.jsonl`](data/quotes.jsonl) holds one JSON object per quote (the same fields plus `year`, `primary_topic` and `page`), so an agent or crawler can filter the whole corpus in a single fetch.
+- **Indexes are generated**: everything under [`index/`](index/) and [`data/`](data/), plus [`llms.txt`](llms.txt), is written by `scripts/build_pages.py`. Edit the quote pages, never the indexes.
 
 ## Why this exists
 
@@ -34,28 +36,69 @@ This repository is built around **verbatim English quotes**. Every quote can be 
 ├── README.md                # English README (primary)
 ├── README.zh-CN.md          # Simplified Chinese README
 ├── LICENSE                  # MITNC-1.1 (MIT + No Capture License)
-├── SCHEMA.md                # Fields, tiers, topic vocabulary
+├── SCHEMA.md                # Fields, tiers, topic vocabulary, layout rules
 ├── SKILL.md                 # Agent Skill: retrieval rules and workflow
 ├── CONTRIBUTING.md          # Contribution guide
 ├── appendix.md              # Tier D uncertain items (currently empty)
-├── quotes.md                # Main data: all quotes, Markdown format
+├── llms.txt                 # Entry point for crawlers and LLM agents
+├── quotes/                  # The corpus: 123 pages, one canonical home per quote
+│   ├── 1986.md              #   year pages, entries grouped by primary topic
+│   ├── ...
+│   └── 2026/                #   years above 300 quotes: one page per topic
+│       └── ai-risk-and-alignment.md
+├── index/                   # Generated cross-cutting indexes
+│   ├── README.md            #   landing page with search recipes
+│   ├── by-topic.md          #   22 tags with counts
+│   ├── by-topic/            #   one page per tag
+│   ├── by-year.md           #   one row per year
+│   └── by-source.md         #   one row per verified source
+├── data/                    # Generated machine-readable exports
+│   ├── quotes.jsonl         #   one JSON object per quote
+│   ├── sources.jsonl        #   one JSON object per verified source
+│   ├── topics.json          #   tag counts, slugs, index pages
+│   └── index.json           #   totals and per-year / per-tag counts
 ├── references/
-│   ├── quotes-by-topic.md   # Topic view (auto-generated)
-│   ├── timeline.md          # Timeline view (auto-generated)
-│   └── sources.md           # Verified source list and source notes
+│   └── sources.md           # Verified source list and source notes (by hand)
 ├── scripts/
-│   ├── validate.py          # Validate quotes.md
-│   └── build_views.py       # Regenerate the topic and timeline views
+│   ├── corpus_lib.py        # Shared parser and vocabulary
+│   ├── validate.py          # Validate pages, fields, and cross-file parity
+│   ├── build_pages.py       # Normalize pages, regenerate index/ and data/
+│   ├── add_quote.py         # Add one entry to the right page
+│   └── split_corpus.py      # One-time v1.55 -> v2 migration
 └── docs/
     └── research-notes.zh-CN.md  # Original Chinese research draft (unchanged)
 ```
 
+## Find a quote
+
+The repository is built to be searched: by a person in a browser, by `grep`/`jq` on a clone, or by a crawler.
+
+| If you want to | Go to |
+|---|---|
+| Browse one topic | [`index/by-topic.md`](index/by-topic.md), then a page per tag |
+| Browse by time | [`index/by-year.md`](index/by-year.md) — one row per year, with its page |
+| See what came from one source | [`index/by-source.md`](index/by-source.md) |
+| Search GitHub's own index | `repo:MKLLKILL/hinton-atlas Q0123`, or `repo:MKLLKILL/hinton-atlas path:quotes "mortal computer"` |
+| Filter the whole corpus locally | [`data/quotes.jsonl`](data/quotes.jsonl) with `jq` |
+| Fetch one quote with its source | `quotes/2022.md#q0001` — every quote has a stable anchor |
+
+```bash
+# every tier-A quote tagged "AI Risk & Alignment", as JSON
+jq -c 'select(.tier == "A" and (.topics | index("AI Risk & Alignment"))) | {id, date, quote_en}' data/quotes.jsonl
+
+# every quote whose primary topic is "Mortal Computers", with its page link
+jq -r 'select(.primary_topic == "Mortal Computers") | "\(.id) \(.date) \(.page)"' data/quotes.jsonl
+
+# grep the quote pages themselves
+grep -ril "mortal computer" quotes/
+```
+
 ## What the data looks like
 
-One entry in [`quotes.md`](quotes.md):
+One entry in a page under [`quotes/`](quotes/) (here [`quotes/2022.md`](quotes/2022.md)):
 
 ```markdown
-## Q0001
+### Q0001
 
 > I believe in the end, we're going to have computers, where the hardware and the software are not separate. And that's what I call mortal computers.
 
@@ -81,15 +124,15 @@ See [`SCHEMA.md`](SCHEMA.md) for all fields. Key points:
 Only the Python 3 standard library is required (3.9+ recommended):
 
 ```bash
-python3 scripts/validate.py     # structure, fields, enums, word limit, duplicates, statistics
-python3 scripts/build_views.py  # regenerate the topic and timeline views from quotes.md
+python3 scripts/validate.py     # pages, fields, enums, word limit, duplicates, cross-file parity
+python3 scripts/build_pages.py  # normalize pages, regenerate index/ and data/
 ```
 
-Current statistics: 4639 quotes (686 tier A, 3953 tier B), 436 verified sources, 22 topics (13 clusters + 9 cross-cutting tags), 1986-10-09 to 2026-12-27. See [`references/quotes-by-topic.md`](references/quotes-by-topic.md), [`references/timeline.md`](references/timeline.md), and [`references/sources.md`](references/sources.md).
+Current statistics: 4639 quotes (686 tier A, 3953 tier B) in 123 pages, 436 verified sources, 22 topics (13 clusters + 9 cross-cutting tags), 1986-10-09 to 2026-12-27. See [`index/README.md`](index/README.md), [`index/by-topic.md`](index/by-topic.md), [`index/by-year.md`](index/by-year.md), and [`references/sources.md`](references/sources.md).
 
 ## Use as an Agent Skill
 
-Use this repository directory as a skill directory (or copy `SKILL.md`, `quotes.md`, `SCHEMA.md`, `references/`, `appendix.md` into one). After reading `SKILL.md`, an agent follows three hard rules:
+Use this repository directory as a skill directory (or copy `SKILL.md`, `quotes/`, `data/quotes.jsonl`, `index/`, `SCHEMA.md`, `references/sources.md`, `appendix.md` into one). After reading `SKILL.md`, an agent follows three hard rules:
 
 1. Search the corpus before answering.
 2. On a hit, quote the English text verbatim, with its date and source.
@@ -156,13 +199,14 @@ Use this repository directory as a skill directory (or copy `SKILL.md`, `quotes.
 - [x] v1.53 expansion: 4385 quotes from 418 sources; added 11 archived @geoffreyhinton X/Twitter sources (2019–2026 posts via Wayback profile snapshots, sotwe and TwStalker mirrors, and individual archived posts)
 - [x] v1.54 expansion: 4461 quotes from 428 sources; added 10 text sources (2023–2026) incl. CNN Fareed Zakaria GPS transcript, three Collision 2023 reports, CBC/CP, Global News, CTV Nobel-week report, Science Canada, CNBC and the official Nobel Prize Conversations AI transcript
 - [x] v1.55 expansion: 4639 quotes from 436 sources; added 8 English-captioned YouTube sources (2023–2026) incl. Schwartz Reisman Institute lecture, MS NOW, The Brand Called You, RNZ 30 with Guyon Espiner, Royal Institution, Common Wealth Canada, UNRISD 2026 and a Starmus 2026 panel
+- [x] v2 restructure for retrievability: the corpus moved from one `quotes.md` file into 123 pages under `quotes/`, with cross-cutting indexes under `index/`, JSONL/JSON exports under `data/`, a `llms.txt` crawler entry point, and cross-file parity checks in the validator; the single-file `quotes.md` was retired
 - [ ] Keep expanding beyond 4639 quotes: YouTube interviews, X posts, congressional testimony transcripts, more lectures, and earlier decades
 - [ ] Audit X and new interviews monthly; append new quotes with new IDs and version them
 - [ ] If Chinese translations are wanted later, add them in a separate field or file, never mixed into the English quote entry
 
 ## About the original research draft
 
-The original Chinese research draft is archived unchanged at [`docs/research-notes.zh-CN.md`](docs/research-notes.zh-CN.md). It notes that parts were generated by AI (Doubao), and some of its links, dates, and examples are unverified; **the verified `quotes.md` is authoritative**. Corrections made during verification are listed at the end of [`references/sources.md`](references/sources.md).
+The original Chinese research draft is archived unchanged at [`docs/research-notes.zh-CN.md`](docs/research-notes.zh-CN.md). It notes that parts were generated by AI (Doubao), and some of its links, dates, and examples are unverified; **the verified pages under `quotes/` are authoritative**. Corrections made during verification are listed at the end of [`references/sources.md`](references/sources.md).
 
 ## License and copyright
 

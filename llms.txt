@@ -1,0 +1,35 @@
+# Hinton Atlas
+
+> Geoffrey Hinton's public English quotes as a traceable, verifiable corpus: 4639 verbatim quotes from 436 verified sources (1986-10-09 — 2026-12-27 (25 more carry no date)), each with date, venue, locator, source tier and topic tags. English only, no paraphrases. This corpus is a distillation of public material and is not affiliated with Geoffrey Hinton or any institution.
+
+## Start here
+
+- [Browse by topic](index/by-topic.md): 22 tags, each with a page of quote excerpts and links.
+- [Browse by year](index/by-year.md): one row per year, with the page that holds the quotes.
+- [Browse by source](index/by-source.md): one row per verified source, with its quote IDs.
+- [Quote corpus](quotes/): one page per year (large years are split by topic); every quote has a stable anchor such as quotes/2025.md#q0123.
+- [Field specification](SCHEMA.md): every field, tier and tag, with the rules.
+- [Agent Skill](SKILL.md): retrieval rules for AI agents answering questions about what Hinton said.
+
+## Machine-readable
+
+- [data/quotes.jsonl](data/quotes.jsonl): one JSON object per quote; id, quote_en, date, venue, medium, source_url, locator, topics, tier, note, year, primary_topic, page.
+- [data/sources.jsonl](data/sources.jsonl): one JSON object per verified source.
+- [data/topics.json](data/topics.json): tag counts, slugs and index pages.
+- [data/index.json](data/index.json): totals and per-year and per-tag counts.
+
+## Query recipes
+
+```bash
+jq -c 'select(.tier == "A") | {id, date, quote_en}' data/quotes.jsonl
+jq -r 'select(.topics | index("AI Risk & Alignment")) | .id' data/quotes.jsonl
+jq -r 'select(.year == 2026) | .page' data/quotes.jsonl | head
+grep -rl 'mortal computer' quotes/
+```
+
+## Conventions
+
+- English only; quotes are verbatim and at most 60 words each.
+- Tier A is a primary source, B an authoritative secondary source, C a media paraphrase; tier D lives in appendix.md and must not be quoted as his words.
+- Each quote carries source_url and locator, so every statement can be traced back.
+- Repository content is MITNC-1.1; the quotations remain the copyright of their authors and publishers.

@@ -1,7 +1,7 @@
 ---
 name: hinton-atlas
 description: |
-  Search and cite public English quotes by Geoffrey Hinton. Use when the user asks what Hinton said, or asks for original wording or sources, on AI risk and alignment, digital versus biological intelligence, language models and understanding, consciousness and experience, mortal computers, learning algorithms, AI history, jobs and distribution, and related topics. Always search quotes.md and references/ first; on a hit, quote the English text verbatim with its date and source; if there is no hit, say the corpus has no such quote and never invent one.
+  Search and cite public English quotes by Geoffrey Hinton. Use when the user asks what Hinton said, or asks for original wording or sources, on AI risk and alignment, digital versus biological intelligence, language models and understanding, consciousness and experience, mortal computers, learning algorithms, AI history, jobs and distribution, and related topics. Always search the corpus first (data/quotes.jsonl or the pages under quotes/); on a hit, quote the English text verbatim with its date and source; if there is no hit, say the corpus has no such quote and never invent one.
 ---
 
 # Hinton Atlas Retrieval Skill
@@ -10,21 +10,24 @@ This Skill lets an agent answer "what did Hinton say" from this repository's cor
 
 ## Three hard rules
 
-1. **Search before answering.** For any question about Hinton's views or wording, search `quotes.md` first (plus `references/quotes-by-topic.md`, `references/timeline.md`, and `references/sources.md` when useful) to confirm whether a usable entry exists.
+1. **Search before answering.** For any question about Hinton's views or wording, search the corpus first — filter `data/quotes.jsonl` (fastest) or grep the pages under `quotes/`, and use `index/` and `references/sources.md` when useful — to confirm whether a usable entry exists.
 2. **On a hit, quote verbatim and cite the source.** Quote `quote_en` exactly in English (never paraphrase it or pass off a translation as his words), and give its `date` and `venue`, ideally also `source_url`, `locator`, and `tier`. You may explain in the user's language, but the quotation itself must stay in the original English; the corpus currently has no translations.
 3. **On a miss, say so; never invent a Hinton quote.** If no entry matches, say "the corpus has no quote from Hinton on this point". You may add "the following is background knowledge, not a quote", but never fabricate, complete, or reword a quotation, and never present a second-hand paraphrase as his words.
 
 ## How to search
 
-- Main data: `quotes.md`. Each entry is a `## Qxxxx` block: one line of `> English quote` plus fields (`date`, `venue`, `medium`, `source_url`, `locator`, `topics`, `tier`, `note`); the format is defined in `SCHEMA.md`.
-- Browse by topic: `references/quotes-by-topic.md` (grouped by topic, sorted by date within each group).
-- Browse by time: `references/timeline.md` (ascending by date; useful for "how have his views changed" questions).
+- Main data: the pages under `quotes/`. Each entry is a `### Qxxxx` block: one line of `> English quote` plus fields (`date`, `venue`, `medium`, `source_url`, `locator`, `topics`, `tier`, `note`); the format is defined in `SCHEMA.md`. Every quote lives on exactly one page, with a stable anchor such as `quotes/2025.md#q0123`.
+- Fastest full-corpus search: `data/quotes.jsonl`, one JSON object per quote (same fields plus `year`, `primary_topic`, `page`). Filter it with `jq`, for example `jq -c 'select(.topics | index("AI Risk & Alignment"))' data/quotes.jsonl`.
+- Browse by topic: `index/by-topic.md`, then one page per tag in `index/by-topic/` (excerpt plus a link to the canonical page).
+- Browse by time: `index/by-year.md` (one row per year, with the page that holds the quotes; useful for "how have his views changed" questions).
+- Browse by source: `index/by-source.md` (one row per verified source, with its quote IDs).
 - Source list: `references/sources.md`.
 - Suggested workflow:
   1. Pull 2–5 keywords from the user's question (e.g. "consciousness", "next word", "mortal computer", "regulation", "distillation").
-  2. Match `topics`, `quote_en`, and `venue` in `quotes.md`, or read the two index files directly.
-  3. Check each hit against the question: does it **directly address** the point? The context in `note` matters (do not read irony or a conditional as a conclusion).
-  4. Present hits in chronological order; when the position changed over time, show the entries separately and point out the change.
+  2. Filter `data/quotes.jsonl` by keyword, topic, year or tier; or read the topic index pages directly.
+  3. Open the canonical page for each hit (the `page` field in the JSONL, e.g. `quotes/2025.md#q0123`) to read the full entry with its source.
+  4. Check each hit against the question: does it **directly address** the point? The context in `note` matters (do not read irony or a conditional as a conclusion).
+  5. Present hits in chronological order; when the position changed over time, show the entries separately and point out the change.
 
 ## Answer format
 
@@ -52,11 +55,12 @@ This Skill lets an agent answer "what did Hinton say" from this repository's cor
 | File | Purpose |
 |---|---|
 | `SKILL.md` | This file: usage rules and search workflow |
-| `quotes.md` | Main data: all quote entries in Markdown |
-| `SCHEMA.md` | Fields, enums, tiers, and topic vocabulary |
-| `references/quotes-by-topic.md` | Topic view (auto-generated) |
-| `references/timeline.md` | Timeline view (auto-generated) |
+| `quotes/` | The corpus: one canonical page per quote group, one home per quote |
+| `data/quotes.jsonl` | Machine-readable corpus: one JSON object per quote |
+| `data/sources.jsonl`, `data/topics.json`, `data/index.json` | Machine-readable sources, tag counts, totals |
+| `index/` | Generated indexes: by topic, by year, by source |
+| `SCHEMA.md` | Fields, enums, tiers, topic vocabulary, layout rules |
 | `references/sources.md` | Verified source list and source notes |
 | `appendix.md` | Tier D uncertain entries (never quote as his words) |
-| `scripts/validate.py` / `scripts/build_views.py` | Validation and view generation |
+| `scripts/validate.py` / `scripts/build_pages.py` | Validation and page/index generation |
 | `README.md` / `README.zh-CN.md` | Project README in English / Simplified Chinese |

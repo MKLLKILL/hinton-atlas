@@ -1,6 +1,6 @@
 # Verified Sources (v1.55: 4639 quotes)
 
-> Verification date: 2026-12-28. This table lists only the sources actually cited in `quotes.md`. Every quote was compared verbatim against the fetched page, transcript or paper text; the full quote text is stored only in `quotes.md` (whitespace and curly quotes/apostrophes normalized; individual attribution-comma normalizations are noted in the corresponding `note`). Other sources from the research draft were not added until verified.
+> Verification date: 2026-12-28. This table lists only the sources actually cited in the corpus. Every quote was compared verbatim against the fetched page, transcript or paper text; the full quote text is stored only in the pages under `quotes/` (whitespace and curly quotes/apostrophes normalized; individual attribution-comma normalizations are noted in the corresponding `note`). Other sources from the research draft were not added until verified.
 
 | Source | Date | Type | Tier | Link | Quote IDs |
 |---|---|---|---|---|---|
