@@ -1,4 +1,4 @@
-# Digital & Biological Intelligence — 851 quotes
+# Digital & Biological Intelligence — 865 quotes
 
 > Every Hinton Atlas quote tagged `Digital & Biological Intelligence`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -98,6 +98,14 @@
 | [Q2998](../../quotes/2012.md#user-content-q2998) | 2012-01 | A | Once the generative pre-training has designed the features, we perform discriminative ... |
 | [Q3757](../../quotes/2012.md#user-content-q3757) | 2012-03 | A | They are competitive for three reasons: DBNs can be fine-tuned as neural networks; DBNs ... |
 | [Q0897](../../quotes/2012.md#user-content-q0897) | 2012-06 | A | In the domain of visual recognition, the RoBM is able to accurately deal with occlusions ... |
+| [Q4649](../../quotes/2012.md#user-content-q4649) | 2012-06-27 | A | Visual perception is a challenging problem in part due to illumination variations. |
+| [Q4650](../../quotes/2012.md#user-content-q4650) | 2012-06-27 | A | A possible solution is to first estimate an illumination invariant representation before ... |
+| [Q4651](../../quotes/2012.md#user-content-q4651) | 2012-06-27 | A | The object albedo and surface normals are examples of such representations. |
+| [Q4652](../../quotes/2012.md#user-content-q4652) | 2012-06-27 | A | In this paper, we introduce a multilayer generative model where the latent variables ... |
+| [Q4670](../../quotes/2012.md#user-content-q4670) | 2012-10-19 | A | Product models of low dimensional experts are a powerful way to avoid the curse of ... |
+| [Q4671](../../quotes/2012.md#user-content-q4671) | 2012-10-19 | A | The UPoE is fully tractable and may be interpreted as a parametric probabilistic model ... |
+| [Q4653](../../quotes/2013.md#user-content-q4653) | 2013-01-10 | A | The probability of a data vector under the model is then proportional to the product of ... |
+| [Q4654](../../quotes/2013.md#user-content-q4654) | 2013-01-10 | A | We describe three methods of learning products of constraints using a heavy-tailed ... |
 | [Q3000](../../quotes/2013.md#user-content-q3000) | 2013-05 | A | In this work, we show that we can improve generalization and make training of deep ... |
 | [Q3001](../../quotes/2013.md#user-content-q3001) | 2013-05 | A | These units are linear when their input is positive and zero otherwise. |
 | [Q3005](../../quotes/2013.md#user-content-q3005) | 2013-05 | A | In addition to improved learning procedures, the main factors that have contributed to ... |
@@ -262,8 +270,14 @@
 | [Q3736](../../quotes/2019.md#user-content-q3736) | 2019-09-05 | B | But if I say the trophy will not fit in the suitcase because it was too big, you think ... |
 | [Q3737](../../quotes/2019.md#user-content-q3737) | 2019-09-05 | B | And in French, they're different genders, so you have to know which it is to translate ... |
 | [Q3738](../../quotes/2019.md#user-content-q3738) | 2019-09-05 | B | And Google Translate can't do it. You try it on Google Translate, it won't get it right ... |
+| [Q4640](../../quotes/2019.md#user-content-q4640) | 2019-09-12 | A | Any solid object can be decomposed into a collection of convex polytopes (in short ... |
+| [Q4641](../../quotes/2019.md#user-content-q4641) | 2019-09-12 | A | When a small number of convexes are used, such a decomposition can be thought of as a ... |
+| [Q4642](../../quotes/2019.md#user-content-q4642) | 2019-09-12 | A | This decomposition is fundamental in computer graphics, where it provides one of the most ... |
 | [Q1611](../../quotes/2019.md#user-content-q1611) | 2019-12 | A | Objects are composed of a set of geometrically organized parts. |
 | [Q1612](../../quotes/2019.md#user-content-q1612) | 2019-12 | A | We introduce an unsupervised capsule autoencoder (SCAE), which explicitly uses geometric ... |
+| [Q4661](../../quotes/2019.md#user-content-q4661) | 2019-12-06 | A | Efficient representation of articulated objects such as human bodies is an important ... |
+| [Q4662](../../quotes/2019.md#user-content-q4662) | 2019-12-06 | A | To efficiently simulate deformation, existing approaches represent 3D objects using ... |
+| [Q4663](../../quotes/2019.md#user-content-q4663) | 2019-12-06 | A | This paper introduces neural articulated shape approximation (NASA), an alternative ... |
 | [Q2401](../../quotes/2020.md#user-content-q2401) | 2020-02-09 | B | We'd like nets that generalize to new viewpoints effortlessly. If they learn to recognize ... |
 | [Q2403](../../quotes/2020.md#user-content-q2403) | 2020-02-09 | B | I can add a tiny bit of noise to an image. The CNN recognizes it as something entirely ... |
 | [Q2412](../../quotes/2020.md#user-content-q2412) | 2020-02-09 | B | The important point is that capsules capture intrinsic geometry. A capsule representing a ... |

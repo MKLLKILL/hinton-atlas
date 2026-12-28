@@ -1,4 +1,4 @@
-# Language Models & Understanding — 661 quotes
+# Language Models & Understanding — 664 quotes
 
 > Every Hinton Atlas quote tagged `Language Models & Understanding`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -37,6 +37,9 @@
 | [Q3590](../../quotes/2012.md#user-content-q3590) | 2012-07-11 | B | Um and philosophically I believe that if you get a long enough string of text there's ... |
 | [Q3591](../../quotes/2012.md#user-content-q3591) | 2012-07-11 | B | And so wouldn't it be nice if you can take this neural net, you can train it up on a ... |
 | [Q2473](../../quotes/2013.md#user-content-q2473) | 2013-05-30 | B | On about the third attempt it said, "The meaning of life is literary recognition." I ... |
+| [Q4646](../../quotes/2013.md#user-content-q4646) | 2013-09-26 | A | We introduce a Deep Boltzmann Machine model suitable for modeling and extracting latent ... |
+| [Q4647](../../quotes/2013.md#user-content-q4647) | 2013-09-26 | A | We overcome the apparent difficulty of training a DBM with judicious parameter tying. |
+| [Q4648](../../quotes/2013.md#user-content-q4648) | 2013-09-26 | A | This parameter tying enables an efficient pretraining algorithm and a state ... |
 | [Q3965](../../quotes/2014.md#user-content-q3965) | 2014-12-01 | B | I think that the most exciting areas over the next five years will be really ... |
 | [Q3968](../../quotes/2014.md#user-content-q3968) | 2014-12-01 | B | I think answering questions about pictures is a better form of the Turing test. Methods ... |
 | [Q1596](../../quotes/2014.md#user-content-q1596) | 2014-12-23 | A | Syntactic constituency parsing is a fundamental problem in natural language processing ... |

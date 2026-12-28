@@ -1,4 +1,4 @@
-# Timelines — 380 quotes
+# Timelines — 383 quotes
 
 > Every Hinton Atlas quote tagged `Timelines`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -204,6 +204,9 @@
 | [Q1246](../../quotes/2025/evolving-views.md#user-content-q1246) | 2025-10-09 | B | I should have been more aware earlier. But I was so entranced with making these things ... |
 | [Q1252](../../quotes/2025/timelines.md#user-content-q1252) | 2025-10-09 | B | But now, it looks as though, if you ask the experts now, most of them tell you that ... |
 | [Q1253](../../quotes/2025/uncertainty.md#user-content-q1253) | 2025-10-09 | B | And, really, nobody has any idea what's going to happen. People use their gut feelings to ... |
+| [Q4655](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4655) | 2025-10-15 | A | Since the publication of the first International AI Safety Report, AI capabilities have ... |
+| [Q4656](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4656) | 2025-10-15 | A | New training techniques that teach AI systems to reason step-by-step and inference-time ... |
+| [Q4657](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4657) | 2025-10-15 | A | As a result, general-purpose AI systems can solve more complex problems in a range of ... |
 | [Q3383](../../quotes/2025/analogy.md#user-content-q3383) | 2025-11-01 | B | Suppose that some telescope had seen an alien invasion fleet that was going to get here ... |
 | [Q3391](../../quotes/2025/education-and-research-method.md#user-content-q3391) | 2025-11-01 | B | The point about attacking basic research is you don't really feel it for 10, 15, 20 ... |
 | [Q3393](../../quotes/2025/timelines.md#user-content-q3393) | 2025-11-01 | B | I don't know. I mean, one thing I should say is that this is sort of uncharted territory ... |

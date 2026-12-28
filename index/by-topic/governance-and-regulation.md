@@ -1,4 +1,4 @@
-# Governance & Regulation — 542 quotes
+# Governance & Regulation — 548 quotes
 
 > Every Hinton Atlas quote tagged `Governance & Regulation`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -178,6 +178,9 @@
 | [Q1724](../../quotes/2025/uncertainty.md#user-content-q1724) | 2025-01-10 | B | I just don't know. I wish we could. And if we get the big technology companies to spend ... |
 | [Q0249](../../quotes/2025/ai-risk-and-alignment.md#user-content-q0249) | 2025-01-18 | B | So I think it's crazy to release the weights of these big models, because they are our ... |
 | [Q0251](../../quotes/2025/ai-risk-and-alignment.md#user-content-q0251) | 2025-01-18 | B | So I don't think it's sensible to say, we should be slowing down AI, slowing down the ... |
+| [Q4658](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4658) | 2025-01-29 | A | The report was mandated by the nations attending the AI Safety Summit in Bletchley, UK. |
+| [Q4659](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4659) | 2025-01-29 | A | Thirty nations, the UN, the OECD, and the EU each nominated a representative to the ... |
+| [Q4660](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4660) | 2025-01-29 | A | A total of 100 AI experts contributed, representing diverse perspectives and disciplines. |
 | [Q3332](../../quotes/2025/human-nature-and-society.md#user-content-q3332) | 2025-03-02 | A | I think Elon Musk should be expelled from the British Royal Society. Not because he ... |
 | [Q0513](../../quotes/2025/governance-and-regulation.md#user-content-q0513) | 2025-03-21 | B | The main problem is, AI is gonna be useful for lethal autonomous weapons, and all the ... |
 | [Q0514](../../quotes/2025/ai-risk-and-alignment.md#user-content-q0514) | 2025-03-21 | B | But it was crazy to release the weights of these big models, 'cause that means any cyber ... |
@@ -250,6 +253,9 @@
 | [Q1249](../../quotes/2025/ai-risk-and-alignment.md#user-content-q1249) | 2025-10-09 | B | The problem is the shaping is fairly superficial. But it can easily be overcome by ... |
 | [Q1255](../../quotes/2025/governance-and-regulation.md#user-content-q1255) | 2025-10-09 | B | The problem is we're at a point in history when what we really need it is strong ... |
 | [Q1256](../../quotes/2025/governance-and-regulation.md#user-content-q1256) | 2025-10-09 | B | I came out more optimistic. They understand that risk in a way American politicians ... |
+| [Q4655](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4655) | 2025-10-15 | A | Since the publication of the first International AI Safety Report, AI capabilities have ... |
+| [Q4656](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4656) | 2025-10-15 | A | New training techniques that teach AI systems to reason step-by-step and inference-time ... |
+| [Q4657](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4657) | 2025-10-15 | A | As a result, general-purpose AI systems can solve more complex problems in a range of ... |
 | [Q3385](../../quotes/2025/governance-and-regulation.md#user-content-q3385) | 2025-11-01 | B | I think that some companies are less responsible than others. So, for example, I think ... |
 | [Q3401](../../quotes/2025/governance-and-regulation.md#user-content-q3401) | 2025-11-01 | B | What we've got at present is big AI is saying there shouldn't be any regulations. I mean ... |
 | [Q3420](../../quotes/2025/ai-risk-and-alignment.md#user-content-q3420) | 2025-11-11 | B | I think open weights are as stupid as file material, but it's too late. |

@@ -1,6 +1,6 @@
 # Hinton Atlas — 2025, AI Risk & Alignment
 
-> 176 quotes from 2025 whose primary topic is `AI Risk & Alignment`. These quotes are also listed in the [topic index](../../index/by-topic/ai-risk-and-alignment.md). Entry format: `SCHEMA.md`.
+> 182 quotes from 2025 whose primary topic is `AI Risk & Alignment`. These quotes are also listed in the [topic index](../../index/by-topic/ai-risk-and-alignment.md). Entry format: `SCHEMA.md`.
 
 ### Q0823
 
@@ -134,6 +134,51 @@
 - **topics**: ["AI Risk & Alignment","Analogy","Human Nature & Society"]
 - **tier**: B
 - **note**: Hinton's compact analogy for value alignment: finding a line parallel to two perpendicular lines, i.e. a demand that pulls in incompatible directions. Auto-generated YouTube captions; speaker attribution inferred from the conversation context; caption errors preserved.
+
+---
+
+### Q4658
+
+> The report was mandated by the nations attending the AI Safety Summit in Bletchley, UK.
+
+- **date**: 2025-01-29
+- **venue**: arXiv - International AI Safety Report (Bengio, Mindermann, Privitera, Besiroglu, Bommasani, Casper, Choi et al. (including Hinton), arXiv:2501.17805)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2501.17805
+- **locator**: Abstract, sentence 2
+- **topics**: ["AI Risk & Alignment", "Governance & Regulation"]
+- **tier**: A
+- **note**: Quoted from the arXiv abstract page (2501.17805 v1). Abstract text is quoted verbatim; arXiv HTML entities and math were normalized to ASCII.
+
+---
+
+### Q4659
+
+> Thirty nations, the UN, the OECD, and the EU each nominated a representative to the report's Expert Advisory Panel.
+
+- **date**: 2025-01-29
+- **venue**: arXiv - International AI Safety Report (Bengio, Mindermann, Privitera, Besiroglu, Bommasani, Casper, Choi et al. (including Hinton), arXiv:2501.17805)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2501.17805
+- **locator**: Abstract, sentence 3
+- **topics**: ["AI Risk & Alignment", "Governance & Regulation"]
+- **tier**: A
+- **note**: Quoted from the arXiv abstract page (2501.17805 v1). Abstract text is quoted verbatim; arXiv HTML entities and math were normalized to ASCII.
+
+---
+
+### Q4660
+
+> A total of 100 AI experts contributed, representing diverse perspectives and disciplines.
+
+- **date**: 2025-01-29
+- **venue**: arXiv - International AI Safety Report (Bengio, Mindermann, Privitera, Besiroglu, Bommasani, Casper, Choi et al. (including Hinton), arXiv:2501.17805)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2501.17805
+- **locator**: Abstract, sentence 4
+- **topics**: ["AI Risk & Alignment", "Governance & Regulation"]
+- **tier**: A
+- **note**: Quoted from the arXiv abstract page (2501.17805 v1). Abstract text is quoted verbatim; arXiv HTML entities and math were normalized to ASCII.
 
 ---
 
@@ -1799,6 +1844,51 @@
 - **topics**: ["AI Risk & Alignment","AI Benefits","Evolving Views"]
 - **tier**: B
 - **note**: His position: development will not stop because the benefits are great, so the effort should go into making it safe. Manual English YouTube captions (not auto-generated); speaker attribution inferred from the captions and context; caption errors preserved.
+
+---
+
+### Q4655
+
+> Since the publication of the first International AI Safety Report, AI capabilities have continued to improve across key domains.
+
+- **date**: 2025-10-15
+- **venue**: arXiv - International AI Safety Report 2025: First Key Update: Capabilities and Risk Implications (Bengio, Clare, Prunkl, Rismani, Andriushchenko, Bucknall, Fox et al. (including Hinton), arXiv:2510.13653)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2510.13653
+- **locator**: Abstract, sentence 1
+- **topics**: ["AI Risk & Alignment", "Governance & Regulation", "Timelines"]
+- **tier**: A
+- **note**: Quoted from the arXiv abstract page (2510.13653 v1). Abstract text is quoted verbatim; arXiv HTML entities and math were normalized to ASCII.
+
+---
+
+### Q4656
+
+> New training techniques that teach AI systems to reason step-by-step and inference-time enhancements have primarily driven these advances, rather than simply training larger models.
+
+- **date**: 2025-10-15
+- **venue**: arXiv - International AI Safety Report 2025: First Key Update: Capabilities and Risk Implications (Bengio, Clare, Prunkl, Rismani, Andriushchenko, Bucknall, Fox et al. (including Hinton), arXiv:2510.13653)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2510.13653
+- **locator**: Abstract, sentence 2
+- **topics**: ["AI Risk & Alignment", "Governance & Regulation", "Timelines"]
+- **tier**: A
+- **note**: Quoted from the arXiv abstract page (2510.13653 v1). Abstract text is quoted verbatim; arXiv HTML entities and math were normalized to ASCII.
+
+---
+
+### Q4657
+
+> As a result, general-purpose AI systems can solve more complex problems in a range of domains, from scientific research to software development.
+
+- **date**: 2025-10-15
+- **venue**: arXiv - International AI Safety Report 2025: First Key Update: Capabilities and Risk Implications (Bengio, Clare, Prunkl, Rismani, Andriushchenko, Bucknall, Fox et al. (including Hinton), arXiv:2510.13653)
+- **medium**: paper
+- **source_url**: https://arxiv.org/abs/2510.13653
+- **locator**: Abstract, sentence 3
+- **topics**: ["AI Risk & Alignment", "Governance & Regulation", "Timelines"]
+- **tier**: A
+- **note**: Quoted from the arXiv abstract page (2510.13653 v1). Abstract text is quoted verbatim; arXiv HTML entities and math were normalized to ASCII.
 
 ---
 

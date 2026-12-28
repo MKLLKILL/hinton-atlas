@@ -1,6 +1,6 @@
 # Quotes by year
 
-> 4639 quotes, 1986-10-09 — 2026-12-27. 25 quotes carry no date. Every quote lives in exactly one page. Years with more than 300 quotes are split into one page per primary topic, and no page holds more than 300 quotes.
+> 4671 quotes, 1986-10-09 — 2026-12-27. 25 quotes carry no date. Every quote lives in exactly one page. Years with more than 300 quotes are split into one page per primary topic, and no page holds more than 300 quotes.
 
 [Back to index](README.md) — [topics](by-topic.md) — [sources](by-source.md) — [JSONL](../data/quotes.jsonl)
 
@@ -31,14 +31,14 @@
 | 2009 | - | 16 | [2009](../quotes/2009.md) |
 | 2010 | - | 77 | [2010](../quotes/2010.md) |
 | 2011 | - | 12 | [2011](../quotes/2011.md) |
-| 2012 | - | 57 | [2012](../quotes/2012.md) |
-| 2013 | - | 47 | [2013](../quotes/2013.md) |
+| 2012 | - | 66 | [2012](../quotes/2012.md) |
+| 2013 | - | 52 | [2013](../quotes/2013.md) |
 | 2014 | - | 62 | [2014](../quotes/2014.md) |
 | 2015 | - | 36 | [2015](../quotes/2015.md) |
 | 2016 | - | 134 | [2016](../quotes/2016.md) |
 | 2017 | - | 161 | [2017](../quotes/2017.md) |
-| 2018 | - | 61 | [2018](../quotes/2018.md) |
-| 2019 | - | 173 | [2019](../quotes/2019.md) |
+| 2018 | - | 64 | [2018](../quotes/2018.md) |
+| 2019 | - | 182 | [2019](../quotes/2019.md) |
 | 2020 | - | 96 | [2020](../quotes/2020.md) |
 | 2021 | - | 66 | [2021](../quotes/2021.md) |
 | 2022 | - | 133 | [2022](../quotes/2022.md) |
@@ -86,7 +86,7 @@
 | 2024 | Uncertainty | 6 | [uncertainty](../quotes/2024/uncertainty.md) |
 | 2025 | AI Benefits | 52 | [ai-benefits](../quotes/2025/ai-benefits.md) |
 | 2025 | AI History | 62 | [ai-history](../quotes/2025/ai-history.md) |
-| 2025 | AI Risk & Alignment | 176 | [ai-risk-and-alignment](../quotes/2025/ai-risk-and-alignment.md) |
+| 2025 | AI Risk & Alignment | 182 | [ai-risk-and-alignment](../quotes/2025/ai-risk-and-alignment.md) |
 | 2025 | Analogy | 29 | [analogy](../quotes/2025/analogy.md) |
 | 2025 | Consciousness & Experience | 42 | [consciousness-and-experience](../quotes/2025/consciousness-and-experience.md) |
 | 2025 | Control Problem | 64 | [control-problem](../quotes/2025/control-problem.md) |

@@ -1,4 +1,4 @@
-# Learning Algorithms — 1155 quotes
+# Learning Algorithms — 1181 quotes
 
 > Every Hinton Atlas quote tagged `Learning Algorithms`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -280,12 +280,19 @@
 | [Q3757](../../quotes/2012.md#user-content-q3757) | 2012-03 | A | They are competitive for three reasons: DBNs can be fine-tuned as neural networks; DBNs ... |
 | [Q3758](../../quotes/2012.md#user-content-q3758) | 2012-03 | A | This paper illustrates how each of these three aspects contributes to the DBN's good ... |
 | [Q3759](../../quotes/2012.md#user-content-q3759) | 2012-03 | A | The same two methods are also used to investigate the most suitable type of input ... |
+| [Q4664](../../quotes/2012.md#user-content-q4664) | 2012-05-09 | A | Products of Hidden Markov Models(PoHMMs) are an interesting class of generative models ... |
+| [Q4665](../../quotes/2012.md#user-content-q4665) | 2012-05-09 | A | This maybe in part due to their more computationally expensive gradient-based learning ... |
+| [Q4666](../../quotes/2012.md#user-content-q4666) | 2012-05-09 | A | In this paper, we demonstrate how the partition function can be estimated reliably via ... |
 | [Q0896](../../quotes/2012.md#user-content-q0896) | 2012-06 | A | In this paper, we introduce a novel model, the Robust Boltzmann Machine (RoBM), which ... |
 | [Q0897](../../quotes/2012.md#user-content-q0897) | 2012-06 | A | In the domain of visual recognition, the RoBM is able to accurately deal with occlusions ... |
 | [Q1592](../../quotes/2012.md#user-content-q1592) | 2012-06 | A | An efficient way to learn deep density models that have many layers of latent variables ... |
 | [Q1593](../../quotes/2012.md#user-content-q1593) | 2012-06 | A | After learning each layer, samples from the posterior distributions for that layer are ... |
 | [Q1594](../../quotes/2012.md#user-content-q1594) | 2012-06 | A | In this paper, we present a greedy layer-wise learning algorithm for Deep Mixtures of ... |
 | [Q1595](../../quotes/2012.md#user-content-q1595) | 2012-06 | A | We demonstrate empirically that DMFAs learn better density models than both MFAs and two ... |
+| [Q4649](../../quotes/2012.md#user-content-q4649) | 2012-06-27 | A | Visual perception is a challenging problem in part due to illumination variations. |
+| [Q4650](../../quotes/2012.md#user-content-q4650) | 2012-06-27 | A | A possible solution is to first estimate an illumination invariant representation before ... |
+| [Q4651](../../quotes/2012.md#user-content-q4651) | 2012-06-27 | A | The object albedo and surface normals are examples of such representations. |
+| [Q4652](../../quotes/2012.md#user-content-q4652) | 2012-06-27 | A | In this paper, we introduce a multilayer generative model where the latent variables ... |
 | [Q0226](../../quotes/2012.md#user-content-q0226) | 2012-07-03 | A | When a large feedforward neural network is trained on a small training set, it typically ... |
 | [Q0227](../../quotes/2012.md#user-content-q0227) | 2012-07-03 | A | Instead, each neuron learns to detect a feature that is generally helpful for producing ... |
 | [Q0228](../../quotes/2012.md#user-content-q0228) | 2012-07-03 | A | Random "dropout" gives big improvements on many benchmark tasks and sets new records for ... |
@@ -314,6 +321,8 @@
 | [Q0868](../../quotes/2012.md#user-content-q0868) | 2012-08 | A | The learning can be made more efficient by using a layer-by-layer pretraining phase that ... |
 | [Q0869](../../quotes/2012.md#user-content-q0869) | 2012-08 | A | We present results on the MNIST and NORB data sets showing that deep Boltzmann machines ... |
 | [Q0870](../../quotes/2012.md#user-content-q0870) | 2012-08 | A | We also show that the features discovered by deep Boltzmann machines are a very effective ... |
+| [Q4670](../../quotes/2012.md#user-content-q4670) | 2012-10-19 | A | Product models of low dimensional experts are a powerful way to avoid the curse of ... |
+| [Q4671](../../quotes/2012.md#user-content-q4671) | 2012-10-19 | A | The UPoE is fully tractable and may be interpreted as a parametric probabilistic model ... |
 | [Q0229](../../quotes/2012.md#user-content-q0229) | 2012-11 | A | Deep neural networks (DNNs) that have many hidden layers and are trained using new ... |
 | [Q0230](../../quotes/2012.md#user-content-q0230) | 2012-11 | A | This article provides an overview of this progress and represents the shared views of ... |
 | [Q0231](../../quotes/2012.md#user-content-q0231) | 2012-12 | A | We trained a large, deep convolutional neural network to classify the 1.2 million ... |
@@ -322,6 +331,8 @@
 | [Q0898](../../quotes/2012.md#user-content-q0898) | 2012-12 | A | We describe how the pretraining algorithm for Deep Boltzmann Machines (DBMs) is related ... |
 | [Q0899](../../quotes/2012.md#user-content-q0899) | 2012-12 | A | Based on this analysis, we develop a different method of pretraining DBMs that ... |
 | [Q0900](../../quotes/2012.md#user-content-q0900) | 2012-12 | A | Our results on the MNIST and NORB datasets demonstrate that the new pretraining algorithm ... |
+| [Q4653](../../quotes/2013.md#user-content-q4653) | 2013-01-10 | A | The probability of a data vector under the model is then proportional to the product of ... |
+| [Q4654](../../quotes/2013.md#user-content-q4654) | 2013-01-10 | A | We describe three methods of learning products of constraints using a heavy-tailed ... |
 | [Q0693](../../quotes/2013.md#user-content-q0693) | 2013-03-22 | A | Recurrent neural networks (RNNs) are a powerful model for sequential data. |
 | [Q0694](../../quotes/2013.md#user-content-q0694) | 2013-03-22 | A | The combination of these methods with the Long Short-term Memory RNN architecture has ... |
 | [Q0695](../../quotes/2013.md#user-content-q0695) | 2013-03-22 | A | However RNN performance in speech recognition has so far been disappointing, with better ... |
@@ -364,6 +375,9 @@
 | [Q3007](../../quotes/2013.md#user-content-q3007) | 2013-09 | A | This paper describes a Markov Random Field for real-valued image modeling that has two ... |
 | [Q3008](../../quotes/2013.md#user-content-q3008) | 2013-09 | A | Thanks to the increased flexibility, this gated MRF can generate more realistic samples ... |
 | [Q3009](../../quotes/2013.md#user-content-q3009) | 2013-09 | A | Both generation and discrimination drastically improve as layers of binary latent ... |
+| [Q4646](../../quotes/2013.md#user-content-q4646) | 2013-09-26 | A | We introduce a Deep Boltzmann Machine model suitable for modeling and extracting latent ... |
+| [Q4647](../../quotes/2013.md#user-content-q4647) | 2013-09-26 | A | We overcome the apparent difficulty of training a DBM with judicious parameter tying. |
+| [Q4648](../../quotes/2013.md#user-content-q4648) | 2013-09-26 | A | This parameter tying enables an efficient pretraining algorithm and a state ... |
 | [Q3948](../../quotes/2014.md#user-content-q3948) | 2014-01-08 | B | That's the kind of drop you expect to take ten years to achieve. |
 | [Q3949](../../quotes/2014.md#user-content-q3949) | 2014-01-08 | B | That's like ten breakthroughs all together. |
 | [Q3951](../../quotes/2014.md#user-content-q3951) | 2014-01-08 | B | Deep nets are really good at finding patterns in data sets. |
@@ -595,6 +609,9 @@
 | [Q3776](../../quotes/2018.md#user-content-q3776) | 2018-07-12 | A | The recent success of deep networks in machine learning and AI, however, has inspired ... |
 | [Q3777](../../quotes/2018.md#user-content-q3777) | 2018-07-12 | A | As of yet, none of these proposals have been rigorously evaluated on tasks where ... |
 | [Q3778](../../quotes/2018.md#user-content-q3778) | 2018-07-12 | A | Many of these algorithms perform well for MNIST, but for CIFAR and ImageNet we find that ... |
+| [Q4643](../../quotes/2018.md#user-content-q4643) | 2018-11-16 | A | We present a simple technique that allows capsule models to detect adversarial images. |
+| [Q4644](../../quotes/2018.md#user-content-q4644) | 2018-11-16 | A | In addition to being trained to classify images, the capsule model is trained to ... |
+| [Q4645](../../quotes/2018.md#user-content-q4645) | 2018-11-16 | A | Adversarial images do not look like a typical member of the predicted class and they have ... |
 | [Q2590](../../quotes/2018.md#user-content-q2590) | 2018-12-12 | B | The brain is solving a very different problem from most of our neural nets. You've got ... |
 | [Q2591](../../quotes/2018.md#user-content-q2591) | 2018-12-12 | B | I think the brain isn't concerned with squeezing a lot of knowledge into a few ... |
 | [Q2592](../../quotes/2018.md#user-content-q2592) | 2018-12-12 | B | Almost all of the computer systems we run neural nets on, even Google's special hardware ... |
@@ -636,6 +653,9 @@
 | [Q3783](../../quotes/2019.md#user-content-q3783) | 2019-05-28 | A | At test time, a neural network looks at a single image and extracts the shapes of the ... |
 | [Q3784](../../quotes/2019.md#user-content-q3784) | 2019-05-28 | A | During training, the extracted parts are used as input to a differentiable 3D renderer ... |
 | [Q3785](../../quotes/2019.md#user-content-q3785) | 2019-05-28 | A | Cerberus, our multi-headed derenderer, outperforms previous methods for extracting 3D ... |
+| [Q4667](../../quotes/2019.md#user-content-q4667) | 2019-05-31 | A | Neural networks are easier to optimise when they have many more weights than are required ... |
+| [Q4668](../../quotes/2019.md#user-content-q4668) | 2019-05-31 | A | This suggests a two-stage learning procedure that first learns a large net and then ... |
+| [Q4669](../../quotes/2019.md#user-content-q4669) | 2019-05-31 | A | But standard training does not necessarily encourage nets to be amenable to pruning. |
 | [Q2042](../../quotes/2019.md#user-content-q2042) | 2019-06 | B | Furthermore, it scales. It automatically gets better when you give it more data and a ... |
 | [Q2045](../../quotes/2019.md#user-content-q2045) | 2019-06 | B | Now, neuroscientists are taking seriously the possibility that something like ... |
 | [Q2049](../../quotes/2019.md#user-content-q2049) | 2019-06 | B | They develop these representations quite slowly, and then the representations they ... |
@@ -671,6 +691,9 @@
 | [Q3729](../../quotes/2019.md#user-content-q3729) | 2019-09-05 | B | It's hidden in our brain. And so, the solution for computers to have that kind of ... |
 | [Q3730](../../quotes/2019.md#user-content-q3730) | 2019-09-05 | B | So, as Joshua said, what people in conventional AI were doing was putting facts into the ... |
 | [Q3731](../../quotes/2019.md#user-content-q3731) | 2019-09-05 | B | And the alternative was that the computer would derive all this knowledge just from data ... |
+| [Q4640](../../quotes/2019.md#user-content-q4640) | 2019-09-12 | A | Any solid object can be decomposed into a collection of convex polytopes (in short ... |
+| [Q4641](../../quotes/2019.md#user-content-q4641) | 2019-09-12 | A | When a small number of convexes are used, such a decomposition can be thought of as a ... |
+| [Q4642](../../quotes/2019.md#user-content-q4642) | 2019-09-12 | A | This decomposition is fundamental in computer graphics, where it provides one of the most ... |
 | [Q1611](../../quotes/2019.md#user-content-q1611) | 2019-12 | A | Objects are composed of a set of geometrically organized parts. |
 | [Q1612](../../quotes/2019.md#user-content-q1612) | 2019-12 | A | We introduce an unsupervised capsule autoencoder (SCAE), which explicitly uses geometric ... |
 | [Q1613](../../quotes/2019.md#user-content-q1613) | 2019-12 | A | Inference in this model is amortized and performed by off-the-shelf neural encoders ... |
@@ -681,6 +704,9 @@
 | [Q2694](../../quotes/2019.md#user-content-q2694) | 2019-12 | A | Here we show empirically that in addition to improving generalization, label smoothing ... |
 | [Q2695](../../quotes/2019.md#user-content-q2695) | 2019-12 | A | However, we also observe that if a teacher network is trained with label smoothing ... |
 | [Q2696](../../quotes/2019.md#user-content-q2696) | 2019-12 | A | We show that label smoothing encourages the representations of training examples from the ... |
+| [Q4661](../../quotes/2019.md#user-content-q4661) | 2019-12-06 | A | Efficient representation of articulated objects such as human bodies is an important ... |
+| [Q4662](../../quotes/2019.md#user-content-q4662) | 2019-12-06 | A | To efficiently simulate deformation, existing approaches represent 3D objects using ... |
+| [Q4663](../../quotes/2019.md#user-content-q4663) | 2019-12-06 | A | This paper introduces neural articulated shape approximation (NASA), an alternative ... |
 | [Q2400](../../quotes/2020.md#user-content-q2400) | 2020-02-09 | B | The first part of the talk is aimed entirely at Yann. It's about the problems with CNNs ... |
 | [Q2401](../../quotes/2020.md#user-content-q2401) | 2020-02-09 | B | We'd like nets that generalize to new viewpoints effortlessly. If they learn to recognize ... |
 | [Q2402](../../quotes/2020.md#user-content-q2402) | 2020-02-09 | B | I believe that in our perceptual system, when you change viewpoint, the pattern of neural ... |

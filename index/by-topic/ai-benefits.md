@@ -1,4 +1,4 @@
-# AI Benefits — 348 quotes
+# AI Benefits — 351 quotes
 
 > Every Hinton Atlas quote tagged `AI Benefits`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -92,6 +92,9 @@
 | [Q2608](../../quotes/2019.md#user-content-q2608) | 2019-03-27 | B | Now if you want a computer to do something complicated, such as telling whether some blob ... |
 | [Q2613](../../quotes/2019.md#user-content-q2613) | 2019-03-27 | B | One thing is very clear, the techniques that we developed can be used for an enormous ... |
 | [Q1231](../../quotes/2019.md#user-content-q1231) | 2019-05-10 | B | You'd have thought that if we really understand what's going on, we should be able to ... |
+| [Q4667](../../quotes/2019.md#user-content-q4667) | 2019-05-31 | A | Neural networks are easier to optimise when they have many more weights than are required ... |
+| [Q4668](../../quotes/2019.md#user-content-q4668) | 2019-05-31 | A | This suggests a two-stage learning procedure that first learns a large net and then ... |
+| [Q4669](../../quotes/2019.md#user-content-q4669) | 2019-05-31 | A | But standard training does not necessarily encourage nets to be amenable to pruning. |
 | [Q2054](../../quotes/2019.md#user-content-q2054) | 2019-06 | B | Google has open-sourced its main software for developing neural nets, which is called ... |
 | [Q2055](../../quotes/2019.md#user-content-q2055) | 2019-06 | B | So Google is trying to make this technology accessible to as wide a set of people as ... |
 | [Q3726](../../quotes/2019.md#user-content-q3726) | 2019-09-05 | B | And it tends to generalize as well to new examples. So, if you've got any big data set ... |

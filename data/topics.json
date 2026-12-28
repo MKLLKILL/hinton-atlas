@@ -4,22 +4,22 @@
     "AI Benefits": {
       "slug": "ai-benefits",
       "kind": "cluster",
-      "quotes": 348,
+      "quotes": 351,
       "primary": 170,
       "index": "index/by-topic/ai-benefits.md"
     },
     "AI History": {
       "slug": "ai-history",
       "kind": "cluster",
-      "quotes": 783,
+      "quotes": 786,
       "primary": 348,
       "index": "index/by-topic/ai-history.md"
     },
     "AI Risk & Alignment": {
       "slug": "ai-risk-and-alignment",
       "kind": "cluster",
-      "quotes": 1512,
-      "primary": 785,
+      "quotes": 1521,
+      "primary": 791,
       "index": "index/by-topic/ai-risk-and-alignment.md"
     },
     "Analogy": {
@@ -46,8 +46,8 @@
     "Digital & Biological Intelligence": {
       "slug": "digital-and-biological-intelligence",
       "kind": "cluster",
-      "quotes": 851,
-      "primary": 222,
+      "quotes": 865,
+      "primary": 226,
       "index": "index/by-topic/digital-and-biological-intelligence.md"
     },
     "Distillation": {
@@ -74,7 +74,7 @@
     "Governance & Regulation": {
       "slug": "governance-and-regulation",
       "kind": "cross-cutting",
-      "quotes": 542,
+      "quotes": 548,
       "primary": 307,
       "index": "index/by-topic/governance-and-regulation.md"
     },
@@ -102,15 +102,15 @@
     "Language Models & Understanding": {
       "slug": "language-models-and-understanding",
       "kind": "cluster",
-      "quotes": 661,
+      "quotes": 664,
       "primary": 397,
       "index": "index/by-topic/language-models-and-understanding.md"
     },
     "Learning Algorithms": {
       "slug": "learning-algorithms",
       "kind": "cluster",
-      "quotes": 1155,
-      "primary": 759,
+      "quotes": 1181,
+      "primary": 781,
       "index": "index/by-topic/learning-algorithms.md"
     },
     "Memory": {
@@ -144,7 +144,7 @@
     "Timelines": {
       "slug": "timelines",
       "kind": "cross-cutting",
-      "quotes": 380,
+      "quotes": 383,
       "primary": 156,
       "index": "index/by-topic/timelines.md"
     },
@@ -157,8 +157,8 @@
     }
   },
   "totals": {
-    "quotes": 4639,
-    "sources": 436,
+    "quotes": 4671,
+    "sources": 447,
     "tags": 22
   }
 }

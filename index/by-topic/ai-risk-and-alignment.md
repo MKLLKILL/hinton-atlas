@@ -1,4 +1,4 @@
-# AI Risk & Alignment — 1512 quotes
+# AI Risk & Alignment — 1521 quotes
 
 > Every Hinton Atlas quote tagged `AI Risk & Alignment`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -22,6 +22,9 @@
 | [Q3999](../../quotes/2017.md#user-content-q3999) | 2017-08-26 | B | But they certainly have the capacity to do this. |
 | [Q4019](../../quotes/2018.md#user-content-q4019) | 2018-01-29 | B | The apocalypse scenario where computers take over—that's not something that could happen ... |
 | [Q4020](../../quotes/2018.md#user-content-q4020) | 2018-01-29 | B | We're a long, long way away from anything like that. It's fine for philosophers to think ... |
+| [Q4643](../../quotes/2018.md#user-content-q4643) | 2018-11-16 | A | We present a simple technique that allows capsule models to detect adversarial images. |
+| [Q4644](../../quotes/2018.md#user-content-q4644) | 2018-11-16 | A | In addition to being trained to classify images, the capsule model is trained to ... |
+| [Q4645](../../quotes/2018.md#user-content-q4645) | 2018-11-16 | A | Adversarial images do not look like a typical member of the predicted class and they have ... |
 | [Q2582](../../quotes/2018.md#user-content-q2582) | 2018-12-12 | B | I've always been worried about potential misuses in lethal autonomous weapons. I think ... |
 | [Q2583](../../quotes/2018.md#user-content-q2583) | 2018-12-12 | B | Even if not everyone signs on to it, the fact it's there will act as a sort of moral flag ... |
 | [Q2587](../../quotes/2018.md#user-content-q2587) | 2018-12-12 | B | One place where I do have technical expertise that's relevant is [whether] regulators ... |
@@ -452,6 +455,9 @@
 | [Q0262](../../quotes/2025/research-career.md#user-content-q0262) | 2025-01-18 | B | It was just, I was 75, right? So it's not like I wanted to stay at Google and carry on ... |
 | [Q0263](../../quotes/2025/ai-risk-and-alignment.md#user-content-q0263) | 2025-01-18 | B | I think the world's going to change a whole lot fairly quickly because of AI. And some of ... |
 | [Q0264](../../quotes/2025/ai-risk-and-alignment.md#user-content-q0264) | 2025-01-18 | B | Alignment is like asking you to find a line that's parallel to two lines at right angles. |
+| [Q4658](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4658) | 2025-01-29 | A | The report was mandated by the nations attending the AI Safety Summit in Bletchley, UK. |
+| [Q4659](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4659) | 2025-01-29 | A | Thirty nations, the UN, the OECD, and the EU each nominated a representative to the ... |
+| [Q4660](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4660) | 2025-01-29 | A | A total of 100 AI experts contributed, representing diverse perspectives and disciplines. |
 | [Q4050](../../quotes/2025/ai-benefits.md#user-content-q4050) | 2025-02-05 | B | I hope this award will encourage future innovators to address our world's most pressing ... |
 | [Q4514](../../quotes/2025/digital-and-biological-intelligence.md#user-content-q4514) | 2025-03-04 | B | So they're just much, much better than us at sharing knowledge. That's what's special ... |
 | [Q4515](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4515) | 2025-03-04 | B | So subjectively, it seems to me crazy to think the probability of these things, when ... |
@@ -690,6 +696,9 @@
 | [Q1255](../../quotes/2025/governance-and-regulation.md#user-content-q1255) | 2025-10-09 | B | The problem is we're at a point in history when what we really need it is strong ... |
 | [Q1256](../../quotes/2025/governance-and-regulation.md#user-content-q1256) | 2025-10-09 | B | I came out more optimistic. They understand that risk in a way American politicians ... |
 | [Q1260](../../quotes/2025/control-problem.md#user-content-q1260) | 2025-10-09 | B | So it'll be able to talk to the guy who's in charge of unplugging it and persuade him ... |
+| [Q4655](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4655) | 2025-10-15 | A | Since the publication of the first International AI Safety Report, AI capabilities have ... |
+| [Q4656](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4656) | 2025-10-15 | A | New training techniques that teach AI systems to reason step-by-step and inference-time ... |
+| [Q4657](../../quotes/2025/ai-risk-and-alignment.md#user-content-q4657) | 2025-10-15 | A | As a result, general-purpose AI systems can solve more complex problems in a range of ... |
 | [Q1416](../../quotes/2025/ai-benefits.md#user-content-q1416) | 2025-10-31 | B | It's not like nuclear weapons, which are only good for bad things. |
 | [Q3384](../../quotes/2025/ai-risk-and-alignment.md#user-content-q3384) | 2025-11-01 | B | Yes, that's the problem. They are much more concerned about the race. They should be much ... |
 | [Q3385](../../quotes/2025/governance-and-regulation.md#user-content-q3385) | 2025-11-01 | B | I think that some companies are less responsible than others. So, for example, I think ... |

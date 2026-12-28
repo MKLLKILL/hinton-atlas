@@ -1,4 +1,4 @@
-# AI History — 783 quotes
+# AI History — 786 quotes
 
 > Every Hinton Atlas quote tagged `AI History`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -123,6 +123,9 @@
 | [Q3752](../../quotes/2011.md#user-content-q3752) | 2011-07 | A | Conditional Restricted Boltzmann Machines (CRBMs) are rich probabilistic models that have ... |
 | [Q2996](../../quotes/2012.md#user-content-q2996) | 2012-01 | A | Gaussian mixture models are currently the dominant technique for modeling the emission ... |
 | [Q3756](../../quotes/2012.md#user-content-q3756) | 2012-03 | A | Deep Belief Networks (DBNs) are a very competitive alternative to Gaussian mixture models ... |
+| [Q4664](../../quotes/2012.md#user-content-q4664) | 2012-05-09 | A | Products of Hidden Markov Models(PoHMMs) are an interesting class of generative models ... |
+| [Q4665](../../quotes/2012.md#user-content-q4665) | 2012-05-09 | A | This maybe in part due to their more computationally expensive gradient-based learning ... |
+| [Q4666](../../quotes/2012.md#user-content-q4666) | 2012-05-09 | A | In this paper, we demonstrate how the partition function can be estimated reliably via ... |
 | [Q0896](../../quotes/2012.md#user-content-q0896) | 2012-06 | A | In this paper, we introduce a novel model, the Robust Boltzmann Machine (RoBM), which ... |
 | [Q1592](../../quotes/2012.md#user-content-q1592) | 2012-06 | A | An efficient way to learn deep density models that have many layers of latent variables ... |
 | [Q1593](../../quotes/2012.md#user-content-q1593) | 2012-06 | A | After learning each layer, samples from the posterior distributions for that layer are ... |
