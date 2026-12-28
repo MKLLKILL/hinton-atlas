@@ -1,10 +1,10 @@
 ---
-name: hinton-quotes
+name: hinton-atlas
 description: |
   Search and cite public English quotes by Geoffrey Hinton. Use when the user asks what Hinton said, or asks for original wording or sources, on AI risk and alignment, digital versus biological intelligence, language models and understanding, consciousness and experience, mortal computers, learning algorithms, AI history, jobs and distribution, and related topics. Always search quotes.md and references/ first; on a hit, quote the English text verbatim with its date and source; if there is no hit, say the corpus has no such quote and never invent one.
 ---
 
-# Hinton Quotes Retrieval Skill
+# Hinton Atlas Retrieval Skill
 
 This Skill lets an agent answer "what did Hinton say" from this repository's corpus of public English quotes. It is a **distillation and index of public material, not Geoffrey Hinton himself**: it does not represent his views and is not affiliated with him or any institution.
 

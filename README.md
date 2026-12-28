@@ -1,6 +1,6 @@
-# Geoffrey Hinton Quotes
+# Hinton Atlas — Geoffrey Hinton Quotes
 
-> A traceable, verifiable, agent-ready corpus of Geoffrey Hinton's public English quotes — with an Agent Skill for retrieval.
+> Hinton Atlas: a traceable, verifiable, agent-ready corpus of Geoffrey Hinton's public English quotes — with an Agent Skill for retrieval.
 
 **English** | [简体中文](README.zh-CN.md)
 

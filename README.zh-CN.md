@@ -1,6 +1,6 @@
-# 辛顿语录（Geoffrey Hinton Quotes）
+# Hinton Atlas（辛顿语录 · Geoffrey Hinton Quotes）
 
-> 可溯源、可校验、可给 Agent 用的杰弗里·辛顿公开英文语录库与检索 Skill。
+> Hinton Atlas：可溯源、可校验、可给 Agent 用的杰弗里·辛顿公开英文语录库与检索 Skill。
 
 [English](README.md) | **简体中文**
 
