@@ -199,7 +199,7 @@ python3 scripts/build_pages.py  # 规范化页面，并重建 index/ 与 data/
 - [x] v1.53 扩充：4385 条、418 个来源；新增 11 个 @geoffreyhinton 的 X/Twitter 归档来源（2019–2026 帖文，经 Wayback 个人时间线快照、sotwe/TwStalker 镜像与单帖归档）
 - [x] v1.54 扩充：4461 条、428 个来源；新增 10 个文字来源（2023–2026），含 CNN Fareed Zakaria GPS 文字稿、三篇 Collision 2023 报道、CBC/加通社、Global News、CTV 诺贝尔周报道、Science Canada、CNBC 与诺贝尔官方对谈文字稿
 - [x] v1.55 扩充：4639 条、436 个来源；新增 8 个带英文字幕的 YouTube 来源（2023–2026），含 Schwartz Reisman Institute 讲座、MS NOW、The Brand Called You、RNZ《30 with Guyon Espiner》、英国皇家学会（Royal Institution）、Common Wealth Canada、UNRISD 2026 与 Starmus 2026 小组
-- [x] v1.56 扩充：4670 条、447 个来源；新增 11 篇取自 arXiv 摘要页的辛顿合作论文，含首份 International AI Safety Report 及其 2025 年首次关键更新
+- [x] v1.56 扩充：4671 条、447 个来源；新增 11 篇取自 arXiv 摘要页的辛顿合作论文，含首份 International AI Safety Report 及其 2025 年首次关键更新
 - [ ] 继续向 4671 条以上扩充：YouTube 访谈、X 原帖、国会证词实录、更多讲座与更早年代
 - [ ] 每月巡检 X 与新访谈，新语录用新 `id` 追加并版本化
 - [ ] 如需中文译文，另立独立字段或文件，不混入英文原文条目

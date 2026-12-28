@@ -198,7 +198,7 @@ Use this repository directory as a skill directory (or copy `SKILL.md`, `quotes/
 - [x] v1.54 expansion: 4461 quotes from 428 sources; added 10 text sources (2023–2026) incl. CNN Fareed Zakaria GPS transcript, three Collision 2023 reports, CBC/CP, Global News, CTV Nobel-week report, Science Canada, CNBC and the official Nobel Prize Conversations AI transcript
 - [x] v1.55 expansion: 4639 quotes from 436 sources; added 8 English-captioned YouTube sources (2023–2026) incl. Schwartz Reisman Institute lecture, MS NOW, The Brand Called You, RNZ 30 with Guyon Espiner, Royal Institution, Common Wealth Canada, UNRISD 2026 and a Starmus 2026 panel
 - [x] v2 restructure for retrievability: the corpus moved from one `quotes.md` file into 124 pages under `quotes/`, with cross-cutting indexes under `index/`, JSONL/JSON exports under `data/`, a `llms.txt` crawler entry point, and cross-file parity checks in the validator; the single-file `quotes.md` was retired
-- [x] v1.56 expansion: 4670 quotes from 447 sources; added 11 more Hinton co-authored papers quoted from arXiv abstract pages, including the first International AI Safety Report and its 2025 First Key Update
+- [x] v1.56 expansion: 4671 quotes from 447 sources; added 11 more Hinton co-authored papers quoted from arXiv abstract pages, including the first International AI Safety Report and its 2025 First Key Update
 - [ ] Keep expanding beyond 4671 quotes: YouTube interviews, X posts, congressional testimony transcripts, more lectures, and earlier decades
 - [ ] Audit X and new interviews monthly; append new quotes with new IDs and version them
 - [ ] If Chinese translations are wanted later, add them in a separate field or file, never mixed into the English quote entry

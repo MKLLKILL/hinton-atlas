@@ -230,4 +230,4 @@ Validation must pass before committing. A change to fields or the vocabulary is 
 - **v1.53 (2026-12-28)**: Corpus expanded from 4349 to 4385 quotes across 418 verified sources; added 11 archived X/Twitter sources dated 2019–2026. No schema fields or vocabulary changed.
 - **v1.54 (2026-12-28)**: Corpus expanded from 4385 to 4461 quotes across 428 verified sources; added 10 text and transcript sources dated 2023–2026. No schema fields or vocabulary changed.
 - **v1.55 (2026-12-28)**: Corpus expanded from 4461 to 4639 quotes across 436 verified sources; added 8 English-captioned YouTube sources dated 2023–2026. No schema fields or vocabulary changed.
-- **v1.56 (2026-12-28)**: Corpus expanded from 4639 to 4670 quotes across 447 verified sources; added 11 more Hinton co-authored papers dated 2012-2025 quoted from arXiv abstract pages. No schema fields or vocabulary changed.
+- **v1.56 (2026-12-28)**: Corpus expanded from 4639 to 4671 quotes across 447 verified sources; added 11 more Hinton co-authored papers dated 2012-2025 quoted from arXiv abstract pages. No schema fields or vocabulary changed.
