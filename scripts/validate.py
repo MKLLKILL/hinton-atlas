@@ -290,7 +290,7 @@ def print_stats(entries):
 def main() -> int:
     entries, parse_errors = collect_entries()
     if not entries:
-        print("FAILED: no quote entries found. Run scripts/split_corpus.py once, then scripts/build_pages.py.")
+        print("FAILED: no quote entries found under quotes/ - the corpus pages are missing.")
         for err in parse_errors[:10]:
             print(f"  - {err}")
         return 1

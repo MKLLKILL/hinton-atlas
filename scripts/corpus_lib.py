@@ -6,8 +6,6 @@ slug rules and path helpers shared by:
 
 - scripts/validate.py       schema, statistics and cross-file parity checks
 - scripts/build_pages.py    normalizes pages, regenerates data/ and index/
-- scripts/add_quote.py      inserts a new entry into the right page
-- scripts/split_corpus.py   one-time v1.55 (single quotes.md) -> v2 page migration
 """
 from __future__ import annotations
 

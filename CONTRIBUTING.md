@@ -11,14 +11,7 @@ New quotes, corrections to quotations, and script improvements are welcome. Plea
 
 ## Workflow
 
-1. Create a branch and add one entry to the corpus. The easiest way is the helper script, which writes the entry into the right year page and assigns the next free `id`:
-
-   ```bash
-   python3 scripts/add_quote.py --quote "..." --date 2026-12-30 --venue "..." --medium interview \
-       --url "https://..." --locator "..." --topics "AI Risk & Alignment;Uncertainty" --tier A --note "..."
-   ```
-
-   `id` continues from the current maximum + 1; **never reuse** an old ID. You can also paste the block by hand into the matching page under [`quotes/`](quotes/) — never into `index/` or `data/`, which are generated.
+1. Create a branch and add one entry to the corpus. Edit the page that owns the year under [`quotes/`](quotes/) — `quotes/<year>.md`, or `quotes/<year>/<topic-slug>.md` for years above 300 quotes — and insert the entry under the matching `## <primary topic>` heading, in date order. `id` continues from the current maximum + 1; **never reuse** an old ID. Never edit `index/` or `data/`, which are generated.
 2. Fill in the blockquote and all fields per [SCHEMA.md](SCHEMA.md): `date`, `venue`, `medium`, `source_url`, `locator`, `topics`, `tier`, `note`.
    - The quote must be the only `> ` blockquote line under the heading, copied verbatim; normalize only whitespace and curly quotes/apostrophes; English source text, no Chinese translation.
    - `date`: the actual date of utterance/publication; for reported remarks use the date of the remarks and write the publication date in `note`.

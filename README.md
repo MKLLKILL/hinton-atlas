@@ -64,9 +64,7 @@ This repository is built around **verbatim English quotes**. Every quote can be 
 ├── scripts/
 │   ├── corpus_lib.py        # Shared parser and vocabulary
 │   ├── validate.py          # Validate pages, fields, and cross-file parity
-│   ├── build_pages.py       # Normalize pages, regenerate index/ and data/
-│   ├── add_quote.py         # Add one entry to the right page
-│   └── split_corpus.py      # One-time v1.55 -> v2 migration
+│   └── build_pages.py       # Normalize pages, regenerate index/ and data/
 ```
 
 ## Find a quote

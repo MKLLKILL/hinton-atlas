@@ -4,3 +4,7 @@ __pycache__/
 *.pyo
 .venv/
 node_modules/
+
+# local-only maintenance tools; kept on this machine, not published
+scripts/add_quote.py
+scripts/split_corpus.py

@@ -66,9 +66,7 @@
 ├── scripts/
 │   ├── corpus_lib.py        # 共用解析器与词表
 │   ├── validate.py          # 校验页面、字段与跨文件一致性
-│   ├── build_pages.py       # 规范化页面并重建 index/ 与 data/
-│   ├── add_quote.py         # 向正确的页面追加一条语录
-│   └── split_corpus.py      # v1.55 → v2 一次性迁移脚本
+│   └── build_pages.py       # 规范化页面并重建 index/ 与 data/
 ```
 
 ## 怎么查一条语录
