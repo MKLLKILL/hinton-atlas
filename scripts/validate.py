@@ -31,6 +31,7 @@ from corpus_lib import (
     TIERS,
     TOPICS,
     URL_RE,
+    anchor_for,
     entry_year,
     parse_text,
     parse_topics,
@@ -176,11 +177,10 @@ def validate_parity(entries):
         if record.get("primary_topic") != primary_topic(entry):
             errors.append(f"{eid}: primary_topic differs between page and data/quotes.jsonl")
         page = record.get("page", "")
-        target, _, anchor = page.partition("#")
-        if not (ROOT / target).exists():
-            errors.append(f"{eid}: JSONL page path {target} does not exist")
-        if anchor != eid.lower():
-            errors.append(f"{eid}: JSONL page anchor {anchor!r} does not match the entry id")
+        if not (ROOT / page).exists():
+            errors.append(f"{eid}: JSONL page path {page} does not exist")
+        if record.get("anchor") != anchor_for(eid):
+            errors.append(f"{eid}: JSONL anchor {record.get('anchor')!r} does not match the entry id")
 
     topics_path = DATA_DIR / "topics.json"
     if not topics_path.exists():

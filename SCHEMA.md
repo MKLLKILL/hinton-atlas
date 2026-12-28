@@ -16,7 +16,7 @@ The layout is deterministic and owned by `scripts/build_pages.py`:
 - **One page per year**: `quotes/<year>.md`, with entries grouped under `## <primary topic>` headings and sorted by date inside each group. Quotes without a usable date live in `quotes/undated.md`.
 - **Large years are split by topic**: a year with more than 300 quotes becomes `quotes/<year>/<topic-slug>.md`, one page per primary topic, so no page grows unbounded.
 - **Primary topic**: the first tag in a quote's `topics` array. It decides the canonical page; the other tags still list the quote in the corresponding topic index.
-- **Stable anchors**: an entry heading `### Q0123` renders as the anchor `#q0123`, so every quote has one permanent link such as `quotes/2025.md#q0123`.
+- **Stable anchors**: an entry heading `### Q0123` renders on GitHub as `#user-content-q0123` (GitHub prefixes heading anchors and strips hand-written anchor elements), so every quote has one permanent link such as `quotes/2025.md#user-content-q0123`.
 - **No duplication**: the full quote text exists in exactly one page. Index pages carry a truncated excerpt (about 90 characters) and a link.
 
 ## Entry format
@@ -155,7 +155,8 @@ Cross-cutting tags (9):
 | `topics` | array[string] | the `topics` field, parsed from JSON |
 | `year` | string | the first four characters of `date`, or `undated` |
 | `primary_topic` | string | the first tag of `topics` |
-| `page` | string | the canonical page and anchor, e.g. `quotes/2025.md#q0123` |
+| `page` | string | the canonical page, e.g. `quotes/2025.md` |
+| `anchor` | string | the GitHub heading fragment, e.g. `#user-content-q0123` |
 
 The validator checks the export against the pages field by field, so the two can never drift apart.
 

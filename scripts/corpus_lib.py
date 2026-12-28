@@ -99,8 +99,12 @@ def rel(path: Path) -> str:
 
 
 def anchor_for(entry_id: str) -> str:
-    """GitHub heading anchor for a '### Q0123' heading."""
-    return "#" + entry_id.lower()
+    """Fragment that jumps to a '### Q0123' heading on GitHub.
+
+    GitHub renders heading anchors with a 'user-content-' prefix and strips
+    hand-written anchor elements, so links must use that form to jump.
+    """
+    return "#user-content-" + entry_id.lower()
 
 
 def parse_text(text: str, source: str = "<text>"):

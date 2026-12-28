@@ -80,7 +80,7 @@ The repository is built to be searched: by a person in a browser, by `grep`/`jq`
 | See what came from one source | [`index/by-source.md`](index/by-source.md) |
 | Search GitHub's own index | `repo:MKLLKILL/hinton-atlas Q0123`, or `repo:MKLLKILL/hinton-atlas path:quotes "mortal computer"` |
 | Filter the whole corpus locally | [`data/quotes.jsonl`](data/quotes.jsonl) with `jq` |
-| Fetch one quote with its source | `quotes/2022.md#q0001` — every quote has a stable anchor |
+| Fetch one quote with its source | `quotes/2022.md#user-content-q0001` — every quote has a stable anchor |
 
 ```bash
 # every tier-A quote tagged "AI Risk & Alignment", as JSON

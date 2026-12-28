@@ -7,7 +7,7 @@
 - [Browse by topic](index/by-topic.md): 22 tags, each with a page of quote excerpts and links.
 - [Browse by year](index/by-year.md): one row per year, with the page that holds the quotes.
 - [Browse by source](index/by-source.md): one row per verified source, with its quote IDs.
-- [Quote corpus](quotes/): one page per year (large years are split by topic); every quote has a stable anchor such as quotes/2025.md#q0123.
+- [Quote corpus](quotes/): one page per year (large years are split by topic); every quote has a stable anchor such as quotes/2025.md#user-content-q0123.
 - [Field specification](SCHEMA.md): every field, tier and tag, with the rules.
 - [Agent Skill](SKILL.md): retrieval rules for AI agents answering questions about what Hinton said.
 

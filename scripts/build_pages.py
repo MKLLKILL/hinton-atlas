@@ -225,7 +225,8 @@ def build_records(entries, page_of):
                 "note": fields.get("note", ""),
                 "year": entry_year(entry),
                 "primary_topic": primary_topic(entry),
-                "page": page_of[entry["id"]] + anchor_for(entry["id"]),
+                "page": page_of[entry["id"]],
+                "anchor": anchor_for(entry["id"]),
             }
         )
     return records
@@ -283,8 +284,8 @@ def write_topic_pages(records):
         ]
         for record in sorted(items, key=record_sort):
             lines.append(
-                f"| [{record['id']}](../../{record['page']}) | {record['date']} | {record['tier']} "
-                f"| {escape_cell(excerpt(record['quote_en']))} |"
+                f"| [{record['id']}](../../{record['page']}{record['anchor']}) | {record['date']} "
+                f"| {record['tier']} | {escape_cell(excerpt(record['quote_en']))} |"
             )
         lines.append("")
         if write_if_changed(f"index/by-topic/{slug}.md", "\n".join(lines)):
@@ -418,7 +419,7 @@ def write_llms_txt(records, sources, tag_counts):
         "- [Browse by year](index/by-year.md): one row per year, with the page that holds the quotes.",
         "- [Browse by source](index/by-source.md): one row per verified source, with its quote IDs.",
         "- [Quote corpus](quotes/): one page per year (large years are split by topic); every quote "
-        "has a stable anchor such as quotes/2025.md#q0123.",
+        "has a stable anchor such as quotes/2025.md#user-content-q0123.",
         "- [Field specification](SCHEMA.md): every field, tier and tag, with the rules.",
         "- [Agent Skill](SKILL.md): retrieval rules for AI agents answering questions about what "
         "Hinton said.",

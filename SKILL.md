@@ -16,7 +16,7 @@ This Skill lets an agent answer "what did Hinton say" from this repository's cor
 
 ## How to search
 
-- Main data: the pages under `quotes/`. Each entry is a `### Qxxxx` block: one line of `> English quote` plus fields (`date`, `venue`, `medium`, `source_url`, `locator`, `topics`, `tier`, `note`); the format is defined in `SCHEMA.md`. Every quote lives on exactly one page, with a stable anchor such as `quotes/2025.md#q0123`.
+- Main data: the pages under `quotes/`. Each entry is a `### Qxxxx` block: one line of `> English quote` plus fields (`date`, `venue`, `medium`, `source_url`, `locator`, `topics`, `tier`, `note`); the format is defined in `SCHEMA.md`. Every quote lives on exactly one page, with a stable anchor such as `quotes/2025.md#user-content-q0123`.
 - Fastest full-corpus search: `data/quotes.jsonl`, one JSON object per quote (same fields plus `year`, `primary_topic`, `page`). Filter it with `jq`, for example `jq -c 'select(.topics | index("AI Risk & Alignment"))' data/quotes.jsonl`.
 - Browse by topic: `index/by-topic.md`, then one page per tag in `index/by-topic/` (excerpt plus a link to the canonical page).
 - Browse by time: `index/by-year.md` (one row per year, with the page that holds the quotes; useful for "how have his views changed" questions).
@@ -25,7 +25,7 @@ This Skill lets an agent answer "what did Hinton say" from this repository's cor
 - Suggested workflow:
   1. Pull 2–5 keywords from the user's question (e.g. "consciousness", "next word", "mortal computer", "regulation", "distillation").
   2. Filter `data/quotes.jsonl` by keyword, topic, year or tier; or read the topic index pages directly.
-  3. Open the canonical page for each hit (the `page` field in the JSONL, e.g. `quotes/2025.md#q0123`) to read the full entry with its source.
+  3. Open the canonical page for each hit (the `page` and `anchor` fields in the JSONL, e.g. `quotes/2025.md` + `#user-content-q0123`) to read the full entry with its source.
   4. Check each hit against the question: does it **directly address** the point? The context in `note` matters (do not read irony or a conditional as a conclusion).
   5. Present hits in chronological order; when the position changed over time, show the entries separately and point out the change.
 

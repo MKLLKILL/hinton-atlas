@@ -82,7 +82,7 @@
 | 看某个来源收了哪些语录 | [`index/by-source.md`](index/by-source.md) |
 | 用 GitHub 自带搜索 | `repo:MKLLKILL/hinton-atlas Q0123`，或 `repo:MKLLKILL/hinton-atlas path:quotes "mortal computer"` |
 | 本地过滤全量语料 | [`data/quotes.jsonl`](data/quotes.jsonl) 配合 `jq` |
-| 直接取某条语录及出处 | `quotes/2022.md#q0001`，每条语录都有稳定锚点 |
+| 直接取某条语录及出处 | `quotes/2022.md#user-content-q0001`，每条语录都有稳定锚点 |
 
 ```bash
 # 取所有 A 级、带 “AI Risk & Alignment” 标签的语录（JSON 输出）
