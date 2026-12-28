@@ -100,7 +100,7 @@
 - **venue**: Artificial Intelligence as the Fourth Decentering Revolution: From Cosmic, Biological, and Psychological Displacement to Cognitive Decentering — Cambria, Mao, Bianchi, Hussain, Oatley & Hinton (Cognitive Computation 18(1), 20, 2026)
 - **medium**: paper
 - **source_url**: https://www.cs.toronto.edu/~hinton/absps/cognitivedecentering.pdf
-- **locator**: Abstract, opening sentence
+- **locator**: Abstract, sentence 1
 - **topics**: ["Human Nature & Society","AI History","AI Benefits"]
 - **tier**: A
 - **note**: Opening sentence of the abstract on common framings of AI. Quoted from Hinton's author-hosted PDF text layer.
@@ -115,7 +115,7 @@
 - **venue**: Artificial Intelligence as the Fourth Decentering Revolution: From Cosmic, Biological, and Psychological Displacement to Cognitive Decentering — Cambria, Mao, Bianchi, Hussain, Oatley & Hinton (Cognitive Computation 18(1), 20, 2026)
 - **medium**: paper
 - **source_url**: https://www.cs.toronto.edu/~hinton/absps/cognitivedecentering.pdf
-- **locator**: Abstract, sentence 2
+- **locator**: Abstract, sentence 3
 - **topics**: ["Human Nature & Society","AI History","Evolving Views"]
 - **tier**: A
 - **note**: Sentence from the abstract stating the paper's central thesis. Quoted from Hinton's author-hosted PDF text layer.
@@ -130,7 +130,7 @@
 - **venue**: Artificial Intelligence as the Fourth Decentering Revolution: From Cosmic, Biological, and Psychological Displacement to Cognitive Decentering — Cambria, Mao, Bianchi, Hussain, Oatley & Hinton (Cognitive Computation 18(1), 20, 2026)
 - **medium**: paper
 - **source_url**: https://www.cs.toronto.edu/~hinton/absps/cognitivedecentering.pdf
-- **locator**: Abstract, sentence 3
+- **locator**: Abstract, sentence 4
 - **topics**: ["Human Nature & Society","AI History","Consciousness & Experience","Evolving Views"]
 - **tier**: A
 - **note**: Sentence from the abstract situating AI after the Copernican, Darwinian, and Freudian decenterings. Quoted from Hinton's author-hosted PDF text layer.
@@ -145,7 +145,7 @@
 - **venue**: Artificial Intelligence as the Fourth Decentering Revolution: From Cosmic, Biological, and Psychological Displacement to Cognitive Decentering — Cambria, Mao, Bianchi, Hussain, Oatley & Hinton (Cognitive Computation 18(1), 20, 2026)
 - **medium**: paper
 - **source_url**: https://www.cs.toronto.edu/~hinton/absps/cognitivedecentering.pdf
-- **locator**: Abstract, closing sentence
+- **locator**: Abstract, sentence 5
 - **topics**: ["Human Nature & Society","Education & Research Method"]
 - **tier**: A
 - **note**: Closing sentence of the abstract outlining the paper's scope. Quoted from Hinton's author-hosted PDF text layer.
@@ -157,13 +157,13 @@
 > While these impacts are profound, they represent only the surface of a deeper historical and philosophical shift.
 
 - **date**: 2026-02-26
-- **venue**: *Artificial Intelligence as the Fourth Decentering Revolution: From Cosmic, Biological, and Psychological Displacement to Cognitive Decentering* - Cambria, Mao, Bianchi, Hussain, Oatley & Hinton (Cognitive Computation 18, 2026)
+- **venue**: *Artificial Intelligence as the Fourth Decentering Revolution: From Cosmic, Biological, and Psychological Displacement to Cognitive Decentering* - Cambria, Mao, Bianchi, Hussain, Oatley & Hinton (Cognitive Computation 18(1), 2026)
 - **medium**: paper
-- **source_url**: https://doi.org/10.1007/s12559-026-10569-8
+- **source_url**: https://www.cs.toronto.edu/~hinton/absps/cognitivedecentering.pdf
 - **locator**: Abstract, sentence 2
 - **topics**: ["Human Nature & Society", "AI Risk & Alignment"]
 - **tier**: A
-- **note**: Quoted from the published abstract of the paper; the publisher page blocked automated access, so the text was verified against the DBLP bibliographic record (via the OpenReview mirror) and Crossref metadata.
+- **note**: Quoted from the abstract of the author-hosted PDF at cs.toronto.edu; the publisher page (doi.org) blocked automated access, so the text was cross-checked against the DBLP bibliographic record and Crossref metadata.
 
 ---
 
