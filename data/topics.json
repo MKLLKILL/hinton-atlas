@@ -39,15 +39,15 @@
     "Control Problem": {
       "slug": "control-problem",
       "kind": "cross-cutting",
-      "quotes": 435,
+      "quotes": 438,
       "primary": 172,
       "index": "index/by-topic/control-problem.md"
     },
     "Digital & Biological Intelligence": {
       "slug": "digital-and-biological-intelligence",
       "kind": "cluster",
-      "quotes": 865,
-      "primary": 226,
+      "quotes": 964,
+      "primary": 265,
       "index": "index/by-topic/digital-and-biological-intelligence.md"
     },
     "Distillation": {
@@ -81,7 +81,7 @@
     "Human Nature & Society": {
       "slug": "human-nature-and-society",
       "kind": "cluster",
-      "quotes": 816,
+      "quotes": 829,
       "primary": 175,
       "index": "index/by-topic/human-nature-and-society.md"
     },
@@ -102,15 +102,15 @@
     "Language Models & Understanding": {
       "slug": "language-models-and-understanding",
       "kind": "cluster",
-      "quotes": 664,
-      "primary": 397,
+      "quotes": 667,
+      "primary": 400,
       "index": "index/by-topic/language-models-and-understanding.md"
     },
     "Learning Algorithms": {
       "slug": "learning-algorithms",
       "kind": "cluster",
-      "quotes": 1181,
-      "primary": 781,
+      "quotes": 1300,
+      "primary": 871,
       "index": "index/by-topic/learning-algorithms.md"
     },
     "Memory": {
@@ -151,14 +151,14 @@
     "Uncertainty": {
       "slug": "uncertainty",
       "kind": "cross-cutting",
-      "quotes": 411,
+      "quotes": 438,
       "primary": 105,
       "index": "index/by-topic/uncertainty.md"
     }
   },
   "totals": {
-    "quotes": 4671,
-    "sources": 447,
+    "quotes": 4803,
+    "sources": 473,
     "tags": 22
   }
 }

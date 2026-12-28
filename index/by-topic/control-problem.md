@@ -1,4 +1,4 @@
-# Control Problem — 435 quotes
+# Control Problem — 438 quotes
 
 > Every Hinton Atlas quote tagged `Control Problem`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -6,6 +6,9 @@
 
 | ID | Date | Tier | Excerpt |
 |---|---|---|---|
+| [Q4687](../../quotes/1997.md#user-content-q4687) | 1997-01 | A | We discsus Hinton's (1989) relative payoff procedure (RPP), a static reinforcement ... |
+| [Q4688](../../quotes/1997.md#user-content-q4688) | 1997-01 | A | We show circumstances under which applying the RPP is guaranteed to increase the mean ... |
+| [Q4689](../../quotes/1997.md#user-content-q4689) | 1997-01 | A | The proof is based on a mapping between the RPP and a form of the ... |
 | [Q3786](../../quotes/2020.md#user-content-q3786) | 2020-02-18 | A | There has been an ongoing cycle where stronger defenses against adversarial attacks are ... |
 | [Q3787](../../quotes/2020.md#user-content-q3787) | 2020-02-18 | A | We present a new approach towards ending this cycle where we "deflect'' adversarial ... |
 | [Q3788](../../quotes/2020.md#user-content-q3788) | 2020-02-18 | A | To this end, we first propose a stronger defense based on Capsule Networks that combines ... |

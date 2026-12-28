@@ -1,4 +1,4 @@
-# Learning Algorithms — 1181 quotes
+# Learning Algorithms — 1300 quotes
 
 > Every Hinton Atlas quote tagged `Learning Algorithms`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -31,11 +31,32 @@
 | [Q2635](../../quotes/1992.md#user-content-q2635) | 1992-12 | A | One way to speed up reinforcement learning is to enable learning to happen simultaneously ... |
 | [Q2636](../../quotes/1992.md#user-content-q2636) | 1992-12 | A | Sub-managers need not initially understand their managers' commands. They simply learn to ... |
 | [Q2637](../../quotes/1992.md#user-content-q2637) | 1992-12 | A | Straightforward reinforcement learning has been quite successful at some relatively ... |
+| [Q4701](../../quotes/1993.md#user-content-q4701) | 1993-04 | A | We present a tree-structured architecture for supervised learning. |
+| [Q4702](../../quotes/1993.md#user-content-q4702) | 1993-04 | A | The statistical model underlying the architecture is a hierarchical mixture model in ... |
+| [Q4703](../../quotes/1993.md#user-content-q4703) | 1993-04 | A | Learning is treated as a maximum likelihood problem; in particular, we present an ... |
+| [Q4704](../../quotes/1993.md#user-content-q4704) | 1993-04 | A | We also develop an on-line learning algorithm in which the pa<NBH> rameters are updated ... |
+| [Q4705](../../quotes/1993.md#user-content-q4705) | 1993-04 | A | Comparative simulation results are presented in the robot dynamics domain |
 | [Q0219](../../quotes/1993.md#user-content-q0219) | 1993-11-29 | A | An autoencoder network uses a set of recognition weights to convert an input vector into ... |
 | [Q0220](../../quotes/1993.md#user-content-q0220) | 1993-11-29 | A | We derive an objective function for training autoencoders based on the Minimum ... |
 | [Q2638](../../quotes/1994.md#user-content-q2638) | 1994-12 | A | We construct a mixture of locally linear generative models of a collection of pixel-based ... |
 | [Q2639](../../quotes/1994.md#user-content-q2639) | 1994-12 | A | Different models of a given digit are used to capture different styles of writing, and ... |
 | [Q2640](../../quotes/1994.md#user-content-q2640) | 1994-12 | A | Incorporating tangent-plane information [12] about expected local deformations only ... |
+| [Q4757](../../quotes/1994.md#user-content-q4757) | 1994-12 | A | Deformable models are an attractive approach to recognizing non-rigid objects which have ... |
+| [Q4758](../../quotes/1994.md#user-content-q4758) | 1994-12 | A | However, there are severe search problems associated with fitting the models to data. |
+| [Q4759](../../quotes/1994.md#user-content-q4759) | 1994-12 | A | We show that by using neural networks to provide better starting points, the search time ... |
+| [Q4760](../../quotes/1994.md#user-content-q4760) | 1994-12 | A | The method is demonstrated on a character recognition task. |
+| [Q4761](../../quotes/1994.md#user-content-q4761) | 1994-12 | A | In this paper we demonstrate that it is possible to \compile down" some of the knowledge ... |
+| [Q4715](../../quotes/1995.md#user-content-q4715) | 1995-01 | A | An autoencoder network uses a set of weights to convert an input vector into a ... |
+| [Q4716](../../quotes/1995.md#user-content-q4716) | 1995-01 | A | It then uses a set of weights to convert the generative representation vector into an ... |
+| [Q4717](../../quotes/1995.md#user-content-q4717) | 1995-01 | A | We derive an objective function for training autoencoders based on the Minimum ... |
+| [Q4718](../../quotes/1995.md#user-content-q4718) | 1995-01 | A | The aim is to minimize the information required to describe both the representation ... |
+| [Q4719](../../quotes/1995.md#user-content-q4719) | 1995-01 | A | This information is minimized by choosing representation vectors stochastically according ... |
+| [Q4720](../../quotes/1995.md#user-content-q4720) | 1995-01 | A | Unfortunately, if the representation vectors use distributed representations, it is ... |
+| [Q4721](../../quotes/1995.md#user-content-q4721) | 1995-01 | A | We show that the recognition weights of an autoencoder can be used to compute an ... |
+| [Q4722](../../quotes/1995.md#user-content-q4722) | 1995-01 | A | This approximation corresponds to using a suboptimal encoding scheme and therefore gives ... |
+| [Q4723](../../quotes/1995.md#user-content-q4723) | 1995-01 | A | Even when this bound is poor, it can be used as a Lyapunov function for learning both the ... |
+| [Q4724](../../quotes/1995.md#user-content-q4724) | 1995-01 | A | We demonstrate that this approach can be used to learn distributed representations in ... |
+| [Q4725](../../quotes/1995.md#user-content-q4725) | 1995-01 | A | Such representations can be exponentially more efficient in their use of hardware than ... |
 | [Q0670](../../quotes/1995.md#user-content-q0670) | 1995-05 | A | An unsupervised learning algorithm for a multilayer network of stochastic neurons is ... |
 | [Q0671](../../quotes/1995.md#user-content-q0671) | 1995-05 | A | In the "wake" phase, neurons are driven by recognition connections, and generative ... |
 | [Q0672](../../quotes/1995.md#user-content-q0672) | 1995-05 | A | In the "sleep" phase, neurons are driven by generative connections, and recognition ... |
@@ -48,9 +69,48 @@
 | [Q2644](../../quotes/1995.md#user-content-q2644) | 1995-12 | A | The wake-sleep algorithm (Hinton, Dayan, Frey and Neal 1995) is a relatively efficient ... |
 | [Q2645](../../quotes/1995.md#user-content-q2645) | 1995-12 | A | In addition to the top-down connections in the generative model, it makes use of ... |
 | [Q2646](../../quotes/1995.md#user-content-q2646) | 1995-12 | A | We use a variety of synthetic and real data sets to compare the performance of the ... |
+| [Q4798](../../quotes/1996.md#user-content-q4798) | 1996-01 | A | Factor analysis, a statistical method for modeling the covariance structure of high ... |
+| [Q4799](../../quotes/1996.md#user-content-q4799) | 1996-01 | A | This results in a model which concurrently performs clustering and dimensionality ... |
+| [Q4800](../../quotes/1996.md#user-content-q4800) | 1996-01 | A | We present an exact Expectation-Maximization algorithm for fitting the parameters of this ... |
+| [Q4801](../../quotes/1996.md#user-content-q4801) | 1996-01 | A | Linear systems have been used extensively in engineering to model and control the ... |
+| [Q4802](../../quotes/1996.md#user-content-q4802) | 1996-01 | A | In this note, we present the Expectation Maximization (EM) algorithm for estimating the ... |
+| [Q4803](../../quotes/1996.md#user-content-q4803) | 1996-01 | A | We also point out the relationship between linear dynamical systems, factor analysis, and ... |
+| [Q4687](../../quotes/1997.md#user-content-q4687) | 1997-01 | A | We discsus Hinton's (1989) relative payoff procedure (RPP), a static reinforcement ... |
+| [Q4688](../../quotes/1997.md#user-content-q4688) | 1997-01 | A | We show circumstances under which applying the RPP is guaranteed to increase the mean ... |
+| [Q4689](../../quotes/1997.md#user-content-q4689) | 1997-01 | A | The proof is based on a mapping between the RPP and a form of the ... |
+| [Q4709](../../quotes/1997.md#user-content-q4709) | 1997-01 | A | This paper describes two new methods for modelling the manifolds of digitised images of ... |
+| [Q4710](../../quotes/1997.md#user-content-q4710) | 1997-01 | A | The models allow a priori information about the structure of the manifolds to be combined ... |
+| [Q4711](../../quotes/1997.md#user-content-q4711) | 1997-01 | A | Accurate modelling of the manifolds allows digits to be discriminated using the relative ... |
+| [Q4712](../../quotes/1997.md#user-content-q4712) | 1997-01 | A | One of the methods is grounded in principal components analysis, the other in factor ... |
+| [Q4713](../../quotes/1997.md#user-content-q4713) | 1997-01 | A | Both methods are based on locally linear, low-dimensional approximations to the ... |
+| [Q4714](../../quotes/1997.md#user-content-q4714) | 1997-01 | A | Links with other methods that model the manifold are discussed |
 | [Q3746](../../quotes/1997.md#user-content-q3746) | 1997-09 | A | The standard GTM (generative topographic mapping) algorithm assumes that the data on ... |
 | [Q3747](../../quotes/1997.md#user-content-q3747) | 1997-09 | A | In this paper we show how the GTM algorithm can be extended to model time series by ... |
 | [Q3748](../../quotes/1997.md#user-content-q3748) | 1997-09 | A | We illustrate the performance of GTM through time using flight recorder data from a ... |
+| [Q4690](../../quotes/1997.md#user-content-q4690) | 1997-12 | A | We describe a directed acyclic graphical model that contains a hierarchy of linear units ... |
+| [Q4691](../../quotes/1997.md#user-content-q4691) | 1997-12 | A | The non-linear selection mechanism is a hierarchy of binary units each of which gates the ... |
+| [Q4692](../../quotes/1997.md#user-content-q4692) | 1997-12 | A | There are no connections from linear units to binary units, so the generative model can ... |
+| [Q4693](../../quotes/1997.md#user-content-q4693) | 1997-12 | A | We show that Gibbs sampling can be used to learn the parameters of the linear and binary ... |
+| [Q4694](../../quotes/1997.md#user-content-q4694) | 1997-12 | A | To read a hand-written digit string, it is helpful to segment the image into separate ... |
+| [Q4695](../../quotes/1997.md#user-content-q4695) | 1997-12 | A | Bottom-up segmentation heuristics often fail when neighboring digits overlap ... |
+| [Q4696](../../quotes/1997.md#user-content-q4696) | 1997-12 | A | We describe a system that has a stochastic generative model of each digit class and we ... |
+| [Q4697](../../quotes/1997.md#user-content-q4697) | 1997-12 | A | The system uses Gibbs sampling to construct a perceptual interpretation of a digit string ... |
+| [Q4698](../../quotes/1997.md#user-content-q4698) | 1997-12 | A | By using mixtures of factor analyzers, it is possible to conditional extract an explicit ... |
+| [Q4699](../../quotes/1997.md#user-content-q4699) | 1997-12 | A | These instantiation parameters can then be used as the inputs to a higher level system ... |
+| [Q4700](../../quotes/1997.md#user-content-q4700) | 1997-12 | A | The same technique could be used to model individual digits as redundancies between the ... |
+| [Q4681](../../quotes/1998.md#user-content-q4681) | 1998-01 | A | We describe a method of incrementally constructing a hierarchical generative model of an ... |
+| [Q4682](../../quotes/1998.md#user-content-q4682) | 1998-01 | A | The model is composed of stochastic, binary, logistic units. |
+| [Q4683](../../quotes/1998.md#user-content-q4683) | 1998-01 | A | Hidden units are added to the model one at a time with the goal of minimizing the ... |
+| [Q4684](../../quotes/1998.md#user-content-q4684) | 1998-01 | A | In addition to the top-down generative weights that define the model, there are bottom-up ... |
+| [Q4685](../../quotes/1998.md#user-content-q4685) | 1998-01 | A | Even though the stochastic generative model can produce each data vector in many ways ... |
+| [Q4686](../../quotes/1998.md#user-content-q4686) | 1998-01 | A | The recognition model therefore underestimates the ability of the generative model to ... |
+| [Q4784](../../quotes/1998.md#user-content-q4784) | 1998-04 | A | We introduce a new statistical model for time series which iteratively segments data into ... |
+| [Q4785](../../quotes/1998.md#user-content-q4785) | 1998-04 | A | This model combines and generalizes two of the most widely used stochastic time series ... |
+| [Q4786](../../quotes/1998.md#user-content-q4786) | 1998-04 | A | It can also be derived by extending the mixture of experts neural network (Jacobs et al ... |
+| [Q4787](../../quotes/1998.md#user-content-q4787) | 1998-04 | A | Inferring the posterior probabilities of the hidden states of this model is ... |
+| [Q4788](../../quotes/1998.md#user-content-q4788) | 1998-04 | A | However, we present a variational approximation that maximizes a lower bound on the log ... |
+| [Q4789](../../quotes/1998.md#user-content-q4789) | 1998-04 | A | We tested the algorithm both on artificial data sets and on a natural data set of ... |
+| [Q4790](../../quotes/1998.md#user-content-q4790) | 1998-04 | A | The results suggest that variational approximations are a viable method for inference and ... |
 | [Q2933](../../quotes/1998.md#user-content-q2933) | 1998-07 | A | Likewise, the search for controllers that enable physics-based models to produce desired ... |
 | [Q2934](../../quotes/1998.md#user-content-q2934) | 1998-07 | A | This paper demonstrates the possibility of replacing the numerical simulation and control ... |
 | [Q2935](../../quotes/1998.md#user-content-q2935) | 1998-07 | A | Depending on the model, its neural network emulator can yield physically realistic ... |
@@ -58,6 +118,14 @@
 | [Q2647](../../quotes/1999.md#user-content-q2647) | 1999-01 | A | We view perceptual tasks such as vision and speech recognition as inference problems ... |
 | [Q2648](../../quotes/1999.md#user-content-q2648) | 1999-01 | A | The latent variables found by this method are linearly related to the input, but ... |
 | [Q2649](../../quotes/1999.md#user-content-q2649) | 1999-01 | A | In this paper, we present a unifying framework for stochastic neural networks with ... |
+| [Q4676](../../quotes/1999.md#user-content-q4676) | 1999-12 | A | Deformable models are an attractive way for characterizing handwritten digits since they ... |
+| [Q4677](../../quotes/1999.md#user-content-q4677) | 1999-12 | A | Images can be classified by separately fitting each digit model to the image, and using a ... |
+| [Q4678](../../quotes/1999.md#user-content-q4678) | 1999-12 | A | We use an elastic matching algorithm to minimize an energy function that includes both ... |
+| [Q4679](../../quotes/1999.md#user-content-q4679) | 1999-12 | A | The use of multiple models for each digit can characterize the population of handwritten ... |
+| [Q4680](../../quotes/1999.md#user-content-q4680) | 1999-12 | A | We show how multiple models may be used without increasing the time required for elastic ... |
+| [Q4754](../../quotes/1999.md#user-content-q4754) | 1999-12 | A | We describe a class of probabilistic models that we call credibility networks. |
+| [Q4755](../../quotes/1999.md#user-content-q4755) | 1999-12 | A | Using parse trees as internal representations of images, credibility networks are able to ... |
+| [Q4756](../../quotes/1999.md#user-content-q4756) | 1999-12 | A | Promising results in the problem of segmenting handwritten digits were obtained |
 | [Q0875](../../quotes/2000.md#user-content-q0875) | 2000-12 | A | We describe a neurally-inspired, unsupervised learning algorithm that builds a non-linear ... |
 | [Q0876](../../quotes/2000.md#user-content-q0876) | 2000-12 | A | Individuals are then recognized by finding the highest relative probability pair among ... |
 | [Q2650](../../quotes/2000.md#user-content-q2650) | 2000-12 | A | The problem of reinforcement learning in large factored Markov decision processes is ... |
@@ -73,6 +141,10 @@
 | [Q2940](../../quotes/2001.md#user-content-q2940) | 2001-12 | A | The regularizer takes the form of a Kullback-Leibler divergence and illustrates an ... |
 | [Q2941](../../quotes/2001.md#user-content-q2941) | 2001-12 | A | We present a new way of interpreting ICA as a probability density model and a new way of ... |
 | [Q2942](../../quotes/2001.md#user-content-q2942) | 2001-12 | A | The advantage of our approach is that it suggests simple, novel extensions to ... |
+| [Q4780](../../quotes/2002.md#user-content-q4780) | 2002-02 | A | We describe a hierarchical, generative model that can be viewed as a non-linear ... |
+| [Q4781](../../quotes/2002.md#user-content-q4781) | 2002-02 | A | The model uses bottom-up, top-down and lateral connections to perform Bayesian perceptual ... |
+| [Q4782](../../quotes/2002.md#user-content-q4782) | 2002-02 | A | Once perceptual inference has been performed the connection strengths can be updated ... |
+| [Q4783](../../quotes/2002.md#user-content-q4783) | 2002-02 | A | We demonstrate that the network learns to extract sparse, distributed, hierarchical ... |
 | [Q0676](../../quotes/2002.md#user-content-q0676) | 2002-08 | A | It is possible to combine multiple latent-variable models of the same data by multiplying ... |
 | [Q0677](../../quotes/2002.md#user-content-q0677) | 2002-08 | A | A product of experts (PoE) is therefore an interesting candidate for a perceptual system ... |
 | [Q0678](../../quotes/2002.md#user-content-q0678) | 2002-08 | A | Fortunately, a PoE can be trained using a different objective function called ... |
@@ -101,6 +173,9 @@
 | [Q1582](../../quotes/2005.md#user-content-q1582) | 2005-07 | A | Starting with an algorithm that has difficulty learning more than a few thousand ... |
 | [Q1583](../../quotes/2005.md#user-content-q1583) | 2005-07 | A | It turns a generic network with three hidden layers and 1.7 million connections into a ... |
 | [Q1584](../../quotes/2005.md#user-content-q1584) | 2005-07 | A | After learning, the model gives classification performance that is comparable to the best ... |
+| [Q4706](../../quotes/2005.md#user-content-q4706) | 2005-07 | A | Certain datasets can be efficiently modelled in terms of constraints that are usually ... |
+| [Q4707](../../quotes/2005.md#user-content-q4707) | 2005-07 | A | We propose using energy-based density models (EBMs) implementing products of frequently ... |
+| [Q4708](../../quotes/2005.md#user-content-q4708) | 2005-07 | A | We demonstrate the feasibility of this approach by training an EBM using contrastive ... |
 | [Q2657](../../quotes/2005.md#user-content-q2657) | 2005-12 | A | We describe a generative model for handwritten digits that uses two pairs of opposing ... |
 | [Q2658](../../quotes/2005.md#user-content-q2658) | 2005-12 | A | We show how neural networks can be trained to infer the motor programs required to ... |
 | [Q2659](../../quotes/2005.md#user-content-q2659) | 2005-12 | A | By adding noise to the motor program inferred from an MNIST image we can generate a large ... |
@@ -110,6 +185,13 @@
 | [Q2950](../../quotes/2006.md#user-content-q2950) | 2006-07 | A | We describe a way of modelling high-dimensional data-vectors by using an unsupervised ... |
 | [Q2951](../../quotes/2006.md#user-content-q2951) | 2006-07 | A | The connection weights which determine how the activity of each unit depends on the ... |
 | [Q2952](../../quotes/2006.md#user-content-q2952) | 2006-07 | A | In this paper we show how to use backpropagation to learn features and constraints when ... |
+| [Q4791](../../quotes/2006.md#user-content-q4791) | 2006-07 | A | We present an energy-based model that uses a product of generalised Student-t ... |
+| [Q4792](../../quotes/2006.md#user-content-q4792) | 2006-07 | A | This model is inspired by and particularly applicable to "natural" datasets such as ... |
+| [Q4793](../../quotes/2006.md#user-content-q4793) | 2006-07 | A | We begin by providing the mathematical framework, where we discuss complete and ... |
+| [Q4794](../../quotes/2006.md#user-content-q4794) | 2006-07 | A | Using patches of natural scenes we demonstrate that our approach represents a viable ... |
+| [Q4795](../../quotes/2006.md#user-content-q4795) | 2006-07 | A | Although the two approaches are similar in flavor there are also important differences ... |
+| [Q4796](../../quotes/2006.md#user-content-q4796) | 2006-07 | A | By constraining the interactions within our model we are also able to study the ... |
+| [Q4797](../../quotes/2006.md#user-content-q4797) | 2006-07 | A | Finally, we discuss the relation of our new approach to previous work - in particular ... |
 | [Q0224](../../quotes/2006.md#user-content-q0224) | 2006-07-28 | A | High-dimensional data can be converted to low-dimensional codes by training a multilayer ... |
 | [Q0225](../../quotes/2006.md#user-content-q0225) | 2006-07-28 | A | We describe an effective way of initializing the weights that allows deep autoencoder ... |
 | [Q2953](../../quotes/2006.md#user-content-q2953) | 2006-10-26 | A | There have been many attempts to design such an algorithm, but until recently they all ... |
@@ -158,6 +240,12 @@
 | [Q1211](../../quotes/2007.md#user-content-q1211) | 2007-12-04 | B | Oh, yes. Labels help. The main thing is to show that you can do lot without them and ... |
 | [Q1212](../../quotes/2007.md#user-content-q1212) | 2007-12-04 | B | So, basically, there's two kinds of learning, there's discriminative learning where you ... |
 | [Q1213](../../quotes/2007.md#user-content-q1213) | 2007-12-04 | B | So, when psychologists tell you, you impose categories on this data, they aren't really ... |
+| [Q4726](../../quotes/2008.md#user-content-q4726) | 2008-09 | A | We describe a generative model of the relationship between two images. |
+| [Q4727](../../quotes/2008.md#user-content-q4727) | 2008-09 | A | The model is defined as a factored three-way Boltzmann machine, in which hidden variables ... |
+| [Q4728](../../quotes/2008.md#user-content-q4728) | 2008-09 | A | Modeling the joint distribution over pairs makes it possible to efficiently match images ... |
+| [Q4729](../../quotes/2008.md#user-content-q4729) | 2008-09 | A | We apply the model to several face matching tasks, and show that it learns to represent ... |
+| [Q4730](../../quotes/2008.md#user-content-q4730) | 2008-09 | A | Matching performance is superior to previous similar generative models, including recent ... |
+| [Q4731](../../quotes/2008.md#user-content-q4731) | 2008-09 | A | We also show that the model can be used as a plug-in matching score to perform invariant ... |
 | [Q2664](../../quotes/2008.md#user-content-q2664) | 2008-11 | A | We present a new technique called "t-SNE" that visualizes high-dimensional data by giving ... |
 | [Q2665](../../quotes/2008.md#user-content-q2665) | 2008-11 | A | The technique is a variation of Stochastic Neighbor Embedding (Hinton and Roweis, 2002) ... |
 | [Q2666](../../quotes/2008.md#user-content-q2666) | 2008-11 | A | t-SNE is better than existing techniques at creating a single map that reveals structure ... |
@@ -172,6 +260,13 @@
 | [Q2976](../../quotes/2008.md#user-content-q2976) | 2008-12 | A | The major disadvantage of the TRBM is that exact inference is extremely hard, since even ... |
 | [Q2977](../../quotes/2008.md#user-content-q2977) | 2008-12 | A | In this paper we introduce the Recurrent TRBM, which is a very slight modification of the ... |
 | [Q2978](../../quotes/2008.md#user-content-q2978) | 2008-12 | A | We demonstrate that the RTRBM is better than an analogous TRBM at generating motion ... |
+| [Q4732](../../quotes/2008.md#user-content-q4732) | 2008-12 | A | Neuroimaging datasets often have a very large number of voxels and a very small number of ... |
+| [Q4733](../../quotes/2008.md#user-content-q4733) | 2008-12 | A | Working with a set of fMRI images from a study on stroke recovery, we consider a ... |
+| [Q4734](../../quotes/2008.md#user-content-q4734) | 2008-12 | A | We show that much better discrimination can be achieved by fitting a generative model to ... |
+| [Q4735](../../quotes/2008.md#user-content-q4735) | 2008-12 | A | We compare discriminative training of exactly the same set of models, and we also ... |
+| [Q4736](../../quotes/2008.md#user-content-q4736) | 2008-12 | A | We describe a way of learning matrix representations of objects and relationships. |
+| [Q4737](../../quotes/2008.md#user-content-q4737) | 2008-12 | A | The goal of learning is to allow multiplication of matrices to represent symbolic ... |
+| [Q4738](../../quotes/2008.md#user-content-q4738) | 2008-12 | A | We demonstrate that this leads to excellent generalization in two different domains ... |
 | [Q0690](../../quotes/2009.md#user-content-q0690) | 2009-04 | A | We present a new learning algorithm for Boltzmann machines that contain many layers of ... |
 | [Q0691](../../quotes/2009.md#user-content-q0691) | 2009-04 | A | The use of two quite different techniques for estimating the two types of expectation ... |
 | [Q0692](../../quotes/2009.md#user-content-q0692) | 2009-04 | A | We present results on the MNIST and NORB datasets showing that deep Boltzmann machines ... |
@@ -179,6 +274,10 @@
 | [Q0878](../../quotes/2009.md#user-content-q0878) | 2009-06 | A | The result is an efficient, compact model whose effectiveness we demonstrate by modeling ... |
 | [Q0879](../../quotes/2009.md#user-content-q0879) | 2009-06 | A | The most commonly used learning algorithm for restricted Boltzmann machines is ... |
 | [Q0880](../../quotes/2009.md#user-content-q0880) | 2009-06 | A | We show that the weight updates force the Markov chain to mix fast, and using this ... |
+| [Q4672](../../quotes/2009.md#user-content-q4672) | 2009-09 | A | We evaluate the ability of the popular Field-of-Experts (FoE) to model structure in ... |
+| [Q4673](../../quotes/2009.md#user-content-q4673) | 2009-09 | A | As a test case we focus on modeling synthetic and natural textures. |
+| [Q4674](../../quotes/2009.md#user-content-q4674) | 2009-09 | A | We find that even for modeling single textures, the FoE provides insufficient flexibility ... |
+| [Q4675](../../quotes/2009.md#user-content-q4675) | 2009-09 | A | We propose an extended version of the FoE (allowing for bimodal potentials) and ... |
 | [Q0881](../../quotes/2009.md#user-content-q0881) | 2009-12 | A | We present a mixture model whose components are Restricted Boltzmann Machines (RBMs). |
 | [Q0882](../../quotes/2009.md#user-content-q0882) | 2009-12 | A | This possibility has not been considered before because computing the partition function ... |
 | [Q0883](../../quotes/2009.md#user-content-q0883) | 2009-12 | A | Surprisingly, when formulated as a third-order Boltzmann machine, such a mixture model ... |
@@ -186,6 +285,13 @@
 | [Q2669](../../quotes/2009.md#user-content-q2669) | 2009-12 | A | To achieve this, we define the notion of a semantic output code classifier (SOC) which ... |
 | [Q2671](../../quotes/2009.md#user-content-q2671) | 2009-12 | A | We introduce a two-layer undirected graphical model, called a "Replicated Softmax", that ... |
 | [Q2672](../../quotes/2009.md#user-content-q2672) | 2009-12 | A | We present efficient learning and inference algorithms for this model, and show how a ... |
+| [Q4739](../../quotes/2009.md#user-content-q4739) | 2009-12 | A | We introduce a new type of Deep Belief Net and evaluate it on a 3D object recognition ... |
+| [Q4740](../../quotes/2009.md#user-content-q4740) | 2009-12 | A | The top-level model is a third-order Boltzmann machine, trained using a hybrid algorithm ... |
+| [Q4741](../../quotes/2009.md#user-content-q4741) | 2009-12 | A | Performance is evaluated on the NORB database(normalized-uniform version), which contains ... |
+| [Q4742](../../quotes/2009.md#user-content-q4742) | 2009-12 | A | Our model achieves 6.5% error on the test set, which is close to the best published ... |
+| [Q4743](../../quotes/2009.md#user-content-q4743) | 2009-12 | A | It substantially outperforms shallow models such as SVMs (11.6%). |
+| [Q4744](../../quotes/2009.md#user-content-q4744) | 2009-12 | A | DBNs are especially suited for semi-supervised learning, and to demonstrate this we ... |
+| [Q4745](../../quotes/2009.md#user-content-q4745) | 2009-12 | A | With the extra unlabeled data (and the same amount of labeled data as before), our model ... |
 | [Q1585](../../quotes/2010.md#user-content-q1585) | 2010-01-12 | A | One of the central problems in computational neuroscience is to understand how the ... |
 | [Q1586](../../quotes/2010.md#user-content-q1586) | 2010-01-12 | A | Recent progress in machine learning shows that it is possible to learn deep hierarchies ... |
 | [Q1587](../../quotes/2010.md#user-content-q1587) | 2010-01-12 | A | The feature detectors are learned one layer at a time and the goal of the learning ... |
@@ -257,6 +363,14 @@
 | [Q2989](../../quotes/2010.md#user-content-q2989) | 2010-12 | A | Straightforward application of Deep Belief Nets (DBNs) to acoustic modeling produces a ... |
 | [Q2990](../../quotes/2010.md#user-content-q2990) | 2010-12 | A | The mean-covariance restricted Boltzmann machine (mcRBM), first introduced for modeling ... |
 | [Q2991](../../quotes/2010.md#user-content-q2991) | 2010-12 | A | The mcRBM features combined with DBNs allow us to achieve a phone error rate of 20.5% ... |
+| [Q4746](../../quotes/2010.md#user-content-q4746) | 2010-12 | A | We describe a model based on a Boltzmann machine with third-order connections that can ... |
+| [Q4747](../../quotes/2010.md#user-content-q4747) | 2010-12 | A | We evaluate this model on a synthetic dataset and two image classification datasets ... |
+| [Q4748](../../quotes/2010.md#user-content-q4748) | 2010-12 | A | Probabilistic models of natural images are usually evaluated by measuring performance on ... |
+| [Q4749](../../quotes/2010.md#user-content-q4749) | 2010-12 | A | A more direct way to evaluate a generative model is to draw samples from it and to check ... |
+| [Q4750](../../quotes/2010.md#user-content-q4750) | 2010-12 | A | This method is seldom used with high-resolution images, because current models produce ... |
+| [Q4751](../../quotes/2010.md#user-content-q4751) | 2010-12 | A | We investigate the reasons for this failure and we show that by augmenting existing ... |
+| [Q4752](../../quotes/2010.md#user-content-q4752) | 2010-12 | A | The overall model can be interpreted as a gated MRF where both pair-wise dependencies and ... |
+| [Q4753](../../quotes/2010.md#user-content-q4753) | 2010-12 | A | Finally, we confirm that if we disallow weight-sharing between receptive fields that ... |
 | [Q0894](../../quotes/2011.md#user-content-q0894) | 2011-05 | A | While these have been successfully applied in speech recognition systems, such low ... |
 | [Q0895](../../quotes/2011.md#user-content-q0895) | 2011-05 | A | Higher dimensional encodings could both improve performance in recognition tasks, and ... |
 | [Q2674](../../quotes/2011.md#user-content-q2674) | 2011-05 | A | This paper considers application of Deep Belief Nets (DBNs) to natural language call ... |
@@ -265,6 +379,11 @@
 | [Q1589](../../quotes/2011.md#user-content-q1589) | 2011-06 | A | The artificial neural networks that are used to recognize shapes typically use one or ... |
 | [Q1590](../../quotes/2011.md#user-content-q1590) | 2011-06 | A | By contrast, the computer vision community uses complicated, hand-engineered features ... |
 | [Q1591](../../quotes/2011.md#user-content-q1591) | 2011-06 | A | We show how neural networks can be used to learn features that output a whole vector of ... |
+| [Q4775](../../quotes/2011.md#user-content-q4775) | 2011-06 | A | The most popular way to use probabilistic models in vision is first to extract some ... |
+| [Q4776](../../quotes/2011.md#user-content-q4776) | 2011-06 | A | Learning probabilistic models directly on the raw pixel values has proved to be much more ... |
+| [Q4777](../../quotes/2011.md#user-content-q4777) | 2011-06 | A | In this work, we use one of the best, pixel-level, generative models of natural images ... |
+| [Q4778](../../quotes/2011.md#user-content-q4778) | 2011-06 | A | We show that the resulting DBN is very good at coping with occlusion when predicting ... |
+| [Q4779](../../quotes/2011.md#user-content-q4779) | 2011-06 | A | The generative ability of the model also makes it easy to see what information is ... |
 | [Q3752](../../quotes/2011.md#user-content-q3752) | 2011-07 | A | Conditional Restricted Boltzmann Machines (CRBMs) are rich probabilistic models that have ... |
 | [Q3753](../../quotes/2011.md#user-content-q3753) | 2011-07 | A | While much progress has been made in training non-conditional RBMs, these algorithms are ... |
 | [Q3754](../../quotes/2011.md#user-content-q3754) | 2011-07 | A | We first argue that standard Contrastive Divergence-based learning may not be suitable ... |

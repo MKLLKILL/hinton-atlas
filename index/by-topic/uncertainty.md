@@ -1,4 +1,4 @@
-# Uncertainty — 411 quotes
+# Uncertainty — 438 quotes
 
 > Every Hinton Atlas quote tagged `Uncertainty`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -7,11 +7,35 @@
 | ID | Date | Tier | Excerpt |
 |---|---|---|---|
 | [Q2639](../../quotes/1994.md#user-content-q2639) | 1994-12 | A | Different models of a given digit are used to capture different styles of writing, and ... |
+| [Q4715](../../quotes/1995.md#user-content-q4715) | 1995-01 | A | An autoencoder network uses a set of weights to convert an input vector into a ... |
+| [Q4716](../../quotes/1995.md#user-content-q4716) | 1995-01 | A | It then uses a set of weights to convert the generative representation vector into an ... |
+| [Q4717](../../quotes/1995.md#user-content-q4717) | 1995-01 | A | We derive an objective function for training autoencoders based on the Minimum ... |
+| [Q4718](../../quotes/1995.md#user-content-q4718) | 1995-01 | A | The aim is to minimize the information required to describe both the representation ... |
+| [Q4719](../../quotes/1995.md#user-content-q4719) | 1995-01 | A | This information is minimized by choosing representation vectors stochastically according ... |
+| [Q4720](../../quotes/1995.md#user-content-q4720) | 1995-01 | A | Unfortunately, if the representation vectors use distributed representations, it is ... |
+| [Q4721](../../quotes/1995.md#user-content-q4721) | 1995-01 | A | We show that the recognition weights of an autoencoder can be used to compute an ... |
+| [Q4722](../../quotes/1995.md#user-content-q4722) | 1995-01 | A | This approximation corresponds to using a suboptimal encoding scheme and therefore gives ... |
+| [Q4723](../../quotes/1995.md#user-content-q4723) | 1995-01 | A | Even when this bound is poor, it can be used as a Lyapunov function for learning both the ... |
+| [Q4724](../../quotes/1995.md#user-content-q4724) | 1995-01 | A | We demonstrate that this approach can be used to learn distributed representations in ... |
+| [Q4725](../../quotes/1995.md#user-content-q4725) | 1995-01 | A | Such representations can be exponentially more efficient in their use of hardware than ... |
 | [Q2641](../../quotes/1995.md#user-content-q2641) | 1995-05 | A | The Minimum Description Length principle (MDL) can be used to train the hidden units of a ... |
 | [Q2643](../../quotes/1995.md#user-content-q2643) | 1995-05 | A | The coordinates of the hidden units in the implicit space are also learned, thus allowing ... |
 | [Q2644](../../quotes/1995.md#user-content-q2644) | 1995-12 | A | The wake-sleep algorithm (Hinton, Dayan, Frey and Neal 1995) is a relatively efficient ... |
 | [Q2646](../../quotes/1995.md#user-content-q2646) | 1995-12 | A | We use a variety of synthetic and real data sets to compare the performance of the ... |
+| [Q4798](../../quotes/1996.md#user-content-q4798) | 1996-01 | A | Factor analysis, a statistical method for modeling the covariance structure of high ... |
+| [Q4799](../../quotes/1996.md#user-content-q4799) | 1996-01 | A | This results in a model which concurrently performs clustering and dimensionality ... |
+| [Q4800](../../quotes/1996.md#user-content-q4800) | 1996-01 | A | We present an exact Expectation-Maximization algorithm for fitting the parameters of this ... |
+| [Q4801](../../quotes/1996.md#user-content-q4801) | 1996-01 | A | Linear systems have been used extensively in engineering to model and control the ... |
+| [Q4802](../../quotes/1996.md#user-content-q4802) | 1996-01 | A | In this note, we present the Expectation Maximization (EM) algorithm for estimating the ... |
+| [Q4803](../../quotes/1996.md#user-content-q4803) | 1996-01 | A | We also point out the relationship between linear dynamical systems, factor analysis, and ... |
 | [Q3747](../../quotes/1997.md#user-content-q3747) | 1997-09 | A | In this paper we show how the GTM algorithm can be extended to model time series by ... |
+| [Q4784](../../quotes/1998.md#user-content-q4784) | 1998-04 | A | We introduce a new statistical model for time series which iteratively segments data into ... |
+| [Q4785](../../quotes/1998.md#user-content-q4785) | 1998-04 | A | This model combines and generalizes two of the most widely used stochastic time series ... |
+| [Q4786](../../quotes/1998.md#user-content-q4786) | 1998-04 | A | It can also be derived by extending the mixture of experts neural network (Jacobs et al ... |
+| [Q4787](../../quotes/1998.md#user-content-q4787) | 1998-04 | A | Inferring the posterior probabilities of the hidden states of this model is ... |
+| [Q4788](../../quotes/1998.md#user-content-q4788) | 1998-04 | A | However, we present a variational approximation that maximizes a lower bound on the log ... |
+| [Q4789](../../quotes/1998.md#user-content-q4789) | 1998-04 | A | We tested the algorithm both on artificial data sets and on a natural data set of ... |
+| [Q4790](../../quotes/1998.md#user-content-q4790) | 1998-04 | A | The results suggest that variational approximations are a viable method for inference and ... |
 | [Q2649](../../quotes/1999.md#user-content-q2649) | 1999-01 | A | In this paper, we present a unifying framework for stochastic neural networks with ... |
 | [Q2650](../../quotes/2000.md#user-content-q2650) | 2000-12 | A | The problem of reinforcement learning in large factored Markov decision processes is ... |
 | [Q2651](../../quotes/2000.md#user-content-q2651) | 2000-12 | A | The Q-value of a state-action pair is approximated by the free energy of a product of ... |
@@ -25,6 +49,9 @@
 | [Q2946](../../quotes/2005.md#user-content-q2946) | 2005-01 | A | Maximum-likelihood (ML) learning of Markov random fields is challenging because it ... |
 | [Q2948](../../quotes/2005.md#user-content-q2948) | 2005-01 | A | Here, we study the properties of CD learning and show that it provides biased estimates ... |
 | [Q3750](../../quotes/2005.md#user-content-q3750) | 2005-01 | A | Despite the intractable partition function of the MRF, the weights on the directed ... |
+| [Q4706](../../quotes/2005.md#user-content-q4706) | 2005-07 | A | Certain datasets can be efficiently modelled in terms of constraints that are usually ... |
+| [Q4707](../../quotes/2005.md#user-content-q4707) | 2005-07 | A | We propose using energy-based density models (EBMs) implementing products of frequently ... |
+| [Q4708](../../quotes/2005.md#user-content-q4708) | 2005-07 | A | We demonstrate the feasibility of this approach by training an EBM using contrastive ... |
 | [Q2950](../../quotes/2006.md#user-content-q2950) | 2006-07 | A | We describe a way of modelling high-dimensional data-vectors by using an unsupervised ... |
 | [Q2951](../../quotes/2006.md#user-content-q2951) | 2006-07 | A | The connection weights which determine how the activity of each unit depends on the ... |
 | [Q2961](../../quotes/2007.md#user-content-q2961) | 2007-12 | A | We show how to use unlabeled data and a deep belief net (DBN) to learn a good covariance ... |

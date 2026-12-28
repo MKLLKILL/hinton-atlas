@@ -1,4 +1,4 @@
-# Human Nature & Society — 816 quotes
+# Human Nature & Society — 829 quotes
 
 > Every Hinton Atlas quote tagged `Human Nature & Society`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -6,6 +6,19 @@
 
 | ID | Date | Tier | Excerpt |
 |---|---|---|---|
+| [Q4762](../../quotes/2002.md#user-content-q4762) | 2002-05 | A | We present a novel input device and interface for interactively controlling the animation ... |
+| [Q4763](../../quotes/2002.md#user-content-q4763) | 2002-05 | A | The trackers are embedded in a new physical design, which is both simple yet also ... |
+| [Q4764](../../quotes/2002.md#user-content-q4764) | 2002-05 | A | A layered kinematic motion recording strategy accesses subsets of the total degrees of ... |
+| [Q4765](../../quotes/2002.md#user-content-q4765) | 2002-05 | A | We present the experiences of three novice users with the system, and that of a long-term ... |
+| [Q4766](../../quotes/2002.md#user-content-q4766) | 2002-06 | A | Our goal is to design and build a tool for the creation of expressive character animation. |
+| [Q4767](../../quotes/2002.md#user-content-q4767) | 2002-06 | A | Virtual puppetry, also known as performance animation, is a technique in which the user ... |
+| [Q4768](../../quotes/2002.md#user-content-q4768) | 2002-06 | A | In this paper we introduce local physical models for performance animation and describe ... |
+| [Q4769](../../quotes/2002.md#user-content-q4769) | 2002-06 | A | These models approximate specific physically-generated aspects of a character's motion. |
+| [Q4770](../../quotes/2002.md#user-content-q4770) | 2002-06 | A | They automate certain behaviours, while still letting the user override such motion via a ... |
+| [Q4771](../../quotes/2002.md#user-content-q4771) | 2002-06 | A | Furthermore, they can be tuned to ignore certain undesirable effects, such as the risk of ... |
+| [Q4772](../../quotes/2002.md#user-content-q4772) | 2002-06 | A | Although local physical models are a quite simple approximation to real physical ... |
+| [Q4773](../../quotes/2002.md#user-content-q4773) | 2002-06 | A | In this paper, we develop such models at the knees and ankles of an ... |
+| [Q4774](../../quotes/2002.md#user-content-q4774) | 2002-06 | A | This approach can be applied in a straightforward way to other joints |
 | [Q3941](../../quotes/2004.md#user-content-q3941) | 2004-03-27 | B | He was killed by homeopathy. His wife wrapped him in wet sheets, thinking what caused the ... |
 | [Q1213](../../quotes/2007.md#user-content-q1213) | 2007-12-04 | B | So, when psychologists tell you, you impose categories on this data, they aren't really ... |
 | [Q1562](../../quotes/2010.md#user-content-q1562) | 2010-03-22 | B | What this is saying is, "Nope. Just the structure of images is, and the idea of forming a ... |

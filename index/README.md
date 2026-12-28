@@ -1,6 +1,6 @@
 # Hinton Atlas index
 
-> 4671 verbatim English quotes by Geoffrey Hinton, from 447 verified sources, 1986-10-09 — 2026-12-27. Every quote lives in exactly one page under `quotes/`; this directory holds the cross-cutting indexes.
+> 4803 verbatim English quotes by Geoffrey Hinton, from 473 verified sources, 1986-10-09 — 2026-12-27. Every quote lives in exactly one page under `quotes/`; this directory holds the cross-cutting indexes.
 
 ## Browse
 
@@ -22,13 +22,13 @@
 
 | File | Rows | Fields |
 |---|---|---|
-| [data/quotes.jsonl](../data/quotes.jsonl) | 4671 | id, quote_en, date, venue, medium, source_url, locator, topics, tier, note, year, primary_topic, page |
-| [data/sources.jsonl](../data/sources.jsonl) | 447 | source, date, type, tier, url, quote_ids |
+| [data/quotes.jsonl](../data/quotes.jsonl) | 4803 | id, quote_en, date, venue, medium, source_url, locator, topics, tier, note, year, primary_topic, page |
+| [data/sources.jsonl](../data/sources.jsonl) | 473 | source, date, type, tier, url, quote_ids |
 | [data/topics.json](../data/topics.json) | 22 | per-tag counts, slug, index page |
 | [data/index.json](../data/index.json) | 1 | totals, per-year and per-topic counts |
 
 ## Layout
 
-`quotes/` — 124 pages, one canonical home per quote
+`quotes/` — 125 pages, one canonical home per quote
 `index/` — this directory plus one page per tag
 `data/` — JSONL and JSON exports

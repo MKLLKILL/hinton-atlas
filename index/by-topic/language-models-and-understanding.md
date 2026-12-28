@@ -1,4 +1,4 @@
-# Language Models & Understanding — 664 quotes
+# Language Models & Understanding — 667 quotes
 
 > Every Hinton Atlas quote tagged `Language Models & Understanding`. Excerpts are truncated to about 90 characters; open the linked page for the full verbatim text with its date, venue and source.
 
@@ -20,6 +20,9 @@
 | [Q2972](../../quotes/2008.md#user-content-q2972) | 2008-12 | A | The main drawback of NPLMs is their extremely long training and testing times. |
 | [Q2973](../../quotes/2008.md#user-content-q2973) | 2008-12 | A | We introduce a fast hierarchical language model along with a simple feature-based ... |
 | [Q2974](../../quotes/2008.md#user-content-q2974) | 2008-12 | A | We then show that the resulting models can outperform non-hierarchical neural models as ... |
+| [Q4736](../../quotes/2008.md#user-content-q4736) | 2008-12 | A | We describe a way of learning matrix representations of objects and relationships. |
+| [Q4737](../../quotes/2008.md#user-content-q4737) | 2008-12 | A | The goal of learning is to allow multiplication of matrices to represent symbolic ... |
+| [Q4738](../../quotes/2008.md#user-content-q4738) | 2008-12 | A | We demonstrate that this leads to excellent generalization in two different domains ... |
 | [Q2671](../../quotes/2009.md#user-content-q2671) | 2009-12 | A | We introduce a two-layer undirected graphical model, called a "Replicated Softmax", that ... |
 | [Q2673](../../quotes/2009.md#user-content-q2673) | 2009-12 | A | This allows us to demonstrate that the proposed model is able to generalize much better ... |
 | [Q1555](../../quotes/2010.md#user-content-q1555) | 2010-03-22 | B | That overcomes the limit of backpropagation which is there's not much information in the ... |
